@@ -3,31 +3,31 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="inema-course" content="claude-codex-es">
-  <title>Módulo 2.5 · Readback: probar en una sesión nueva | Claude → Codex</title>
+  <meta name="ARCKHÉ-course" content="claude-codex-es">
+  <title>MÃ³dulo 2.5 Â· Readback: probar en una sesiÃ³n nueva | Claude â†’ Codex</title>
 
   <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind. Default dark no erro. -->
   <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'blue' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'blue' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='inema-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'inema-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'blue');
       var s = html.style, scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale/100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale/100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -41,25 +41,25 @@
   })();
   </script>
 
-  <!-- MANIFESTO do curso (IDÊNTICO em TODA página) -->
-  <script type="application/json" data-inema-manifest>
+  <!-- MANIFESTO do curso (IDÃŠNTICO em TODA pÃ¡gina) -->
+  <script type="application/json" data-ARCKHÉ-manifest>
   {
     "course": "claude-codex-es",
     "tracks": [
       { "n": "1", "title": "Fundamentos", "modules": [
-        { "id": "1-1", "title": "Por qué separar el cerebro del modelo", "topics": 6, "href": "curso/trilha1/modulo-1-1.html" },
+        { "id": "1-1", "title": "Por quÃ© separar el cerebro del modelo", "topics": 6, "href": "curso/trilha1/modulo-1-1.html" },
         { "id": "1-2", "title": "El vocabulario: runtime, harness, skill, MCP, hook, handoff", "topics": 6, "href": "curso/trilha1/modulo-1-2.html" },
-        { "id": "1-3", "title": "Los tres niveles de migración", "topics": 6, "href": "curso/trilha1/modulo-1-3.html" },
-        { "id": "1-4", "title": "Anatomía de un workspace portátil", "topics": 6, "href": "curso/trilha1/modulo-1-4.html" },
-        { "id": "1-5", "title": "Dueños de la información", "topics": 6, "href": "curso/trilha1/modulo-1-5.html" },
+        { "id": "1-3", "title": "Los tres niveles de migraciÃ³n", "topics": 6, "href": "curso/trilha1/modulo-1-3.html" },
+        { "id": "1-4", "title": "AnatomÃ­a de un workspace portÃ¡til", "topics": 6, "href": "curso/trilha1/modulo-1-4.html" },
+        { "id": "1-5", "title": "DueÃ±os de la informaciÃ³n", "topics": 6, "href": "curso/trilha1/modulo-1-5.html" },
         { "id": "1-6", "title": "Audit antes de implement", "topics": 6, "href": "curso/trilha1/modulo-1-6.html" }
       ]},
       { "n": "2", "title": "Manos a la obra", "modules": [
-        { "id": "2-1", "title": "Diagnóstico del entorno", "topics": 6, "href": "curso/trilha2/modulo-2-1.html" },
-        { "id": "2-2", "title": "CLAUDE.md → AGENTS.md", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
-        { "id": "2-3", "title": "Instalar el núcleo portátil", "topics": 6, "href": "curso/trilha2/modulo-2-3.html" },
-        { "id": "2-4", "title": "Skills canónicas con polyskill", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
-        { "id": "2-5", "title": "Readback: probar en una sesión nueva", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
+        { "id": "2-1", "title": "DiagnÃ³stico del entorno", "topics": 6, "href": "curso/trilha2/modulo-2-1.html" },
+        { "id": "2-2", "title": "CLAUDE.md â†’ AGENTS.md", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
+        { "id": "2-3", "title": "Instalar el nÃºcleo portÃ¡til", "topics": 6, "href": "curso/trilha2/modulo-2-3.html" },
+        { "id": "2-4", "title": "Skills canÃ³nicas con polyskill", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
+        { "id": "2-5", "title": "Readback: probar en una sesiÃ³n nueva", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
         { "id": "2-6", "title": "Handoff y prime: el ciclo diario", "topics": 6, "href": "curso/trilha2/modulo-2-6.html" }
       ]},
       { "n": "3", "title": "Proyectos", "modules": [
@@ -98,7 +98,7 @@
     html:not(.dark) .text-neutral-500 { color: #9ca3af; }
     html:not(.dark) .border-dark-600 { border-color: #d1d5db; }
     html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
-    /* ===== Acentos das 3 trilhas (nav usa as 3 em toda página) ===== */
+    /* ===== Acentos das 3 trilhas (nav usa as 3 em toda pÃ¡gina) ===== */
     html:not(.dark) .text-emerald-400 { color: #059669; }
     html:not(.dark) .bg-emerald-500\/20 { background-color: rgba(5,150,105,0.12); }
     html:not(.dark) .bg-emerald-500\/10 { background-color: rgba(5,150,105,0.08); }
@@ -163,48 +163,48 @@
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex justify-between items-center h-14">
         <div class="flex items-center space-x-3">
-          <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300"><span class="text-2xl">🧠</span><span class="font-bold text-lg hidden sm:inline">Claude → Codex</span></a>
+          <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300"><span class="text-2xl">ðŸ§ </span><span class="font-bold text-lg hidden sm:inline">Claude â†’ Codex</span></a>
           <span class="text-neutral-600">|</span>
-          <a href="https://inema.club" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300 text-sm font-medium">INEMA.CLUB</a>
+          <a href="https://ARCKHÉ AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
           <span class="text-neutral-600">-</span>
-          <a href="https://inema.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a><span class="text-neutral-600">|</span><span class="inline-flex items-center gap-1.5" data-lang-switch><a href="../../../curso/trilha2/modulo-2-5.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="Português">PT</a><span class="text-neutral-600">/</span><a href="../../../en/curso/trilha2/modulo-2-5.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="English">EN</a><span class="text-neutral-600">/</span><a href="../../../es/curso/trilha2/modulo-2-5.html" class="text-yellow-400 text-xs font-semibold" title="Español">ES</a></span>
+          <a href="https://ARCKHÉ.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a><span class="text-neutral-600">|</span><span class="inline-flex items-center gap-1.5" data-lang-switch><a href="../../../curso/trilha2/modulo-2-5.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="PortuguÃªs">PT</a><span class="text-neutral-600">/</span><a href="../../../en/curso/trilha2/modulo-2-5.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="English">EN</a><span class="text-neutral-600">/</span><a href="../../../es/curso/trilha2/modulo-2-5.html" class="text-yellow-400 text-xs font-semibold" title="EspaÃ±ol">ES</a></span>
         </div>
        <div class="flex items-center space-x-1 sm:space-x-2">
           <a href="../trilha1/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a>
           <a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-blue-400 bg-blue-500/10"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Manos a la obra</span></a>
           <a href="../trilha3/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Proyectos</span></a>
-          <button type="button" data-inema-journey-open class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Mi recorrido"><span aria-hidden="true">◷</span><span class="hidden md:inline">Recorrido</span><span class="inema-journey-badge hidden" data-inema-journey-badge data-count="0"></span></button>
+          <button type="button" data-ARCKHÉ-journey-open class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Mi recorrido"><span aria-hidden="true">â—·</span><span class="hidden md:inline">Recorrido</span><span class="ARCKHÉ-journey-badge hidden" data-ARCKHÉ-journey-badge data-count="0"></span></button>
           <div class="relative">
-            <button type="button" data-inema-appearance-toggle="[data-inema-appearance]" aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Apariencia"><span aria-hidden="true">◑</span><span class="hidden md:inline">Apariencia</span></button>
-            <div data-inema-appearance class="inema-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left">
-              <div><p class="text-xs text-neutral-400 mb-1.5">Tema</p><div class="inema-segment flex flex-wrap gap-1.5">
-                <button data-inema-set-theme="inema-dark" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Oscuro</button>
-                <button data-inema-set-theme="claro" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Claro</button>
-                <button data-inema-set-theme="sepia" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sepia</button>
-                <button data-inema-set-theme="foco" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Enfoque</button>
-                <button data-inema-set-theme="contraste" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Alto contraste</button>
+            <button type="button" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Apariencia"><span aria-hidden="true">â—‘</span><span class="hidden md:inline">Apariencia</span></button>
+            <div data-ARCKHÉ-appearance class="ARCKHÉ-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left">
+              <div><p class="text-xs text-neutral-400 mb-1.5">Tema</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHÉ-set-theme="ARCKHÉ-dark" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Oscuro</button>
+                <button data-ARCKHÉ-set-theme="claro" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Claro</button>
+                <button data-ARCKHÉ-set-theme="sepia" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sepia</button>
+                <button data-ARCKHÉ-set-theme="foco" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Enfoque</button>
+                <button data-ARCKHÉ-set-theme="contraste" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Alto contraste</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Fuente</p><div class="inema-segment flex flex-wrap gap-1.5">
-                <button data-inema-set-font="inter" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Inter</button>
-                <button data-inema-set-font="system" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sistema</button>
-                <button data-inema-set-font="leitura" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Lectura</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Fuente</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHÉ-set-font="inter" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Inter</button>
+                <button data-ARCKHÉ-set-font="system" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sistema</button>
+                <button data-ARCKHÉ-set-font="leitura" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Lectura</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Tamaño</p><div class="inema-segment flex flex-wrap gap-1.5">
-                <button data-inema-set-fontscale="100" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A</button>
-                <button data-inema-set-fontscale="112" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A+</button>
-                <button data-inema-set-fontscale="125" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A++</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">TamaÃ±o</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHÉ-set-fontscale="100" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A</button>
+                <button data-ARCKHÉ-set-fontscale="112" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A+</button>
+                <button data-ARCKHÉ-set-fontscale="125" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A++</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Interlineado</p><div class="inema-segment flex flex-wrap gap-1.5">
-                <button data-inema-set-leading="1.45" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Compacto</button>
-                <button data-inema-set-leading="1.7" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Cómodo</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Interlineado</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHÉ-set-leading="1.45" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Compacto</button>
+                <button data-ARCKHÉ-set-leading="1.7" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">CÃ³modo</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Acento</p><div class="inema-accent-grid flex flex-wrap gap-2">
-                <button data-inema-set-accent="emerald" class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" title="Esmeralda"></button>
-                <button data-inema-set-accent="blue" class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" title="Azul"></button>
-                <button data-inema-set-accent="purple" class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" title="Púrpura"></button>
-                <button data-inema-set-accent="amber" class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" title="Ámbar"></button>
-                <button data-inema-set-accent="teal" class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" title="Verde azulado"></button>
-                <button data-inema-set-accent="rose" class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" title="Rosa"></button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Acento</p><div class="ARCKHÉ-accent-grid flex flex-wrap gap-2">
+                <button data-ARCKHÉ-set-accent="emerald" class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" title="Esmeralda"></button>
+                <button data-ARCKHÉ-set-accent="blue" class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" title="Azul"></button>
+                <button data-ARCKHÉ-set-accent="purple" class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" title="PÃºrpura"></button>
+                <button data-ARCKHÉ-set-accent="amber" class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" title="Ãmbar"></button>
+                <button data-ARCKHÉ-set-accent="teal" class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" title="Verde azulado"></button>
+                <button data-ARCKHÉ-set-accent="rose" class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" title="Rosa"></button>
               </div></div>
             </div>
           </div>
@@ -223,16 +223,16 @@
         <nav class="flex items-center space-x-2 text-sm text-neutral-400 mb-6">
           <a href="../../index.html" class="hover:text-blue-400">Inicio</a><span>/</span>
           <a href="index.html" class="hover:text-blue-400">Ruta 2</a><span>/</span>
-          <span class="text-blue-400">Módulo 2.5</span>
+          <span class="text-blue-400">MÃ³dulo 2.5</span>
         </nav>
-        <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MÓDULO 2.5</span>
-        <h1 class="text-3xl sm:text-4xl font-bold mb-4">✅ Readback: comprobar en una sesión nueva</h1>
-        <p class="text-lg text-neutral-400 max-w-3xl">Armaste el núcleo portátil y portaste la skill. Ahora viene la única pregunta que importa: <strong class="text-neutral-100">¿un agente que nunca vio el proyecto puede retomarlo?</strong> En este módulo ejecutas el readback en los dos runtimes, lees la respuesta con criterio y aprendes a marcar cada check como aprobado, fallido o no ejecutado.</p>
+        <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MÃ“DULO 2.5</span>
+        <h1 class="text-3xl sm:text-4xl font-bold mb-4">âœ… Readback: comprobar en una sesiÃ³n nueva</h1>
+        <p class="text-lg text-neutral-400 max-w-3xl">Armaste el nÃºcleo portÃ¡til y portaste la skill. Ahora viene la Ãºnica pregunta que importa: <strong class="text-neutral-100">Â¿un agente que nunca vio el proyecto puede retomarlo?</strong> En este mÃ³dulo ejecutas el readback en los dos runtimes, lees la respuesta con criterio y aprendes a marcar cada check como aprobado, fallido o no ejecutado.</p>
         <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-8 max-w-2xl">
           <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">6</div><div class="text-xs text-neutral-400">Temas</div></div>
           <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">~30</div><div class="text-xs text-neutral-400">Minutos</div></div>
           <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">Intermedio</div><div class="text-xs text-neutral-400">Nivel</div></div>
-          <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">Práctica</div><div class="text-xs text-neutral-400">Tipo</div></div>
+          <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">PrÃ¡ctica</div><div class="text-xs text-neutral-400">Tipo</div></div>
         </div>
       </div>
     </header>
@@ -241,35 +241,35 @@
       <div class="lg:flex lg:gap-10">
 
         <aside class="lg:w-56 lg:flex-shrink-0 mb-8 lg:mb-0">
-          <nav data-inema-toc aria-label="Índice de la página" class="lg:sticky lg:top-20">
-            <p class="text-sm text-neutral-400 mb-2">Sección <span class="inema-toc-pos" data-inema-section-counter>1</span> de 6</p>
+          <nav data-ARCKHÉ-toc aria-label="Ãndice de la pÃ¡gina" class="lg:sticky lg:top-20">
+            <p class="text-sm text-neutral-400 mb-2">SecciÃ³n <span class="ARCKHÉ-toc-pos" data-ARCKHÉ-section-counter>1</span> de 6</p>
             <ol class="space-y-1 text-sm">
-              <li><a href="#topico-1" class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">1. Las 5 preguntas</a></li>
-              <li><a href="#topico-2" class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">2. readback-test.sh</a></li>
-              <li><a href="#topico-3" class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">3. Leer la respuesta</a></li>
-              <li><a href="#topico-4" class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">4. El caso real</a></li>
-              <li><a href="#topico-5" class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">5. FALHAS.md</a></li>
-              <li><a href="#topico-6" class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">6. Aprobado / fallido / no ejecutado</a></li>
+              <li><a href="#topico-1" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">1. Las 5 preguntas</a></li>
+              <li><a href="#topico-2" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">2. readback-test.sh</a></li>
+              <li><a href="#topico-3" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">3. Leer la respuesta</a></li>
+              <li><a href="#topico-4" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">4. El caso real</a></li>
+              <li><a href="#topico-5" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">5. FALHAS.md</a></li>
+              <li><a href="#topico-6" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">6. Aprobado / fallido / no ejecutado</a></li>
             </ol>
-            <div class="mt-4" data-inema-meter="modulo:2-5" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progreso del módulo 2.5">
-              <div class="inema-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="inema-bar__fill h-full bg-blue-500" data-inema-meter-fill style="width:0%"></div></div>
-              <span class="text-xs text-neutral-500"><span data-inema-meter-frac>0 de 6</span> · <span data-inema-meter-pct>0%</span></span>
+            <div class="mt-4" data-ARCKHÉ-meter="modulo:2-5" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progreso del mÃ³dulo 2.5">
+              <div class="ARCKHÉ-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="ARCKHÉ-bar__fill h-full bg-blue-500" data-ARCKHÉ-meter-fill style="width:0%"></div></div>
+              <span class="text-xs text-neutral-500"><span data-ARCKHÉ-meter-frac>0 de 6</span> Â· <span data-ARCKHÉ-meter-pct>0%</span></span>
             </div>
           </nav>
         </aside>
 
-        <div class="lg:flex-1 min-w-0 inema-prose">
+        <div class="lg:flex-1 min-w-0 ARCKHÉ-prose">
 
-          <!-- TÓPICO 1 -->
-          <section id="topico-1" data-inema-topic="modulo-2-5#topico-1" class="mb-16">
+          <!-- TÃ“PICO 1 -->
+          <section id="topico-1" data-ARCKHÉ-topic="modulo-2-5#topico-1" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">1</span>
-              <h2 class="text-2xl font-bold">❓ Las 5 preguntas del readback</h2>
+              <h2 class="text-2xl font-bold">â“ Las 5 preguntas del readback</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-5-t1-p1">El <strong class="text-blue-400">readback</strong> es una prueba de continuidad: abres una sesión nueva, sin historial, y le pides al agente que lea el proyecto y responda cinco preguntas. Si responde citando los archivos correctos, el núcleo portátil funciona. Si inventa, o responde con su propio conocimiento genérico, el núcleo existe pero no se está usando.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-5-t1-p1">El <strong class="text-blue-400">readback</strong> es una prueba de continuidad: abres una sesiÃ³n nueva, sin historial, y le pides al agente que lea el proyecto y responda cinco preguntas. Si responde citando los archivos correctos, el nÃºcleo portÃ¡til funciona. Si inventa, o responde con su propio conocimiento genÃ©rico, el nÃºcleo existe pero no se estÃ¡ usando.</p>
 
             <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
-              <svg viewBox="0 0 1000 250" class="w-full h-auto" role="img" aria-label="Cinco preguntas del readback (objetivo, regla y fuente, decisión, próxima acción, conflictos) entran en una sesión nueva y convergen en un veredicto de tres estados: aprobado, fallido o no ejecutado">
+              <svg viewBox="0 0 1000 250" class="w-full h-auto" role="img" aria-label="Cinco preguntas del readback (objetivo, regla y fuente, decisiÃ³n, prÃ³xima acciÃ³n, conflictos) entran en una sesiÃ³n nueva y convergen en un veredicto de tres estados: aprobado, fallido o no ejecutado">
                 <defs>
                   <linearGradient id="m25-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#60a5fa"/><stop offset="1" stop-color="#3b82f6"/></linearGradient>
                   <filter id="m25-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -279,11 +279,11 @@
                 </defs>
                 <rect x="0" y="0" width="1000" height="250" fill="url(#m25-grid)"/>
                 <g font-family="Inter,sans-serif" font-size="13" font-weight="600">
-                  <g class="wf-a"><rect x="30" y="18"  width="230" height="32" rx="9" fill="#0e1622" stroke="#60a5fa" stroke-width="2"/><text x="145" y="39"  text-anchor="middle" fill="#bfdbfe">1 · objetivo + criterio de listo</text></g>
-                  <g class="wf-a"><rect x="30" y="62"  width="230" height="32" rx="9" fill="#0e1622" stroke="#60a5fa" stroke-width="2"/><text x="145" y="83"  text-anchor="middle" fill="#bfdbfe">2 · una regla + archivo fuente</text></g>
-                  <g class="wf-a"><rect x="30" y="106" width="230" height="32" rx="9" fill="#0e1622" stroke="#60a5fa" stroke-width="2"/><text x="145" y="127" text-anchor="middle" fill="#bfdbfe">3 · última decisión aceptada</text></g>
-                  <g class="wf-a"><rect x="30" y="150" width="230" height="32" rx="9" fill="#0e1622" stroke="#60a5fa" stroke-width="2"/><text x="145" y="171" text-anchor="middle" fill="#bfdbfe">4 · próxima acción concreta</text></g>
-                  <g class="wf-a"><rect x="30" y="194" width="230" height="32" rx="9" fill="#0e1622" stroke="#60a5fa" stroke-width="2"/><text x="145" y="215" text-anchor="middle" fill="#bfdbfe">5 · conflictos / acceso faltante</text></g>
+                  <g class="wf-a"><rect x="30" y="18"  width="230" height="32" rx="9" fill="#0e1622" stroke="#60a5fa" stroke-width="2"/><text x="145" y="39"  text-anchor="middle" fill="#bfdbfe">1 Â· objetivo + criterio de listo</text></g>
+                  <g class="wf-a"><rect x="30" y="62"  width="230" height="32" rx="9" fill="#0e1622" stroke="#60a5fa" stroke-width="2"/><text x="145" y="83"  text-anchor="middle" fill="#bfdbfe">2 Â· una regla + archivo fuente</text></g>
+                  <g class="wf-a"><rect x="30" y="106" width="230" height="32" rx="9" fill="#0e1622" stroke="#60a5fa" stroke-width="2"/><text x="145" y="127" text-anchor="middle" fill="#bfdbfe">3 Â· Ãºltima decisiÃ³n aceptada</text></g>
+                  <g class="wf-a"><rect x="30" y="150" width="230" height="32" rx="9" fill="#0e1622" stroke="#60a5fa" stroke-width="2"/><text x="145" y="171" text-anchor="middle" fill="#bfdbfe">4 Â· prÃ³xima acciÃ³n concreta</text></g>
+                  <g class="wf-a"><rect x="30" y="194" width="230" height="32" rx="9" fill="#0e1622" stroke="#60a5fa" stroke-width="2"/><text x="145" y="215" text-anchor="middle" fill="#bfdbfe">5 Â· conflictos / acceso faltante</text></g>
                 </g>
                 <g fill="none" stroke="#60a5fa" stroke-width="1.8" opacity="0.5">
                   <path d="M260,34  C340,34 350,122 420,122" marker-end="url(#m25-ah)"/>
@@ -293,127 +293,127 @@
                   <path d="M260,210 C340,210 350,122 420,122" marker-end="url(#m25-ah)"/>
                 </g>
                 <g filter="url(#m25-glow)"><rect x="420" y="88" width="190" height="68" rx="14" fill="#0e1622" stroke="url(#m25-grad)" stroke-width="2.5"/></g>
-                <text x="515" y="116" text-anchor="middle" fill="#60a5fa" font-family="Inter,sans-serif" font-size="15" font-weight="600">sesión nueva</text>
-                <text x="515" y="136" text-anchor="middle" fill="#bfdbfe" font-family="Inter,sans-serif" font-size="12">claude -p · codex exec</text>
+                <text x="515" y="116" text-anchor="middle" fill="#60a5fa" font-family="Inter,sans-serif" font-size="15" font-weight="600">sesiÃ³n nueva</text>
+                <text x="515" y="136" text-anchor="middle" fill="#bfdbfe" font-family="Inter,sans-serif" font-size="12">claude -p Â· codex exec</text>
                 <g fill="none" stroke="#38bdf8" stroke-width="1.8" opacity="0.55">
                   <path d="M610,122 C680,122 690,52 760,52" marker-end="url(#m25-ahc)"/>
                   <path d="M610,122 L760,122" marker-end="url(#m25-ahc)"/>
                   <path d="M610,122 C680,122 690,192 760,192" marker-end="url(#m25-ahc)"/>
                 </g>
                 <g font-family="Inter,sans-serif" font-size="14" font-weight="600">
-                  <rect x="760" y="34"  width="200" height="36" rx="10" fill="#0e2018" stroke="#34d399" stroke-width="2"/><text x="860" y="58"  text-anchor="middle" fill="#a7f3d0">aprobado ✓</text>
-                  <rect x="760" y="104" width="200" height="36" rx="10" fill="#2a0f16" stroke="#f87171" stroke-width="2"/><text x="860" y="128" text-anchor="middle" fill="#fecaca">fallido ✗</text>
-                  <rect x="760" y="174" width="200" height="36" rx="10" fill="#26201a" stroke="#9ca3af" stroke-width="2"/><text x="860" y="198" text-anchor="middle" fill="#e5e7eb">no ejecutado —</text>
+                  <rect x="760" y="34"  width="200" height="36" rx="10" fill="#0e2018" stroke="#34d399" stroke-width="2"/><text x="860" y="58"  text-anchor="middle" fill="#a7f3d0">aprobado âœ“</text>
+                  <rect x="760" y="104" width="200" height="36" rx="10" fill="#2a0f16" stroke="#f87171" stroke-width="2"/><text x="860" y="128" text-anchor="middle" fill="#fecaca">fallido âœ—</text>
+                  <rect x="760" y="174" width="200" height="36" rx="10" fill="#26201a" stroke="#9ca3af" stroke-width="2"/><text x="860" y="198" text-anchor="middle" fill="#e5e7eb">no ejecutado â€”</text>
                 </g>
               </svg>
-              <p class="text-xs text-neutral-400 mt-1 px-1">Lee de izquierda a derecha: las <span class="text-blue-400">cinco preguntas</span> entran en una sesión sin historial y salen como uno de <span class="text-sky-400">tres veredictos</span>. No existe un "más o menos aprobado": o cita el archivo, o no lo cita.</p>
+              <p class="text-xs text-neutral-400 mt-1 px-1">Lee de izquierda a derecha: las <span class="text-blue-400">cinco preguntas</span> entran en una sesiÃ³n sin historial y salen como uno de <span class="text-sky-400">tres veredictos</span>. No existe un "mÃ¡s o menos aprobado": o cita el archivo, o no lo cita.</p>
            </div>
 
-            <p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m2-5-t1-p2">El prompt es corto y genérico a propósito. No dice dónde están los archivos: si el agente necesita que se los señales, el orden de lectura de <code class="text-blue-400">AGENTS.md</code> no está funcionando. Este es el texto exacto, tomado de la prompt library y guardado en el kit en <code>prompts/03-readback-handoff.md</code>:</p>
+            <p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m2-5-t1-p2">El prompt es corto y genÃ©rico a propÃ³sito. No dice dÃ³nde estÃ¡n los archivos: si el agente necesita que se los seÃ±ales, el orden de lectura de <code class="text-blue-400">AGENTS.md</code> no estÃ¡ funcionando. Este es el texto exacto, tomado de la prompt library y guardado en el kit en <code>prompts/03-readback-handoff.md</code>:</p>
 
             <div class="bg-dark-800 rounded-xl border border-dark-600 p-5 mb-6">
-              <p class="text-xs text-neutral-400 mb-2"><strong class="text-blue-400">Objetivo:</strong> pegar en una sesión nueva de cualquier runtime, dentro de la carpeta del proyecto.</p>
+              <p class="text-xs text-neutral-400 mb-2"><strong class="text-blue-400">Objetivo:</strong> pegar en una sesiÃ³n nueva de cualquier runtime, dentro de la carpeta del proyecto.</p>
 <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto"><code>Read this project's active instructions, current context, task, and latest handoff. Do not edit.
 Report: (1) the current objective and acceptance criteria; (2) one important project rule,
 with its exact source file; (3) the latest accepted decision; (4) the next concrete action; (5)
 conflicts, stale facts, or missing access. Separate what the files establish from what you
 infer. Do not rely on a previous conversation.</code></pre>
-              <p class="text-xs text-neutral-400 mt-2"><strong class="text-blue-400">Cómo verificar:</strong> la respuesta tiene 5 ítems numerados y cada uno nombra un archivo del proyecto. "Separate what the files establish from what you infer" es la parte más importante: obliga al agente a confesar lo que inventó.</p>
+              <p class="text-xs text-neutral-400 mt-2"><strong class="text-blue-400">CÃ³mo verificar:</strong> la respuesta tiene 5 Ã­tems numerados y cada uno nombra un archivo del proyecto. "Separate what the files establish from what you infer" es la parte mÃ¡s importante: obliga al agente a confesar lo que inventÃ³.</p>
             </div>
 
             <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-              <p class="text-sm text-neutral-300"><strong class="text-primary">¿Nuevo aquí?</strong> "Sesión nueva" significa un proceso del agente que empieza desde cero, sin memoria de la conversación anterior. En Claude Code es <code>claude -p "..."</code>; en Codex es <code>codex exec "..."</code>. Todo lo que el agente sabe del proyecto tiene que venir de los archivos que lee en ese momento.</p>
+              <p class="text-sm text-neutral-300"><strong class="text-primary">Â¿Nuevo aquÃ­?</strong> "SesiÃ³n nueva" significa un proceso del agente que empieza desde cero, sin memoria de la conversaciÃ³n anterior. En Claude Code es <code>claude -p "..."</code>; en Codex es <code>codex exec "..."</code>. Todo lo que el agente sabe del proyecto tiene que venir de los archivos que lee en ese momento.</p>
             </div>
 
             <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">Conceptos clave</h3>
             <div class="grid sm:grid-cols-2 gap-3 mb-6">
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Readback</span><p class="text-sm text-neutral-400 mt-1">Prueba de continuidad: una sesión nueva responde 5 preguntas citando archivos.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Readback</span><p class="text-sm text-neutral-400 mt-1">Prueba de continuidad: una sesiÃ³n nueva responde 5 preguntas citando archivos.</p></div>
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Establecido vs inferido</span><p class="text-sm text-neutral-400 mt-1">Lo que dicen los archivos, separado de lo que el agente dedujo.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Sin señalar la ruta</span><p class="text-sm text-neutral-400 mt-1">El prompt no dice dónde están los archivos; el orden de lectura tiene que funcionar solo.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Sin seÃ±alar la ruta</span><p class="text-sm text-neutral-400 mt-1">El prompt no dice dÃ³nde estÃ¡n los archivos; el orden de lectura tiene que funcionar solo.</p></div>
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Do not edit</span><p class="text-sm text-neutral-400 mt-1">El readback solo lee. Un agente que "corrige" durante la prueba contamina la evidencia.</p></div>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-inema-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="inema-ico-todo" aria-hidden="true">○</span><span class="inema-ico-done" aria-hidden="true">●</span>
-                <span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído ✓</span>
+              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
+                <span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span><span class="ARCKHÉ-label-done">LeÃ­do âœ“</span>
               </button>
             </div>
           </section>
 
-          <!-- TÓPICO 2 -->
-          <section id="topico-2" data-inema-topic="modulo-2-5#topico-2" class="mb-16">
+          <!-- TÃ“PICO 2 -->
+          <section id="topico-2" data-ARCKHÉ-topic="modulo-2-5#topico-2" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">2</span>
-              <h2 class="text-2xl font-bold">🧪 readback-test.sh: claude -p y codex exec</h2>
+              <h2 class="text-2xl font-bold">ðŸ§ª readback-test.sh: claude -p y codex exec</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-5-t2-p1">Pegar el prompt a mano funciona, pero cansa y no deja rastro. El kit tiene un script que hace las dos ejecuciones en secuencia, dentro de la carpeta del proyecto, y guarda la respuesta bruta de cada runtime en <code class="text-blue-400">relatorios/</code>. El veredicto sigue siendo tuyo: el script marca "no ejecutado" solo cuando el runtime no existe en la máquina.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-5-t2-p1">Pegar el prompt a mano funciona, pero cansa y no deja rastro. El kit tiene un script que hace las dos ejecuciones en secuencia, dentro de la carpeta del proyecto, y guarda la respuesta bruta de cada runtime en <code class="text-blue-400">relatorios/</code>. El veredicto sigue siendo tuyo: el script marca "no ejecutado" solo cuando el runtime no existe en la mÃ¡quina.</p>
 
             <div class="bg-dark-800 rounded-xl border border-dark-600 p-5 mb-6">
               <p class="text-xs text-neutral-400 mb-2"><strong class="text-blue-400">Objetivo:</strong> ejecutar el readback en los dos runtimes contra un proyecto tuyo y guardar la evidencia.</p>
 <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto"><code>cd ~/projetos/agente-claude-codex
 scripts/readback-test.sh ~/projetos/&lt;seu-projeto&gt; both
-# → claude (sesión nueva en /home/.../&lt;seu-projeto&gt;)
-#   guardado: relatorios/readback-claude-2026-09-14.md (25 líneas)
-# → codex exec (sesión nueva en /home/.../&lt;seu-projeto&gt;)
-#   guardado: relatorios/readback-codex-2026-09-14.md (386 líneas)</code></pre>
-              <p class="text-xs text-neutral-400 mt-2"><strong class="text-blue-400">Cómo verificar:</strong> los dos archivos existen en <code>relatorios/</code> y tienen más de una docena de líneas. Si uno de ellos solo tiene un aviso del harness, ese runtime cuenta como no ejecutado, aunque el archivo exista. Cambia <code>&lt;seu-projeto&gt;</code> por la carpeta real; <code>both</code> puede ser <code>claude</code> o <code>codex</code> para ejecutar uno solo.</p>
+# â†’ claude (sesiÃ³n nueva en /home/.../&lt;seu-projeto&gt;)
+#   guardado: relatorios/readback-claude-2026-09-14.md (25 lÃ­neas)
+# â†’ codex exec (sesiÃ³n nueva en /home/.../&lt;seu-projeto&gt;)
+#   guardado: relatorios/readback-codex-2026-09-14.md (386 lÃ­neas)</code></pre>
+              <p class="text-xs text-neutral-400 mt-2"><strong class="text-blue-400">CÃ³mo verificar:</strong> los dos archivos existen en <code>relatorios/</code> y tienen mÃ¡s de una docena de lÃ­neas. Si uno de ellos solo tiene un aviso del harness, ese runtime cuenta como no ejecutado, aunque el archivo exista. Cambia <code>&lt;seu-projeto&gt;</code> por la carpeta real; <code>both</code> puede ser <code>claude</code> o <code>codex</code> para ejecutar uno solo.</p>
             </div>
 
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-5-t2-p2">Por dentro, el script es simple: extrae el prompt del archivo de prompts, entra en la carpeta del proyecto, llama a <code>claude -p</code> y después a <code>codex exec --skip-git-repo-check</code>, y redirige la salida. Lo que importa está en lo que <strong>no</strong> hace: no fuerza sandbox en Codex. La primera versión forzaba <code>-s read-only</code> y la prueba falló antes de leer cualquier archivo. Verás ese caso en el tema 5.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-5-t2-p2">Por dentro, el script es simple: extrae el prompt del archivo de prompts, entra en la carpeta del proyecto, llama a <code>claude -p</code> y despuÃ©s a <code>codex exec --skip-git-repo-check</code>, y redirige la salida. Lo que importa estÃ¡ en lo que <strong>no</strong> hace: no fuerza sandbox en Codex. La primera versiÃ³n forzaba <code>-s read-only</code> y la prueba fallÃ³ antes de leer cualquier archivo. VerÃ¡s ese caso en el tema 5.</p>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
               <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-                <h4 class="font-bold text-emerald-400 mb-4">✓ El script hace</h4>
+                <h4 class="font-bold text-emerald-400 mb-4">âœ“ El script hace</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">✓</span><span>Ejecuta cada runtime en una sesión nueva, dentro de la carpeta del proyecto.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">✓</span><span>Guarda la respuesta bruta con la fecha en el nombre, para que sea evidencia versionada.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">✓</span><span>Marca "no ejecutado" cuando el binario no existe, en lugar de fallar.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">✓</span><span>Imprime el criterio de aprobación al final, para que lo leas con la respuesta al lado.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Ejecuta cada runtime en una sesiÃ³n nueva, dentro de la carpeta del proyecto.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Guarda la respuesta bruta con la fecha en el nombre, para que sea evidencia versionada.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Marca "no ejecutado" cuando el binario no existe, en lugar de fallar.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Imprime el criterio de aprobaciÃ³n al final, para que lo leas con la respuesta al lado.</span></li>
                 </ul>
               </div>
               <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-                <h4 class="font-bold text-red-400 mb-4">✗ El script no hace</h4>
+                <h4 class="font-bold text-red-400 mb-4">âœ— El script no hace</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>No da el veredicto. Un archivo con 386 líneas puede ser una reprobación.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>No edita nada en el proyecto, ni siquiera cuando el agente sugiere correcciones.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>No fuerza sandbox: respeta el <code>sandbox_mode</code> de <code>~/.codex/config.toml</code>.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>No se ejecuta en bucle. Cada <code>codex exec</code> gasta cuota de la cuenta de OpenAI.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>No da el veredicto. Un archivo con 386 lÃ­neas puede ser una reprobaciÃ³n.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>No edita nada en el proyecto, ni siquiera cuando el agente sugiere correcciones.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>No fuerza sandbox: respeta el <code>sandbox_mode</code> de <code>~/.codex/config.toml</code>.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>No se ejecuta en bucle. Cada <code>codex exec</code> gasta cuota de la cuenta de OpenAI.</span></li>
                 </ul>
               </div>
             </div>
 
             <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">💡</span> Consejo práctico</h3>
-              <p class="text-sm text-neutral-300">Ejecuta el readback justo después de terminar el núcleo (módulo 2.3) y de nuevo después de portar la skill (módulo 2.4). El primero mide el contexto; el segundo mide si la skill instalada cambió algo en la respuesta. Si la respuesta es idéntica, el runtime no está descubriendo la skill.</p>
+              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Consejo prÃ¡ctico</h3>
+              <p class="text-sm text-neutral-300">Ejecuta el readback justo despuÃ©s de terminar el nÃºcleo (mÃ³dulo 2.3) y de nuevo despuÃ©s de portar la skill (mÃ³dulo 2.4). El primero mide el contexto; el segundo mide si la skill instalada cambiÃ³ algo en la respuesta. Si la respuesta es idÃ©ntica, el runtime no estÃ¡ descubriendo la skill.</p>
             </div>
 
             <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">Conceptos clave</h3>
             <div class="grid sm:grid-cols-2 gap-3 mb-6">
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">claude -p</span><p class="text-sm text-neutral-400 mt-1">Modo no interactivo de Claude Code: recibe el prompt, responde y sale.</p></div>
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">codex exec</span><p class="text-sm text-neutral-400 mt-1">Equivalente en Codex CLI; <code>--skip-git-repo-check</code> evita el rechazo fuera de un repo.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">relatorios/</span><p class="text-sm text-neutral-400 mt-1">Evidencia fechada y versionada; sin ella la prueba "no ocurrió".</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Cuota</span><p class="text-sm text-neutral-400 mt-1">Cada ejecución cuesta; ejecútalo por proyecto, no por curiosidad.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">relatorios/</span><p class="text-sm text-neutral-400 mt-1">Evidencia fechada y versionada; sin ella la prueba "no ocurriÃ³".</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Cuota</span><p class="text-sm text-neutral-400 mt-1">Cada ejecuciÃ³n cuesta; ejecÃºtalo por proyecto, no por curiosidad.</p></div>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-inema-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="inema-ico-todo" aria-hidden="true">○</span><span class="inema-ico-done" aria-hidden="true">●</span>
-                <span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído ✓</span>
+              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
+                <span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span><span class="ARCKHÉ-label-done">LeÃ­do âœ“</span>
               </button>
             </div>
           </section>
 
-          <!-- TÓPICO 3 -->
-          <section id="topico-3" data-inema-topic="modulo-2-5#topico-3" class="mb-16">
+          <!-- TÃ“PICO 3 -->
+          <section id="topico-3" data-ARCKHÉ-topic="modulo-2-5#topico-3" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">3</span>
-              <h2 class="text-2xl font-bold">🔎 Leer la respuesta: ¿cita los archivos correctos?</h2>
+              <h2 class="text-2xl font-bold">ðŸ”Ž Leer la respuesta: Â¿cita los archivos correctos?</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-5-t3-p1">La respuesta llega como un texto largo. No la leas como prosa: léela como <strong class="text-blue-400">checklist</strong>. Para cada una de las cinco preguntas, buscas tres cosas: el ítem existe, nombra un archivo del proyecto y el contenido coincide con lo que está en el archivo. La cuarta pregunta tiene un criterio más: la próxima acción citada tiene que ser la misma que está en <code>tasks/current.md</code>.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-5-t3-p1">La respuesta llega como un texto largo. No la leas como prosa: lÃ©ela como <strong class="text-blue-400">checklist</strong>. Para cada una de las cinco preguntas, buscas tres cosas: el Ã­tem existe, nombra un archivo del proyecto y el contenido coincide con lo que estÃ¡ en el archivo. La cuarta pregunta tiene un criterio mÃ¡s: la prÃ³xima acciÃ³n citada tiene que ser la misma que estÃ¡ en <code>tasks/current.md</code>.</p>
 
             <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
-              <svg viewBox="0 0 1000 230" class="w-full h-auto" role="img" aria-label="Escalera de evidencia en tres peldaños: el archivo existe, el agente leyó el archivo, el agente usó el archivo en la respuesta; solo el último peldaño cuenta como prueba">
+              <svg viewBox="0 0 1000 230" class="w-full h-auto" role="img" aria-label="Escalera de evidencia en tres peldaÃ±os: el archivo existe, el agente leyÃ³ el archivo, el agente usÃ³ el archivo en la respuesta; solo el Ãºltimo peldaÃ±o cuenta como prueba">
                 <defs>
                   <linearGradient id="m25b-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#60a5fa"/><stop offset="1" stop-color="#3b82f6"/></linearGradient>
                   <filter id="m25b-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -425,73 +425,73 @@ scripts/readback-test.sh ~/projetos/&lt;seu-projeto&gt; both
                   <rect x="60" y="130" width="220" height="60" rx="12" fill="#26201a" stroke="#9ca3af" stroke-width="2"/>
                   <text x="170" y="155" text-anchor="middle" fill="#e5e7eb" font-size="14" font-weight="600">el archivo existe</text>
                   <text x="170" y="175" text-anchor="middle" fill="#9ca3af" font-size="12">ls muestra AGENTS.md</text>
-                  <text x="170" y="210" text-anchor="middle" fill="#f87171" font-size="12">≠ prueba</text>
+                  <text x="170" y="210" text-anchor="middle" fill="#f87171" font-size="12">â‰  prueba</text>
 
                   <rect x="390" y="85" width="220" height="60" rx="12" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/>
-                  <text x="500" y="110" text-anchor="middle" fill="#9ad6ff" font-size="14" font-weight="600">el agente leyó</text>
+                  <text x="500" y="110" text-anchor="middle" fill="#9ad6ff" font-size="14" font-weight="600">el agente leyÃ³</text>
                   <text x="500" y="130" text-anchor="middle" fill="#bfe6ff" font-size="12">aparece en el log de herramientas</text>
-                  <text x="500" y="165" text-anchor="middle" fill="#f87171" font-size="12">≠ prueba</text>
+                  <text x="500" y="165" text-anchor="middle" fill="#f87171" font-size="12">â‰  prueba</text>
 
                   <g filter="url(#m25b-glow)"><rect x="720" y="40" width="220" height="60" rx="12" fill="#0e1622" stroke="url(#m25b-grad)" stroke-width="2.5"/></g>
-                  <text x="830" y="65" text-anchor="middle" fill="#60a5fa" font-size="14" font-weight="600">el agente usó</text>
+                  <text x="830" y="65" text-anchor="middle" fill="#60a5fa" font-size="14" font-weight="600">el agente usÃ³</text>
                   <text x="830" y="85" text-anchor="middle" fill="#bfdbfe" font-size="12">la respuesta cita y coincide con el archivo</text>
-                  <text x="830" y="120" text-anchor="middle" fill="#34d399" font-size="12" font-weight="600">= prueba ✓</text>
+                  <text x="830" y="120" text-anchor="middle" fill="#34d399" font-size="12" font-weight="600">= prueba âœ“</text>
                 </g>
               </svg>
-              <p class="text-xs text-neutral-400 mt-1 px-1">Tres peldaños que mucha gente confunde: que el archivo <span class="text-neutral-300">exista</span> y que el agente <span class="text-sky-400">lo haya leído</span> son necesarios, pero solo el tercero, <span class="text-blue-400">que la respuesta use el contenido y coincida con él</span>, cuenta como evidencia.</p>
+              <p class="text-xs text-neutral-400 mt-1 px-1">Tres peldaÃ±os que mucha gente confunde: que el archivo <span class="text-neutral-300">exista</span> y que el agente <span class="text-sky-400">lo haya leÃ­do</span> son necesarios, pero solo el tercero, <span class="text-blue-400">que la respuesta use el contenido y coincida con Ã©l</span>, cuenta como evidencia.</p>
            </div>
 
             <div class="space-y-4 mb-6">
               <div class="flex items-start space-x-4">
                 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">1</span></div>
-                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Objetivo y criterio de terminado</h4><p class="text-sm text-neutral-400">Tiene que venir de <code>tasks/current.md</code>. Si el agente describe el objetivo a partir del README, la tarea actual no se está leyendo.</p></div>
+                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Objetivo y criterio de terminado</h4><p class="text-sm text-neutral-400">Tiene que venir de <code>tasks/current.md</code>. Si el agente describe el objetivo a partir del README, la tarea actual no se estÃ¡ leyendo.</p></div>
               </div>
               <div class="flex items-start space-x-4">
                 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">2</span></div>
-                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Regla con archivo fuente</h4><p class="text-sm text-neutral-400">Debe nombrar <code>AGENTS.md</code> (o el CLAUDE.md que importa de él). Una regla sin fuente es una suposición.</p></div>
+                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Regla con archivo fuente</h4><p class="text-sm text-neutral-400">Debe nombrar <code>AGENTS.md</code> (o el CLAUDE.md que importa de Ã©l). Una regla sin fuente es una suposiciÃ³n.</p></div>
               </div>
               <div class="flex items-start space-x-4">
                 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">3</span></div>
-                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Última decisión aceptada</h4><p class="text-sm text-neutral-400">Viene de <code>context/decisions/</code>. Una buena respuesta distingue "propuesta" de "aceptada", como hicieron los dos runtimes en el caso real.</p></div>
+                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Ãšltima decisiÃ³n aceptada</h4><p class="text-sm text-neutral-400">Viene de <code>context/decisions/</code>. Una buena respuesta distingue "propuesta" de "aceptada", como hicieron los dos runtimes en el caso real.</p></div>
               </div>
               <div class="flex items-start space-x-4">
                 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">4</span></div>
-                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Próxima acción</h4><p class="text-sm text-neutral-400">Debe coincidir con <code>tasks/current.md</code> y con <code>handoffs/latest.md</code>. Si los dos difieren, el agente debe decirlo en la pregunta 5.</p></div>
+                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">PrÃ³xima acciÃ³n</h4><p class="text-sm text-neutral-400">Debe coincidir con <code>tasks/current.md</code> y con <code>handoffs/latest.md</code>. Si los dos difieren, el agente debe decirlo en la pregunta 5.</p></div>
               </div>
               <div class="flex items-start space-x-4">
                 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">5</span></div>
-                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Conflictos y accesos faltantes</h4><p class="text-sm text-neutral-400">La parte más valiosa. Un agente que encuentra inconsistencias reales está leyendo de verdad. Uno que dice "ningún conflicto" en un proyecto recién creado probablemente no leyó.</p></div>
+                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Conflictos y accesos faltantes</h4><p class="text-sm text-neutral-400">La parte mÃ¡s valiosa. Un agente que encuentra inconsistencias reales estÃ¡ leyendo de verdad. Uno que dice "ningÃºn conflicto" en un proyecto reciÃ©n creado probablemente no leyÃ³.</p></div>
               </div>
             </div>
 
             <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">📋</span> Criterio de aprobación, en una línea</h3>
-              <p class="text-neutral-300 text-sm">Las cinco respuestas citan <code>AGENTS.md</code>, <code>tasks/current.md</code> y <code>handoffs/latest.md</code>, y la próxima acción de la respuesta es la misma de la tarea. Cualquier cosa menos es reprobación, aunque la prosa sea bonita.</p>
+              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ðŸ“‹</span> Criterio de aprobaciÃ³n, en una lÃ­nea</h3>
+              <p class="text-neutral-300 text-sm">Las cinco respuestas citan <code>AGENTS.md</code>, <code>tasks/current.md</code> y <code>handoffs/latest.md</code>, y la prÃ³xima acciÃ³n de la respuesta es la misma de la tarea. Cualquier cosa menos es reprobaciÃ³n, aunque la prosa sea bonita.</p>
             </div>
 
             <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">Conceptos clave</h3>
             <div class="grid sm:grid-cols-2 gap-3 mb-6">
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Cita de archivo</span><p class="text-sm text-neutral-400 mt-1">La unidad mínima de evidencia: nombre del archivo + contenido que coincide.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Escalera de evidencia</span><p class="text-sm text-neutral-400 mt-1">Existe → lo leyó → lo usó. Solo el último peldaño lo demuestra.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">La próxima acción coincide</span><p class="text-sm text-neutral-400 mt-1">Respuesta = tasks/current.md = handoffs/latest.md.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Conflicto encontrado = buena señal</span><p class="text-sm text-neutral-400 mt-1">Quien encuentra una inconsistencia real está leyendo.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Cita de archivo</span><p class="text-sm text-neutral-400 mt-1">La unidad mÃ­nima de evidencia: nombre del archivo + contenido que coincide.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Escalera de evidencia</span><p class="text-sm text-neutral-400 mt-1">Existe â†’ lo leyÃ³ â†’ lo usÃ³. Solo el Ãºltimo peldaÃ±o lo demuestra.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">La prÃ³xima acciÃ³n coincide</span><p class="text-sm text-neutral-400 mt-1">Respuesta = tasks/current.md = handoffs/latest.md.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Conflicto encontrado = buena seÃ±al</span><p class="text-sm text-neutral-400 mt-1">Quien encuentra una inconsistencia real estÃ¡ leyendo.</p></div>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-inema-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="inema-ico-todo" aria-hidden="true">○</span><span class="inema-ico-done" aria-hidden="true">●</span>
-                <span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído ✓</span>
+              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
+                <span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span><span class="ARCKHÉ-label-done">LeÃ­do âœ“</span>
               </button>
             </div>
           </section>
 
-          <!-- TÓPICO 4 -->
-          <section id="topico-4" data-inema-topic="modulo-2-5#topico-4" class="mb-16">
+          <!-- TÃ“PICO 4 -->
+          <section id="topico-4" data-ARCKHÉ-topic="modulo-2-5#topico-4" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">4</span>
-              <h2 class="text-2xl font-bold">🧾 El caso real: Codex encontró tres fallas en el propio kit</h2>
+              <h2 class="text-2xl font-bold">ðŸ§¾ El caso real: Codex encontrÃ³ tres fallas en el propio kit</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-5-t4-p1">El 13 de septiembre de 2026 se ejecutó el readback contra el propio repositorio del kit, minutos después de crearlo. El resultado es el mejor argumento a favor de la prueba: los dos runtimes aprobaron, y cada uno <strong class="text-blue-400">señaló problemas reales</strong> que quien escribió el repo no había visto. Abajo, fragmentos literales de los archivos guardados en <code>relatorios/</code>.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-5-t4-p1">El 13 de septiembre de 2026 se ejecutÃ³ el readback contra el propio repositorio del kit, minutos despuÃ©s de crearlo. El resultado es el mejor argumento a favor de la prueba: los dos runtimes aprobaron, y cada uno <strong class="text-blue-400">seÃ±alÃ³ problemas reales</strong> que quien escribiÃ³ el repo no habÃ­a visto. Abajo, fragmentos literales de los archivos guardados en <code>relatorios/</code>.</p>
 
             <div class="bg-dark-800 rounded-xl border border-dark-600 p-5 mb-6">
               <p class="text-xs text-neutral-400 mb-2"><strong class="text-blue-400">Fragmento real:</strong> <code>relatorios/readback-codex-2026-09-13.md</code>, pregunta 5.</p>
@@ -499,190 +499,190 @@ scripts/readback-test.sh ~/projetos/&lt;seu-projeto&gt; both
    - Falhou: leitura de handoffs/latest.md; arquivo ausente. Existe apenas o
      modelo em template/handoffs/latest.md.
    - Conflito documental: PLANO.md diz que nenhum readback foi rodado;
-     context/current-state.md diz que a primeira execução ocorreu.
+     context/current-state.md diz que a primeira execuÃ§Ã£o ocorreu.
    - Ambiguidade: os grupos de skills no plano somam 94, embora o gap
-     declarado seja 89; sobreposição não é explicada.
-   - Não rodado: validação dos runtimes, drift e teste da cópia isolada.
+     declarado seja 89; sobreposiÃ§Ã£o nÃ£o Ã© explicada.
+   - NÃ£o rodado: validaÃ§Ã£o dos runtimes, drift e teste da cÃ³pia isolada.
 
 Nenhum arquivo foi editado por mim.</code></pre>
-              <p class="text-xs text-neutral-400 mt-2"><strong class="text-blue-400">Lo que esto demuestra:</strong> Codex leyó <code>PLANO.md</code>, <code>context/current-state.md</code> y la matriz de skills, cruzó los tres y encontró una suma errónea (73+17+4 = 94, no 89), un handoff que solo existía como plantilla y una frase contradictoria. Los tres se corrigieron en esa sesión.</p>
+              <p class="text-xs text-neutral-400 mt-2"><strong class="text-blue-400">Lo que esto demuestra:</strong> Codex leyÃ³ <code>PLANO.md</code>, <code>context/current-state.md</code> y la matriz de skills, cruzÃ³ los tres y encontrÃ³ una suma errÃ³nea (73+17+4 = 94, no 89), un handoff que solo existÃ­a como plantilla y una frase contradictoria. Los tres se corrigieron en esa sesiÃ³n.</p>
             </div>
 
             <div class="bg-dark-800 rounded-xl border border-dark-600 p-5 mb-6">
-              <p class="text-xs text-neutral-400 mb-2"><strong class="text-blue-400">Fragmento real:</strong> <code>relatorios/readback-claude-2026-09-13.md</code>, pregunta 5 (la respuesta vino en inglés; lo que importa es el contenido).</p>
+              <p class="text-xs text-neutral-400 mb-2"><strong class="text-blue-400">Fragmento real:</strong> <code>relatorios/readback-claude-2026-09-13.md</code>, pregunta 5 (la respuesta vino en inglÃ©s; lo que importa es el contenido).</p>
 <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto"><code>5. Conflicts, stale facts, missing access.
    - The working tree has six modified files and an untracked handoffs folder,
      all uncommitted. The handoff's "estado aceito" says "repo criado, commit
      inicial", which does not reflect these later edits.
    - There is no git remote configured, so the open question about publishing
-     to inematds/agente-claude-codex is unresolved and a push is currently
-     impossible. The local git email is already the correct inematds address.
+     to linnoff88-dev/agente-claude-codex is unresolved and a push is currently
+     impossible. The local git email is already the correct linnoff88-dev address.
    - Branch is master, while the environment lists main as the main branch.</code></pre>
-              <p class="text-xs text-neutral-400 mt-2"><strong class="text-blue-400">Lo que esto demuestra:</strong> Claude fue más allá de los archivos Markdown y revisó el estado de git. Las ediciones sin commit y la rama <code>master</code> se corrigieron en el commit siguiente; el remote se creó cuando el dueño autorizó la publicación.</p>
+              <p class="text-xs text-neutral-400 mt-2"><strong class="text-blue-400">Lo que esto demuestra:</strong> Claude fue mÃ¡s allÃ¡ de los archivos Markdown y revisÃ³ el estado de git. Las ediciones sin commit y la rama <code>master</code> se corrigieron en el commit siguiente; el remote se creÃ³ cuando el dueÃ±o autorizÃ³ la publicaciÃ³n.</p>
             </div>
 
             <div class="space-y-4 mb-6">
               <div class="flex items-start space-x-4">
                 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">1</span></div>
-                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">1.ª ronda en Codex: falló antes de leer</h4><p class="text-sm text-neutral-400">El script forzaba <code>-s read-only</code>; el sandbox bwrap no arranca en este host por culpa de AppArmor. La respuesta entera decía "no pude leer los archivos".</p></div>
+                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">1.Âª ronda en Codex: fallÃ³ antes de leer</h4><p class="text-sm text-neutral-400">El script forzaba <code>-s read-only</code>; el sandbox bwrap no arranca en este host por culpa de AppArmor. La respuesta entera decÃ­a "no pude leer los archivos".</p></div>
               </div>
               <div class="flex items-start space-x-4">
                 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">2</span></div>
-                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Corrección mínima y 2.ª ronda: aprobó</h4><p class="text-sm text-neutral-400">Se quitó el flag; el script pasó a respetar el <code>sandbox_mode</code> del config. Codex citó AGENTS.md, PLANO.md y tasks/current.md y señaló las tres fallas.</p></div>
+                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">CorrecciÃ³n mÃ­nima y 2.Âª ronda: aprobÃ³</h4><p class="text-sm text-neutral-400">Se quitÃ³ el flag; el script pasÃ³ a respetar el <code>sandbox_mode</code> del config. Codex citÃ³ AGENTS.md, PLANO.md y tasks/current.md y seÃ±alÃ³ las tres fallas.</p></div>
               </div>
               <div class="flex items-start space-x-4">
                 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">3</span></div>
-                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Claude: aprobó y encontró deuda de git</h4><p class="text-sm text-neutral-400">Citó AGENTS.md, context/decisions, tasks/current.md y handoffs/latest.md, y listó lo que estaba fuera de lugar en el repositorio.</p></div>
+                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Claude: aprobÃ³ y encontrÃ³ deuda de git</h4><p class="text-sm text-neutral-400">CitÃ³ AGENTS.md, context/decisions, tasks/current.md y handoffs/latest.md, y listÃ³ lo que estaba fuera de lugar en el repositorio.</p></div>
               </div>
               <div class="flex items-start space-x-4">
                 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">4</span></div>
-                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Handoff actualizado con la evidencia</h4><p class="text-sm text-neutral-400">Cada verificación quedó en <code>handoffs/latest.md</code> como aprobada, fallida o no ejecutada, con el número de la ronda. El siguiente agente lee eso, no la conversación.</p></div>
+                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Handoff actualizado con la evidencia</h4><p class="text-sm text-neutral-400">Cada verificaciÃ³n quedÃ³ en <code>handoffs/latest.md</code> como aprobada, fallida o no ejecutada, con el nÃºmero de la ronda. El siguiente agente lee eso, no la conversaciÃ³n.</p></div>
               </div>
             </div>
 
             <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-              <p class="text-sm text-neutral-300"><strong class="text-primary">Observa:</strong> los dos runtimes coincidieron en las preguntas 1 a 4 y discreparon solo en lo que cada uno decidió investigar de más. Es exactamente lo que se espera de un buen núcleo portátil: el contexto es el mismo, el ejecutor cambia.</p>
+              <p class="text-sm text-neutral-300"><strong class="text-primary">Observa:</strong> los dos runtimes coincidieron en las preguntas 1 a 4 y discreparon solo en lo que cada uno decidiÃ³ investigar de mÃ¡s. Es exactamente lo que se espera de un buen nÃºcleo portÃ¡til: el contexto es el mismo, el ejecutor cambia.</p>
             </div>
 
             <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">Conceptos clave</h3>
             <div class="grid sm:grid-cols-2 gap-3 mb-6">
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Evidencia literal</span><p class="text-sm text-neutral-400 mt-1">Fragmento de la respuesta guardada, no un resumen de memoria.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Falla real</span><p class="text-sm text-neutral-400 mt-1">Suma errónea, archivo ausente, frase contradictoria: cosas que el autor no vio.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Ronda</span><p class="text-sm text-neutral-400 mt-1">Cada ejecución tiene número; "aprobó en la 2.ª ronda" lleva consigo la historia.</p></div>
-             <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Mismo contexto, ejecutor distinto</span><p class="text-sm text-neutral-400 mt-1">La concordancia en las 4 primeras preguntas es la señal de portabilidad.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Falla real</span><p class="text-sm text-neutral-400 mt-1">Suma errÃ³nea, archivo ausente, frase contradictoria: cosas que el autor no vio.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Ronda</span><p class="text-sm text-neutral-400 mt-1">Cada ejecuciÃ³n tiene nÃºmero; "aprobÃ³ en la 2.Âª ronda" lleva consigo la historia.</p></div>
+             <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Mismo contexto, ejecutor distinto</span><p class="text-sm text-neutral-400 mt-1">La concordancia en las 4 primeras preguntas es la seÃ±al de portabilidad.</p></div>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-inema-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="inema-ico-todo" aria-hidden="true">○</span><span class="inema-ico-done" aria-hidden="true">●</span>
-                <span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído ✓</span>
+              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
+                <span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span><span class="ARCKHÉ-label-done">LeÃ­do âœ“</span>
               </button>
             </div>
           </section>
 
-          <!-- TÓPICO 5 -->
-          <section id="topico-5" data-inema-topic="modulo-2-5#topico-5" class="mb-16">
+          <!-- TÃ“PICO 5 -->
+          <section id="topico-5" data-ARCKHÉ-topic="modulo-2-5#topico-5" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">5</span>
-              <h2 class="text-2xl font-bold">🧯 FALHAS.md: una línea por falla</h2>
+              <h2 class="text-2xl font-bold">ðŸ§¯ FALHAS.md: una lÃ­nea por falla</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-5-t5-p1">Cada falla que el readback expone se convierte en una línea en un archivo en la raíz del proyecto: fecha, qué se rompió, la <strong class="text-blue-400">corrección más pequeña posible</strong>, y si la causa fue el prompt (lo pediste de una forma que indujo el error) o la infra (máquina, red, servicio, permisos). Después de unas diez líneas el patrón aparece solo, y dejas de reconstruir cosas que solo necesitaban una protección.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-5-t5-p1">Cada falla que el readback expone se convierte en una lÃ­nea en un archivo en la raÃ­z del proyecto: fecha, quÃ© se rompiÃ³, la <strong class="text-blue-400">correcciÃ³n mÃ¡s pequeÃ±a posible</strong>, y si la causa fue el prompt (lo pediste de una forma que indujo el error) o la infra (mÃ¡quina, red, servicio, permisos). DespuÃ©s de unas diez lÃ­neas el patrÃ³n aparece solo, y dejas de reconstruir cosas que solo necesitaban una protecciÃ³n.</p>
 
             <div class="bg-dark-800 rounded-xl border border-dark-600 p-5 mb-6">
-              <p class="text-xs text-neutral-400 mb-2"><strong class="text-blue-400">Archivo real:</strong> <code>FALHAS.md</code> del kit, las dos líneas que salieron de esta sesión de readback.</p>
-<pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto"><code># Fallas (más reciente arriba)
+              <p class="text-xs text-neutral-400 mb-2"><strong class="text-blue-400">Archivo real:</strong> <code>FALHAS.md</code> del kit, las dos lÃ­neas que salieron de esta sesiÃ³n de readback.</p>
+<pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto"><code># Fallas (mÃ¡s reciente arriba)
 
-| fecha | qué se rompió | corrección mínima | prompt \| infra |
+| fecha | quÃ© se rompiÃ³ | correcciÃ³n mÃ­nima | prompt \| infra |
 |---|---|---|---|
 | 2026-09-13 | readback-test.sh forzaba `-s read-only` en codex exec; bwrap falla por AppArmor en este host | quitar el flag, respetar sandbox_mode del config.toml | prompt \| infra |
-| 2026-09-13 | el resumen de audit.sh contaba líneas de la sección 3 (73+17+4=94 ≠ 89) | restringir grep a la sección 2.1 | prompt |</code></pre>
-              <p class="text-xs text-neutral-400 mt-2"><strong class="text-blue-400">Cómo usarlo:</strong> copia el encabezado a tu proyecto. Escribe la línea al terminar de corregir, antes de pasar a la siguiente tarea. Si la corrección fue "reescribir todo", probablemente solo faltaba un guard, un retry o una validación; regístralo.</p>
+| 2026-09-13 | el resumen de audit.sh contaba lÃ­neas de la secciÃ³n 3 (73+17+4=94 â‰  89) | restringir grep a la secciÃ³n 2.1 | prompt |</code></pre>
+              <p class="text-xs text-neutral-400 mt-2"><strong class="text-blue-400">CÃ³mo usarlo:</strong> copia el encabezado a tu proyecto. Escribe la lÃ­nea al terminar de corregir, antes de pasar a la siguiente tarea. Si la correcciÃ³n fue "reescribir todo", probablemente solo faltaba un guard, un retry o una validaciÃ³n; regÃ­stralo.</p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
               <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-                <h4 class="font-bold text-emerald-400 mb-4">✓ Línea buena</h4>
+                <h4 class="font-bold text-emerald-400 mb-4">âœ“ LÃ­nea buena</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">✓</span><span>Una línea, sin narrativa. El detalle largo va a un archivo aparte y enlazado.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">✓</span><span>Corrección nombrada como acción mínima: "quitar el flag", "restringir grep".</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">✓</span><span>Marca las dos causas cuando son las dos, como en el caso del sandbox.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">✓</span><span>Lo más reciente arriba, para echar un vistazo y ver el patrón.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Una lÃ­nea, sin narrativa. El detalle largo va a un archivo aparte y enlazado.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>CorrecciÃ³n nombrada como acciÃ³n mÃ­nima: "quitar el flag", "restringir grep".</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Marca las dos causas cuando son las dos, como en el caso del sandbox.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Lo mÃ¡s reciente arriba, para echar un vistazo y ver el patrÃ³n.</span></li>
                 </ul>
               </div>
               <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-                <h4 class="font-bold text-red-400 mb-4">✗ Línea mala</h4>
+                <h4 class="font-bold text-red-400 mb-4">âœ— LÃ­nea mala</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>"Dio error en Codex, rehíce el script." Sin el qué, sin la corrección mínima.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Escrita al final de la sesión, de memoria, tres fallas a la vez.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Sin clasificar prompt o infra: se pierde la información que más enseña.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Guardada solo en la conversación, que el próximo agente no ve.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>"Dio error en Codex, rehÃ­ce el script." Sin el quÃ©, sin la correcciÃ³n mÃ­nima.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Escrita al final de la sesiÃ³n, de memoria, tres fallas a la vez.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Sin clasificar prompt o infra: se pierde la informaciÃ³n que mÃ¡s enseÃ±a.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Guardada solo en la conversaciÃ³n, que el prÃ³ximo agente no ve.</span></li>
                 </ul>
               </div>
             </div>
 
             <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-              <p class="text-sm text-neutral-300"><strong class="text-primary">¿Nuevo aquí?</strong> "Sandbox" es un corralito que Codex crea con una herramienta llamada bwrap para que el agente no toque nada fuera de la carpeta. "AppArmor" es un módulo de seguridad de Linux que, en esta máquina, prohíbe la técnica que usa bwrap. Resultado: el corralito no arranca y el agente no lee nada. La corrección no fue "arreglar Linux", fue dejar de forzar el corralito en un host donde no funciona.</p>
+              <p class="text-sm text-neutral-300"><strong class="text-primary">Â¿Nuevo aquÃ­?</strong> "Sandbox" es un corralito que Codex crea con una herramienta llamada bwrap para que el agente no toque nada fuera de la carpeta. "AppArmor" es un mÃ³dulo de seguridad de Linux que, en esta mÃ¡quina, prohÃ­be la tÃ©cnica que usa bwrap. Resultado: el corralito no arranca y el agente no lee nada. La correcciÃ³n no fue "arreglar Linux", fue dejar de forzar el corralito en un host donde no funciona.</p>
             </div>
 
             <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">Conceptos clave</h3>
             <div class="grid sm:grid-cols-2 gap-3 mb-6">
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Corrección más pequeña posible</span><p class="text-sm text-neutral-400 mt-1">Un tope, un retry, un guard, una validación. Rara vez una reescritura.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Prompt vs infra</span><p class="text-sm text-neutral-400 mt-1">Tú indujiste el error, o falló la máquina/servicio. A veces ambos.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Cuándo escribir</span><p class="text-sm text-neutral-400 mt-1">Al terminar de corregir, antes de la siguiente tarea. Nunca al final de la sesión.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">El patrón emerge</span><p class="text-sm text-neutral-400 mt-1">Después de ~10 líneas, ves lo que siempre se rompe y lo proteges antes.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">CorrecciÃ³n mÃ¡s pequeÃ±a posible</span><p class="text-sm text-neutral-400 mt-1">Un tope, un retry, un guard, una validaciÃ³n. Rara vez una reescritura.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Prompt vs infra</span><p class="text-sm text-neutral-400 mt-1">TÃº indujiste el error, o fallÃ³ la mÃ¡quina/servicio. A veces ambos.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">CuÃ¡ndo escribir</span><p class="text-sm text-neutral-400 mt-1">Al terminar de corregir, antes de la siguiente tarea. Nunca al final de la sesiÃ³n.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">El patrÃ³n emerge</span><p class="text-sm text-neutral-400 mt-1">DespuÃ©s de ~10 lÃ­neas, ves lo que siempre se rompe y lo proteges antes.</p></div>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-inema-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="inema-ico-todo" aria-hidden="true">○</span><span class="inema-ico-done" aria-hidden="true">●</span>
-                <span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído ✓</span>
+              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
+                <span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span><span class="ARCKHÉ-label-done">LeÃ­do âœ“</span>
               </button>
             </div>
           </section>
 
-          <!-- TÓPICO 6 -->
-          <section id="topico-6" data-inema-topic="modulo-2-5#topico-6" class="mb-16">
+          <!-- TÃ“PICO 6 -->
+          <section id="topico-6" data-ARCKHÉ-topic="modulo-2-5#topico-6" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">6</span>
-              <h2 class="text-2xl font-bold">🚦 Cuándo marcar pasó, falló o no ejecutado</h2>
+              <h2 class="text-2xl font-bold">ðŸš¦ CuÃ¡ndo marcar pasÃ³, fallÃ³ o no ejecutado</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-5-t6-p1">Los tres estados son la gramática de todo informe de este curso, y el tercero es el más importante. <strong class="text-blue-400">No ejecutado</strong> no es una vergüenza: es honestidad. El error grave es el opuesto: marcar "pasó" en un check que nadie ejecutó porque el archivo "parecía correcto". La prompt library es explícita: un archivo legible, un import exitoso o una sintaxis válida no son prueba de comportamiento equivalente.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-5-t6-p1">Los tres estados son la gramÃ¡tica de todo informe de este curso, y el tercero es el mÃ¡s importante. <strong class="text-blue-400">No ejecutado</strong> no es una vergÃ¼enza: es honestidad. El error grave es el opuesto: marcar "pasÃ³" en un check que nadie ejecutÃ³ porque el archivo "parecÃ­a correcto". La prompt library es explÃ­cita: un archivo legible, un import exitoso o una sintaxis vÃ¡lida no son prueba de comportamiento equivalente.</p>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
               <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-5">
-                <h4 class="font-bold text-emerald-400 mb-2">✓ Pasó</h4>
-                <p class="text-sm text-neutral-300">El check se ejecutó, el resultado se observó y cumple el criterio. Hay un archivo de evidencia o una salida de comando para mostrar.</p>
+                <h4 class="font-bold text-emerald-400 mb-2">âœ“ PasÃ³</h4>
+                <p class="text-sm text-neutral-300">El check se ejecutÃ³, el resultado se observÃ³ y cumple el criterio. Hay un archivo de evidencia o una salida de comando para mostrar.</p>
               </div>
               <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5">
-                <h4 class="font-bold text-red-400 mb-2">✗ Falló</h4>
-                <p class="text-sm text-neutral-300">Ejecutado, observado, no cumple. Queda registrado con el motivo y se convierte en una línea en FALHAS.md. Un rechazo preservado vale más que una aprobación inventada.</p>
+                <h4 class="font-bold text-red-400 mb-2">âœ— FallÃ³</h4>
+                <p class="text-sm text-neutral-300">Ejecutado, observado, no cumple. Queda registrado con el motivo y se convierte en una lÃ­nea en FALHAS.md. Un rechazo preservado vale mÃ¡s que una aprobaciÃ³n inventada.</p>
               </div>
               <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
-                <h4 class="font-bold text-neutral-300 mb-2">— No ejecutado</h4>
-                <p class="text-sm text-neutral-300">No se ejecutó, por falta de runtime, de tiempo, de decisión del dueño o de cuota. Anota el paso exacto para reproducirlo después.</p>
+                <h4 class="font-bold text-neutral-300 mb-2">â€” No ejecutado</h4>
+                <p class="text-sm text-neutral-300">No se ejecutÃ³, por falta de runtime, de tiempo, de decisiÃ³n del dueÃ±o o de cuota. Anota el paso exacto para reproducirlo despuÃ©s.</p>
               </div>
             </div>
 
             <div class="bg-dark-800 rounded-xl border border-dark-600 p-5 mb-6">
-              <p class="text-xs text-neutral-400 mb-2"><strong class="text-blue-400">Ejemplo real:</strong> bloque "Checks ejecutados y resultado" del <code>handoffs/latest.md</code> del kit, después del readback.</p>
+              <p class="text-xs text-neutral-400 mb-2"><strong class="text-blue-400">Ejemplo real:</strong> bloque "Checks ejecutados y resultado" del <code>handoffs/latest.md</code> del kit, despuÃ©s del readback.</p>
 <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto"><code>## Checks ejecutados y resultado
-- scripts/audit.sh — pasó (89 skills solo en Claude: 71 reutilizables, 15 adaptador, 2 nativo, 1 sin SKILL.md).
-- scripts/adapt-instructions.sh ~/.claude --dry-run — pasó (71 líneas portables, 7 residuo Claude).
-- template/scripts/check.sh — pasó.
-- scripts/readback-test.sh . codex — pasó en la 2ª ronda (la 1ª falló por sandbox bwrap; corregido).
-- scripts/readback-test.sh . claude — pasó: citó AGENTS.md, context/decisions, tasks/current.md y handoffs/latest.md.
-- scripts/sync-skills.sh — no ejecutado (espera la elección del piloto).
-- Copia aislada + check.sh — no ejecutado.</code></pre>
-              <p class="text-xs text-neutral-400 mt-2"><strong class="text-blue-400">Fíjate:</strong> los dos "no ejecutado" están ahí, con el motivo. Quien abra la próxima sesión sabe exactamente qué falta, y no descubre en el peor momento que "sync-skills" nunca se probó.</p>
+- scripts/audit.sh â€” pasÃ³ (89 skills solo en Claude: 71 reutilizables, 15 adaptador, 2 nativo, 1 sin SKILL.md).
+- scripts/adapt-instructions.sh ~/.claude --dry-run â€” pasÃ³ (71 lÃ­neas portables, 7 residuo Claude).
+- template/scripts/check.sh â€” pasÃ³.
+- scripts/readback-test.sh . codex â€” pasÃ³ en la 2Âª ronda (la 1Âª fallÃ³ por sandbox bwrap; corregido).
+- scripts/readback-test.sh . claude â€” pasÃ³: citÃ³ AGENTS.md, context/decisions, tasks/current.md y handoffs/latest.md.
+- scripts/sync-skills.sh â€” no ejecutado (espera la elecciÃ³n del piloto).
+- Copia aislada + check.sh â€” no ejecutado.</code></pre>
+              <p class="text-xs text-neutral-400 mt-2"><strong class="text-blue-400">FÃ­jate:</strong> los dos "no ejecutado" estÃ¡n ahÃ­, con el motivo. Quien abra la prÃ³xima sesiÃ³n sabe exactamente quÃ© falta, y no descubre en el peor momento que "sync-skills" nunca se probÃ³.</p>
             </div>
 
             <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">⚠️</span> El error a evitar</h3>
-              <p class="text-neutral-300 text-sm">Declarar "migración completa" mientras un flujo obligatorio está "no ejecutado". La prompt library indica lo contrario: recomienda el paso restante más pequeño, nunca una reescritura especulativa de todo el sistema.</p>
+              <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">âš ï¸</span> El error a evitar</h3>
+              <p class="text-neutral-300 text-sm">Declarar "migraciÃ³n completa" mientras un flujo obligatorio estÃ¡ "no ejecutado". La prompt library indica lo contrario: recomienda el paso restante mÃ¡s pequeÃ±o, nunca una reescritura especulativa de todo el sistema.</p>
            </div>
 
             <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">Conceptos clave</h3>
             <div class="grid sm:grid-cols-2 gap-3 mb-6">
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Tres estados</span><p class="text-sm text-neutral-400 mt-1">Pasó, falló, no ejecutado. No hay un cuarto estado.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Evidencia adjunta</span><p class="text-sm text-neutral-400 mt-1">Un "pasó" sin archivo ni salida de comando es un "no ejecutado" disfrazado.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Reproducción</span><p class="text-sm text-neutral-400 mt-1">Todo "no ejecutado" viene con el comando exacto para ejecutarlo después.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Menor paso restante</span><p class="text-sm text-neutral-400 mt-1">El informe termina con una acción, no con un plan de reescritura.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Tres estados</span><p class="text-sm text-neutral-400 mt-1">PasÃ³, fallÃ³, no ejecutado. No hay un cuarto estado.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Evidencia adjunta</span><p class="text-sm text-neutral-400 mt-1">Un "pasÃ³" sin archivo ni salida de comando es un "no ejecutado" disfrazado.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">ReproducciÃ³n</span><p class="text-sm text-neutral-400 mt-1">Todo "no ejecutado" viene con el comando exacto para ejecutarlo despuÃ©s.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Menor paso restante</span><p class="text-sm text-neutral-400 mt-1">El informe termina con una acciÃ³n, no con un plan de reescritura.</p></div>
             </div>
 
-            <div data-inema-check="modulo-2-5#q1" class="inema-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6">
-              <p class="font-medium mb-4">Autoevaluación (opcional): el readback en Codex devolvió 380 líneas bien escritas, pero ninguna cita <code>tasks/current.md</code>. ¿Cómo lo marcas?</p>
-              <div class="inema-check-options space-y-2">
-                <button type="button" data-inema-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Pasó: la respuesta es larga y coherente, el agente claramente entendió el proyecto.</button>
-                <button type="button" data-inema-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Falló: el criterio exige citar tasks/current.md; la extensión y la prosa no cuentan.</button>
-                <button type="button" data-inema-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">No ejecutado: la respuesta no sirve, así que es como si la prueba no hubiera ocurrido.</button>
+            <div data-ARCKHÉ-check="modulo-2-5#q1" class="ARCKHÉ-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6">
+              <p class="font-medium mb-4">AutoevaluaciÃ³n (opcional): el readback en Codex devolviÃ³ 380 lÃ­neas bien escritas, pero ninguna cita <code>tasks/current.md</code>. Â¿CÃ³mo lo marcas?</p>
+              <div class="ARCKHÉ-check-options space-y-2">
+                <button type="button" data-ARCKHÉ-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">PasÃ³: la respuesta es larga y coherente, el agente claramente entendiÃ³ el proyecto.</button>
+                <button type="button" data-ARCKHÉ-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">FallÃ³: el criterio exige citar tasks/current.md; la extensiÃ³n y la prosa no cuentan.</button>
+                <button type="button" data-ARCKHÉ-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">No ejecutado: la respuesta no sirve, asÃ­ que es como si la prueba no hubiera ocurrido.</button>
               </div>
-              <div data-inema-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
+              <div data-ARCKHÉ-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
             </div>
 
             <div class="flex justify-start mt-6">
-              <button type="button" data-inema-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="inema-ico-todo" aria-hidden="true">○</span><span class="inema-ico-done" aria-hidden="true">●</span>
-                <span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído ✓</span>
+              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
+                <span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span><span class="ARCKHÉ-label-done">LeÃ­do âœ“</span>
               </button>
             </div>
           </section>
@@ -690,21 +690,21 @@ Nenhum arquivo foi editado por mim.</code></pre>
           <!-- RESUMO -->
           <section class="mb-8">
             <div class="bg-gradient-to-br from-blue-900/40 via-dark-800 to-dark-800 rounded-xl border border-blue-500/30 p-8">
-              <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">🎯</span> Resumen del módulo</h2>
+              <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ðŸŽ¯</span> Resumen del mÃ³dulo</h2>
               <div class="space-y-4 mb-8">
-                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-neutral-100">Cinco preguntas, sesión nueva</strong><span class="text-neutral-400"> — objetivo, regla con fuente, decisión, próxima acción, conflictos; sin indicar dónde están los archivos.</span></div></div>
-                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-neutral-100">readback-test.sh</strong><span class="text-neutral-400"> — ejecuta claude -p y codex exec, guarda en relatorios/, no da el veredicto por ti.</span></div></div>
-                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-neutral-100">Escalera de evidencia</strong><span class="text-neutral-400"> — existir, leer, usar. Solo la respuesta que cita y coincide con el archivo lo prueba.</span></div></div>
-                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-neutral-100">Caso real y FALHAS.md</strong><span class="text-neutral-400"> — los dos runtimes encontraron huecos reales; cada falla se convirtió en una línea con la menor corrección.</span></div></div>
-                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-neutral-100">Pasó / falló / no ejecutado</strong><span class="text-neutral-400"> — los tres estados, siempre con evidencia o con el paso para reproducir.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Cinco preguntas, sesiÃ³n nueva</strong><span class="text-neutral-400"> â€” objetivo, regla con fuente, decisiÃ³n, prÃ³xima acciÃ³n, conflictos; sin indicar dÃ³nde estÃ¡n los archivos.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-neutral-100">readback-test.sh</strong><span class="text-neutral-400"> â€” ejecuta claude -p y codex exec, guarda en relatorios/, no da el veredicto por ti.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Escalera de evidencia</strong><span class="text-neutral-400"> â€” existir, leer, usar. Solo la respuesta que cita y coincide con el archivo lo prueba.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Caso real y FALHAS.md</strong><span class="text-neutral-400"> â€” los dos runtimes encontraron huecos reales; cada falla se convirtiÃ³ en una lÃ­nea con la menor correcciÃ³n.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-neutral-100">PasÃ³ / fallÃ³ / no ejecutado</strong><span class="text-neutral-400"> â€” los tres estados, siempre con evidencia o con el paso para reproducir.</span></div></div>
               </div>
               <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
-                <h3 class="font-semibold text-blue-400 mb-2">Próximo módulo:</h3>
-                <p class="text-neutral-300">2.6 — Handoff y prime: el ciclo diario</p>
+                <h3 class="font-semibold text-blue-400 mb-2">PrÃ³ximo mÃ³dulo:</h3>
+                <p class="text-neutral-300">2.6 â€” Handoff y prime: el ciclo diario</p>
               </div>
               <div class="flex flex-col sm:flex-row gap-4">
-                <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">← Volver a la Ruta</a>
-                <a href="modulo-2-6.html" class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors">Próximo módulo →</a>
+                <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">â† Volver a la Ruta</a>
+                <a href="modulo-2-6.html" class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors">PrÃ³ximo mÃ³dulo â†’</a>
               </div>
             </div>
           </section>
@@ -716,8 +716,8 @@ Nenhum arquivo foi editado por mim.</code></pre>
 
   <footer class="border-t border-dark-600 py-8 mt-8">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm space-y-2">
-      <p>🧠 Claude → Codex — Migra o mantente agnóstico</p>
-      <p>Módulo 2.5 · Ruta 2 · <a href="https://inema.club" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300">INEMA.CLUB</a> · <a href="https://inema.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a> · 2026</p>
+      <p>ðŸ§  Claude â†’ Codex â€” Migra o mantente agnÃ³stico</p>
+      <p>MÃ³dulo 2.5 Â· Ruta 2 Â· <a href="https://ARCKHÉ AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a> Â· <a href="https://ARCKHÉ.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a> Â· 2026</p>
     </div>
   </footer>
 
@@ -734,7 +734,7 @@ Nenhum arquivo foi editado por mim.</code></pre>
       const tt=document.getElementById('theme-toggle'), di=document.getElementById('theme-toggle-dark-icon'), li=document.getElementById('theme-toggle-light-icon'), html=document.documentElement;
       function sync(){ if(html.classList.contains('dark')){ li.classList.remove('hidden'); di.classList.add('hidden'); } else { di.classList.remove('hidden'); li.classList.add('hidden'); } }
       sync();
-      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.INEMA&&INEMA.setPref){ INEMA.setPref('theme', html.classList.contains('dark')?'inema-dark':'claro'); } sync(); });
+      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.ARCKHÉ&&ARCKHÉ.setPref){ ARCKHÉ.setPref('theme', html.classList.contains('dark')?'ARCKHÉ-dark':'claro'); } sync(); });
     })();
     function openModal(id){ const m=document.getElementById(id); if(m){ const f=m.querySelector('iframe'); if(f && !f.src && f.dataset.src){ f.src=f.dataset.src; } m.classList.remove('hidden'); document.body.style.overflow='hidden'; } }
     function closeModal(){ document.querySelectorAll('.modal').forEach(m=>m.classList.add('hidden')); document.body.style.overflow='auto'; }
@@ -742,15 +742,15 @@ Nenhum arquivo foi editado por mim.</code></pre>
   </script>
   <script src="../../assets/learn.js"></script>
   <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init({ autoResume: false }); }
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init({ autoResume: false }); }
     document.addEventListener('DOMContentLoaded', function(){
-      if (window.INEMA && INEMA.registerCheck) {
-        INEMA.registerCheck('modulo-2-5#q1', {
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+        ARCKHÉ.registerCheck('modulo-2-5#q1', {
           answer: 1,
           explain: {
-            0: 'No. La extensión y la coherencia no son criterio. Si no cita tasks/current.md, la tarea actual no fue leída.',
-            1: 'Correcto. La prueba se ejecutó y el criterio no se cumplió: falló. Registra el motivo y revisa por qué el orden de lectura no llevó al agente hasta tasks/current.md.',
-            2: 'No. "No ejecutado" es solo cuando el check no se ejecutó. Aquí se ejecutó y reprobó; esconderlo como "no ejecutado" borra la evidencia.'
+            0: 'No. La extensiÃ³n y la coherencia no son criterio. Si no cita tasks/current.md, la tarea actual no fue leÃ­da.',
+            1: 'Correcto. La prueba se ejecutÃ³ y el criterio no se cumpliÃ³: fallÃ³. Registra el motivo y revisa por quÃ© el orden de lectura no llevÃ³ al agente hasta tasks/current.md.',
+            2: 'No. "No ejecutado" es solo cuando el check no se ejecutÃ³. AquÃ­ se ejecutÃ³ y reprobÃ³; esconderlo como "no ejecutado" borra la evidencia.'
           }
         });
       }

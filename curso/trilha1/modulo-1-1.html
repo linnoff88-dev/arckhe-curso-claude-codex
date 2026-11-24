@@ -3,31 +3,31 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="inema-course" content="claude-codex">
-  <title>Módulo 1.1 · Por que separar o cérebro do modelo | Claude → Codex</title>
+  <meta name="ARCKHÉ-course" content="claude-codex">
+  <title>MÃ³dulo 1.1 Â· Por que separar o cÃ©rebro do modelo | Claude â†’ Codex</title>
 
   <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind. Default dark no erro. -->
   <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='inema-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'inema-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style, scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale/100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale/100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -41,31 +41,31 @@
   })();
   </script>
 
-  <!-- MANIFESTO do curso (IDÊNTICO em TODA página) -->
-  <script type="application/json" data-inema-manifest>
+  <!-- MANIFESTO do curso (IDÃŠNTICO em TODA pÃ¡gina) -->
+  <script type="application/json" data-ARCKHÉ-manifest>
   {
     "course": "claude-codex",
     "tracks": [
       { "n": "1", "title": "Fundamentos", "modules": [
-        { "id": "1-1", "title": "Por que separar o cérebro do modelo", "topics": 6, "href": "curso/trilha1/modulo-1-1.html" },
-        { "id": "1-2", "title": "O vocabulário: runtime, harness, skill, MCP, hook, handoff", "topics": 6, "href": "curso/trilha1/modulo-1-2.html" },
-        { "id": "1-3", "title": "Os três níveis de migração", "topics": 6, "href": "curso/trilha1/modulo-1-3.html" },
-        { "id": "1-4", "title": "Anatomia de um workspace portátil", "topics": 6, "href": "curso/trilha1/modulo-1-4.html" },
-        { "id": "1-5", "title": "Donos da informação", "topics": 6, "href": "curso/trilha1/modulo-1-5.html" },
+        { "id": "1-1", "title": "Por que separar o cÃ©rebro do modelo", "topics": 6, "href": "curso/trilha1/modulo-1-1.html" },
+        { "id": "1-2", "title": "O vocabulÃ¡rio: runtime, harness, skill, MCP, hook, handoff", "topics": 6, "href": "curso/trilha1/modulo-1-2.html" },
+        { "id": "1-3", "title": "Os trÃªs nÃ­veis de migraÃ§Ã£o", "topics": 6, "href": "curso/trilha1/modulo-1-3.html" },
+        { "id": "1-4", "title": "Anatomia de um workspace portÃ¡til", "topics": 6, "href": "curso/trilha1/modulo-1-4.html" },
+        { "id": "1-5", "title": "Donos da informaÃ§Ã£o", "topics": 6, "href": "curso/trilha1/modulo-1-5.html" },
         { "id": "1-6", "title": "Audit antes de implement", "topics": 6, "href": "curso/trilha1/modulo-1-6.html" }
       ]},
-      { "n": "2", "title": "Mão na massa", "modules": [
-        { "id": "2-1", "title": "Diagnóstico do ambiente", "topics": 6, "href": "curso/trilha2/modulo-2-1.html" },
-        { "id": "2-2", "title": "CLAUDE.md → AGENTS.md", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
-        { "id": "2-3", "title": "Instalar o núcleo portátil", "topics": 6, "href": "curso/trilha2/modulo-2-3.html" },
-        { "id": "2-4", "title": "Skills canônicas com polyskill", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
-        { "id": "2-5", "title": "Readback: provar em sessão nova", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
-        { "id": "2-6", "title": "Handoff e prime: o ciclo diário", "topics": 6, "href": "curso/trilha2/modulo-2-6.html" }
+      { "n": "2", "title": "MÃ£o na massa", "modules": [
+        { "id": "2-1", "title": "DiagnÃ³stico do ambiente", "topics": 6, "href": "curso/trilha2/modulo-2-1.html" },
+        { "id": "2-2", "title": "CLAUDE.md â†’ AGENTS.md", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
+        { "id": "2-3", "title": "Instalar o nÃºcleo portÃ¡til", "topics": 6, "href": "curso/trilha2/modulo-2-3.html" },
+        { "id": "2-4", "title": "Skills canÃ´nicas com polyskill", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
+        { "id": "2-5", "title": "Readback: provar em sessÃ£o nova", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
+        { "id": "2-6", "title": "Handoff e prime: o ciclo diÃ¡rio", "topics": 6, "href": "curso/trilha2/modulo-2-6.html" }
       ]},
       { "n": "3", "title": "Projetos", "modules": [
         { "id": "3-1", "title": "Projeto 1: migrar seu primeiro projeto real", "topics": 6, "href": "curso/trilha3/modulo-3-1.html" },
         { "id": "3-2", "title": "Projeto 2: MCP e hooks entre Claude e Codex", "topics": 6, "href": "curso/trilha3/modulo-3-2.html" },
-        { "id": "3-3", "title": "Projeto 3: memória curada", "topics": 6, "href": "curso/trilha3/modulo-3-3.html" },
+        { "id": "3-3", "title": "Projeto 3: memÃ³ria curada", "topics": 6, "href": "curso/trilha3/modulo-3-3.html" },
         { "id": "3-4", "title": "Projeto 4: terceiro executor", "topics": 6, "href": "curso/trilha3/modulo-3-4.html" },
         { "id": "3-5", "title": "Projeto 5: workspace de cliente", "topics": 6, "href": "curso/trilha3/modulo-3-5.html" },
         { "id": "3-6", "title": "Projeto 6: a mentalidade", "topics": 6, "href": "curso/trilha3/modulo-3-6.html" }
@@ -98,7 +98,7 @@
     html:not(.dark) .text-neutral-500 { color: #9ca3af; }
     html:not(.dark) .border-dark-600 { border-color: #d1d5db; }
     html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
-    /* ===== Acentos das 3 trilhas (nav usa as 3 em toda página) ===== */
+    /* ===== Acentos das 3 trilhas (nav usa as 3 em toda pÃ¡gina) ===== */
     html:not(.dark) .text-emerald-400 { color: #059669; }
     html:not(.dark) .bg-emerald-500\/20 { background-color: rgba(5,150,105,0.12); }
     html:not(.dark) .bg-emerald-500\/10 { background-color: rgba(5,150,105,0.08); }
@@ -157,54 +157,54 @@
 </head>
 <body class="bg-dark-900 text-neutral-100 min-h-screen">
 
-  <a href="#conteudo" class="skip sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-4 focus:py-2 focus:bg-primary focus:text-dark-900 focus:rounded-lg">Pular para o conteúdo</a>
+  <a href="#conteudo" class="skip sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-4 focus:py-2 focus:bg-primary focus:text-dark-900 focus:rounded-lg">Pular para o conteÃºdo</a>
 
   <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex justify-between items-center h-14">
         <div class="flex items-center space-x-3">
-          <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300"><span class="text-2xl">🧠</span><span class="font-bold text-lg hidden sm:inline">Claude → Codex</span></a>
+          <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300"><span class="text-2xl">ðŸ§ </span><span class="font-bold text-lg hidden sm:inline">Claude â†’ Codex</span></a>
           <span class="text-neutral-600">|</span>
-          <a href="https://inema.club" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300 text-sm font-medium">INEMA.CLUB</a>
+          <a href="https://ARCKHÉ AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
           <span class="text-neutral-600">-</span>
-          <a href="https://inema.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a><span class="text-neutral-600">|</span><span class="inline-flex items-center gap-1.5" data-lang-switch><a href="../../curso/trilha1/modulo-1-1.html" class="text-yellow-400 text-xs font-semibold" title="Português">PT</a><span class="text-neutral-600">/</span><a href="../../en/curso/trilha1/modulo-1-1.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="English">EN</a><span class="text-neutral-600">/</span><a href="../../es/curso/trilha1/modulo-1-1.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="Español">ES</a></span>
+          <a href="https://ARCKHÉ.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a><span class="text-neutral-600">|</span><span class="inline-flex items-center gap-1.5" data-lang-switch><a href="../../curso/trilha1/modulo-1-1.html" class="text-yellow-400 text-xs font-semibold" title="PortuguÃªs">PT</a><span class="text-neutral-600">/</span><a href="../../en/curso/trilha1/modulo-1-1.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="English">EN</a><span class="text-neutral-600">/</span><a href="../../es/curso/trilha1/modulo-1-1.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="EspaÃ±ol">ES</a></span>
         </div>
         <div class="flex items-center space-x-1 sm:space-x-2">
           <a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a>
-          <a href="../trilha2/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Mão na massa</span></a>
+          <a href="../trilha2/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors"><span class="sm:hidden">T2</span><span class="hidden sm:inline">MÃ£o na massa</span></a>
           <a href="../trilha3/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Projetos</span></a>
-          <button type="button" data-inema-journey-open class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Minha jornada"><span aria-hidden="true">◷</span><span class="hidden md:inline">Jornada</span><span class="inema-journey-badge hidden" data-inema-journey-badge data-count="0"></span></button>
+          <button type="button" data-ARCKHÉ-journey-open class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Minha jornada"><span aria-hidden="true">â—·</span><span class="hidden md:inline">Jornada</span><span class="ARCKHÉ-journey-badge hidden" data-ARCKHÉ-journey-badge data-count="0"></span></button>
           <div class="relative">
-            <button type="button" data-inema-appearance-toggle="[data-inema-appearance]" aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Aparência"><span aria-hidden="true">◑</span><span class="hidden md:inline">Aparência</span></button>
-            <div data-inema-appearance class="inema-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left">
-              <div><p class="text-xs text-neutral-400 mb-1.5">Tema</p><div class="inema-segment flex flex-wrap gap-1.5">
-                <button data-inema-set-theme="inema-dark" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Escuro</button>
-                <button data-inema-set-theme="claro" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Claro</button>
-                <button data-inema-set-theme="sepia" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sépia</button>
-                <button data-inema-set-theme="foco" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Foco</button>
-                <button data-inema-set-theme="contraste" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Alto contraste</button>
+            <button type="button" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="AparÃªncia"><span aria-hidden="true">â—‘</span><span class="hidden md:inline">AparÃªncia</span></button>
+            <div data-ARCKHÉ-appearance class="ARCKHÉ-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left">
+              <div><p class="text-xs text-neutral-400 mb-1.5">Tema</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHÉ-set-theme="ARCKHÉ-dark" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Escuro</button>
+                <button data-ARCKHÉ-set-theme="claro" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Claro</button>
+                <button data-ARCKHÉ-set-theme="sepia" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">SÃ©pia</button>
+                <button data-ARCKHÉ-set-theme="foco" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Foco</button>
+                <button data-ARCKHÉ-set-theme="contraste" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Alto contraste</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Fonte</p><div class="inema-segment flex flex-wrap gap-1.5">
-                <button data-inema-set-font="inter" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Inter</button>
-                <button data-inema-set-font="system" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sistema</button>
-                <button data-inema-set-font="leitura" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Leitura</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Fonte</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHÉ-set-font="inter" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Inter</button>
+                <button data-ARCKHÉ-set-font="system" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sistema</button>
+                <button data-ARCKHÉ-set-font="leitura" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Leitura</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Tamanho</p><div class="inema-segment flex flex-wrap gap-1.5">
-                <button data-inema-set-fontscale="100" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A</button>
-                <button data-inema-set-fontscale="112" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A+</button>
-                <button data-inema-set-fontscale="125" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A++</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Tamanho</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHÉ-set-fontscale="100" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A</button>
+                <button data-ARCKHÉ-set-fontscale="112" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A+</button>
+                <button data-ARCKHÉ-set-fontscale="125" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A++</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Entrelinha</p><div class="inema-segment flex flex-wrap gap-1.5">
-                <button data-inema-set-leading="1.45" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Compacto</button>
-                <button data-inema-set-leading="1.7" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Confortável</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Entrelinha</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHÉ-set-leading="1.45" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Compacto</button>
+                <button data-ARCKHÉ-set-leading="1.7" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">ConfortÃ¡vel</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Acento</p><div class="inema-accent-grid flex flex-wrap gap-2">
-                <button data-inema-set-accent="emerald" class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" title="Emerald"></button>
-                <button data-inema-set-accent="blue" class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" title="Blue"></button>
-                <button data-inema-set-accent="purple" class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" title="Purple"></button>
-                <button data-inema-set-accent="amber" class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" title="Amber"></button>
-                <button data-inema-set-accent="teal" class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" title="Teal"></button>
-                <button data-inema-set-accent="rose" class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" title="Rose"></button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Acento</p><div class="ARCKHÉ-accent-grid flex flex-wrap gap-2">
+                <button data-ARCKHÉ-set-accent="emerald" class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" title="Emerald"></button>
+                <button data-ARCKHÉ-set-accent="blue" class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" title="Blue"></button>
+                <button data-ARCKHÉ-set-accent="purple" class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" title="Purple"></button>
+                <button data-ARCKHÉ-set-accent="amber" class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" title="Amber"></button>
+                <button data-ARCKHÉ-set-accent="teal" class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" title="Teal"></button>
+                <button data-ARCKHÉ-set-accent="rose" class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" title="Rose"></button>
               </div></div>
             </div>
           </div>
@@ -221,17 +221,17 @@
     <header class="bg-gradient-to-br from-emerald-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <nav class="flex items-center space-x-2 text-sm text-neutral-400 mb-6">
-          <a href="../../index.html" class="hover:text-emerald-400">Início</a><span>/</span>
+          <a href="../../index.html" class="hover:text-emerald-400">InÃ­cio</a><span>/</span>
           <a href="index.html" class="hover:text-emerald-400">Trilha 1</a><span>/</span>
-          <span class="text-emerald-400">Módulo 1.1</span>
+          <span class="text-emerald-400">MÃ³dulo 1.1</span>
         </nav>
-        <span class="inline-block px-3 py-1 bg-emerald-500/20 text-emerald-400 text-xs font-semibold rounded-full mb-4">MÓDULO 1.1</span>
-        <h1 class="text-3xl sm:text-4xl font-bold mb-4">🧠 Por que separar o cérebro do modelo</h1>
-        <p class="text-lg text-neutral-400 max-w-3xl">Todo mundo pergunta "como migro do Claude pro Codex?". A pergunta certa é outra: o que do seu trabalho sobrevive à troca de modelo? Este módulo mostra onde você está preso sem perceber, o que é durável de verdade, e o princípio que guia o curso inteiro: <strong class="text-neutral-100">não migre o cérebro, separe o cérebro do modelo</strong>.</p>
+        <span class="inline-block px-3 py-1 bg-emerald-500/20 text-emerald-400 text-xs font-semibold rounded-full mb-4">MÃ“DULO 1.1</span>
+        <h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ§  Por que separar o cÃ©rebro do modelo</h1>
+        <p class="text-lg text-neutral-400 max-w-3xl">Todo mundo pergunta "como migro do Claude pro Codex?". A pergunta certa Ã© outra: o que do seu trabalho sobrevive Ã  troca de modelo? Este mÃ³dulo mostra onde vocÃª estÃ¡ preso sem perceber, o que Ã© durÃ¡vel de verdade, e o princÃ­pio que guia o curso inteiro: <strong class="text-neutral-100">nÃ£o migre o cÃ©rebro, separe o cÃ©rebro do modelo</strong>.</p>
         <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-8 max-w-2xl">
-          <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">6</div><div class="text-xs text-neutral-400">Tópicos</div></div>
+          <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">6</div><div class="text-xs text-neutral-400">TÃ³picos</div></div>
           <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">~30</div><div class="text-xs text-neutral-400">Minutos</div></div>
-          <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">Básico</div><div class="text-xs text-neutral-400">Nível</div></div>
+          <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">BÃ¡sico</div><div class="text-xs text-neutral-400">NÃ­vel</div></div>
           <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">Teoria</div><div class="text-xs text-neutral-400">Tipo</div></div>
         </div>
       </div>
@@ -242,92 +242,92 @@
 
         <!-- TOC sticky -->
         <aside class="lg:w-56 lg:flex-shrink-0 mb-8 lg:mb-0">
-          <nav data-inema-toc aria-label="Índice da página" class="lg:sticky lg:top-20">
-            <p class="text-sm text-neutral-400 mb-2">Seção <span class="inema-toc-pos" data-inema-section-counter>1</span> de 6</p>
+          <nav data-ARCKHÉ-toc aria-label="Ãndice da pÃ¡gina" class="lg:sticky lg:top-20">
+            <p class="text-sm text-neutral-400 mb-2">SeÃ§Ã£o <span class="ARCKHÉ-toc-pos" data-ARCKHÉ-section-counter>1</span> de 6</p>
             <ol class="space-y-1 text-sm">
-              <li><a href="#topico-1" class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">1. O lock-in invisível</a></li>
-              <li><a href="#topico-2" class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">2. Durável vs descartável</a></li>
-              <li><a href="#topico-3" class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">3. Modelos mudam, estrutura fica</a></li>
-              <li><a href="#topico-4" class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">4. O Diagrama de Venn</a></li>
-              <li><a href="#topico-5" class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">5. Custo de não fazer nada</a></li>
-              <li><a href="#topico-6" class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">6. O princípio central</a></li>
+              <li><a href="#topico-1" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">1. O lock-in invisÃ­vel</a></li>
+              <li><a href="#topico-2" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">2. DurÃ¡vel vs descartÃ¡vel</a></li>
+              <li><a href="#topico-3" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">3. Modelos mudam, estrutura fica</a></li>
+              <li><a href="#topico-4" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">4. O Diagrama de Venn</a></li>
+              <li><a href="#topico-5" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">5. Custo de nÃ£o fazer nada</a></li>
+              <li><a href="#topico-6" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">6. O princÃ­pio central</a></li>
             </ol>
-            <div class="mt-4" data-inema-meter="modulo:1-1" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do módulo 1.1">
-              <div class="inema-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="inema-bar__fill h-full bg-emerald-500" data-inema-meter-fill style="width:0%"></div></div>
-              <span class="text-xs text-neutral-500"><span data-inema-meter-frac>0 de 6</span> · <span data-inema-meter-pct>0%</span></span>
+            <div class="mt-4" data-ARCKHÉ-meter="modulo:1-1" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do mÃ³dulo 1.1">
+              <div class="ARCKHÉ-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="ARCKHÉ-bar__fill h-full bg-emerald-500" data-ARCKHÉ-meter-fill style="width:0%"></div></div>
+              <span class="text-xs text-neutral-500"><span data-ARCKHÉ-meter-frac>0 de 6</span> Â· <span data-ARCKHÉ-meter-pct>0%</span></span>
             </div>
           </nav>
         </aside>
 
-        <div class="lg:flex-1 min-w-0 inema-prose">
+        <div class="lg:flex-1 min-w-0 ARCKHÉ-prose">
 
-          <!-- TÓPICO 1 -->
-          <section id="topico-1" data-inema-topic="modulo-1-1#topico-1" class="mb-16">
+          <!-- TÃ“PICO 1 -->
+          <section id="topico-1" data-ARCKHÉ-topic="modulo-1-1#topico-1" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">1</span>
-              <h2 class="text-2xl font-bold">🔒 O lock-in invisível</h2>
+              <h2 class="text-2xl font-bold">ðŸ”’ O lock-in invisÃ­vel</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-1-t1-p1">Você não assinou contrato nenhum, mas está preso. Cada regra que você escreveu num <code class="text-emerald-400">CLAUDE.md</code>, cada fato que o Claude guardou na memória dele, cada sessão que ficou gravada em arquivo <strong>JSONL</strong>: tudo isso só o Claude lê. Se amanhã você abrir o Codex, ele começa do zero, como se você nunca tivesse trabalhado. Isso é <strong class="text-emerald-400">lock-in</strong>, e ele é invisível porque cresceu um arquivo por vez.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t1-p1">VocÃª nÃ£o assinou contrato nenhum, mas estÃ¡ preso. Cada regra que vocÃª escreveu num <code class="text-emerald-400">CLAUDE.md</code>, cada fato que o Claude guardou na memÃ³ria dele, cada sessÃ£o que ficou gravada em arquivo <strong>JSONL</strong>: tudo isso sÃ³ o Claude lÃª. Se amanhÃ£ vocÃª abrir o Codex, ele comeÃ§a do zero, como se vocÃª nunca tivesse trabalhado. Isso Ã© <strong class="text-emerald-400">lock-in</strong>, e ele Ã© invisÃ­vel porque cresceu um arquivo por vez.</p>
 
             <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-              <p class="text-sm text-neutral-300"><strong class="text-primary">Novo aqui?</strong> <strong>Lock-in</strong> é ficar preso a um fornecedor porque sair custa caro. <strong>CLAUDE.md</strong> é o arquivo de instruções que o Claude Code lê ao abrir uma pasta. <strong>JSONL</strong> é um formato de texto com um objeto JSON por linha; é assim que o Claude grava o histórico de cada sessão. Nenhum outro programa se importa com esses arquivos.</p>
+              <p class="text-sm text-neutral-300"><strong class="text-primary">Novo aqui?</strong> <strong>Lock-in</strong> Ã© ficar preso a um fornecedor porque sair custa caro. <strong>CLAUDE.md</strong> Ã© o arquivo de instruÃ§Ãµes que o Claude Code lÃª ao abrir uma pasta. <strong>JSONL</strong> Ã© um formato de texto com um objeto JSON por linha; Ã© assim que o Claude grava o histÃ³rico de cada sessÃ£o. Nenhum outro programa se importa com esses arquivos.</p>
             </div>
 
             <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">📊</span> O tamanho do problema numa máquina real (diagnóstico de 2026-09-14)</h3>
+              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ðŸ“Š</span> O tamanho do problema numa mÃ¡quina real (diagnÃ³stico de 2026-09-14)</h3>
               <ul class="space-y-2 text-neutral-300 text-sm">
-                <li class="flex items-start gap-2"><span class="text-blue-400">•</span><span><strong>165 projetos</strong> com CLAUDE.md, e só 54 com AGENTS.md (o arquivo que o Codex lê).</span></li>
-                <li class="flex items-start gap-2"><span class="text-blue-400">•</span><span><strong>869 arquivos de memória</strong> em 227 pastas, que só o Claude abre.</span></li>
-                <li class="flex items-start gap-2"><span class="text-blue-400">•</span><span><strong>6.859 sessões JSONL, 2,3 GB</strong> de histórico que nenhuma outra ferramenta consegue usar.</span></li>
-                <li class="flex items-start gap-2"><span class="text-blue-400">•</span><span>O Codex, instalado na mesma máquina, <strong>sem instruções globais e sem MCP</strong>: cada sessão começa cega.</span></li>
+                <li class="flex items-start gap-2"><span class="text-blue-400">â€¢</span><span><strong>165 projetos</strong> com CLAUDE.md, e sÃ³ 54 com AGENTS.md (o arquivo que o Codex lÃª).</span></li>
+                <li class="flex items-start gap-2"><span class="text-blue-400">â€¢</span><span><strong>869 arquivos de memÃ³ria</strong> em 227 pastas, que sÃ³ o Claude abre.</span></li>
+                <li class="flex items-start gap-2"><span class="text-blue-400">â€¢</span><span><strong>6.859 sessÃµes JSONL, 2,3 GB</strong> de histÃ³rico que nenhuma outra ferramenta consegue usar.</span></li>
+                <li class="flex items-start gap-2"><span class="text-blue-400">â€¢</span><span>O Codex, instalado na mesma mÃ¡quina, <strong>sem instruÃ§Ãµes globais e sem MCP</strong>: cada sessÃ£o comeÃ§a cega.</span></li>
               </ul>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
               <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-                <h4 class="font-bold text-emerald-400 mb-4">✓ Sinais de que você está bem</h4>
+                <h4 class="font-bold text-emerald-400 mb-4">âœ“ Sinais de que vocÃª estÃ¡ bem</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">✓</span><span>Suas regras estão num arquivo que qualquer ferramenta lê.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">✓</span><span>Um colega abriria seu projeto e entenderia o estado sem você.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">✓</span><span>Você sabe onde está a última decisão tomada.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Suas regras estÃ£o num arquivo que qualquer ferramenta lÃª.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Um colega abriria seu projeto e entenderia o estado sem vocÃª.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>VocÃª sabe onde estÃ¡ a Ãºltima decisÃ£o tomada.</span></li>
                 </ul>
               </div>
               <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-                <h4 class="font-bold text-red-400 mb-4">✗ Sinais de lock-in</h4>
+                <h4 class="font-bold text-red-400 mb-4">âœ— Sinais de lock-in</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>"O Claude sabe" é a resposta pra onde está alguma informação.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Trocar de ferramenta significa reexplicar tudo.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>O histórico da sessão é a única fonte do que foi decidido.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>"O Claude sabe" Ã© a resposta pra onde estÃ¡ alguma informaÃ§Ã£o.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Trocar de ferramenta significa reexplicar tudo.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>O histÃ³rico da sessÃ£o Ã© a Ãºnica fonte do que foi decidido.</span></li>
                 </ul>
               </div>
             </div>
 
             <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">Conceitos-chave</h3>
             <div class="grid sm:grid-cols-2 gap-3 mb-6">
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">Lock-in</span><p class="text-sm text-neutral-400 mt-1">Dependência que cresce sem contrato, um arquivo por vez.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">CLAUDE.md</span><p class="text-sm text-neutral-400 mt-1">Instruções que só o Claude Code lê.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">Memória nativa</span><p class="text-sm text-neutral-400 mt-1">Fatos guardados no formato de uma ferramenta só.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">Sessão JSONL</span><p class="text-sm text-neutral-400 mt-1">Histórico bruto, gigante, ilegível para outra ferramenta.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">Lock-in</span><p class="text-sm text-neutral-400 mt-1">DependÃªncia que cresce sem contrato, um arquivo por vez.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">CLAUDE.md</span><p class="text-sm text-neutral-400 mt-1">InstruÃ§Ãµes que sÃ³ o Claude Code lÃª.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">MemÃ³ria nativa</span><p class="text-sm text-neutral-400 mt-1">Fatos guardados no formato de uma ferramenta sÃ³.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">SessÃ£o JSONL</span><p class="text-sm text-neutral-400 mt-1">HistÃ³rico bruto, gigante, ilegÃ­vel para outra ferramenta.</p></div>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-inema-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
-                <span class="inema-ico-todo" aria-hidden="true">○</span><span class="inema-ico-done" aria-hidden="true">●</span>
-                <span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido ✓</span>
+              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
+                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
+                <span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido âœ“</span>
               </button>
             </div>
           </section>
 
-          <!-- TÓPICO 2 -->
-          <section id="topico-2" data-inema-topic="modulo-1-1#topico-2" class="mb-16">
+          <!-- TÃ“PICO 2 -->
+          <section id="topico-2" data-ARCKHÉ-topic="modulo-1-1#topico-2" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">2</span>
-              <h2 class="text-2xl font-bold">🗂️ O que é durável e o que é descartável</h2>
+              <h2 class="text-2xl font-bold">ðŸ—‚ï¸ O que Ã© durÃ¡vel e o que Ã© descartÃ¡vel</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-1-t2-p1">Nem tudo merece ser migrado. A maior parte do que está na pasta do Claude é <strong>rastro</strong>: sessões antigas, tentativas descartadas, arquivos mortos. O que vale a pena é pequeno e tem cara de documento: o que o projeto é, o que foi decidido, o que está em andamento, como se faz cada coisa. Separar os dois é o primeiro trabalho, e ele é mais faxina do que engenharia.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t2-p1">Nem tudo merece ser migrado. A maior parte do que estÃ¡ na pasta do Claude Ã© <strong>rastro</strong>: sessÃµes antigas, tentativas descartadas, arquivos mortos. O que vale a pena Ã© pequeno e tem cara de documento: o que o projeto Ã©, o que foi decidido, o que estÃ¡ em andamento, como se faz cada coisa. Separar os dois Ã© o primeiro trabalho, e ele Ã© mais faxina do que engenharia.</p>
 
             <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
-              <svg viewBox="0 0 1000 250" class="w-full h-auto" role="img" aria-label="O cérebro portátil no centro, feito de contexto, conhecimento, decisões, tarefas, skills e handoffs, com Claude, Codex e modelo local nas bordas como executores">
+              <svg viewBox="0 0 1000 250" class="w-full h-auto" role="img" aria-label="O cÃ©rebro portÃ¡til no centro, feito de contexto, conhecimento, decisÃµes, tarefas, skills e handoffs, com Claude, Codex e modelo local nas bordas como executores">
                 <defs>
                   <linearGradient id="m11-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34d399"/><stop offset="1" stop-color="#10b981"/></linearGradient>
                   <filter id="m11-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -337,16 +337,16 @@
                 <rect x="0" y="0" width="1000" height="250" fill="url(#m11-grid)"/>
                 <g font-family="Inter,sans-serif">
                   <g filter="url(#m11-glow)"><rect x="330" y="40" width="340" height="170" rx="18" fill="#0e2018" stroke="url(#m11-grad)" stroke-width="2.5"/></g>
-                  <text x="500" y="70" text-anchor="middle" fill="#34d399" font-size="16" font-weight="600">SEU CÉREBRO (portátil)</text>
+                  <text x="500" y="70" text-anchor="middle" fill="#34d399" font-size="16" font-weight="600">SEU CÃ‰REBRO (portÃ¡til)</text>
                   <g font-size="12" fill="#a7f3d0">
                     <rect x="350" y="86" width="92" height="28" rx="8" fill="#0e2018" stroke="#34d399" stroke-width="1.5"/><text x="396" y="105" text-anchor="middle">contexto</text>
-                    <rect x="454" y="86" width="92" height="28" rx="8" fill="#0e2018" stroke="#34d399" stroke-width="1.5"/><text x="500" y="105" text-anchor="middle">decisões</text>
+                    <rect x="454" y="86" width="92" height="28" rx="8" fill="#0e2018" stroke="#34d399" stroke-width="1.5"/><text x="500" y="105" text-anchor="middle">decisÃµes</text>
                     <rect x="558" y="86" width="92" height="28" rx="8" fill="#0e2018" stroke="#34d399" stroke-width="1.5"/><text x="604" y="105" text-anchor="middle">tarefas</text>
                     <rect x="350" y="124" width="92" height="28" rx="8" fill="#0e2018" stroke="#34d399" stroke-width="1.5"/><text x="396" y="143" text-anchor="middle">skills</text>
                     <rect x="454" y="124" width="92" height="28" rx="8" fill="#0e2018" stroke="#34d399" stroke-width="1.5"/><text x="500" y="143" text-anchor="middle">processos</text>
                     <rect x="558" y="124" width="92" height="28" rx="8" fill="#0e2018" stroke="#34d399" stroke-width="1.5"/><text x="604" y="143" text-anchor="middle">handoffs</text>
                   </g>
-                  <text x="500" y="185" text-anchor="middle" fill="#a7f3d0" font-size="12">Markdown comum · dentro do projeto · sem dono de modelo</text>
+                  <text x="500" y="185" text-anchor="middle" fill="#a7f3d0" font-size="12">Markdown comum Â· dentro do projeto Â· sem dono de modelo</text>
                   <g fill="none" stroke="#38bdf8" stroke-width="1.8" opacity="0.55">
                     <path d="M330,125 L214,125" marker-end="url(#m11-ahc)"/>
                     <path d="M670,125 L786,125" marker-end="url(#m11-ahc)"/>
@@ -358,113 +358,113 @@
                   </g>
                   <text x="135" y="165" text-anchor="middle" fill="#9ad6ff" font-size="11">executa</text>
                   <text x="865" y="165" text-anchor="middle" fill="#9ad6ff" font-size="11">executa</text>
-                  <text x="500" y="243" text-anchor="middle" fill="#9ad6ff" font-size="11">Gemini · GLM · modelo local · também executam</text>
+                  <text x="500" y="243" text-anchor="middle" fill="#9ad6ff" font-size="11">Gemini Â· GLM Â· modelo local Â· tambÃ©m executam</text>
                 </g>
               </svg>
-              <p class="text-xs text-neutral-400 mt-1 px-1">Olhe o centro: o que é <span class="text-emerald-400">seu</span> vive em Markdown dentro do projeto. As caixas <span class="text-sky-400">azuis</span> nas bordas são só executores; qualquer uma pode ser trocada sem que o centro mude.</p>
+              <p class="text-xs text-neutral-400 mt-1 px-1">Olhe o centro: o que Ã© <span class="text-emerald-400">seu</span> vive em Markdown dentro do projeto. As caixas <span class="text-sky-400">azuis</span> nas bordas sÃ£o sÃ³ executores; qualquer uma pode ser trocada sem que o centro mude.</p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
               <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-                <h4 class="font-bold text-emerald-400 mb-4">✓ Durável: vale migrar</h4>
+                <h4 class="font-bold text-emerald-400 mb-4">âœ“ DurÃ¡vel: vale migrar</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">✓</span><span>Contexto do projeto: o que é, pra quem, o que funciona.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">✓</span><span>Decisões aceitas, com data e motivo.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">✓</span><span>Playbooks e skills: como se faz cada tarefa.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">✓</span><span>Handoffs: onde parou e o que vem depois.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Contexto do projeto: o que Ã©, pra quem, o que funciona.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>DecisÃµes aceitas, com data e motivo.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Playbooks e skills: como se faz cada tarefa.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Handoffs: onde parou e o que vem depois.</span></li>
                 </ul>
               </div>
               <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-                <h4 class="font-bold text-red-400 mb-4">✗ Descartável: arquive por padrão</h4>
+                <h4 class="font-bold text-red-400 mb-4">âœ— DescartÃ¡vel: arquive por padrÃ£o</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Sessões JSONL inteiras (2,3 GB de conversa bruta).</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Memória automática sem aprovação (869 arquivos que ninguém revisou).</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Configuração de plugin e hook: é da ferramenta, não sua.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Skills arquivadas que você não usa há meses.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>SessÃµes JSONL inteiras (2,3 GB de conversa bruta).</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>MemÃ³ria automÃ¡tica sem aprovaÃ§Ã£o (869 arquivos que ninguÃ©m revisou).</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>ConfiguraÃ§Ã£o de plugin e hook: Ã© da ferramenta, nÃ£o sua.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Skills arquivadas que vocÃª nÃ£o usa hÃ¡ meses.</span></li>
                 </ul>
               </div>
             </div>
 
             <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">💡</span> Dica prática</h3>
-              <p class="text-sm text-neutral-300">Regra do texto-base: <strong>arquive por padrão, traga de volta só quando precisar.</strong> Antes de migrar qualquer coisa, faça a faxina do seu "segundo cérebro". Migrar rastro só transporta ruído para a ferramenta nova.</p>
+              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Dica prÃ¡tica</h3>
+              <p class="text-sm text-neutral-300">Regra do texto-base: <strong>arquive por padrÃ£o, traga de volta sÃ³ quando precisar.</strong> Antes de migrar qualquer coisa, faÃ§a a faxina do seu "segundo cÃ©rebro". Migrar rastro sÃ³ transporta ruÃ­do para a ferramenta nova.</p>
             </div>
 
             <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">Conceitos-chave</h3>
             <div class="grid sm:grid-cols-2 gap-3 mb-6">
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">Camada durável</span><p class="text-sm text-neutral-400 mt-1">Contexto, decisões, playbooks, handoffs: o que sobrevive à troca.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">Rastro</span><p class="text-sm text-neutral-400 mt-1">Histórico bruto e configuração de ferramenta.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">Arquivar por padrão</span><p class="text-sm text-neutral-400 mt-1">O default é guardar longe; contexto entra só quando é usado.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">Markdown portátil</span><p class="text-sm text-neutral-400 mt-1">Texto simples que qualquer ferramenta lê. É o formato do cérebro.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">Camada durÃ¡vel</span><p class="text-sm text-neutral-400 mt-1">Contexto, decisÃµes, playbooks, handoffs: o que sobrevive Ã  troca.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">Rastro</span><p class="text-sm text-neutral-400 mt-1">HistÃ³rico bruto e configuraÃ§Ã£o de ferramenta.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">Arquivar por padrÃ£o</span><p class="text-sm text-neutral-400 mt-1">O default Ã© guardar longe; contexto entra sÃ³ quando Ã© usado.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">Markdown portÃ¡til</span><p class="text-sm text-neutral-400 mt-1">Texto simples que qualquer ferramenta lÃª. Ã‰ o formato do cÃ©rebro.</p></div>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-inema-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
-                <span class="inema-ico-todo" aria-hidden="true">○</span><span class="inema-ico-done" aria-hidden="true">●</span>
-                <span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido ✓</span>
+              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
+                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
+                <span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido âœ“</span>
               </button>
             </div>
           </section>
 
-          <!-- TÓPICO 3 -->
-          <section id="topico-3" data-inema-topic="modulo-1-1#topico-3" class="mb-16">
+          <!-- TÃ“PICO 3 -->
+          <section id="topico-3" data-ARCKHÉ-topic="modulo-1-1#topico-3" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">3</span>
-              <h2 class="text-2xl font-bold">🔄 Modelos mudam, sua estrutura fica</h2>
+              <h2 class="text-2xl font-bold">ðŸ”„ Modelos mudam, sua estrutura fica</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-1-t3-p1">Olhe a linha do tempo dos últimos meses: um modelo novo a cada poucas semanas, cada um com nome, harness e manias próprias. Se a sua forma de trabalhar depende de um modelo específico, ela envelhece na mesma velocidade. Se depende de uma <strong class="text-emerald-400">estrutura de arquivos</strong>, ela envelhece na velocidade do Markdown, ou seja, quase nunca.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t3-p1">Olhe a linha do tempo dos Ãºltimos meses: um modelo novo a cada poucas semanas, cada um com nome, harness e manias prÃ³prias. Se a sua forma de trabalhar depende de um modelo especÃ­fico, ela envelhece na mesma velocidade. Se depende de uma <strong class="text-emerald-400">estrutura de arquivos</strong>, ela envelhece na velocidade do Markdown, ou seja, quase nunca.</p>
 
             <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-              <p class="text-sm text-neutral-300"><strong class="text-primary">Novo aqui?</strong> <strong>Modelo</strong> é o cérebro de IA em si (Claude, GPT, DeepSeek). <strong>Harness</strong> é o programa que dá mãos e olhos ao modelo: lê arquivos, roda comandos, mantém o histórico. Claude Code e Codex CLI são harnesses. O módulo 1.2 aprofunda esses termos.</p>
+              <p class="text-sm text-neutral-300"><strong class="text-primary">Novo aqui?</strong> <strong>Modelo</strong> Ã© o cÃ©rebro de IA em si (Claude, GPT, DeepSeek). <strong>Harness</strong> Ã© o programa que dÃ¡ mÃ£os e olhos ao modelo: lÃª arquivos, roda comandos, mantÃ©m o histÃ³rico. Claude Code e Codex CLI sÃ£o harnesses. O mÃ³dulo 1.2 aprofunda esses termos.</p>
             </div>
 
             <div class="space-y-4 mb-6">
               <div class="flex items-start space-x-4">
                 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">1</span></div>
-                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Ontem: um harness, um modelo</h4><p class="text-sm text-neutral-400">Você escolheu uma ferramenta e moldou tudo nela: regras, memória, atalhos. Funcionava, e o preço ficou escondido.</p></div>
+                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Ontem: um harness, um modelo</h4><p class="text-sm text-neutral-400">VocÃª escolheu uma ferramenta e moldou tudo nela: regras, memÃ³ria, atalhos. Funcionava, e o preÃ§o ficou escondido.</p></div>
               </div>
               <div class="flex items-start space-x-4">
                 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">2</span></div>
-                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Hoje: dois ou três harnesses na mesma máquina</h4><p class="text-sm text-neutral-400">Claude pra uma coisa, Codex pra outra, um modelo local pra tarefa barata. Cada um começa do zero porque o cérebro ficou no primeiro.</p></div>
+                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Hoje: dois ou trÃªs harnesses na mesma mÃ¡quina</h4><p class="text-sm text-neutral-400">Claude pra uma coisa, Codex pra outra, um modelo local pra tarefa barata. Cada um comeÃ§a do zero porque o cÃ©rebro ficou no primeiro.</p></div>
               </div>
               <div class="flex items-start space-x-4">
                 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">3</span></div>
-                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Amanhã: o modelo que você ainda não conhece</h4><p class="text-sm text-neutral-400">Vai aparecer. A única pergunta é se você vai reexplicar tudo ou apontar pra uma pasta e dizer "leia isto".</p></div>
+                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">AmanhÃ£: o modelo que vocÃª ainda nÃ£o conhece</h4><p class="text-sm text-neutral-400">Vai aparecer. A Ãºnica pergunta Ã© se vocÃª vai reexplicar tudo ou apontar pra uma pasta e dizer "leia isto".</p></div>
               </div>
             </div>
 
             <div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-emerald-400 mb-3 flex items-center"><span class="mr-2">🧭</span> A frase que resume o curso</h3>
-              <p class="text-neutral-300 mb-2">"O que realmente deve sobreviver à troca de modelo não é o Claude, o Codex ou o Gemini. É a sua camada de contexto, conhecimento, Markdown, processos, handoffs, memória e ferramentas."</p>
+              <h3 class="text-lg font-semibold text-emerald-400 mb-3 flex items-center"><span class="mr-2">ðŸ§­</span> A frase que resume o curso</h3>
+              <p class="text-neutral-300 mb-2">"O que realmente deve sobreviver Ã  troca de modelo nÃ£o Ã© o Claude, o Codex ou o Gemini. Ã‰ a sua camada de contexto, conhecimento, Markdown, processos, handoffs, memÃ³ria e ferramentas."</p>
               <p class="text-neutral-400 text-sm">Os modelos podem mudar. A sua estrutura de trabalho deve continuar funcionando.</p>
             </div>
 
             <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">Conceitos-chave</h3>
             <div class="grid sm:grid-cols-2 gap-3 mb-6">
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">Velocidade de envelhecimento</span><p class="text-sm text-neutral-400 mt-1">Modelo: semanas. Markdown: anos.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">Executor</span><p class="text-sm text-neutral-400 mt-1">Qualquer harness que lê a camada portátil e age.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">Estrutura de trabalho</span><p class="text-sm text-neutral-400 mt-1">Pastas e arquivos com papel definido, não uma conversa.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">Executor</span><p class="text-sm text-neutral-400 mt-1">Qualquer harness que lÃª a camada portÃ¡til e age.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">Estrutura de trabalho</span><p class="text-sm text-neutral-400 mt-1">Pastas e arquivos com papel definido, nÃ£o uma conversa.</p></div>
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">"Leia isto"</span><p class="text-sm text-neutral-400 mt-1">O teste: apontar pra uma pasta substitui reexplicar?</p></div>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-inema-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
-                <span class="inema-ico-todo" aria-hidden="true">○</span><span class="inema-ico-done" aria-hidden="true">●</span>
-                <span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido ✓</span>
+              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
+                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
+                <span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido âœ“</span>
               </button>
             </div>
           </section>
 
-          <!-- TÓPICO 4 -->
-          <section id="topico-4" data-inema-topic="modulo-1-1#topico-4" class="mb-16">
+          <!-- TÃ“PICO 4 -->
+          <section id="topico-4" data-ARCKHÉ-topic="modulo-1-1#topico-4" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">4</span>
-              <h2 class="text-2xl font-bold">⭕ O Diagrama de Venn: comum vs específico</h2>
+              <h2 class="text-2xl font-bold">â­• O Diagrama de Venn: comum vs especÃ­fico</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-1-t4-p1">O texto-base dá um exemplo com dois clientes, North Star e Harbor: descubra o que os dois têm em comum, centralize essa parte, e mantenha pastas separadas só para o que é exclusivo de cada um. A mesma lógica vale para ferramentas. O que Claude e Codex têm em comum é <strong>quase tudo</strong>: regras, contexto, decisões, skills em Markdown. O que é específico cabe em dois arquivos.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t4-p1">O texto-base dÃ¡ um exemplo com dois clientes, North Star e Harbor: descubra o que os dois tÃªm em comum, centralize essa parte, e mantenha pastas separadas sÃ³ para o que Ã© exclusivo de cada um. A mesma lÃ³gica vale para ferramentas. O que Claude e Codex tÃªm em comum Ã© <strong>quase tudo</strong>: regras, contexto, decisÃµes, skills em Markdown. O que Ã© especÃ­fico cabe em dois arquivos.</p>
 
             <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
-              <svg viewBox="0 0 1000 300" class="w-full h-auto" role="img" aria-label="Diagrama de Venn com dois círculos, Claude e Codex, cuja interseção grande contém regras, contexto, decisões, skills e handoffs, e as pontas pequenas contêm apenas CLAUDE.md com plugins e hooks de um lado e AGENTS.md com config do outro">
+              <svg viewBox="0 0 1000 300" class="w-full h-auto" role="img" aria-label="Diagrama de Venn com dois cÃ­rculos, Claude e Codex, cuja interseÃ§Ã£o grande contÃ©m regras, contexto, decisÃµes, skills e handoffs, e as pontas pequenas contÃªm apenas CLAUDE.md com plugins e hooks de um lado e AGENTS.md com config do outro">
                 <defs>
                   <filter id="m11b-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
                   <pattern id="m11b-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#10b981" opacity="0.12"/></pattern>
@@ -478,12 +478,12 @@
                   <text x="670" y="60" text-anchor="middle" fill="#9ad6ff" font-size="14" font-weight="600">Codex</text>
                   <text x="500" y="105" text-anchor="middle" fill="#34d399" font-size="14" font-weight="600">COMUM</text>
                   <g fill="#a7f3d0" font-size="12" text-anchor="middle">
-                    <text x="500" y="130">regras · contexto</text>
-                    <text x="500" y="150">decisões · tarefas</text>
-                    <text x="500" y="170">skills · handoffs</text>
-                    <text x="500" y="190">scripts · fontes</text>
+                    <text x="500" y="130">regras Â· contexto</text>
+                    <text x="500" y="150">decisÃµes Â· tarefas</text>
+                    <text x="500" y="170">skills Â· handoffs</text>
+                    <text x="500" y="190">scripts Â· fontes</text>
                   </g>
-                  <text x="500" y="220" text-anchor="middle" fill="#a7f3d0" font-size="11">AGENTS.md é lido pelos dois</text>
+                  <text x="500" y="220" text-anchor="middle" fill="#a7f3d0" font-size="11">AGENTS.md Ã© lido pelos dois</text>
                   <g fill="#bfe6ff" font-size="11.5" text-anchor="middle">
                     <text x="318" y="135">CLAUDE.md</text>
                     <text x="318" y="152">plugins</text>
@@ -494,104 +494,104 @@
                     <text x="682" y="169">hooks.json</text>
                     <text x="682" y="186">trust</text>
                   </g>
-                  <text x="500" y="290" text-anchor="middle" fill="#9ca3af" font-size="11">quanto maior o meio, mais reutilizável o sistema</text>
+                  <text x="500" y="290" text-anchor="middle" fill="#9ca3af" font-size="11">quanto maior o meio, mais reutilizÃ¡vel o sistema</text>
                 </g>
               </svg>
-              <p class="text-xs text-neutral-400 mt-1 px-1">A área <span class="text-emerald-400">verde</span> no meio é onde mora o seu trabalho. As pontas <span class="text-sky-400">azuis</span> são pequenas de propósito: só o que a ferramenta exige. Se as pontas crescerem, você está reescrevendo o comum duas vezes.</p>
+              <p class="text-xs text-neutral-400 mt-1 px-1">A Ã¡rea <span class="text-emerald-400">verde</span> no meio Ã© onde mora o seu trabalho. As pontas <span class="text-sky-400">azuis</span> sÃ£o pequenas de propÃ³sito: sÃ³ o que a ferramenta exige. Se as pontas crescerem, vocÃª estÃ¡ reescrevendo o comum duas vezes.</p>
             </div>
 
             <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">📐</span> A parte específica é menor do que parece</h3>
-              <p class="text-neutral-300 text-sm mb-3">Segundo o texto-base, apenas <code class="text-blue-400">AGENTS.md</code> e <code class="text-blue-400">CLAUDE.md</code> estão fortemente ligados ao provedor. O Gemini também lê AGENTS.md; o GLM pode ser orientado a respeitá-lo. O CLAUDE.md é a exceção. Praticamente todo o resto é Markdown portátil.</p>
-              <p class="text-neutral-400 text-xs">Na máquina auditada: do CLAUDE.md global de 72 linhas, 71 eram portáteis e 7 eram específicas do Claude (menus interativos, plugins, hooks). É essa proporção que você deve esperar.</p>
+              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ðŸ“</span> A parte especÃ­fica Ã© menor do que parece</h3>
+              <p class="text-neutral-300 text-sm mb-3">Segundo o texto-base, apenas <code class="text-blue-400">AGENTS.md</code> e <code class="text-blue-400">CLAUDE.md</code> estÃ£o fortemente ligados ao provedor. O Gemini tambÃ©m lÃª AGENTS.md; o GLM pode ser orientado a respeitÃ¡-lo. O CLAUDE.md Ã© a exceÃ§Ã£o. Praticamente todo o resto Ã© Markdown portÃ¡til.</p>
+              <p class="text-neutral-400 text-xs">Na mÃ¡quina auditada: do CLAUDE.md global de 72 linhas, 71 eram portÃ¡teis e 7 eram especÃ­ficas do Claude (menus interativos, plugins, hooks). Ã‰ essa proporÃ§Ã£o que vocÃª deve esperar.</p>
             </div>
 
             <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">Conceitos-chave</h3>
             <div class="grid sm:grid-cols-2 gap-3 mb-6">
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">Interseção</span><p class="text-sm text-neutral-400 mt-1">O que todas as ferramentas usam. Centralize aqui.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">Pontas</span><p class="text-sm text-neutral-400 mt-1">O que é exclusivo de cada uma. Mantenha pequeno.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">AGENTS.md</span><p class="text-sm text-neutral-400 mt-1">O arquivo de instruções que Codex, Gemini e outros leem.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">Reutilizável</span><p class="text-sm text-neutral-400 mt-1">Quanto maior o meio, menos você escreve duas vezes.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">InterseÃ§Ã£o</span><p class="text-sm text-neutral-400 mt-1">O que todas as ferramentas usam. Centralize aqui.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">Pontas</span><p class="text-sm text-neutral-400 mt-1">O que Ã© exclusivo de cada uma. Mantenha pequeno.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">AGENTS.md</span><p class="text-sm text-neutral-400 mt-1">O arquivo de instruÃ§Ãµes que Codex, Gemini e outros leem.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">ReutilizÃ¡vel</span><p class="text-sm text-neutral-400 mt-1">Quanto maior o meio, menos vocÃª escreve duas vezes.</p></div>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-inema-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
-                <span class="inema-ico-todo" aria-hidden="true">○</span><span class="inema-ico-done" aria-hidden="true">●</span>
-                <span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido ✓</span>
+              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
+                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
+                <span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido âœ“</span>
               </button>
             </div>
           </section>
 
-          <!-- TÓPICO 5 -->
-          <section id="topico-5" data-inema-topic="modulo-1-1#topico-5" class="mb-16">
+          <!-- TÃ“PICO 5 -->
+          <section id="topico-5" data-ARCKHÉ-topic="modulo-1-1#topico-5" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">5</span>
-              <h2 class="text-2xl font-bold">💸 O custo de não fazer nada</h2>
+              <h2 class="text-2xl font-bold">ðŸ’¸ O custo de nÃ£o fazer nada</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-1-t5-p1">Não separar o cérebro do modelo parece de graça, porque nada quebra hoje. O custo aparece em pequenas doses: o Codex que responde errado porque não leu suas regras, a decisão tomada duas vezes porque ficou perdida numa sessão, a skill copiada à mão que divergiu da original, o colega (ou você em três meses) que não sabe por onde começar.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t5-p1">NÃ£o separar o cÃ©rebro do modelo parece de graÃ§a, porque nada quebra hoje. O custo aparece em pequenas doses: o Codex que responde errado porque nÃ£o leu suas regras, a decisÃ£o tomada duas vezes porque ficou perdida numa sessÃ£o, a skill copiada Ã  mÃ£o que divergiu da original, o colega (ou vocÃª em trÃªs meses) que nÃ£o sabe por onde comeÃ§ar.</p>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
               <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-                <h4 class="font-bold text-red-400 mb-4">✗ O que você paga sem perceber</h4>
+                <h4 class="font-bold text-red-400 mb-4">âœ— O que vocÃª paga sem perceber</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Reexplicar o projeto a cada ferramenta nova.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Skills que divergem: na máquina auditada, 4 lugares diferentes consumiam skills sem uma fonte única.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Decisões contraditórias porque a versão "certa" era a mais recente na conversa.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Impossível delegar: só a sua conta do Claude "sabe".</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Reexplicar o projeto a cada ferramenta nova.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Skills que divergem: na mÃ¡quina auditada, 4 lugares diferentes consumiam skills sem uma fonte Ãºnica.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>DecisÃµes contraditÃ³rias porque a versÃ£o "certa" era a mais recente na conversa.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>ImpossÃ­vel delegar: sÃ³ a sua conta do Claude "sabe".</span></li>
                 </ul>
               </div>
               <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-                <h4 class="font-bold text-emerald-400 mb-4">✓ O que a separação devolve</h4>
+                <h4 class="font-bold text-emerald-400 mb-4">âœ“ O que a separaÃ§Ã£o devolve</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">✓</span><span>Qualquer executor entra no projeto e lê a mesma verdade.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">✓</span><span>Uma skill, N cópias geradas, com checagem de divergência.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">✓</span><span>Decisão tem arquivo, data e dono.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">✓</span><span>Você pode trocar de modelo numa tarde, não num mês.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Qualquer executor entra no projeto e lÃª a mesma verdade.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Uma skill, N cÃ³pias geradas, com checagem de divergÃªncia.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>DecisÃ£o tem arquivo, data e dono.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>VocÃª pode trocar de modelo numa tarde, nÃ£o num mÃªs.</span></li>
                 </ul>
               </div>
             </div>
 
             <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">⚠️</span> Aviso honesto do texto-base</h3>
-              <p class="text-sm text-neutral-300">"Tudo isso é iterativo. Cada alteração pode melhorar uma skill para um modelo e quebrar essa mesma skill para outro." Separar o cérebro não elimina manutenção; ela passa a acontecer num lugar só, em vez de em cada ferramenta.</p>
+              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">âš ï¸</span> Aviso honesto do texto-base</h3>
+              <p class="text-sm text-neutral-300">"Tudo isso Ã© iterativo. Cada alteraÃ§Ã£o pode melhorar uma skill para um modelo e quebrar essa mesma skill para outro." Separar o cÃ©rebro nÃ£o elimina manutenÃ§Ã£o; ela passa a acontecer num lugar sÃ³, em vez de em cada ferramenta.</p>
             </div>
 
             <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">Conceitos-chave</h3>
             <div class="grid sm:grid-cols-2 gap-3 mb-6">
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">Custo oculto</span><p class="text-sm text-neutral-400 mt-1">Pago em pequenas doses, nunca numa fatura.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">Drift</span><p class="text-sm text-neutral-400 mt-1">Cópias que divergem da original com o tempo.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">Drift</span><p class="text-sm text-neutral-400 mt-1">CÃ³pias que divergem da original com o tempo.</p></div>
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">Delegabilidade</span><p class="text-sm text-neutral-400 mt-1">Outra pessoa ou outro agente consegue continuar?</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">Manutenção centralizada</span><p class="text-sm text-neutral-400 mt-1">Um lugar pra editar, N lugares pra gerar.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">ManutenÃ§Ã£o centralizada</span><p class="text-sm text-neutral-400 mt-1">Um lugar pra editar, N lugares pra gerar.</p></div>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-inema-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
-                <span class="inema-ico-todo" aria-hidden="true">○</span><span class="inema-ico-done" aria-hidden="true">●</span>
-                <span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido ✓</span>
+              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
+                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
+                <span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido âœ“</span>
               </button>
             </div>
           </section>
 
-          <!-- TÓPICO 6 -->
-          <section id="topico-6" data-inema-topic="modulo-1-1#topico-6" class="mb-16">
+          <!-- TÃ“PICO 6 -->
+          <section id="topico-6" data-ARCKHÉ-topic="modulo-1-1#topico-6" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">6</span>
-              <h2 class="text-2xl font-bold">🧩 O princípio central</h2>
+              <h2 class="text-2xl font-bold">ðŸ§© O princÃ­pio central</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-1-t6-p1">Sete palavras formam a camada que sobrevive: <strong class="text-emerald-400">contexto, conhecimento, Markdown, processos, handoffs, memória e ferramentas</strong>. Cada uma vira uma pasta ou um arquivo no seu projeto, e cada trilha deste curso mostra como. Guarde a lista; ela é o mapa do que você vai construir.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t6-p1">Sete palavras formam a camada que sobrevive: <strong class="text-emerald-400">contexto, conhecimento, Markdown, processos, handoffs, memÃ³ria e ferramentas</strong>. Cada uma vira uma pasta ou um arquivo no seu projeto, e cada trilha deste curso mostra como. Guarde a lista; ela Ã© o mapa do que vocÃª vai construir.</p>
 
             <div class="space-y-4 mb-6">
               <div class="flex items-start space-x-4">
                 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">1</span></div>
-                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Contexto e conhecimento</h4><p class="text-sm text-neutral-400">O que o projeto é, o que é verdade hoje, de onde veio cada fato. Vira <code>context/overview.md</code>, <code>current-state.md</code> e <code>sources.md</code>.</p></div>
+                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Contexto e conhecimento</h4><p class="text-sm text-neutral-400">O que o projeto Ã©, o que Ã© verdade hoje, de onde veio cada fato. Vira <code>context/overview.md</code>, <code>current-state.md</code> e <code>sources.md</code>.</p></div>
               </div>
               <div class="flex items-start space-x-4">
                 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">2</span></div>
-                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Markdown e processos</h4><p class="text-sm text-neutral-400">O formato e os "como se faz": <code>AGENTS.md</code>, skills, scripts. Portáteis porque são texto.</p></div>
+                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Markdown e processos</h4><p class="text-sm text-neutral-400">O formato e os "como se faz": <code>AGENTS.md</code>, skills, scripts. PortÃ¡teis porque sÃ£o texto.</p></div>
               </div>
               <div class="flex items-start space-x-4">
                 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">3</span></div>
-                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Handoffs e memória</h4><p class="text-sm text-neutral-400">Onde parou e o que foi aprendido: <code>handoffs/latest.md</code> e fatos promovidos com aprovação.</p></div>
+                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Handoffs e memÃ³ria</h4><p class="text-sm text-neutral-400">Onde parou e o que foi aprendido: <code>handoffs/latest.md</code> e fatos promovidos com aprovaÃ§Ã£o.</p></div>
               </div>
               <div class="flex items-start space-x-4">
                 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">4</span></div>
@@ -600,34 +600,34 @@
             </div>
 
             <div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-emerald-400 mb-3 flex items-center"><span class="mr-2">🎯</span> Resumo em uma frase</h3>
-              <p class="text-neutral-300 text-lg font-medium mb-2">Não migre seu "cérebro" de Claude para Codex; separe o cérebro do modelo.</p>
-              <p class="text-neutral-400 text-sm">Claude, Codex, Gemini ou modelos locais viram apenas executores sobre uma camada de contexto portátil.</p>
+              <h3 class="text-lg font-semibold text-emerald-400 mb-3 flex items-center"><span class="mr-2">ðŸŽ¯</span> Resumo em uma frase</h3>
+              <p class="text-neutral-300 text-lg font-medium mb-2">NÃ£o migre seu "cÃ©rebro" de Claude para Codex; separe o cÃ©rebro do modelo.</p>
+              <p class="text-neutral-400 text-sm">Claude, Codex, Gemini ou modelos locais viram apenas executores sobre uma camada de contexto portÃ¡til.</p>
             </div>
 
             <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">Conceitos-chave</h3>
             <div class="grid sm:grid-cols-2 gap-3 mb-6">
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">As sete palavras</span><p class="text-sm text-neutral-400 mt-1">Contexto, conhecimento, Markdown, processos, handoffs, memória, ferramentas.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">Executor</span><p class="text-sm text-neutral-400 mt-1">O que roda por cima da camada. Trocável.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">Camada portátil</span><p class="text-sm text-neutral-400 mt-1">O que fica. Sua, em Markdown, dentro do projeto.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">Separar, não migrar</span><p class="text-sm text-neutral-400 mt-1">O verbo do curso inteiro.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">As sete palavras</span><p class="text-sm text-neutral-400 mt-1">Contexto, conhecimento, Markdown, processos, handoffs, memÃ³ria, ferramentas.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">Executor</span><p class="text-sm text-neutral-400 mt-1">O que roda por cima da camada. TrocÃ¡vel.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">Camada portÃ¡til</span><p class="text-sm text-neutral-400 mt-1">O que fica. Sua, em Markdown, dentro do projeto.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">Separar, nÃ£o migrar</span><p class="text-sm text-neutral-400 mt-1">O verbo do curso inteiro.</p></div>
             </div>
 
             <!-- CHECAGEM LEVE -->
-            <div data-inema-check="modulo-1-1#q1" class="inema-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6">
-              <p class="font-medium mb-4">Auto-checagem (opcional): qual frase resume melhor a tese deste módulo?</p>
-              <div class="inema-check-options space-y-2">
-                <button type="button" data-inema-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Copie tudo do Claude para o Codex, incluindo memória e sessões, para não perder nada.</button>
-                <button type="button" data-inema-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Coloque contexto, decisões, skills e handoffs em Markdown dentro do projeto; Claude e Codex viram executores trocáveis.</button>
-                <button type="button" data-inema-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Escolha o melhor modelo de hoje e molde todo o seu fluxo nele.</button>
+            <div data-ARCKHÉ-check="modulo-1-1#q1" class="ARCKHÉ-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6">
+              <p class="font-medium mb-4">Auto-checagem (opcional): qual frase resume melhor a tese deste mÃ³dulo?</p>
+              <div class="ARCKHÉ-check-options space-y-2">
+                <button type="button" data-ARCKHÉ-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Copie tudo do Claude para o Codex, incluindo memÃ³ria e sessÃµes, para nÃ£o perder nada.</button>
+                <button type="button" data-ARCKHÉ-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Coloque contexto, decisÃµes, skills e handoffs em Markdown dentro do projeto; Claude e Codex viram executores trocÃ¡veis.</button>
+                <button type="button" data-ARCKHÉ-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Escolha o melhor modelo de hoje e molde todo o seu fluxo nele.</button>
               </div>
-              <div data-inema-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
+              <div data-ARCKHÉ-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
             </div>
 
             <div class="flex justify-start mt-6">
-              <button type="button" data-inema-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
-                <span class="inema-ico-todo" aria-hidden="true">○</span><span class="inema-ico-done" aria-hidden="true">●</span>
-                <span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido ✓</span>
+              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
+                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
+                <span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido âœ“</span>
               </button>
             </div>
           </section>
@@ -635,20 +635,20 @@
           <!-- RESUMO -->
           <section class="mb-8">
             <div class="bg-gradient-to-br from-emerald-900/40 via-dark-800 to-dark-800 rounded-xl border border-emerald-500/30 p-8">
-              <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">🎯</span> Resumo do módulo</h2>
+              <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ðŸŽ¯</span> Resumo do mÃ³dulo</h2>
               <div class="space-y-4 mb-8">
-                <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-neutral-100">O lock-in é invisível</strong><span class="text-neutral-400"> — cresceu um CLAUDE.md, uma memória e uma sessão por vez; só o Claude lê.</span></div></div>
-                <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-neutral-100">Durável é pouco e tem cara de documento</strong><span class="text-neutral-400"> — contexto, decisões, playbooks, handoffs. O resto é rastro: arquive.</span></div></div>
-                <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-neutral-100">Venn: o comum é quase tudo</strong><span class="text-neutral-400"> — só CLAUDE.md e AGENTS.md são presos ao provedor.</span></div></div>
-                <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-neutral-100">Separar, não migrar</strong><span class="text-neutral-400"> — sete palavras viram pastas; Claude, Codex e locais viram executores.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">âœ“</span><div><strong class="text-neutral-100">O lock-in Ã© invisÃ­vel</strong><span class="text-neutral-400"> â€” cresceu um CLAUDE.md, uma memÃ³ria e uma sessÃ£o por vez; sÃ³ o Claude lÃª.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">âœ“</span><div><strong class="text-neutral-100">DurÃ¡vel Ã© pouco e tem cara de documento</strong><span class="text-neutral-400"> â€” contexto, decisÃµes, playbooks, handoffs. O resto Ã© rastro: arquive.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Venn: o comum Ã© quase tudo</strong><span class="text-neutral-400"> â€” sÃ³ CLAUDE.md e AGENTS.md sÃ£o presos ao provedor.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Separar, nÃ£o migrar</strong><span class="text-neutral-400"> â€” sete palavras viram pastas; Claude, Codex e locais viram executores.</span></div></div>
               </div>
               <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
-                <h3 class="font-semibold text-emerald-400 mb-2">Próximo módulo:</h3>
-                <p class="text-neutral-300">1.2 — O vocabulário: runtime, harness, skill, MCP, hook, handoff</p>
+                <h3 class="font-semibold text-emerald-400 mb-2">PrÃ³ximo mÃ³dulo:</h3>
+                <p class="text-neutral-300">1.2 â€” O vocabulÃ¡rio: runtime, harness, skill, MCP, hook, handoff</p>
               </div>
               <div class="flex flex-col sm:flex-row gap-4">
-                <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">← Voltar para a Trilha</a>
-                <a href="modulo-1-2.html" class="flex-1 text-center px-6 py-3 bg-emerald-600 text-white rounded-lg font-semibold hover:bg-emerald-500 transition-colors">Próximo módulo →</a>
+                <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">â† Voltar para a Trilha</a>
+                <a href="modulo-1-2.html" class="flex-1 text-center px-6 py-3 bg-emerald-600 text-white rounded-lg font-semibold hover:bg-emerald-500 transition-colors">PrÃ³ximo mÃ³dulo â†’</a>
               </div>
             </div>
           </section>
@@ -660,8 +660,8 @@
 
   <footer class="border-t border-dark-600 py-8 mt-8">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm space-y-2">
-      <p>🧠 Claude → Codex — Migre ou fique agnóstico</p>
-      <p>Módulo 1.1 · Trilha 1 · <a href="https://inema.club" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300">INEMA.CLUB</a> · <a href="https://inema.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a> · 2026</p>
+      <p>ðŸ§  Claude â†’ Codex â€” Migre ou fique agnÃ³stico</p>
+      <p>MÃ³dulo 1.1 Â· Trilha 1 Â· <a href="https://ARCKHÉ AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a> Â· <a href="https://ARCKHÉ.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a> Â· 2026</p>
     </div>
   </footer>
 
@@ -678,7 +678,7 @@
       const tt=document.getElementById('theme-toggle'), di=document.getElementById('theme-toggle-dark-icon'), li=document.getElementById('theme-toggle-light-icon'), html=document.documentElement;
       function sync(){ if(html.classList.contains('dark')){ li.classList.remove('hidden'); di.classList.add('hidden'); } else { di.classList.remove('hidden'); li.classList.add('hidden'); } }
       sync();
-      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.INEMA&&INEMA.setPref){ INEMA.setPref('theme', html.classList.contains('dark')?'inema-dark':'claro'); } sync(); });
+      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.ARCKHÉ&&ARCKHÉ.setPref){ ARCKHÉ.setPref('theme', html.classList.contains('dark')?'ARCKHÉ-dark':'claro'); } sync(); });
     })();
     function openModal(id){ const m=document.getElementById(id); if(m){ const f=m.querySelector('iframe'); if(f && !f.src && f.dataset.src){ f.src=f.dataset.src; } m.classList.remove('hidden'); document.body.style.overflow='hidden'; } }
     function closeModal(){ document.querySelectorAll('.modal').forEach(m=>m.classList.add('hidden')); document.body.style.overflow='auto'; }
@@ -686,15 +686,15 @@
   </script>
   <script src="../../assets/learn.js"></script>
   <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init({ autoResume: false }); }
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init({ autoResume: false }); }
     document.addEventListener('DOMContentLoaded', function(){
-      if (window.INEMA && INEMA.registerCheck) {
-        INEMA.registerCheck('modulo-1-1#q1', {
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+        ARCKHÉ.registerCheck('modulo-1-1#q1', {
           answer: 1,
           explain: {
-            0: 'Não. Copiar tudo transporta rastro e ruído; o texto-base manda arquivar por padrão e migrar só a camada durável.',
-            1: 'Isso. O cérebro fica em Markdown dentro do projeto; os modelos viram executores trocáveis.',
-            2: 'Esse é o lock-in que o módulo descreve: o modelo de hoje envelhece em semanas, a estrutura fica.'
+            0: 'NÃ£o. Copiar tudo transporta rastro e ruÃ­do; o texto-base manda arquivar por padrÃ£o e migrar sÃ³ a camada durÃ¡vel.',
+            1: 'Isso. O cÃ©rebro fica em Markdown dentro do projeto; os modelos viram executores trocÃ¡veis.',
+            2: 'Esse Ã© o lock-in que o mÃ³dulo descreve: o modelo de hoje envelhece em semanas, a estrutura fica.'
           }
         });
       }

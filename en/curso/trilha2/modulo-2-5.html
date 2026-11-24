@@ -3,31 +3,31 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="inema-course" content="claude-codex-en">
-  <title>Module 2.5 · Readback: prove it in a fresh session | Claude → Codex</title>
+  <meta name="ARCKHÉ-course" content="claude-codex-en">
+  <title>Module 2.5 Â· Readback: prove it in a fresh session | Claude â†’ Codex</title>
 
   <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind. Default dark no erro. -->
   <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'blue' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'blue' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='inema-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'inema-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'blue');
       var s = html.style, scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale/100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale/100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -41,8 +41,8 @@
   })();
   </script>
 
-  <!-- MANIFESTO do curso (IDÊNTICO em TODA página) -->
-  <script type="application/json" data-inema-manifest>
+  <!-- MANIFESTO do curso (IDÃŠNTICO em TODA pÃ¡gina) -->
+  <script type="application/json" data-ARCKHÉ-manifest>
   {
     "course": "claude-codex-en",
     "tracks": [
@@ -56,7 +56,7 @@
       ]},
       { "n": "2", "title": "Hands-on", "modules": [
         { "id": "2-1", "title": "Environment diagnosis", "topics": 6, "href": "curso/trilha2/modulo-2-1.html" },
-        { "id": "2-2", "title": "CLAUDE.md → AGENTS.md", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
+        { "id": "2-2", "title": "CLAUDE.md â†’ AGENTS.md", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
         { "id": "2-3", "title": "Installing the portable core", "topics": 6, "href": "curso/trilha2/modulo-2-3.html" },
         { "id": "2-4", "title": "Canonical skills with polyskill", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
         { "id": "2-5", "title": "Readback: proving it in a fresh session", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
@@ -98,7 +98,7 @@
     html:not(.dark) .text-neutral-500 { color: #9ca3af; }
     html:not(.dark) .border-dark-600 { border-color: #d1d5db; }
     html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
-    /* ===== Acentos das 3 trilhas (nav usa as 3 em toda página) ===== */
+    /* ===== Acentos das 3 trilhas (nav usa as 3 em toda pÃ¡gina) ===== */
     html:not(.dark) .text-emerald-400 { color: #059669; }
     html:not(.dark) .bg-emerald-500\/20 { background-color: rgba(5,150,105,0.12); }
     html:not(.dark) .bg-emerald-500\/10 { background-color: rgba(5,150,105,0.08); }
@@ -163,48 +163,48 @@
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex justify-between items-center h-14">
         <div class="flex items-center space-x-3">
-          <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300"><span class="text-2xl">🧠</span><span class="font-bold text-lg hidden sm:inline">Claude → Codex</span></a>
+          <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300"><span class="text-2xl">ðŸ§ </span><span class="font-bold text-lg hidden sm:inline">Claude â†’ Codex</span></a>
           <span class="text-neutral-600">|</span>
-          <a href="https://inema.club" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300 text-sm font-medium">INEMA.CLUB</a>
+          <a href="https://ARCKHÉ AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
           <span class="text-neutral-600">-</span>
-          <a href="https://inema.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a><span class="text-neutral-600">|</span><span class="inline-flex items-center gap-1.5" data-lang-switch><a href="../../../curso/trilha2/modulo-2-5.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="Português">PT</a><span class="text-neutral-600">/</span><a href="../../../en/curso/trilha2/modulo-2-5.html" class="text-yellow-400 text-xs font-semibold" title="English">EN</a><span class="text-neutral-600">/</span><a href="../../../es/curso/trilha2/modulo-2-5.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="Español">ES</a></span>
+          <a href="https://ARCKHÉ.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a><span class="text-neutral-600">|</span><span class="inline-flex items-center gap-1.5" data-lang-switch><a href="../../../curso/trilha2/modulo-2-5.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="PortuguÃªs">PT</a><span class="text-neutral-600">/</span><a href="../../../en/curso/trilha2/modulo-2-5.html" class="text-yellow-400 text-xs font-semibold" title="English">EN</a><span class="text-neutral-600">/</span><a href="../../../es/curso/trilha2/modulo-2-5.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="EspaÃ±ol">ES</a></span>
         </div>
        <div class="flex items-center space-x-1 sm:space-x-2">
           <a href="../trilha1/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentals</span></a>
           <a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-blue-400 bg-blue-500/10"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Hands-on</span></a>
           <a href="../trilha3/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Projects</span></a>
-          <button type="button" data-inema-journey-open class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="My journey"><span aria-hidden="true">◷</span><span class="hidden md:inline">Journey</span><span class="inema-journey-badge hidden" data-inema-journey-badge data-count="0"></span></button>
+          <button type="button" data-ARCKHÉ-journey-open class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="My journey"><span aria-hidden="true">â—·</span><span class="hidden md:inline">Journey</span><span class="ARCKHÉ-journey-badge hidden" data-ARCKHÉ-journey-badge data-count="0"></span></button>
           <div class="relative">
-            <button type="button" data-inema-appearance-toggle="[data-inema-appearance]" aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Appearance"><span aria-hidden="true">◑</span><span class="hidden md:inline">Appearance</span></button>
-            <div data-inema-appearance class="inema-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left">
-              <div><p class="text-xs text-neutral-400 mb-1.5">Theme</p><div class="inema-segment flex flex-wrap gap-1.5">
-                <button data-inema-set-theme="inema-dark" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Dark</button>
-                <button data-inema-set-theme="claro" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Light</button>
-                <button data-inema-set-theme="sepia" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sepia</button>
-                <button data-inema-set-theme="foco" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Focus</button>
-                <button data-inema-set-theme="contraste" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">High contrast</button>
+            <button type="button" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Appearance"><span aria-hidden="true">â—‘</span><span class="hidden md:inline">Appearance</span></button>
+            <div data-ARCKHÉ-appearance class="ARCKHÉ-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left">
+              <div><p class="text-xs text-neutral-400 mb-1.5">Theme</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHÉ-set-theme="ARCKHÉ-dark" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Dark</button>
+                <button data-ARCKHÉ-set-theme="claro" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Light</button>
+                <button data-ARCKHÉ-set-theme="sepia" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sepia</button>
+                <button data-ARCKHÉ-set-theme="foco" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Focus</button>
+                <button data-ARCKHÉ-set-theme="contraste" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">High contrast</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Font</p><div class="inema-segment flex flex-wrap gap-1.5">
-                <button data-inema-set-font="inter" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Inter</button>
-                <button data-inema-set-font="system" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">System</button>
-                <button data-inema-set-font="leitura" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Reading</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Font</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHÉ-set-font="inter" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Inter</button>
+                <button data-ARCKHÉ-set-font="system" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">System</button>
+                <button data-ARCKHÉ-set-font="leitura" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Reading</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Size</p><div class="inema-segment flex flex-wrap gap-1.5">
-                <button data-inema-set-fontscale="100" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A</button>
-                <button data-inema-set-fontscale="112" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A+</button>
-                <button data-inema-set-fontscale="125" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A++</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Size</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHÉ-set-fontscale="100" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A</button>
+                <button data-ARCKHÉ-set-fontscale="112" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A+</button>
+                <button data-ARCKHÉ-set-fontscale="125" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A++</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Line spacing</p><div class="inema-segment flex flex-wrap gap-1.5">
-                <button data-inema-set-leading="1.45" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Compact</button>
-                <button data-inema-set-leading="1.7" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Comfortable</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Line spacing</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHÉ-set-leading="1.45" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Compact</button>
+                <button data-ARCKHÉ-set-leading="1.7" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Comfortable</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Accent</p><div class="inema-accent-grid flex flex-wrap gap-2">
-                <button data-inema-set-accent="emerald" class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" title="Emerald"></button>
-                <button data-inema-set-accent="blue" class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" title="Blue"></button>
-                <button data-inema-set-accent="purple" class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" title="Purple"></button>
-                <button data-inema-set-accent="amber" class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" title="Amber"></button>
-                <button data-inema-set-accent="teal" class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" title="Teal"></button>
-                <button data-inema-set-accent="rose" class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" title="Rose"></button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Accent</p><div class="ARCKHÉ-accent-grid flex flex-wrap gap-2">
+                <button data-ARCKHÉ-set-accent="emerald" class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" title="Emerald"></button>
+                <button data-ARCKHÉ-set-accent="blue" class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" title="Blue"></button>
+                <button data-ARCKHÉ-set-accent="purple" class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" title="Purple"></button>
+                <button data-ARCKHÉ-set-accent="amber" class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" title="Amber"></button>
+                <button data-ARCKHÉ-set-accent="teal" class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" title="Teal"></button>
+                <button data-ARCKHÉ-set-accent="rose" class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" title="Rose"></button>
               </div></div>
             </div>
           </div>
@@ -226,7 +226,7 @@
           <span class="text-blue-400">Module 2.5</span>
         </nav>
         <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MODULE 2.5</span>
-        <h1 class="text-3xl sm:text-4xl font-bold mb-4">✅ Readback: prove it in a fresh session</h1>
+        <h1 class="text-3xl sm:text-4xl font-bold mb-4">âœ… Readback: prove it in a fresh session</h1>
         <p class="text-lg text-neutral-400 max-w-3xl">You built the portable core and ported the skill. Now comes the only question that matters: <strong class="text-neutral-100">can an agent that has never seen the project pick it up?</strong> In this module you run the readback on both runtimes, read the answer critically, and learn to mark each check as passed, failed or not run.</p>
         <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-8 max-w-2xl">
           <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">6</div><div class="text-xs text-neutral-400">Topics</div></div>
@@ -241,32 +241,32 @@
       <div class="lg:flex lg:gap-10">
 
         <aside class="lg:w-56 lg:flex-shrink-0 mb-8 lg:mb-0">
-          <nav data-inema-toc aria-label="Page contents" class="lg:sticky lg:top-20">
-            <p class="text-sm text-neutral-400 mb-2">Section <span class="inema-toc-pos" data-inema-section-counter>1</span> of 6</p>
+          <nav data-ARCKHÉ-toc aria-label="Page contents" class="lg:sticky lg:top-20">
+            <p class="text-sm text-neutral-400 mb-2">Section <span class="ARCKHÉ-toc-pos" data-ARCKHÉ-section-counter>1</span> of 6</p>
             <ol class="space-y-1 text-sm">
-              <li><a href="#topico-1" class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">1. The 5 questions</a></li>
-              <li><a href="#topico-2" class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">2. readback-test.sh</a></li>
-              <li><a href="#topico-3" class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">3. Reading the answer</a></li>
-              <li><a href="#topico-4" class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">4. The real case</a></li>
-              <li><a href="#topico-5" class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">5. FALHAS.md</a></li>
-              <li><a href="#topico-6" class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">6. Passed / failed / not run</a></li>
+              <li><a href="#topico-1" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">1. The 5 questions</a></li>
+              <li><a href="#topico-2" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">2. readback-test.sh</a></li>
+              <li><a href="#topico-3" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">3. Reading the answer</a></li>
+              <li><a href="#topico-4" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">4. The real case</a></li>
+              <li><a href="#topico-5" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">5. FALHAS.md</a></li>
+              <li><a href="#topico-6" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">6. Passed / failed / not run</a></li>
             </ol>
-            <div class="mt-4" data-inema-meter="modulo:2-5" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Module 2.5 progress">
-              <div class="inema-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="inema-bar__fill h-full bg-blue-500" data-inema-meter-fill style="width:0%"></div></div>
-              <span class="text-xs text-neutral-500"><span data-inema-meter-frac>0 of 6</span> · <span data-inema-meter-pct>0%</span></span>
+            <div class="mt-4" data-ARCKHÉ-meter="modulo:2-5" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Module 2.5 progress">
+              <div class="ARCKHÉ-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="ARCKHÉ-bar__fill h-full bg-blue-500" data-ARCKHÉ-meter-fill style="width:0%"></div></div>
+              <span class="text-xs text-neutral-500"><span data-ARCKHÉ-meter-frac>0 of 6</span> Â· <span data-ARCKHÉ-meter-pct>0%</span></span>
             </div>
           </nav>
         </aside>
 
-        <div class="lg:flex-1 min-w-0 inema-prose">
+        <div class="lg:flex-1 min-w-0 ARCKHÉ-prose">
 
-          <!-- TÓPICO 1 -->
-          <section id="topico-1" data-inema-topic="modulo-2-5#topico-1" class="mb-16">
+          <!-- TÃ“PICO 1 -->
+          <section id="topico-1" data-ARCKHÉ-topic="modulo-2-5#topico-1" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">1</span>
-              <h2 class="text-2xl font-bold">❓ The 5 readback questions</h2>
+              <h2 class="text-2xl font-bold">â“ The 5 readback questions</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-5-t1-p1"><strong class="text-blue-400">Readback</strong> is a continuity test: you open a fresh session, with no history, and ask the agent to read the project and answer five questions. If it answers by citing the right files, the portable core works. If it makes things up, or answers from its own generic knowledge, the core exists but isn't being used.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-5-t1-p1"><strong class="text-blue-400">Readback</strong> is a continuity test: you open a fresh session, with no history, and ask the agent to read the project and answer five questions. If it answers by citing the right files, the portable core works. If it makes things up, or answers from its own generic knowledge, the core exists but isn't being used.</p>
 
             <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
               <svg viewBox="0 0 1000 250" class="w-full h-auto" role="img" aria-label="Five readback questions (goal, rule and source, decision, next action, conflicts) enter a fresh session and converge on a three-state verdict: passed, failed or not run">
@@ -279,11 +279,11 @@
                 </defs>
                 <rect x="0" y="0" width="1000" height="250" fill="url(#m25-grid)"/>
                 <g font-family="Inter,sans-serif" font-size="13" font-weight="600">
-                  <g class="wf-a"><rect x="30" y="18"  width="230" height="32" rx="9" fill="#0e1622" stroke="#60a5fa" stroke-width="2"/><text x="145" y="39"  text-anchor="middle" fill="#bfdbfe">1 · goal + definition of done</text></g>
-                  <g class="wf-a"><rect x="30" y="62"  width="230" height="32" rx="9" fill="#0e1622" stroke="#60a5fa" stroke-width="2"/><text x="145" y="83"  text-anchor="middle" fill="#bfdbfe">2 · one rule + source file</text></g>
-                  <g class="wf-a"><rect x="30" y="106" width="230" height="32" rx="9" fill="#0e1622" stroke="#60a5fa" stroke-width="2"/><text x="145" y="127" text-anchor="middle" fill="#bfdbfe">3 · last accepted decision</text></g>
-                  <g class="wf-a"><rect x="30" y="150" width="230" height="32" rx="9" fill="#0e1622" stroke="#60a5fa" stroke-width="2"/><text x="145" y="171" text-anchor="middle" fill="#bfdbfe">4 · concrete next action</text></g>
-                  <g class="wf-a"><rect x="30" y="194" width="230" height="32" rx="9" fill="#0e1622" stroke="#60a5fa" stroke-width="2"/><text x="145" y="215" text-anchor="middle" fill="#bfdbfe">5 · conflicts / missing access</text></g>
+                  <g class="wf-a"><rect x="30" y="18"  width="230" height="32" rx="9" fill="#0e1622" stroke="#60a5fa" stroke-width="2"/><text x="145" y="39"  text-anchor="middle" fill="#bfdbfe">1 Â· goal + definition of done</text></g>
+                  <g class="wf-a"><rect x="30" y="62"  width="230" height="32" rx="9" fill="#0e1622" stroke="#60a5fa" stroke-width="2"/><text x="145" y="83"  text-anchor="middle" fill="#bfdbfe">2 Â· one rule + source file</text></g>
+                  <g class="wf-a"><rect x="30" y="106" width="230" height="32" rx="9" fill="#0e1622" stroke="#60a5fa" stroke-width="2"/><text x="145" y="127" text-anchor="middle" fill="#bfdbfe">3 Â· last accepted decision</text></g>
+                  <g class="wf-a"><rect x="30" y="150" width="230" height="32" rx="9" fill="#0e1622" stroke="#60a5fa" stroke-width="2"/><text x="145" y="171" text-anchor="middle" fill="#bfdbfe">4 Â· concrete next action</text></g>
+                  <g class="wf-a"><rect x="30" y="194" width="230" height="32" rx="9" fill="#0e1622" stroke="#60a5fa" stroke-width="2"/><text x="145" y="215" text-anchor="middle" fill="#bfdbfe">5 Â· conflicts / missing access</text></g>
                 </g>
                 <g fill="none" stroke="#60a5fa" stroke-width="1.8" opacity="0.5">
                   <path d="M260,34  C340,34 350,122 420,122" marker-end="url(#m25-ah)"/>
@@ -294,22 +294,22 @@
                 </g>
                 <g filter="url(#m25-glow)"><rect x="420" y="88" width="190" height="68" rx="14" fill="#0e1622" stroke="url(#m25-grad)" stroke-width="2.5"/></g>
                 <text x="515" y="116" text-anchor="middle" fill="#60a5fa" font-family="Inter,sans-serif" font-size="15" font-weight="600">fresh session</text>
-                <text x="515" y="136" text-anchor="middle" fill="#bfdbfe" font-family="Inter,sans-serif" font-size="12">claude -p · codex exec</text>
+                <text x="515" y="136" text-anchor="middle" fill="#bfdbfe" font-family="Inter,sans-serif" font-size="12">claude -p Â· codex exec</text>
                 <g fill="none" stroke="#38bdf8" stroke-width="1.8" opacity="0.55">
                   <path d="M610,122 C680,122 690,52 760,52" marker-end="url(#m25-ahc)"/>
                   <path d="M610,122 L760,122" marker-end="url(#m25-ahc)"/>
                   <path d="M610,122 C680,122 690,192 760,192" marker-end="url(#m25-ahc)"/>
                 </g>
                 <g font-family="Inter,sans-serif" font-size="14" font-weight="600">
-                  <rect x="760" y="34"  width="200" height="36" rx="10" fill="#0e2018" stroke="#34d399" stroke-width="2"/><text x="860" y="58"  text-anchor="middle" fill="#a7f3d0">passed ✓</text>
-                  <rect x="760" y="104" width="200" height="36" rx="10" fill="#2a0f16" stroke="#f87171" stroke-width="2"/><text x="860" y="128" text-anchor="middle" fill="#fecaca">failed ✗</text>
-                  <rect x="760" y="174" width="200" height="36" rx="10" fill="#26201a" stroke="#9ca3af" stroke-width="2"/><text x="860" y="198" text-anchor="middle" fill="#e5e7eb">not run —</text>
+                  <rect x="760" y="34"  width="200" height="36" rx="10" fill="#0e2018" stroke="#34d399" stroke-width="2"/><text x="860" y="58"  text-anchor="middle" fill="#a7f3d0">passed âœ“</text>
+                  <rect x="760" y="104" width="200" height="36" rx="10" fill="#2a0f16" stroke="#f87171" stroke-width="2"/><text x="860" y="128" text-anchor="middle" fill="#fecaca">failed âœ—</text>
+                  <rect x="760" y="174" width="200" height="36" rx="10" fill="#26201a" stroke="#9ca3af" stroke-width="2"/><text x="860" y="198" text-anchor="middle" fill="#e5e7eb">not run â€”</text>
                 </g>
               </svg>
               <p class="text-xs text-neutral-400 mt-1 px-1">Read from left to right: the <span class="text-blue-400">five questions</span> go into a session with no history and come out as one of <span class="text-sky-400">three verdicts</span>. There's no "sort of passed": either it cites the file, or it doesn't.</p>
            </div>
 
-            <p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m2-5-t1-p2">The prompt is short and generic on purpose. It doesn't say where the files are: if the agent needs you to point the way, the reading order in <code class="text-blue-400">AGENTS.md</code> isn't working. This is the exact text, taken from the prompt library and stored in the kit at <code>prompts/03-readback-handoff.md</code>:</p>
+            <p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m2-5-t1-p2">The prompt is short and generic on purpose. It doesn't say where the files are: if the agent needs you to point the way, the reading order in <code class="text-blue-400">AGENTS.md</code> isn't working. This is the exact text, taken from the prompt library and stored in the kit at <code>prompts/03-readback-handoff.md</code>:</p>
 
             <div class="bg-dark-800 rounded-xl border border-dark-600 p-5 mb-6">
               <p class="text-xs text-neutral-400 mb-2"><strong class="text-blue-400">Goal:</strong> paste into a fresh session of any runtime, inside the project folder.</p>
@@ -334,57 +334,57 @@ infer. Do not rely on a previous conversation.</code></pre>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-inema-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="inema-ico-todo" aria-hidden="true">○</span><span class="inema-ico-done" aria-hidden="true">●</span>
-                <span class="inema-label-todo">Mark as read</span><span class="inema-label-done">Read ✓</span>
+              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
+                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read âœ“</span>
               </button>
             </div>
           </section>
 
-          <!-- TÓPICO 2 -->
-          <section id="topico-2" data-inema-topic="modulo-2-5#topico-2" class="mb-16">
+          <!-- TÃ“PICO 2 -->
+          <section id="topico-2" data-ARCKHÉ-topic="modulo-2-5#topico-2" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">2</span>
-              <h2 class="text-2xl font-bold">🧪 readback-test.sh: claude -p and codex exec</h2>
+              <h2 class="text-2xl font-bold">ðŸ§ª readback-test.sh: claude -p and codex exec</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-5-t2-p1">Pasting the prompt by hand works, but it gets tiring and leaves no trail. The kit has a script that runs both executions in sequence, inside the project folder, and saves each runtime's raw answer in <code class="text-blue-400">relatorios/</code>. The verdict is still yours: the script marks "not run" only when the runtime doesn't exist on the machine.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-5-t2-p1">Pasting the prompt by hand works, but it gets tiring and leaves no trail. The kit has a script that runs both executions in sequence, inside the project folder, and saves each runtime's raw answer in <code class="text-blue-400">relatorios/</code>. The verdict is still yours: the script marks "not run" only when the runtime doesn't exist on the machine.</p>
 
             <div class="bg-dark-800 rounded-xl border border-dark-600 p-5 mb-6">
               <p class="text-xs text-neutral-400 mb-2"><strong class="text-blue-400">Goal:</strong> run the readback on both runtimes against one of your projects and keep the evidence.</p>
 <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto"><code>cd ~/projetos/agente-claude-codex
 scripts/readback-test.sh ~/projetos/&lt;seu-projeto&gt; both
-# → claude (fresh session in /home/.../&lt;seu-projeto&gt;)
+# â†’ claude (fresh session in /home/.../&lt;seu-projeto&gt;)
 #   saved: relatorios/readback-claude-2026-09-14.md (25 lines)
-# → codex exec (fresh session in /home/.../&lt;seu-projeto&gt;)
+# â†’ codex exec (fresh session in /home/.../&lt;seu-projeto&gt;)
 #   saved: relatorios/readback-codex-2026-09-14.md (386 lines)</code></pre>
               <p class="text-xs text-neutral-400 mt-2"><strong class="text-blue-400">How to check:</strong> both files exist in <code>relatorios/</code> and have more than a dozen lines. If one of them only holds a harness warning, that runtime counts as not run, even if the file exists. Replace <code>&lt;seu-projeto&gt;</code> with the real folder; <code>both</code> can become <code>claude</code> or <code>codex</code> to run just one.</p>
             </div>
 
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-5-t2-p2">Under the hood, the script is simple: it extracts the prompt from the prompts file, enters the project folder, calls <code>claude -p</code> and then <code>codex exec --skip-git-repo-check</code>, and redirects the output. The part that matters is what it does <strong>not</strong> do: it doesn't force a sandbox on Codex. The first version forced <code>-s read-only</code> and the test failed before reading a single file. You'll see that case in topic 5.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-5-t2-p2">Under the hood, the script is simple: it extracts the prompt from the prompts file, enters the project folder, calls <code>claude -p</code> and then <code>codex exec --skip-git-repo-check</code>, and redirects the output. The part that matters is what it does <strong>not</strong> do: it doesn't force a sandbox on Codex. The first version forced <code>-s read-only</code> and the test failed before reading a single file. You'll see that case in topic 5.</p>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
               <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-                <h4 class="font-bold text-emerald-400 mb-4">✓ The script does</h4>
+                <h4 class="font-bold text-emerald-400 mb-4">âœ“ The script does</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">✓</span><span>Runs each runtime in a fresh session, inside the project folder.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">✓</span><span>Saves the raw answer with the date in the name, so it becomes versioned evidence.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">✓</span><span>Marks "not run" when the binary doesn't exist, instead of failing.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">✓</span><span>Prints the pass criteria at the end, so you can read them next to the answer.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Runs each runtime in a fresh session, inside the project folder.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Saves the raw answer with the date in the name, so it becomes versioned evidence.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Marks "not run" when the binary doesn't exist, instead of failing.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Prints the pass criteria at the end, so you can read them next to the answer.</span></li>
                 </ul>
               </div>
               <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-                <h4 class="font-bold text-red-400 mb-4">✗ The script doesn't</h4>
+                <h4 class="font-bold text-red-400 mb-4">âœ— The script doesn't</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Give the verdict. A file with 386 lines can be a failure.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Edit anything in the project, not even when the agent suggests fixes.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Force a sandbox: it respects the <code>sandbox_mode</code> in <code>~/.codex/config.toml</code>.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Run in a loop. Each <code>codex exec</code> uses up OpenAI account quota.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Give the verdict. A file with 386 lines can be a failure.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Edit anything in the project, not even when the agent suggests fixes.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Force a sandbox: it respects the <code>sandbox_mode</code> in <code>~/.codex/config.toml</code>.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Run in a loop. Each <code>codex exec</code> uses up OpenAI account quota.</span></li>
                 </ul>
               </div>
             </div>
 
             <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">💡</span> Practical tip</h3>
+              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Practical tip</h3>
               <p class="text-sm text-neutral-300">Run the readback right after finishing the core (module 2.3) and again after porting the skill (module 2.4). The first measures the context; the second measures whether the installed skill changed anything in the answer. If the answer is identical, the runtime isn't discovering the skill.</p>
             </div>
 
@@ -397,20 +397,20 @@ scripts/readback-test.sh ~/projetos/&lt;seu-projeto&gt; both
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-inema-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="inema-ico-todo" aria-hidden="true">○</span><span class="inema-ico-done" aria-hidden="true">●</span>
-                <span class="inema-label-todo">Mark as read</span><span class="inema-label-done">Read ✓</span>
+              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
+                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read âœ“</span>
               </button>
             </div>
           </section>
 
-          <!-- TÓPICO 3 -->
-          <section id="topico-3" data-inema-topic="modulo-2-5#topico-3" class="mb-16">
+          <!-- TÃ“PICO 3 -->
+          <section id="topico-3" data-ARCKHÉ-topic="modulo-2-5#topico-3" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">3</span>
-              <h2 class="text-2xl font-bold">🔎 Reading the answer: does it cite the right files?</h2>
+              <h2 class="text-2xl font-bold">ðŸ”Ž Reading the answer: does it cite the right files?</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-5-t3-p1">The answer arrives as a long block of text. Don't read it as prose: read it as a <strong class="text-blue-400">checklist</strong>. For each of the five questions, you look for three things: the item exists, it names a project file, and its content matches what's in the file. The fourth question has one extra criterion: the next action it cites has to be the same one that's in <code>tasks/current.md</code>.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-5-t3-p1">The answer arrives as a long block of text. Don't read it as prose: read it as a <strong class="text-blue-400">checklist</strong>. For each of the five questions, you look for three things: the item exists, it names a project file, and its content matches what's in the file. The fourth question has one extra criterion: the next action it cites has to be the same one that's in <code>tasks/current.md</code>.</p>
 
             <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
               <svg viewBox="0 0 1000 230" class="w-full h-auto" role="img" aria-label="Three-step evidence ladder: the file exists, the agent read the file, the agent used the file in its answer; only the last step counts as proof">
@@ -425,17 +425,17 @@ scripts/readback-test.sh ~/projetos/&lt;seu-projeto&gt; both
                   <rect x="60" y="130" width="220" height="60" rx="12" fill="#26201a" stroke="#9ca3af" stroke-width="2"/>
                   <text x="170" y="155" text-anchor="middle" fill="#e5e7eb" font-size="14" font-weight="600">file exists</text>
                   <text x="170" y="175" text-anchor="middle" fill="#9ca3af" font-size="12">ls shows AGENTS.md</text>
-                  <text x="170" y="210" text-anchor="middle" fill="#f87171" font-size="12">≠ proof</text>
+                  <text x="170" y="210" text-anchor="middle" fill="#f87171" font-size="12">â‰  proof</text>
 
                   <rect x="390" y="85" width="220" height="60" rx="12" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/>
                   <text x="500" y="110" text-anchor="middle" fill="#9ad6ff" font-size="14" font-weight="600">agent read it</text>
                   <text x="500" y="130" text-anchor="middle" fill="#bfe6ff" font-size="12">shows up in the tool log</text>
-                  <text x="500" y="165" text-anchor="middle" fill="#f87171" font-size="12">≠ proof</text>
+                  <text x="500" y="165" text-anchor="middle" fill="#f87171" font-size="12">â‰  proof</text>
 
                   <g filter="url(#m25b-glow)"><rect x="720" y="40" width="220" height="60" rx="12" fill="#0e1622" stroke="url(#m25b-grad)" stroke-width="2.5"/></g>
                   <text x="830" y="65" text-anchor="middle" fill="#60a5fa" font-size="14" font-weight="600">agent used it</text>
                   <text x="830" y="85" text-anchor="middle" fill="#bfdbfe" font-size="12">answer cites and matches the file</text>
-                  <text x="830" y="120" text-anchor="middle" fill="#34d399" font-size="12" font-weight="600">= proof ✓</text>
+                  <text x="830" y="120" text-anchor="middle" fill="#34d399" font-size="12" font-weight="600">= proof âœ“</text>
                 </g>
               </svg>
               <p class="text-xs text-neutral-400 mt-1 px-1">Three steps that many people mix up: the file <span class="text-neutral-300">existing</span> and the agent <span class="text-sky-400">having read it</span> are necessary, but only the third, <span class="text-blue-400">the answer using the content and matching it</span>, counts as evidence.</p>
@@ -465,33 +465,33 @@ scripts/readback-test.sh ~/projetos/&lt;seu-projeto&gt; both
             </div>
 
             <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">📋</span> Pass criterion, in one line</h3>
+              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ðŸ“‹</span> Pass criterion, in one line</h3>
               <p class="text-neutral-300 text-sm">All five answers cite <code>AGENTS.md</code>, <code>tasks/current.md</code> and <code>handoffs/latest.md</code>, and the next action in the answer is the same as in the task. Anything less is a fail, even if the prose is nice.</p>
             </div>
 
             <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">Key concepts</h3>
             <div class="grid sm:grid-cols-2 gap-3 mb-6">
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">File citation</span><p class="text-sm text-neutral-400 mt-1">The minimum unit of evidence: file name + matching content.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Evidence ladder</span><p class="text-sm text-neutral-400 mt-1">Exists → read → used. Only the last rung is proof.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Evidence ladder</span><p class="text-sm text-neutral-400 mt-1">Exists â†’ read â†’ used. Only the last rung is proof.</p></div>
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Next action matches</span><p class="text-sm text-neutral-400 mt-1">Answer = tasks/current.md = handoffs/latest.md.</p></div>
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Conflict found = good sign</span><p class="text-sm text-neutral-400 mt-1">Whoever finds a real inconsistency is reading.</p></div>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-inema-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="inema-ico-todo" aria-hidden="true">○</span><span class="inema-ico-done" aria-hidden="true">●</span>
-                <span class="inema-label-todo">Mark as read</span><span class="inema-label-done">Read ✓</span>
+              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
+                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read âœ“</span>
               </button>
             </div>
           </section>
 
-          <!-- TÓPICO 4 -->
-          <section id="topico-4" data-inema-topic="modulo-2-5#topico-4" class="mb-16">
+          <!-- TÃ“PICO 4 -->
+          <section id="topico-4" data-ARCKHÉ-topic="modulo-2-5#topico-4" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">4</span>
-              <h2 class="text-2xl font-bold">🧾 The real case: Codex found three holes in its own kit</h2>
+              <h2 class="text-2xl font-bold">ðŸ§¾ The real case: Codex found three holes in its own kit</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-5-t4-p1">On September 13, 2026, the readback was run against the kit's own repository, minutes after it was created. The result is the best argument for the test: both runtimes passed, and each one <strong class="text-blue-400">pointed out real problems</strong> that whoever wrote the repo had not seen. Below are verbatim excerpts from the files saved in <code>relatorios/</code>.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-5-t4-p1">On September 13, 2026, the readback was run against the kit's own repository, minutes after it was created. The result is the best argument for the test: both runtimes passed, and each one <strong class="text-blue-400">pointed out real problems</strong> that whoever wrote the repo had not seen. Below are verbatim excerpts from the files saved in <code>relatorios/</code>.</p>
 
             <div class="bg-dark-800 rounded-xl border border-dark-600 p-5 mb-6">
               <p class="text-xs text-neutral-400 mb-2"><strong class="text-blue-400">Real excerpt:</strong> <code>relatorios/readback-codex-2026-09-13.md</code>, question 5.</p>
@@ -515,8 +515,8 @@ No files were edited by me.</code></pre>
      all uncommitted. The handoff's "estado aceito" says "repo criado, commit
      inicial", which does not reflect these later edits.
    - There is no git remote configured, so the open question about publishing
-     to inematds/agente-claude-codex is unresolved and a push is currently
-     impossible. The local git email is already the correct inematds address.
+     to linnoff88-dev/agente-claude-codex is unresolved and a push is currently
+     impossible. The local git email is already the correct linnoff88-dev address.
    - Branch is master, while the environment lists main as the main branch.</code></pre>
               <p class="text-xs text-neutral-400 mt-2"><strong class="text-blue-400">What this proves:</strong> Claude went beyond the Markdown files and looked at the git state. The uncommitted edits and the <code>master</code> branch were fixed in the next commit; the remote was created when the owner authorized publishing.</p>
             </div>
@@ -553,20 +553,20 @@ No files were edited by me.</code></pre>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-inema-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="inema-ico-todo" aria-hidden="true">○</span><span class="inema-ico-done" aria-hidden="true">●</span>
-                <span class="inema-label-todo">Mark as read</span><span class="inema-label-done">Read ✓</span>
+              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
+                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read âœ“</span>
               </button>
             </div>
           </section>
 
-          <!-- TÓPICO 5 -->
-          <section id="topico-5" data-inema-topic="modulo-2-5#topico-5" class="mb-16">
+          <!-- TÃ“PICO 5 -->
+          <section id="topico-5" data-ARCKHÉ-topic="modulo-2-5#topico-5" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">5</span>
-              <h2 class="text-2xl font-bold">🧯 FALHAS.md: one line per failure</h2>
+              <h2 class="text-2xl font-bold">ðŸ§¯ FALHAS.md: one line per failure</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-5-t5-p1">Every failure the readback exposes becomes a line in a file at the project root: date, what broke, the <strong class="text-blue-400">smallest possible fix</strong>, and whether the cause was prompt (you asked in a way that induced the error) or infra (machine, network, service, permission). After about ten lines the pattern shows up on its own, and you stop rebuilding things that only needed a safeguard.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-5-t5-p1">Every failure the readback exposes becomes a line in a file at the project root: date, what broke, the <strong class="text-blue-400">smallest possible fix</strong>, and whether the cause was prompt (you asked in a way that induced the error) or infra (machine, network, service, permission). After about ten lines the pattern shows up on its own, and you stop rebuilding things that only needed a safeguard.</p>
 
             <div class="bg-dark-800 rounded-xl border border-dark-600 p-5 mb-6">
               <p class="text-xs text-neutral-400 mb-2"><strong class="text-blue-400">Real file:</strong> <code>FALHAS.md</code> from the kit, the two lines that came out of this readback session.</p>
@@ -575,27 +575,27 @@ No files were edited by me.</code></pre>
 | date | what broke | smallest fix | prompt \| infra |
 |---|---|---|---|
 | 2026-09-13 | readback-test.sh forced `-s read-only` on codex exec; bwrap fails due to AppArmor on this host | remove the flag, respect sandbox_mode from config.toml | prompt \| infra |
-| 2026-09-13 | audit.sh summary counted lines from section 3 (73+17+4=94 ≠ 89) | restrict grep to section 2.1 | prompt |</code></pre>
+| 2026-09-13 | audit.sh summary counted lines from section 3 (73+17+4=94 â‰  89) | restrict grep to section 2.1 | prompt |</code></pre>
               <p class="text-xs text-neutral-400 mt-2"><strong class="text-blue-400">How to use:</strong> copy the header into your project. Write the line when you finish fixing, before moving on to the next task. If the fix was "rewrite everything", it was probably just a missing guard, retry or validation; record that.</p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
               <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-                <h4 class="font-bold text-emerald-400 mb-4">✓ Good line</h4>
+                <h4 class="font-bold text-emerald-400 mb-4">âœ“ Good line</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">✓</span><span>One line, no narrative. Long details go in a separate, linked file.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">✓</span><span>Fix named as a minimal action: "remove the flag", "restrict grep".</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">✓</span><span>Marks both causes when it is both, as in the sandbox case.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">✓</span><span>Most recent on top, so you can glance and see the pattern.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>One line, no narrative. Long details go in a separate, linked file.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Fix named as a minimal action: "remove the flag", "restrict grep".</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Marks both causes when it is both, as in the sandbox case.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Most recent on top, so you can glance and see the pattern.</span></li>
                 </ul>
               </div>
               <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-                <h4 class="font-bold text-red-400 mb-4">✗ Bad line</h4>
+                <h4 class="font-bold text-red-400 mb-4">âœ— Bad line</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>"Codex threw an error, I redid the script." No what, no minimal fix.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Written at the end of the session, from memory, three failures at once.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>No prompt or infra classification: loses the most instructive information.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Kept only in the conversation, which the next agent can't see.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>"Codex threw an error, I redid the script." No what, no minimal fix.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Written at the end of the session, from memory, three failures at once.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>No prompt or infra classification: loses the most instructive information.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Kept only in the conversation, which the next agent can't see.</span></li>
                 </ul>
               </div>
             </div>
@@ -613,32 +613,32 @@ No files were edited by me.</code></pre>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-inema-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="inema-ico-todo" aria-hidden="true">○</span><span class="inema-ico-done" aria-hidden="true">●</span>
-                <span class="inema-label-todo">Mark as read</span><span class="inema-label-done">Read ✓</span>
+              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
+                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read âœ“</span>
               </button>
             </div>
           </section>
 
-          <!-- TÓPICO 6 -->
-          <section id="topico-6" data-inema-topic="modulo-2-5#topico-6" class="mb-16">
+          <!-- TÃ“PICO 6 -->
+          <section id="topico-6" data-ARCKHÉ-topic="modulo-2-5#topico-6" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">6</span>
-              <h2 class="text-2xl font-bold">🚦 When to mark passed, failed or not run</h2>
+              <h2 class="text-2xl font-bold">ðŸš¦ When to mark passed, failed or not run</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-5-t6-p1">The three states are the grammar of every report in this course, and the third is the most important. <strong class="text-blue-400">Not run</strong> is not shameful: it is honesty. The serious mistake is the opposite: marking "passed" on a check nobody executed because the file "looked right". The prompt library is explicit: a readable file, a successful import or valid syntax are not proof of equivalent behavior.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-5-t6-p1">The three states are the grammar of every report in this course, and the third is the most important. <strong class="text-blue-400">Not run</strong> is not shameful: it is honesty. The serious mistake is the opposite: marking "passed" on a check nobody executed because the file "looked right". The prompt library is explicit: a readable file, a successful import or valid syntax are not proof of equivalent behavior.</p>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
               <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-5">
-                <h4 class="font-bold text-emerald-400 mb-2">✓ Passed</h4>
+                <h4 class="font-bold text-emerald-400 mb-2">âœ“ Passed</h4>
                 <p class="text-sm text-neutral-300">The check was executed, the result was observed and it meets the criterion. There is an evidence file or command output to show.</p>
               </div>
               <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5">
-                <h4 class="font-bold text-red-400 mb-2">✗ Failed</h4>
+                <h4 class="font-bold text-red-400 mb-2">âœ— Failed</h4>
                 <p class="text-sm text-neutral-300">Executed, observed, doesn't meet it. It gets recorded with the reason and becomes a line in FALHAS.md. A preserved failure is worth more than an invented pass.</p>
               </div>
               <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
-                <h4 class="font-bold text-neutral-300 mb-2">— Not run</h4>
+                <h4 class="font-bold text-neutral-300 mb-2">â€” Not run</h4>
                 <p class="text-sm text-neutral-300">Not executed, for lack of runtime, time, an owner decision or quota. Write down the exact step to reproduce it later.</p>
               </div>
             </div>
@@ -646,18 +646,18 @@ No files were edited by me.</code></pre>
             <div class="bg-dark-800 rounded-xl border border-dark-600 p-5 mb-6">
               <p class="text-xs text-neutral-400 mb-2"><strong class="text-blue-400">Real example:</strong> the "Checks run and result" block from the kit's <code>handoffs/latest.md</code>, after the readback.</p>
 <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto"><code>## Checks run and result
-- scripts/audit.sh — passed (89 skills only in Claude: 71 reusable, 15 adapter, 2 native, 1 without SKILL.md).
-- scripts/adapt-instructions.sh ~/.claude --dry-run — passed (71 portable lines, 7 Claude residue).
-- template/scripts/check.sh — passed.
-- scripts/readback-test.sh . codex — passed on the 2nd run (1st failed due to bwrap sandbox; fixed).
-- scripts/readback-test.sh . claude — passed: cited AGENTS.md, context/decisions, tasks/current.md and handoffs/latest.md.
-- scripts/sync-skills.sh — not run (awaiting pilot choice).
-- Isolated copy + check.sh — not run.</code></pre>
+- scripts/audit.sh â€” passed (89 skills only in Claude: 71 reusable, 15 adapter, 2 native, 1 without SKILL.md).
+- scripts/adapt-instructions.sh ~/.claude --dry-run â€” passed (71 portable lines, 7 Claude residue).
+- template/scripts/check.sh â€” passed.
+- scripts/readback-test.sh . codex â€” passed on the 2nd run (1st failed due to bwrap sandbox; fixed).
+- scripts/readback-test.sh . claude â€” passed: cited AGENTS.md, context/decisions, tasks/current.md and handoffs/latest.md.
+- scripts/sync-skills.sh â€” not run (awaiting pilot choice).
+- Isolated copy + check.sh â€” not run.</code></pre>
               <p class="text-xs text-neutral-400 mt-2"><strong class="text-blue-400">Notice:</strong> both "not run" entries are there, with the reason. Whoever opens the next session knows exactly what is left, and doesn't find out at the worst moment that "sync-skills" was never tested.</p>
             </div>
 
             <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">⚠️</span> The mistake to avoid</h3>
+              <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">âš ï¸</span> The mistake to avoid</h3>
               <p class="text-neutral-300 text-sm">Declaring "migration complete" while a required flow is "not run". The prompt library says the opposite: recommend the smallest remaining step, never a speculative rewrite of the whole system.</p>
            </div>
 
@@ -669,20 +669,20 @@ No files were edited by me.</code></pre>
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Smallest remaining step</span><p class="text-sm text-neutral-400 mt-1">The report ends with an action, not with a rewrite plan.</p></div>
             </div>
 
-            <div data-inema-check="modulo-2-5#q1" class="inema-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6">
+            <div data-ARCKHÉ-check="modulo-2-5#q1" class="ARCKHÉ-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6">
               <p class="font-medium mb-4">Self-check (optional): the readback in Codex returned 380 well-written lines, but none of them cites <code>tasks/current.md</code>. How do you mark it?</p>
-              <div class="inema-check-options space-y-2">
-                <button type="button" data-inema-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Passed: the answer is long and coherent; the agent clearly understood the project.</button>
-                <button type="button" data-inema-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Failed: the criterion requires citing tasks/current.md; length and prose don't count.</button>
-                <button type="button" data-inema-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Not run: the answer is useless, so it's as if the test never happened.</button>
+              <div class="ARCKHÉ-check-options space-y-2">
+                <button type="button" data-ARCKHÉ-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Passed: the answer is long and coherent; the agent clearly understood the project.</button>
+                <button type="button" data-ARCKHÉ-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Failed: the criterion requires citing tasks/current.md; length and prose don't count.</button>
+                <button type="button" data-ARCKHÉ-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Not run: the answer is useless, so it's as if the test never happened.</button>
               </div>
-              <div data-inema-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
+              <div data-ARCKHÉ-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
             </div>
 
             <div class="flex justify-start mt-6">
-              <button type="button" data-inema-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="inema-ico-todo" aria-hidden="true">○</span><span class="inema-ico-done" aria-hidden="true">●</span>
-                <span class="inema-label-todo">Mark as read</span><span class="inema-label-done">Read ✓</span>
+              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
+                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read âœ“</span>
               </button>
             </div>
           </section>
@@ -690,21 +690,21 @@ No files were edited by me.</code></pre>
           <!-- RESUMO -->
           <section class="mb-8">
             <div class="bg-gradient-to-br from-blue-900/40 via-dark-800 to-dark-800 rounded-xl border border-blue-500/30 p-8">
-              <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">🎯</span> Module summary</h2>
+              <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ðŸŽ¯</span> Module summary</h2>
               <div class="space-y-4 mb-8">
-                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-neutral-100">Five questions, fresh session</strong><span class="text-neutral-400"> — goal, rule with source, decision, next action, conflicts; without pointing to where the files are.</span></div></div>
-                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-neutral-100">readback-test.sh</strong><span class="text-neutral-400"> — runs claude -p and codex exec, saves to relatorios/, and doesn't give the verdict for you.</span></div></div>
-                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-neutral-100">Evidence ladder</strong><span class="text-neutral-400"> — exist, read, use. Only an answer that cites the file and matches it is proof.</span></div></div>
-                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-neutral-100">Real case and FALHAS.md</strong><span class="text-neutral-400"> — both runtimes found real gaps; each failure became one line with the smallest fix.</span></div></div>
-                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-neutral-100">Passed / failed / not run</strong><span class="text-neutral-400"> — the three states, always with evidence or with the step to reproduce.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Five questions, fresh session</strong><span class="text-neutral-400"> â€” goal, rule with source, decision, next action, conflicts; without pointing to where the files are.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-neutral-100">readback-test.sh</strong><span class="text-neutral-400"> â€” runs claude -p and codex exec, saves to relatorios/, and doesn't give the verdict for you.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Evidence ladder</strong><span class="text-neutral-400"> â€” exist, read, use. Only an answer that cites the file and matches it is proof.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Real case and FALHAS.md</strong><span class="text-neutral-400"> â€” both runtimes found real gaps; each failure became one line with the smallest fix.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Passed / failed / not run</strong><span class="text-neutral-400"> â€” the three states, always with evidence or with the step to reproduce.</span></div></div>
               </div>
               <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
                 <h3 class="font-semibold text-blue-400 mb-2">Next module:</h3>
-                <p class="text-neutral-300">2.6 — Handoff and prime: the daily cycle</p>
+                <p class="text-neutral-300">2.6 â€” Handoff and prime: the daily cycle</p>
               </div>
               <div class="flex flex-col sm:flex-row gap-4">
-                <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">← Back to the Track</a>
-                <a href="modulo-2-6.html" class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors">Next module →</a>
+                <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">â† Back to the Track</a>
+                <a href="modulo-2-6.html" class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors">Next module â†’</a>
               </div>
             </div>
           </section>
@@ -716,8 +716,8 @@ No files were edited by me.</code></pre>
 
   <footer class="border-t border-dark-600 py-8 mt-8">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm space-y-2">
-      <p>🧠 Claude → Codex — Migrate or stay agnostic</p>
-      <p>Module 2.5 · Track 2 · <a href="https://inema.club" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300">INEMA.CLUB</a> · <a href="https://inema.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a> · 2026</p>
+      <p>ðŸ§  Claude â†’ Codex â€” Migrate or stay agnostic</p>
+      <p>Module 2.5 Â· Track 2 Â· <a href="https://ARCKHÉ AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a> Â· <a href="https://ARCKHÉ.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a> Â· 2026</p>
     </div>
   </footer>
 
@@ -734,7 +734,7 @@ No files were edited by me.</code></pre>
       const tt=document.getElementById('theme-toggle'), di=document.getElementById('theme-toggle-dark-icon'), li=document.getElementById('theme-toggle-light-icon'), html=document.documentElement;
       function sync(){ if(html.classList.contains('dark')){ li.classList.remove('hidden'); di.classList.add('hidden'); } else { di.classList.remove('hidden'); li.classList.add('hidden'); } }
       sync();
-      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.INEMA&&INEMA.setPref){ INEMA.setPref('theme', html.classList.contains('dark')?'inema-dark':'claro'); } sync(); });
+      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.ARCKHÉ&&ARCKHÉ.setPref){ ARCKHÉ.setPref('theme', html.classList.contains('dark')?'ARCKHÉ-dark':'claro'); } sync(); });
     })();
     function openModal(id){ const m=document.getElementById(id); if(m){ const f=m.querySelector('iframe'); if(f && !f.src && f.dataset.src){ f.src=f.dataset.src; } m.classList.remove('hidden'); document.body.style.overflow='hidden'; } }
     function closeModal(){ document.querySelectorAll('.modal').forEach(m=>m.classList.add('hidden')); document.body.style.overflow='auto'; }
@@ -742,10 +742,10 @@ No files were edited by me.</code></pre>
   </script>
   <script src="../../assets/learn.js"></script>
   <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init({ autoResume: false }); }
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init({ autoResume: false }); }
     document.addEventListener('DOMContentLoaded', function(){
-      if (window.INEMA && INEMA.registerCheck) {
-        INEMA.registerCheck('modulo-2-5#q1', {
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+        ARCKHÉ.registerCheck('modulo-2-5#q1', {
           answer: 1,
           explain: {
             0: 'No. Length and coherence are not the criterion. If it doesn\'t cite tasks/current.md, the current task was not read.',

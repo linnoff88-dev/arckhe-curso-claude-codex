@@ -1,4 +1,4 @@
-﻿# Claude â†’ Codex: migre ou fique agnÃ³stico
+# Claude â†’ Codex: migre ou fique agnÃ³stico
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -6,17 +6,17 @@
 </div>
 
 
-Curso prÃ¡tico INEMA.CLUB (formato v2, com camada de aprendizagem) sobre migrar um setup Claude Code pro Codex CLI ou, melhor, deixar o trabalho independente de modelo: contexto, regras, skills, decisÃµes e handoffs em Markdown portÃ¡til, com Claude, Codex e modelo local como executores.
+Curso prÃ¡tico ARCKHÉ AI (formato v2, com camada de aprendizagem) sobre migrar um setup Claude Code pro Codex CLI ou, melhor, deixar o trabalho independente de modelo: contexto, regras, skills, decisÃµes e handoffs em Markdown portÃ¡til, com Claude, Codex e modelo local como executores.
 
-**Curso no ar:** https://inematds.github.io/curso-claude-codex/
+**Curso no ar:** https://linnoff88-dev.github.io/
 
 | Idioma | URL |
 |---|---|
-| PortuguÃªs (original) | https://inematds.github.io/curso-claude-codex/ |
-| English | https://inematds.github.io/curso-claude-codex/en/ |
-| EspaÃ±ol | https://inematds.github.io/curso-claude-codex/es/ |
+| PortuguÃªs (original) | https://linnoff88-dev.github.io/ |
+| English | https://linnoff88-dev.github.io/ |
+| EspaÃ±ol | https://linnoff88-dev.github.io/ |
 
-As versÃµes EN e ES sÃ£o espelhos completos (`en/`, `es/`, com assets prÃ³prios), geradas por `tools/traduz.py` a partir do PT com verificaÃ§Ã£o de esqueleto de tags. O progresso do aluno Ã© separado por idioma (`inema-course` = `claude-codex-en` / `claude-codex-es`). Toda pÃ¡gina tem o seletor PT / EN / ES no nav.
+As versÃµes EN e ES sÃ£o espelhos completos (`en/`, `es/`, com assets prÃ³prios), geradas por `tools/traduz.py` a partir do PT com verificaÃ§Ã£o de esqueleto de tags. O progresso do aluno Ã© separado por idioma (`ARCKHÉ-course` = `claude-codex-en` / `claude-codex-es`). Toda pÃ¡gina tem o seletor PT / EN / ES no nav.
 
 ## Estrutura
 
@@ -30,7 +30,7 @@ As versÃµes EN e ES sÃ£o espelhos completos (`en/`, `es/`, com assets prÃ³
 
 ## Fontes
 
-- Kit e scripts: https://github.com/inematds/agente-claude-codex
+- Kit e scripts: https://github.com/linnoff88-dev/agente-claude-codex
 - DiagnÃ³stico real da mÃ¡quina (2026-09-14) que serve de caso nos projetos.
 - Newsletter "Como migrar do Claude para o Codex â€” ou ficar independente de modelo" e a prompt library "Model-agnostic workspaces" (07 SEP 2026), lidas e reescritas como material didÃ¡tico.
 
@@ -46,13 +46,13 @@ tools/traduz.py --lang en --switcher-pt     # reinjeta o seletor de idioma nas p
 
 Abra `index.html` no navegador. Tudo Ã© self-contained (HTML + Tailwind CDN + `assets/learn.js`); funciona em `file://`. Progresso, notas e dÃºvidas ficam no `localStorage` do navegador e podem ser exportados em .json pelo painel "Jornada".
 
-<!-- inema-backlink:v1 -->
-## Mais no INEMA.CLUB
+<!-- ARCKHÉ-backlink:v1 -->
+## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://www.inema.club/cursos/273-claude-codex-migre-ou-fique-agnostico/)
-- [Guia: como aprender inteligÃªncia artificial](https://www.inema.club/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.inema.club/cursos/)
-<!-- /inema-backlink:v1 -->
+- [Ficha completa deste curso](https://www.ARCKHÉ AI/cursos/273-claude-codex-migre-ou-fique-agnostico/)
+- [Guia: como aprender inteligÃªncia artificial](https://www.ARCKHÉ AI/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://www.ARCKHÉ AI/cursos/)
+<!-- /ARCKHÉ-backlink:v1 -->
 
 ---
 

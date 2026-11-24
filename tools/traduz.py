@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
-"""traduz.py — traduz as páginas HTML do curso para EN/ES preservando a estrutura.
+"""traduz.py â€” traduz as pÃ¡ginas HTML do curso para EN/ES preservando a estrutura.
 
-Estratégia: o arquivo é cortado em blocos de ~N linhas; cada bloco vai pro LLM com a ordem
-"traduza só o texto visível, mantenha tags/atributos/ids/classes/comandos". A resposta é aceita
-apenas se o esqueleto de tags for idêntico ao original (senão tenta de novo). Depois: lang,
+EstratÃ©gia: o arquivo Ã© cortado em blocos de ~N linhas; cada bloco vai pro LLM com a ordem
+"traduza sÃ³ o texto visÃ­vel, mantenha tags/atributos/ids/classes/comandos". A resposta Ã© aceita
+apenas se o esqueleto de tags for idÃªntico ao original (senÃ£o tenta de novo). Depois: lang,
 courseId por idioma, e um seletor PT | EN | ES no nav.
 
 Uso:
   tools/traduz.py --lang en --src index.html --dst en/index.html [--engine claude|codex] [--chunk 110]
-  tools/traduz.py --lang es --all            # todas as 22 páginas, em paralelo (--jobs 5)
-Requer: claude (ou codex) no PATH. Não toca nos originais.
+  tools/traduz.py --lang es --all            # todas as 22 pÃ¡ginas, em paralelo (--jobs 5)
+Requer: claude (ou codex) no PATH. NÃ£o toca nos originais.
 """
 import argparse, concurrent.futures as cf, json, os, re, subprocess, sys, time, shutil
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -23,8 +23,8 @@ PAGES = ['index.html'] + [f'curso/trilha{t}/index.html' for t in (1, 2, 3)] + \
 TAG_RE = re.compile(r'<[^>]+>')
 HTML_TAGS = set('a abbr article aside b blockquote body br button code dd details div dl dt em figcaption figure footer form h1 h2 h3 h4 h5 h6 head header hr html i iframe img input label li link main meta nav ol option p pre script section select small span strong style summary svg table tbody td th thead title tr ul video source path g rect text circle line defs marker pattern filter feGaussianBlur feMerge feMergeNode linearGradient stop polyline polygon ellipse tspan'.split())
 def skeleton(s):
-    # sequência de tags HTML REAIS (ignora placeholders como <seu-projeto> dentro de code) com atributos estruturais
-    # (ignora o que pode mudar na tradução: alt, title, aria-label, content, placeholder)
+    # sequÃªncia de tags HTML REAIS (ignora placeholders como <seu-projeto> dentro de code) com atributos estruturais
+    # (ignora o que pode mudar na traduÃ§Ã£o: alt, title, aria-label, content, placeholder)
     out = []
     for t in TAG_RE.findall(s):
         m = re.match(r'</?([A-Za-z][A-Za-z0-9]*)', t)
@@ -40,7 +40,7 @@ RULES (strict):
 - Translate ONLY human-visible text: text between tags, and the values of alt, title, aria-label, placeholder and <meta name="description"> content.
 - Keep EVERY tag, attribute, id, class, data-* value, href, src, JSON key, JavaScript and CSS exactly as is. Do not add, remove or reorder tags. Do not add comments.
 - Inside <pre>/<code>: keep commands, paths, flags and file names unchanged; translate only comments after '#' or '//' and prose that is clearly a description.
-- Keep product names (Claude Code, Codex, AGENTS.md, CLAUDE.md, polyskill, INEMA.CLUB, PRO, handoff, prime, readback, drift) untranslated; translate everything else naturally, not word-by-word.
+- Keep product names (Claude Code, Codex, AGENTS.md, CLAUDE.md, polyskill, ARCKHÉ AI, PRO, handoff, prime, readback, drift) untranslated; translate everything else naturally, not word-by-word.
 - Inside <script>, never put an unescaped apostrophe inside a single-quoted string: write it as \\' (e.g. 'That\\'s it').
 - Keep emoji, numbers, dates and HTML entities. Keep line breaks: output must have the same number of lines as the input.
 - Output the translated fragment ONLY, no explanations, no code fences.
@@ -62,7 +62,7 @@ def clean(out):
     return out
 
 def translate_chunk(engine, lang, chunk, tries=5):
-    # tenta `engine`; a partir da 3ª tentativa alterna pro outro motor (claude <-> codex). Resposta vazia/curta
+    # tenta `engine`; a partir da 3Âª tentativa alterna pro outro motor (claude <-> codex). Resposta vazia/curta
     # (ex.: aviso de limite de uso) conta como falha e espera com backoff.
     sk = skeleton(chunk); other = 'codex' if engine == 'claude' else 'claude'
     for i in range(tries):
@@ -88,7 +88,7 @@ def split_chunks(text, n):
     return chunks
 
 def switcher(lang_of_file, rel_root):
-    # rel_root: caminho do arquivo até a raiz do curso (ex.: '' na landing, '../../' em módulo). Página irmã: mesmo caminho em outro idioma.
+    # rel_root: caminho do arquivo atÃ© a raiz do curso (ex.: '' na landing, '../../' em mÃ³dulo). PÃ¡gina irmÃ£: mesmo caminho em outro idioma.
     def link(code):
         return f'<a href="{{HREF}}" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold">{code}</a>'
     return None
@@ -97,20 +97,20 @@ def add_switcher(html, lang, page):
     depth = page.count('/')
     up = '../' * depth
     def href(target):
-        base = up + ('../' if lang != 'pt' else '')          # até a raiz do repo
+        base = up + ('../' if lang != 'pt' else '')          # atÃ© a raiz do repo
         return (base + page) if target == 'pt' else (base + f'{target}/' + page)
     items = []
     for code in ('pt', 'en', 'es'):
         cls = 'text-yellow-400' if code == lang else 'text-neutral-400 hover:text-neutral-100'
-        items.append(f'<a href="{href(code)}" class="{cls} text-xs font-semibold" title="{ {"pt":"Português","en":"English","es":"Español"}[code] }">{code.upper()}</a>')
+        items.append(f'<a href="{href(code)}" class="{cls} text-xs font-semibold" title="{ {"pt":"PortuguÃªs","en":"English","es":"EspaÃ±ol"}[code] }">{code.upper()}</a>')
     block = '<span class="text-neutral-600">|</span><span class="inline-flex items-center gap-1.5" data-lang-switch>' + '<span class="text-neutral-600">/</span>'.join(items) + '</span>'
-    if 'data-lang-switch' in html:  # bloco termina em </a></span> (o último item é <a>); nunca avançar além disso
+    if 'data-lang-switch' in html:  # bloco termina em </a></span> (o Ãºltimo item Ã© <a>); nunca avanÃ§ar alÃ©m disso
         return re.sub(r'<span class="text-neutral-600">\|</span><span class="inline-flex items-center gap-1.5" data-lang-switch>.*?</a></span>', block, html, count=1, flags=re.S)
     # insere depois do link PRO no nav
-    return re.sub(r'(<a href="https://inema.pro"[^>]*>PRO</a>)', r'\1' + block, html, count=1)
+    return re.sub(r'(<a href="https://ARCKHÉ.pro"[^>]*>PRO</a>)', r'\1' + block, html, count=1)
 
 def fix_js_quotes(html):
-    # apóstrofos que a tradução coloca dentro de strings JS com aspas simples (ex.: explain: { 1: 'That's it' })
+    # apÃ³strofos que a traduÃ§Ã£o coloca dentro de strings JS com aspas simples (ex.: explain: { 1: 'That's it' })
     def fix_line(m):
         pre, body, post_ = m.group(1), m.group(2), m.group(3)
         body = re.sub(r"(?<!\\)'", "\\'", body)
@@ -125,7 +125,7 @@ def post(html, lang, page):
     L = LANGS[lang]
     html = fix_js_quotes(html)
     html = html.replace('<html lang="pt-BR"', f'<html lang="{L["lang"]}"', 1)
-    html = html.replace('<meta name="inema-course" content="claude-codex">', f'<meta name="inema-course" content="{L["course"]}">', 1)
+    html = html.replace('<meta name="ARCKHÉ-course" content="claude-codex">', f'<meta name="ARCKHÉ-course" content="{L["course"]}">', 1)
     html = html.replace('"course": "claude-codex"', f'"course": "{L["course"]}"', 1)
     return add_switcher(html, lang, page)
 
@@ -135,7 +135,7 @@ def do_file(engine, lang, page, chunk_n, force=False):
     text = open(src, encoding='utf-8').read()
     chunks = split_chunks(text, chunk_n); out = []; retries = 0
     for c in chunks:
-        if not re.search(r'[A-Za-zÀ-ú]{3,}', TAG_RE.sub(' ', c)):  # sem texto visível (só tags/script)
+        if not re.search(r'[A-Za-zÃ€-Ãº]{3,}', TAG_RE.sub(' ', c)):  # sem texto visÃ­vel (sÃ³ tags/script)
             out.append(c); continue
         t, n = translate_chunk(engine, lang, c); retries += n - 1
         if t is None: return page, f'FALHOU (bloco de {c.count(chr(10))+1} linhas sem esqueleto igual)', retries
@@ -152,12 +152,12 @@ def copy_assets(lang):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--lang', required=True, choices=LANGS); ap.add_argument('--src'); ap.add_argument('--dst')
     ap.add_argument('--all', action='store_true'); ap.add_argument('--engine', default='claude'); ap.add_argument('--chunk', type=int, default=110)
-    ap.add_argument('--jobs', type=int, default=5); ap.add_argument('--force', action='store_true'); ap.add_argument('--switcher-pt', action='store_true', help='só injeta o seletor de idioma nas páginas PT')
+    ap.add_argument('--jobs', type=int, default=5); ap.add_argument('--force', action='store_true'); ap.add_argument('--switcher-pt', action='store_true', help='sÃ³ injeta o seletor de idioma nas pÃ¡ginas PT')
     a = ap.parse_args()
     if a.switcher_pt:
         for p in PAGES:
             f = os.path.join(ROOT, p); h = open(f, encoding='utf-8').read(); open(f, 'w', encoding='utf-8').write(add_switcher(h, 'pt', p))
-        print('seletor injetado nas páginas PT'); return
+        print('seletor injetado nas pÃ¡ginas PT'); return
     copy_assets(a.lang)
     pages = PAGES if a.all else [a.src]
     t0 = time.time()
