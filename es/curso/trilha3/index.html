@@ -3,31 +3,31 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="ARCKHÉ-course" content="claude-codex-es">
-  <title>Ruta 3 Â· Proyectos | Claude â†’ Codex</title>
+  <meta name="ARCKHê-course" content="claude-codex-es">
+  <title>Ruta 3 êÂ· Proyectos | Claude ê¢â â Codex</title>
 
   <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind. Default dark no erro. -->
   <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'purple' };
+      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'purple' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('ARCKHê.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHê-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var THEMES = { 'ARCKHê-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'purple');
       var s = html.style, scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale/100).toString());
+      s.setProperty('--ARCKHê-font-scale', (scale/100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -41,25 +41,25 @@
   })();
   </script>
 
-  <!-- MANIFESTO do curso (IDÃŠNTICO em TODA pÃ¡gina) -->
-  <script type="application/json" data-ARCKHÉ-manifest>
+  <!-- MANIFESTO do curso (IDêÅ NTICO em TODA pêÂ¡gina) -->
+  <script type="application/json" data-ARCKHê-manifest>
   {
     "course": "claude-codex-es",
     "tracks": [
       { "n": "1", "title": "Fundamentos", "modules": [
-        { "id": "1-1", "title": "Por quÃ© separar el cerebro del modelo", "topics": 6, "href": "curso/trilha1/modulo-1-1.html" },
+        { "id": "1-1", "title": "Por quêÂ© separar el cerebro del modelo", "topics": 6, "href": "curso/trilha1/modulo-1-1.html" },
         { "id": "1-2", "title": "El vocabulario: runtime, harness, skill, MCP, hook, handoff", "topics": 6, "href": "curso/trilha1/modulo-1-2.html" },
-        { "id": "1-3", "title": "Los tres niveles de migraciÃ³n", "topics": 6, "href": "curso/trilha1/modulo-1-3.html" },
-        { "id": "1-4", "title": "AnatomÃ­a de un workspace portÃ¡til", "topics": 6, "href": "curso/trilha1/modulo-1-4.html" },
-        { "id": "1-5", "title": "DueÃ±os de la informaciÃ³n", "topics": 6, "href": "curso/trilha1/modulo-1-5.html" },
+        { "id": "1-3", "title": "Los tres niveles de migraciêÂ³n", "topics": 6, "href": "curso/trilha1/modulo-1-3.html" },
+        { "id": "1-4", "title": "AnatomêÂ­a de un workspace portêÂ¡til", "topics": 6, "href": "curso/trilha1/modulo-1-4.html" },
+        { "id": "1-5", "title": "DueêÂ±os de la informaciêÂ³n", "topics": 6, "href": "curso/trilha1/modulo-1-5.html" },
         { "id": "1-6", "title": "Audit antes de implement", "topics": 6, "href": "curso/trilha1/modulo-1-6.html" }
       ]},
       { "n": "2", "title": "Manos a la obra", "modules": [
-        { "id": "2-1", "title": "DiagnÃ³stico del entorno", "topics": 6, "href": "curso/trilha2/modulo-2-1.html" },
-        { "id": "2-2", "title": "CLAUDE.md â†’ AGENTS.md", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
-        { "id": "2-3", "title": "Instalar el nÃºcleo portÃ¡til", "topics": 6, "href": "curso/trilha2/modulo-2-3.html" },
-        { "id": "2-4", "title": "Skills canÃ³nicas con polyskill", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
-        { "id": "2-5", "title": "Readback: probar en una sesiÃ³n nueva", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
+        { "id": "2-1", "title": "DiagnêÂ³stico del entorno", "topics": 6, "href": "curso/trilha2/modulo-2-1.html" },
+        { "id": "2-2", "title": "CLAUDE.md ê¢â â AGENTS.md", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
+        { "id": "2-3", "title": "Instalar el nêÂºcleo portêÂ¡til", "topics": 6, "href": "curso/trilha2/modulo-2-3.html" },
+        { "id": "2-4", "title": "Skills canêÂ³nicas con polyskill", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
+        { "id": "2-5", "title": "Readback: probar en una sesiêÂ³n nueva", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
         { "id": "2-6", "title": "Handoff y prime: el ciclo diario", "topics": 6, "href": "curso/trilha2/modulo-2-6.html" }
       ]},
       { "n": "3", "title": "Proyectos", "modules": [
@@ -98,7 +98,7 @@
     html:not(.dark) .text-neutral-500 { color: #9ca3af; }
     html:not(.dark) .border-dark-600 { border-color: #d1d5db; }
     html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
-    /* ===== Acentos das 3 trilhas (nav usa as 3 em toda pÃ¡gina) ===== */
+    /* ===== Acentos das 3 trilhas (nav usa as 3 em toda pêÂ¡gina) ===== */
     html:not(.dark) .text-emerald-400 { color: #059669; }
     html:not(.dark) .bg-emerald-500\/20 { background-color: rgba(5,150,105,0.12); }
     html:not(.dark) .bg-emerald-500\/10 { background-color: rgba(5,150,105,0.08); }
@@ -164,48 +164,48 @@
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex justify-between items-center h-14">
         <div class="flex items-center space-x-3">
-          <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300"><span class="text-2xl">ðŸ§ </span><span class="font-bold text-lg hidden sm:inline">Claude â†’ Codex</span></a>
+          <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300"><span class="text-2xl">ê°Å¸Â§Â </span><span class="font-bold text-lg hidden sm:inline">Claude ê¢â â Codex</span></a>
           <span class="text-neutral-600">|</span>
-          <a href="https://ARCKHÉ AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
+          <a href="https://ARCKHê AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHê AI</a>
           <span class="text-neutral-600">-</span>
-          <a href="https://ARCKHÉ.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a><span class="text-neutral-600">|</span><span class="inline-flex items-center gap-1.5" data-lang-switch><a href="../../../curso/trilha3/index.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="PortuguÃªs">PT</a><span class="text-neutral-600">/</span><a href="../../../en/curso/trilha3/index.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="English">EN</a><span class="text-neutral-600">/</span><a href="../../../es/curso/trilha3/index.html" class="text-yellow-400 text-xs font-semibold" title="EspaÃ±ol">ES</a></span>
+          <a href="https://ARCKHê.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a><span class="text-neutral-600">|</span><span class="inline-flex items-center gap-1.5" data-lang-switch><a href="../../../curso/trilha3/index.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="PortuguêÂªs">PT</a><span class="text-neutral-600">/</span><a href="../../../en/curso/trilha3/index.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="English">EN</a><span class="text-neutral-600">/</span><a href="../../../es/curso/trilha3/index.html" class="text-yellow-400 text-xs font-semibold" title="EspaêÂ±ol">ES</a></span>
         </div>
        <div class="flex items-center space-x-1 sm:space-x-2">
           <a href="../trilha1/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a>
           <a href="../trilha2/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Manos a la obra</span></a>
           <a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-purple-400 bg-purple-500/10"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Proyectos</span></a>
-          <button type="button" data-ARCKHÉ-journey-open class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Mi recorrido"><span aria-hidden="true">â—·</span><span class="hidden md:inline">Recorrido</span><span class="ARCKHÉ-journey-badge hidden" data-ARCKHÉ-journey-badge data-count="0"></span></button>
+          <button type="button" data-ARCKHê-journey-open class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Mi recorrido"><span aria-hidden="true">ê¢âÂ·</span><span class="hidden md:inline">Recorrido</span><span class="ARCKHê-journey-badge hidden" data-ARCKHê-journey-badge data-count="0"></span></button>
           <div class="relative">
-            <button type="button" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Apariencia"><span aria-hidden="true">â—‘</span><span class="hidden md:inline">Apariencia</span></button>
-            <div data-ARCKHÉ-appearance class="ARCKHÉ-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left">
-              <div><p class="text-xs text-neutral-400 mb-1.5">Tema</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHÉ-set-theme="ARCKHÉ-dark" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Oscuro</button>
-                <button data-ARCKHÉ-set-theme="claro" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Claro</button>
-                <button data-ARCKHÉ-set-theme="sepia" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sepia</button>
-                <button data-ARCKHÉ-set-theme="foco" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Enfoque</button>
-                <button data-ARCKHÉ-set-theme="contraste" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Alto contraste</button>
+            <button type="button" data-ARCKHê-appearance-toggle="[data-ARCKHê-appearance]" aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Apariencia"><span aria-hidden="true">ê¢ââ</span><span class="hidden md:inline">Apariencia</span></button>
+            <div data-ARCKHê-appearance class="ARCKHê-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left">
+              <div><p class="text-xs text-neutral-400 mb-1.5">Tema</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHê-set-theme="ARCKHê-dark" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Oscuro</button>
+                <button data-ARCKHê-set-theme="claro" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Claro</button>
+                <button data-ARCKHê-set-theme="sepia" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sepia</button>
+                <button data-ARCKHê-set-theme="foco" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Enfoque</button>
+                <button data-ARCKHê-set-theme="contraste" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Alto contraste</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Fuente</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHÉ-set-font="inter" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Inter</button>
-                <button data-ARCKHÉ-set-font="system" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sistema</button>
-                <button data-ARCKHÉ-set-font="leitura" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Lectura</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Fuente</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHê-set-font="inter" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Inter</button>
+                <button data-ARCKHê-set-font="system" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sistema</button>
+                <button data-ARCKHê-set-font="leitura" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Lectura</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">TamaÃ±o</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHÉ-set-fontscale="100" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A</button>
-                <button data-ARCKHÉ-set-fontscale="112" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A+</button>
-                <button data-ARCKHÉ-set-fontscale="125" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A++</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">TamaêÂ±o</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHê-set-fontscale="100" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A</button>
+                <button data-ARCKHê-set-fontscale="112" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A+</button>
+                <button data-ARCKHê-set-fontscale="125" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A++</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Interlineado</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHÉ-set-leading="1.45" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Compacto</button>
-                <button data-ARCKHÉ-set-leading="1.7" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">CÃ³modo</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Interlineado</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHê-set-leading="1.45" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Compacto</button>
+                <button data-ARCKHê-set-leading="1.7" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">CêÂ³modo</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Acento</p><div class="ARCKHÉ-accent-grid flex flex-wrap gap-2">
-                <button data-ARCKHÉ-set-accent="emerald" class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" title="Esmeralda"></button>
-                <button data-ARCKHÉ-set-accent="blue" class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" title="Azul"></button>
-                <button data-ARCKHÉ-set-accent="purple" class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" title="PÃºrpura"></button>
-                <button data-ARCKHÉ-set-accent="amber" class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" title="Ãmbar"></button>
-                <button data-ARCKHÉ-set-accent="teal" class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" title="Verde azulado"></button>
-                <button data-ARCKHÉ-set-accent="rose" class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" title="Rosa"></button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Acento</p><div class="ARCKHê-accent-grid flex flex-wrap gap-2">
+                <button data-ARCKHê-set-accent="emerald" class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" title="Esmeralda"></button>
+                <button data-ARCKHê-set-accent="blue" class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" title="Azul"></button>
+                <button data-ARCKHê-set-accent="purple" class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" title="PêÂºrpura"></button>
+                <button data-ARCKHê-set-accent="amber" class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" title="êÂmbar"></button>
+                <button data-ARCKHê-set-accent="teal" class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" title="Verde azulado"></button>
+                <button data-ARCKHê-set-accent="rose" class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" title="Rosa"></button>
               </div></div>
             </div>
           </div>
@@ -225,11 +225,11 @@
           <a href="../../index.html" class="hover:text-purple-400">Inicio</a><span>/</span><span class="text-purple-400">Ruta 3</span>
         </nav>
         <span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">RUTA 3</span>
-        <h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸš€ Proyectos</h1>
-        <p class="text-lg text-neutral-400 max-w-3xl mb-6">Seis proyectos paso a paso sobre un sistema real (el diagnÃ³stico del 2026-09-14 de esta mÃ¡quina): migrar el primer proyecto, llevar MCP y hooks entre Claude y Codex, curar la memoria, conectar un tercer ejecutor, aislar un workspace de cliente â€” y cerrar con la mentalidad que hace que todo esto perdure. Cada proyecto tiene objetivo, comandos, criterio de aceptaciÃ³n y riesgos.</p>
+        <h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸Å¡â¬ Proyectos</h1>
+        <p class="text-lg text-neutral-400 max-w-3xl mb-6">Seis proyectos paso a paso sobre un sistema real (el diagnêÂ³stico del 2026-09-14 de esta mêÂ¡quina): migrar el primer proyecto, llevar MCP y hooks entre Claude y Codex, curar la memoria, conectar un tercer ejecutor, aislar un workspace de cliente ê¢â¬â y cerrar con la mentalidad que hace que todo esto perdure. Cada proyecto tiene objetivo, comandos, criterio de aceptaciêÂ³n y riesgos.</p>
 
         <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
-          <svg viewBox="0 0 1000 300" class="w-full h-auto" role="img" aria-label="El nÃºcleo portÃ¡til (AGENTS.md, context, skills, handoff) estÃ¡ en el centro; cuatro ejecutores alrededor â€” Claude, Codex, dsh local y openpcbotv3 â€” leen el mismo nÃºcleo y le devuelven trabajo">
+          <svg viewBox="0 0 1000 300" class="w-full h-auto" role="img" aria-label="El nêÂºcleo portêÂ¡til (AGENTS.md, context, skills, handoff) estêÂ¡ en el centro; cuatro ejecutores alrededor ê¢â¬â Claude, Codex, dsh local y openpcbotv3 ê¢â¬â leen el mismo nêÂºcleo y le devuelven trabajo">
             <defs>
               <linearGradient id="t3h-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c084fc"/><stop offset="1" stop-color="#a855f7"/></linearGradient>
               <filter id="t3h-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -239,55 +239,55 @@
             </defs>
             <rect x="0" y="0" width="1000" height="300" fill="url(#t3h-grid)"/>
             <g font-family="Inter,sans-serif">
-              <!-- nÃºcleo portÃ¡til (foco) -->
+              <!-- nêÂºcleo portêÂ¡til (foco) -->
               <g filter="url(#t3h-glow)"><rect x="370" y="80" width="260" height="140" rx="18" fill="#1a1230" stroke="url(#t3h-grad)" stroke-width="2.5"/></g>
-              <text x="500" y="108" text-anchor="middle" fill="#c084fc" font-size="16" font-weight="600">NÃºcleo portÃ¡til</text>
+              <text x="500" y="108" text-anchor="middle" fill="#c084fc" font-size="16" font-weight="600">NêÂºcleo portêÂ¡til</text>
               <g font-size="12" fill="#e9d5ff">
                 <rect x="388" y="122" width="108" height="26" rx="7" fill="#241a3d" stroke="#c084fc" stroke-width="1.5"/><text x="442" y="139" text-anchor="middle">AGENTS.md</text>
                 <rect x="504" y="122" width="108" height="26" rx="7" fill="#241a3d" stroke="#c084fc" stroke-width="1.5"/><text x="558" y="139" text-anchor="middle">context/</text>
                 <rect x="388" y="156" width="108" height="26" rx="7" fill="#241a3d" stroke="#c084fc" stroke-width="1.5"/><text x="442" y="173" text-anchor="middle">skills/</text>
                 <rect x="504" y="156" width="108" height="26" rx="7" fill="#241a3d" stroke="#c084fc" stroke-width="1.5"/><text x="558" y="173" text-anchor="middle">handoffs/</text>
               </g>
-              <text x="500" y="204" text-anchor="middle" fill="#d8b4fe" font-size="11">Markdown comÃºn Â· no depende de ningÃºn modelo</text>
+              <text x="500" y="204" text-anchor="middle" fill="#d8b4fe" font-size="11">Markdown comêÂºn êÂ· no depende de ningêÂºn modelo</text>
               <!-- executores (ciano) -->
               <g font-size="13" font-weight="600">
                 <g class="wf-a"><rect x="60" y="40" width="170" height="44" rx="11" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="145" y="60" text-anchor="middle" fill="#bfe6ff">Claude Code</text><text x="145" y="76" text-anchor="middle" fill="#9ad6ff" font-size="10.5" font-weight="400">lee @AGENTS.md</text></g>
                 <g class="wf-a"><rect x="770" y="40" width="170" height="44" rx="11" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="855" y="60" text-anchor="middle" fill="#bfe6ff">Codex CLI</text><text x="855" y="76" text-anchor="middle" fill="#9ad6ff" font-size="10.5" font-weight="400">lee AGENTS.md</text></g>
-                <g class="wf-a"><rect x="60" y="216" width="170" height="44" rx="11" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="145" y="236" text-anchor="middle" fill="#bfe6ff">dsh local</text><text x="145" y="252" text-anchor="middle" fill="#9ad6ff" font-size="10.5" font-weight="400">contenedor Â· modo local</text></g>
-                <g class="wf-a"><rect x="770" y="216" width="170" height="44" rx="11" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="855" y="236" text-anchor="middle" fill="#bfe6ff">openpcbotv3</text><text x="855" y="252" text-anchor="middle" fill="#9ad6ff" font-size="10.5" font-weight="400">vault curado Â· tiers</text></g>
+                <g class="wf-a"><rect x="60" y="216" width="170" height="44" rx="11" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="145" y="236" text-anchor="middle" fill="#bfe6ff">dsh local</text><text x="145" y="252" text-anchor="middle" fill="#9ad6ff" font-size="10.5" font-weight="400">contenedor êÂ· modo local</text></g>
+                <g class="wf-a"><rect x="770" y="216" width="170" height="44" rx="11" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="855" y="236" text-anchor="middle" fill="#bfe6ff">openpcbotv3</text><text x="855" y="252" text-anchor="middle" fill="#9ad6ff" font-size="10.5" font-weight="400">vault curado êÂ· tiers</text></g>
               </g>
-              <!-- executores â†’ nÃºcleo (purple, leem) -->
+              <!-- executores ê¢â â nêÂºcleo (purple, leem) -->
               <g fill="none" stroke="#c084fc" stroke-width="1.8" opacity="0.5">
                 <path d="M230,62 C300,62 320,110 370,110" marker-end="url(#t3h-ah)"/>
                 <path d="M770,62 C700,62 680,110 630,110" marker-end="url(#t3h-ah)"/>
                 <path d="M230,238 C300,238 320,190 370,190" marker-end="url(#t3h-ah)"/>
                 <path d="M770,238 C700,238 680,190 630,190" marker-end="url(#t3h-ah)"/>
               </g>
-              <!-- nÃºcleo â†’ executores (ciano, devolvem handoff) -->
+              <!-- nêÂºcleo ê¢â â executores (ciano, devolvem handoff) -->
               <g fill="none" stroke="#38bdf8" stroke-width="1.8" opacity="0.5" stroke-dasharray="6 5">
                 <path d="M370,130 C320,130 300,84 230,84"/>
                 <path d="M630,130 C680,130 700,84 770,84"/>
                 <path d="M370,170 C320,170 300,216 230,216"/>
                 <path d="M630,170 C680,170 700,216 770,216"/>
               </g>
-              <text x="300" y="150" text-anchor="middle" fill="#9ca3af" font-size="10.5">leen â†” devuelven handoff</text>
-              <text x="700" y="150" text-anchor="middle" fill="#9ca3af" font-size="10.5">leen â†” devuelven handoff</text>
+              <text x="300" y="150" text-anchor="middle" fill="#9ca3af" font-size="10.5">leen ê¢â â devuelven handoff</text>
+              <text x="700" y="150" text-anchor="middle" fill="#9ca3af" font-size="10.5">leen ê¢â â devuelven handoff</text>
             </g>
           </svg>
-          <p class="text-xs text-neutral-400 mt-1 px-1">LÃ©elo del centro hacia afuera: el <span class="text-purple-400">nÃºcleo portÃ¡til</span> es uno solo; los cuatro <span class="text-sky-400">ejecutores</span> (Claude, Codex, dsh local, openpcbotv3) leen el mismo AGENTS.md y context/ y devuelven trabajo en forma de handoff. Cambiar de modelo no mueve el centro.</p>
+          <p class="text-xs text-neutral-400 mt-1 px-1">LêÂ©elo del centro hacia afuera: el <span class="text-purple-400">nêÂºcleo portêÂ¡til</span> es uno solo; los cuatro <span class="text-sky-400">ejecutores</span> (Claude, Codex, dsh local, openpcbotv3) leen el mismo AGENTS.md y context/ y devuelven trabajo en forma de handoff. Cambiar de modelo no mueve el centro.</p>
         </div>
 
         <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-2xl">
           <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">6</div><div class="text-xs text-neutral-400">Proyectos</div></div>
           <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">36</div><div class="text-xs text-neutral-400">Temas</div></div>
-         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">~4h</div><div class="text-xs text-neutral-400">DuraciÃ³n</div></div>
+         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">~4h</div><div class="text-xs text-neutral-400">DuraciêÂ³n</div></div>
           <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">Interm.</div><div class="text-xs text-neutral-400">Nivel</div></div>
         </div>
 
-        <div class="mt-6 max-w-md" data-ARCKHÉ-meter="trilha:3" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progreso de la ruta 3">
-          <div class="flex items-center justify-between mb-1"><span class="text-xs text-neutral-400">Progreso de la ruta</span><span class="text-xs font-bold text-purple-400" data-ARCKHÉ-meter-pct>0%</span></div>
-          <div class="ARCKHÉ-bar h-2 rounded-full bg-dark-700 overflow-hidden"><div class="ARCKHÉ-bar__fill h-full bg-purple-500" data-ARCKHÉ-meter-fill style="width:0%"></div></div>
-          <span class="text-xs text-neutral-500"><span data-ARCKHÉ-meter-frac>0 de 36</span> temas</span>
+        <div class="mt-6 max-w-md" data-ARCKHê-meter="trilha:3" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progreso de la ruta 3">
+          <div class="flex items-center justify-between mb-1"><span class="text-xs text-neutral-400">Progreso de la ruta</span><span class="text-xs font-bold text-purple-400" data-ARCKHê-meter-pct>0%</span></div>
+          <div class="ARCKHê-bar h-2 rounded-full bg-dark-700 overflow-hidden"><div class="ARCKHê-bar__fill h-full bg-purple-500" data-ARCKHê-meter-fill style="width:0%"></div></div>
+          <span class="text-xs text-neutral-500"><span data-ARCKHê-meter-frac>0 de 36</span> temas</span>
         </div>
       </div>
     </header>
@@ -300,32 +300,32 @@
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
           <a href="#modulo-3-1" class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-purple-500/30 p-5 transition-all">
             <div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold text-sm">3.1</span><span class="text-xs text-neutral-500">~40 min</span></div>
-            <h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">ðŸš€ Primer proyecto real</h3>
+            <h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">ê°Å¸Å¡â¬ Primer proyecto real</h3>
             <p class="text-xs text-neutral-400">Fase 0 y Fase 2 del plan</p>
           </a>
           <a href="#modulo-3-2" class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-purple-500/30 p-5 transition-all">
             <div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold text-sm">3.2</span><span class="text-xs text-neutral-500">~40 min</span></div>
-            <h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">ðŸ”Œ MCP y hooks</h3>
+            <h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">ê°Å¸âÅ MCP y hooks</h3>
             <p class="text-xs text-neutral-400">Las herramientas viajan, los eventos no</p>
           </a>
           <a href="#modulo-3-3" class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-purple-500/30 p-5 transition-all">
             <div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold text-sm">3.3</span><span class="text-xs text-neutral-500">~40 min</span></div>
-            <h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">ðŸ—ƒï¸ Memoria curada</h3>
-            <p class="text-xs text-neutral-400">El agente propone, tÃº apruebas</p>
+            <h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">ê°Å¸âÆê¯Â¸Â Memoria curada</h3>
+            <p class="text-xs text-neutral-400">El agente propone, têÂº apruebas</p>
           </a>
           <a href="#modulo-3-4" class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-purple-500/30 p-5 transition-all">
             <div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold text-sm">3.4</span><span class="text-xs text-neutral-500">~40 min</span></div>
-            <h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">ðŸ³ Tercer ejecutor</h3>
+            <h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">ê°Å¸ÂÂ³ Tercer ejecutor</h3>
             <p class="text-xs text-neutral-400">dsh-sandbox y modelo local</p>
           </a>
           <a href="#modulo-3-5" class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-purple-500/30 p-5 transition-all">
             <div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold text-sm">3.5</span><span class="text-xs text-neutral-500">~40 min</span></div>
-            <h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">ðŸ‘¥ Workspace de cliente</h3>
+            <h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">ê°Å¸âÂ¥ Workspace de cliente</h3>
             <p class="text-xs text-neutral-400">Venn, alcance y canarios</p>
           </a>
           <a href="#modulo-3-6" class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-purple-500/30 p-5 transition-all">
             <div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold text-sm">3.6</span><span class="text-xs text-neutral-500">~40 min</span></div>
-            <h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">ðŸ§­ La mentalidad</h3>
+            <h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">ê°Å¸Â§Â­ La mentalidad</h3>
             <p class="text-xs text-neutral-400">Todo esto es iterativo</p>
           </a>
         </div>
@@ -333,79 +333,79 @@
 
       <h2 class="text-2xl font-bold mb-6">Contenido detallado</h2>
 
-      <!-- MÃ“DULO 3.1 -->
-      <div id="modulo-3-1" data-ARCKHÉ-module="3-1" data-ARCKHÉ-track="3" class="bg-dark-800 rounded-xl border border-dark-600 mb-6">
+      <!-- MêâDULO 3.1 -->
+      <div id="modulo-3-1" data-ARCKHê-module="3-1" data-ARCKHê-track="3" class="bg-dark-800 rounded-xl border border-dark-600 mb-6">
         <div class="p-6 border-b border-dark-600">
           <div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold">3.1</span><span class="text-xs text-neutral-500">~40 min</span></div>
-          <h3 class="text-2xl font-bold mb-2">ðŸš€ Proyecto 1: migrar tu primer proyecto real</h3>
-          <p class="text-neutral-400 text-sm mb-3">Las Fases 0 y 2 del plan de migraciÃ³n aplicadas a un proyecto de verdad: elegir el piloto entre los 13 proyectos en los que Codex ya confÃ­a pero donde entra "a ciegas", crear el AGENTS.md global, hacer la limpieza, correr los cinco scripts y probarlo con readback en los dos runtimes.</p>
-          <div data-ARCKHÉ-meter="modulo:3-1" class="max-w-xs" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progreso del mÃ³dulo 3.1"><div class="ARCKHÉ-bar h-1.5 rounded-full bg-dark-700 overflow-hidden"><div class="ARCKHÉ-bar__fill h-full bg-purple-500" data-ARCKHÉ-meter-fill style="width:0%"></div></div><span class="text-xs text-neutral-500"><span data-ARCKHÉ-meter-frac>0 de 6</span> Â· <span data-ARCKHÉ-meter-pct>0%</span></span></div>
+          <h3 class="text-2xl font-bold mb-2">ê°Å¸Å¡â¬ Proyecto 1: migrar tu primer proyecto real</h3>
+          <p class="text-neutral-400 text-sm mb-3">Las Fases 0 y 2 del plan de migraciêÂ³n aplicadas a un proyecto de verdad: elegir el piloto entre los 13 proyectos en los que Codex ya confêÂ­a pero donde entra "a ciegas", crear el AGENTS.md global, hacer la limpieza, correr los cinco scripts y probarlo con readback en los dos runtimes.</p>
+          <div data-ARCKHê-meter="modulo:3-1" class="max-w-xs" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progreso del mêÂ³dulo 3.1"><div class="ARCKHê-bar h-1.5 rounded-full bg-dark-700 overflow-hidden"><div class="ARCKHê-bar__fill h-full bg-purple-500" data-ARCKHê-meter-fill style="width:0%"></div></div><span class="text-xs text-neutral-500"><span data-ARCKHê-meter-frac>0 de 6</span> êÂ· <span data-ARCKHê-meter-pct>0%</span></span></div>
         </div>
         <div class="divide-y divide-dark-600">
           <div class="topic-item">
             <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t31-1" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
               <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-              <span class="text-lg">ðŸŽ¯</span><div><span class="font-medium">Elegir el piloto</span><span class="text-neutral-500 text-sm ml-2">- los 13 trusted sin AGENTS.md</span></div>
+              <span class="text-lg">ê°Å¸Å½Â¯</span><div><span class="font-medium">Elegir el piloto</span><span class="text-neutral-500 text-sm ml-2">- los 13 trusted sin AGENTS.md</span></div>
             </button>
             <div id="t31-1" class="topic-explanation px-6 pb-4"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">El diagnÃ³stico encontrÃ³ 55 proyectos marcados como <em>trusted</em> en Codex; 13 de ellos tienen CLAUDE.md pero ningÃºn AGENTS.md (wifi, portal, ARCKHÉpro-mono, timesmkt2, timesmkt3, ARCKHÉcert, promoavatar2, skool-roast, imkt4, iccmonit, ATIA, claude-session-kit, agentes-fronteiros). En esos, cada sesiÃ³n de Codex empieza desde cero.</p></div>
-              <div><span class="text-purple-400 font-semibold">Por quÃ© aprenderlo:</span><p class="text-neutral-300 text-sm">El piloto correcto es pequeÃ±o, se usa todas las semanas y tiene CLAUDE.md propio â€” asÃ­ el readback mide algo real, no un ejemplo de juguete.</p></div>
+              <div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">El diagnêÂ³stico encontrêÂ³ 55 proyectos marcados como <em>trusted</em> en Codex; 13 de ellos tienen CLAUDE.md pero ningêÂºn AGENTS.md (wifi, portal, ARCKHêpro-mono, timesmkt2, timesmkt3, ARCKHêcert, promoavatar2, skool-roast, imkt4, iccmonit, ATIA, claude-session-kit, agentes-fronteiros). En esos, cada sesiêÂ³n de Codex empieza desde cero.</p></div>
+              <div><span class="text-purple-400 font-semibold">Por quêÂ© aprenderlo:</span><p class="text-neutral-300 text-sm">El piloto correcto es pequeêÂ±o, se usa todas las semanas y tiene CLAUDE.md propio ê¢â¬â asêÂ­ el readback mide algo real, no un ejemplo de juguete.</p></div>
               <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Trusted en Codex, proyecto "a ciegas", orden por uso, tarea representativa.</p></div>
             </div></div>
           </div>
           <div class="topic-item">
             <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t31-2" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
               <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-              <span class="text-lg">ðŸŒ</span><div><span class="font-medium">Base global de Codex</span><span class="text-neutral-500 text-sm ml-2">- ~/.codex/AGENTS.md a partir del CLAUDE.md global</span></div>
+              <span class="text-lg">ê°Å¸ÅÂ</span><div><span class="font-medium">Base global de Codex</span><span class="text-neutral-500 text-sm ml-2">- ~/.codex/AGENTS.md a partir del CLAUDE.md global</span></div>
             </button>
             <div id="t31-2" class="topic-explanation px-6 pb-4"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">La Fase 0: correr <code>adapt-instructions.sh ~/.claude</code>, revisar las 71 lÃ­neas portables, guardar <code>~/.codex/AGENTS.md</code> y dejar el CLAUDE.md global empezando con <code>@AGENTS.md</code> mÃ¡s las 7 lÃ­neas de residuo.</p></div>
-              <div><span class="text-purple-400 font-semibold">Por quÃ© aprenderlo:</span><p class="text-neutral-300 text-sm">Sin base global, reglas como el autor del commit y dÃ³nde estÃ¡n las keys no llegan a Codex en ningÃºn proyecto.</p></div>
-              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">InstrucciÃ³n global vs por proyecto, @AGENTS.md, residuo Claude, .proposto.md.</p></div>
+              <div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">La Fase 0: correr <code>adapt-instructions.sh ~/.claude</code>, revisar las 71 lêÂ­neas portables, guardar <code>~/.codex/AGENTS.md</code> y dejar el CLAUDE.md global empezando con <code>@AGENTS.md</code> mêÂ¡s las 7 lêÂ­neas de residuo.</p></div>
+              <div><span class="text-purple-400 font-semibold">Por quêÂ© aprenderlo:</span><p class="text-neutral-300 text-sm">Sin base global, reglas como el autor del commit y dêÂ³nde estêÂ¡n las keys no llegan a Codex en ningêÂºn proyecto.</p></div>
+              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">InstrucciêÂ³n global vs por proyecto, @AGENTS.md, residuo Claude, .proposto.md.</p></div>
             </div></div>
           </div>
           <div class="topic-item">
             <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t31-3" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
               <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-              <span class="text-lg">ðŸ§¹</span><div><span class="font-medium">Limpieza</span><span class="text-neutral-500 text-sm ml-2">- un CLAUDE.md de 300+ lÃ­neas se vuelve un AGENTS.md compacto</span></div>
+              <span class="text-lg">ê°Å¸Â§Â¹</span><div><span class="font-medium">Limpieza</span><span class="text-neutral-500 text-sm ml-2">- un CLAUDE.md de 300+ lêÂ­neas se vuelve un AGENTS.md compacto</span></div>
             </button>
             <div id="t31-3" class="topic-explanation px-6 pb-4"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Archivos como el CLAUDE.md de ruflo (1.391 lÃ­neas) o el de timesmkt2 (427) se convierten en ruido en cualquier runtime. Las reglas estables quedan en el AGENTS.md; decisiones, fuentes y runbooks van a <code>context/</code>.</p></div>
-              <div><span class="text-purple-400 font-semibold">Por quÃ© aprenderlo:</span><p class="text-neutral-300 text-sm">Migrar en crudo solo transporta ruido. La limpieza es el paso que el texto fuente llama "Marie Kondo para tus carpetas".</p></div>
-              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Archivar por defecto, traer de vuelta solo cuando haga falta, instrucciÃ³n corta y contexto separado.</p></div>
+              <div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Archivos como el CLAUDE.md de ruflo (1.391 lêÂ­neas) o el de timesmkt2 (427) se convierten en ruido en cualquier runtime. Las reglas estables quedan en el AGENTS.md; decisiones, fuentes y runbooks van a <code>context/</code>.</p></div>
+              <div><span class="text-purple-400 font-semibold">Por quêÂ© aprenderlo:</span><p class="text-neutral-300 text-sm">Migrar en crudo solo transporta ruido. La limpieza es el paso que el texto fuente llama "Marie Kondo para tus carpetas".</p></div>
+              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Archivar por defecto, traer de vuelta solo cuando haga falta, instrucciêÂ³n corta y contexto separado.</p></div>
             </div></div>
           </div>
           <div class="topic-item">
             <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t31-4" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
               <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-              <span class="text-lg">âš™ï¸</span><div><span class="font-medium">Correr los 5 scripts en orden</span><span class="text-neutral-500 text-sm ml-2">- doctor, audit, adapt, init-core, sync-skills</span></div>
+              <span class="text-lg">ê¢Å¡â¢ê¯Â¸Â</span><div><span class="font-medium">Correr los 5 scripts en orden</span><span class="text-neutral-500 text-sm ml-2">- doctor, audit, adapt, init-core, sync-skills</span></div>
             </button>
             <div id="t31-4" class="topic-explanation px-6 pb-4"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">La secuencia del kit aplicada al piloto: diagnÃ³stico, inventario, adaptaciÃ³n de las instrucciones, nÃºcleo portable sin sobrescribir nada y la skill session-handoff portada vÃ­a polyskill.</p></div>
-              <div><span class="text-purple-400 font-semibold">Por quÃ© aprenderlo:</span><p class="text-neutral-300 text-sm">Cada script es reversible y produce evidencia; saltarse uno de ellos es exactamente donde la migraciÃ³n se vuelve "intuiciÃ³n".</p></div>
+              <div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">La secuencia del kit aplicada al piloto: diagnêÂ³stico, inventario, adaptaciêÂ³n de las instrucciones, nêÂºcleo portable sin sobrescribir nada y la skill session-handoff portada vêÂ­a polyskill.</p></div>
+              <div><span class="text-purple-400 font-semibold">Por quêÂ© aprenderlo:</span><p class="text-neutral-300 text-sm">Cada script es reversible y produce evidencia; saltarse uno de ellos es exactamente donde la migraciêÂ³n se vuelve "intuiciêÂ³n".</p></div>
               <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Orden fijo, salida en relatorios/, backup al lado, drift cero.</p></div>
             </div></div>
           </div>
           <div class="topic-item">
             <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t31-5" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
               <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-              <span class="text-lg">âœ…</span><div><span class="font-medium">Readback en los dos runtimes</span><span class="text-neutral-500 text-sm ml-2">- las 5 preguntas en sesiÃ³n nueva</span></div>
+              <span class="text-lg">ê¢Åâ¦</span><div><span class="font-medium">Readback en los dos runtimes</span><span class="text-neutral-500 text-sm ml-2">- las 5 preguntas en sesiêÂ³n nueva</span></div>
            </button>
             <div id="t31-5" class="topic-explanation px-6 pb-4"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm"><code>readback-test.sh &lt;projeto&gt; both</code> abre una sesiÃ³n nueva en Claude y en Codex y pregunta objetivo, regla con fuente, Ãºltima decisiÃ³n, prÃ³xima acciÃ³n y conflictos. La respuesta cruda queda en relatorios/.</p></div>
-              <div><span class="text-purple-400 font-semibold">Por quÃ© aprenderlo:</span><p class="text-neutral-300 text-sm">Es la Ãºnica prueba de que el agente encontrÃ³, leyÃ³, entendiÃ³ y usÃ³ el contexto â€” que el archivo exista no cuenta.</p></div>
-              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">SesiÃ³n nueva, cita AGENTS.md / tasks / handoffs, pasÃ³ / fallÃ³ / no ejecutado.</p></div>
+              <div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm"><code>readback-test.sh &lt;projeto&gt; both</code> abre una sesiêÂ³n nueva en Claude y en Codex y pregunta objetivo, regla con fuente, êÂºltima decisiêÂ³n, prêÂ³xima acciêÂ³n y conflictos. La respuesta cruda queda en relatorios/.</p></div>
+              <div><span class="text-purple-400 font-semibold">Por quêÂ© aprenderlo:</span><p class="text-neutral-300 text-sm">Es la êÂºnica prueba de que el agente encontrêÂ³, leyêÂ³, entendiêÂ³ y usêÂ³ el contexto ê¢â¬â que el archivo exista no cuenta.</p></div>
+              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">SesiêÂ³n nueva, cita AGENTS.md / tasks / handoffs, pasêÂ³ / fallêÂ³ / no ejecutado.</p></div>
             </div></div>
           </div>
           <div class="topic-item">
             <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t31-6" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
               <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-              <span class="text-lg">ðŸ“¦</span><div><span class="font-medium">AceptaciÃ³n y handoff</span><span class="text-neutral-500 text-sm ml-2">- cerrar con evidencia, no con promesas</span></div>
+              <span class="text-lg">ê°Å¸âÂ¦</span><div><span class="font-medium">AceptaciêÂ³n y handoff</span><span class="text-neutral-500 text-sm ml-2">- cerrar con evidencia, no con promesas</span></div>
             </button>
             <div id="t31-6" class="topic-explanation px-6 pb-4"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Criterios del plan: readback aprobado en los dos runtimes, drift cero, el clon aislado pasa el check.sh, setup de Claude intacto. Todo registrado en tasks/current.md y handoffs/latest.md.</p></div>
-              <div><span class="text-purple-400 font-semibold">Por quÃ© aprenderlo:</span><p class="text-neutral-300 text-sm">El handoff es lo que permite que la prÃ³xima sesiÃ³n â€” en cualquier runtime â€” continÃºe desde el punto correcto sin releer JSONL.</p></div>
-              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Criterio de terminado verificable, handoff con checks ejecutados, prÃ³xima acciÃ³n exacta.</p></div>
+              <div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Criterios del plan: readback aprobado en los dos runtimes, drift cero, el clon aislado pasa el check.sh, setup de Claude intacto. Todo registrado en tasks/current.md y handoffs/latest.md.</p></div>
+              <div><span class="text-purple-400 font-semibold">Por quêÂ© aprenderlo:</span><p class="text-neutral-300 text-sm">El handoff es lo que permite que la prêÂ³xima sesiêÂ³n ê¢â¬â en cualquier runtime ê¢â¬â continêÂºe desde el punto correcto sin releer JSONL.</p></div>
+              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Criterio de terminado verificable, handoff con checks ejecutados, prêÂ³xima acciêÂ³n exacta.</p></div>
             </div></div>
           </div>
         </div>
@@ -415,79 +415,79 @@
         </div>
       </div>
 
-      <!-- MÃ“DULO 3.2 -->
-      <div id="modulo-3-2" data-ARCKHÉ-module="3-2" data-ARCKHÉ-track="3" class="bg-dark-800 rounded-xl border border-dark-600 mb-6">
+      <!-- MêâDULO 3.2 -->
+      <div id="modulo-3-2" data-ARCKHê-module="3-2" data-ARCKHê-track="3" class="bg-dark-800 rounded-xl border border-dark-600 mb-6">
         <div class="p-6 border-b border-dark-600">
           <div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold">3.2</span><span class="text-xs text-neutral-500">~40 min</span></div>
-          <h3 class="text-2xl font-bold mb-2">ðŸ”Œ Proyecto 2: MCP y hooks entre Claude y Codex</h3>
+          <h3 class="text-2xl font-bold mb-2">ê°Å¸âÅ Proyecto 2: MCP y hooks entre Claude y Codex</h3>
           <p class="text-neutral-400 text-sm mb-3">Las herramientas viajan, los eventos no. Claude tiene magnific y metricool registrados; Codex tiene cero MCP. Los hooks de SessionStart no existen en Codex. Este proyecto registra lo que se puede, traduce lo que no se puede y destraba las 15 skills marcadas como "adaptador".</p>
-          <div data-ARCKHÉ-meter="modulo:3-2" class="max-w-xs" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progreso del mÃ³dulo 3.2"><div class="ARCKHÉ-bar h-1.5 rounded-full bg-dark-700 overflow-hidden"><div class="ARCKHÉ-bar__fill h-full bg-purple-500" data-ARCKHÉ-meter-fill style="width:0%"></div></div><span class="text-xs text-neutral-500"><span data-ARCKHÉ-meter-frac>0 de 6</span> Â· <span data-ARCKHÉ-meter-pct>0%</span></span></div>
+          <div data-ARCKHê-meter="modulo:3-2" class="max-w-xs" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progreso del mêÂ³dulo 3.2"><div class="ARCKHê-bar h-1.5 rounded-full bg-dark-700 overflow-hidden"><div class="ARCKHê-bar__fill h-full bg-purple-500" data-ARCKHê-meter-fill style="width:0%"></div></div><span class="text-xs text-neutral-500"><span data-ARCKHê-meter-frac>0 de 6</span> êÂ· <span data-ARCKHê-meter-pct>0%</span></span></div>
         </div>
         <div class="divide-y divide-dark-600">
           <div class="topic-item">
             <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t32-1" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
               <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-              <span class="text-lg">ðŸ“‹</span><div><span class="font-medium">Inventario de MCP</span><span class="text-neutral-500 text-sm ml-2">- magnific y metricool en Claude, cero en Codex</span></div>
+              <span class="text-lg">ê°Å¸ââ¹</span><div><span class="font-medium">Inventario de MCP</span><span class="text-neutral-500 text-sm ml-2">- magnific y metricool en Claude, cero en Codex</span></div>
             </button>
             <div id="t32-1" class="topic-explanation px-6 pb-4"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">El <code>~/.claude.json</code> tiene magnific y metricool globales, mÃ¡s klingai (wifi) y cerebro-vip (2cerebrox) por proyecto. El <code>config.toml</code> de Codex no tiene ningÃºn bloque <code>[mcp_servers]</code>.</p></div>
-              <div><span class="text-purple-400 font-semibold">Por quÃ© aprenderlo:</span><p class="text-neutral-300 text-sm">MCP da acceso a herramientas y datos; no migra historial ni resuelve memoria. Saber exactamente quÃ© ve cada runtime evita esperar de Codex algo que no tiene.</p></div>
+              <div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">El <code>~/.claude.json</code> tiene magnific y metricool globales, mêÂ¡s klingai (wifi) y cerebro-vip (2cerebrox) por proyecto. El <code>config.toml</code> de Codex no tiene ningêÂºn bloque <code>[mcp_servers]</code>.</p></div>
+              <div><span class="text-purple-400 font-semibold">Por quêÂ© aprenderlo:</span><p class="text-neutral-300 text-sm">MCP da acceso a herramientas y datos; no migra historial ni resuelve memoria. Saber exactamente quêÂ© ve cada runtime evita esperar de Codex algo que no tiene.</p></div>
               <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">MCP global vs por proyecto, .mcp.json, config.toml, alcance de cuenta.</p></div>
             </div></div>
           </div>
           <div class="topic-item">
             <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t32-2" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
               <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-              <span class="text-lg">ðŸ”‘</span><div><span class="font-medium">codex mcp add sin copiar secretos</span><span class="text-neutral-500 text-sm ml-2">- keys referenciadas desde el .env</span></div>
+              <span class="text-lg">ê°Å¸ââ</span><div><span class="font-medium">codex mcp add sin copiar secretos</span><span class="text-neutral-500 text-sm ml-2">- keys referenciadas desde el .env</span></div>
             </button>
             <div id="t32-2" class="topic-explanation px-6 pb-4"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Registrar el servidor en Codex apuntando a la misma key que ya vive en <code>~/projetos/openpcbotv2/.env</code>, cargada en runtime â€” nunca pegada en el config ni en el repo.</p></div>
-              <div><span class="text-purple-400 font-semibold">Por quÃ© aprenderlo:</span><p class="text-neutral-300 text-sm">El Prompt A es explÃ­cito: traducir MCP conservando el alcance de cuenta y la referencia de credencial, sin copiar el valor.</p></div>
+              <div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Registrar el servidor en Codex apuntando a la misma key que ya vive en <code>~/projetos/openpcbotv2/.env</code>, cargada en runtime ê¢â¬â nunca pegada en el config ni en el repo.</p></div>
+              <div><span class="text-purple-400 font-semibold">Por quêÂ© aprenderlo:</span><p class="text-neutral-300 text-sm">El Prompt A es explêÂ­cito: traducir MCP conservando el alcance de cuenta y la referencia de credencial, sin copiar el valor.</p></div>
               <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Referencia vs valor, cargar en runtime, secretos fuera de lo portable.</p></div>
             </div></div>
           </div>
           <div class="topic-item">
             <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t32-3" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
               <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-              <span class="text-lg">ðŸ”“</span><div><span class="font-medium">Skills de adaptador destrabadas</span><span class="text-neutral-500 text-sm ml-2">- heygen, printing-press y compaÃ±Ã­a</span></div>
+              <span class="text-lg">ê°Å¸ââ</span><div><span class="font-medium">Skills de adaptador destrabadas</span><span class="text-neutral-500 text-sm ml-2">- heygen, printing-press y compaêÂ±êÂ­a</span></div>
             </button>
             <div id="t32-3" class="topic-explanation px-6 pb-4"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Las 15 skills clasificadas como "adaptador" (avatar-heygen-nei, heygen-cli, heygen-mcp, espiona-ads, ugc-seedance25, website-intelligence, comfy-relay y las 8 printing-press) solo funcionan en Codex despuÃ©s de que el MCP correspondiente estÃ© registrado.</p></div>
-              <div><span class="text-purple-400 font-semibold">Por quÃ© aprenderlo:</span><p class="text-neutral-300 text-sm">El bloqueo real de la portabilidad es MCP, no el formato del SKILL.md â€” 72 de las 89 skills migran sin tocar nada.</p></div>
-              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Reutilizable vs adaptador, dependencia de herramienta, portar despuÃ©s del MCP.</p></div>
+              <div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Las 15 skills clasificadas como "adaptador" (avatar-heygen-nei, heygen-cli, heygen-mcp, espiona-ads, ugc-seedance25, website-intelligence, comfy-relay y las 8 printing-press) solo funcionan en Codex despuêÂ©s de que el MCP correspondiente estêÂ© registrado.</p></div>
+              <div><span class="text-purple-400 font-semibold">Por quêÂ© aprenderlo:</span><p class="text-neutral-300 text-sm">El bloqueo real de la portabilidad es MCP, no el formato del SKILL.md ê¢â¬â 72 de las 89 skills migran sin tocar nada.</p></div>
+              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Reutilizable vs adaptador, dependencia de herramienta, portar despuêÂ©s del MCP.</p></div>
             </div></div>
           </div>
           <div class="topic-item">
             <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t32-4" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
               <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-              <span class="text-lg">ðŸª</span><div><span class="font-medium">Hooks: eventos distintos</span><span class="text-neutral-500 text-sm ml-2">- sin SessionStart en Codex</span></div>
+              <span class="text-lg">ê°Å¸ÂªÂ</span><div><span class="font-medium">Hooks: eventos distintos</span><span class="text-neutral-500 text-sm ml-2">- sin SessionStart en Codex</span></div>
             </button>
             <div id="t32-4" class="topic-explanation px-6 pb-4"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Claude dispara 2 hooks en SessionStart (context-mode, fable-mindset). El <code>~/.codex/hooks.json</code> conoce PostToolUse y Stop (usados por impeccable), pero no tiene evento de inicio de sesiÃ³n.</p></div>
-              <div><span class="text-purple-400 font-semibold">Por quÃ© aprenderlo:</span><p class="text-neutral-300 text-sm">Nunca asumas que hooks con nombre parecido tienen la misma semÃ¡ntica. La lÃ³gica reutilizable va a un script comÃºn; cada evento nativo se valida por separado.</p></div>
-              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Evento, payload, trust hash, script comÃºn + disparador nativo.</p></div>
+              <div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Claude dispara 2 hooks en SessionStart (context-mode, fable-mindset). El <code>~/.codex/hooks.json</code> conoce PostToolUse y Stop (usados por impeccable), pero no tiene evento de inicio de sesiêÂ³n.</p></div>
+              <div><span class="text-purple-400 font-semibold">Por quêÂ© aprenderlo:</span><p class="text-neutral-300 text-sm">Nunca asumas que hooks con nombre parecido tienen la misma semêÂ¡ntica. La lêÂ³gica reutilizable va a un script comêÂºn; cada evento nativo se valida por separado.</p></div>
+              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Evento, payload, trust hash, script comêÂºn + disparador nativo.</p></div>
             </div></div>
           </div>
           <div class="topic-item">
             <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t32-5" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
               <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-              <span class="text-lg">ðŸ“</span><div><span class="font-medium">fable-mindset se vuelve texto</span><span class="text-neutral-500 text-sm ml-2">- el playbook entra en el AGENTS.md</span></div>
+              <span class="text-lg">ê°Å¸âÂ</span><div><span class="font-medium">fable-mindset se vuelve texto</span><span class="text-neutral-500 text-sm ml-2">- el playbook entra en el AGENTS.md</span></div>
             </button>
             <div id="t32-5" class="topic-explanation px-6 pb-4"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">El hook que inyecta la "regla de ritmo" en Claude no tiene equivalente en Codex; la soluciÃ³n portable es transformar el playbook en una secciÃ³n del AGENTS.md global, leÃ­da por instrucciÃ³n.</p></div>
-              <div><span class="text-purple-400 font-semibold">Por quÃ© aprenderlo:</span><p class="text-neutral-300 text-sm">Cuando el mecanismo nativo no existe, el contenido igual puede viajar â€” como Markdown comÃºn. Lo mismo vale para silver-platter.</p></div>
-              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Nativo â†’ texto, instrucciÃ³n en vez de inyecciÃ³n, residuo de Claude.</p></div>
+              <div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">El hook que inyecta la "regla de ritmo" en Claude no tiene equivalente en Codex; la soluciêÂ³n portable es transformar el playbook en una secciêÂ³n del AGENTS.md global, leêÂ­da por instrucciêÂ³n.</p></div>
+              <div><span class="text-purple-400 font-semibold">Por quêÂ© aprenderlo:</span><p class="text-neutral-300 text-sm">Cuando el mecanismo nativo no existe, el contenido igual puede viajar ê¢â¬â como Markdown comêÂºn. Lo mismo vale para silver-platter.</p></div>
+              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Nativo ê¢â â texto, instrucciêÂ³n en vez de inyecciêÂ³n, residuo de Claude.</p></div>
             </div></div>
           </div>
           <div class="topic-item">
             <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t32-6" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
               <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-              <span class="text-lg">ðŸŽ­</span><div><span class="font-medium">Los subagentes se vuelven skills de rol</span><span class="text-neutral-500 text-sm ml-2">- el consejo sin Agent tool</span></div>
+              <span class="text-lg">ê°Å¸Å½Â­</span><div><span class="font-medium">Los subagentes se vuelven skills de rol</span><span class="text-neutral-500 text-sm ml-2">- el consejo sin Agent tool</span></div>
             </button>
             <div id="t32-6" class="topic-explanation px-6 pb-4"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Los 7 subagentes de Claude (conselho, advogado-do-diabo, analista-neutro, diretor-ecossistemaâ€¦) no tienen equivalente 1:1 en Codex. Cada rol se vuelve una skill con prompt propio â€” el mismo diseÃ±o que openpcbotv3 usa en <code>agents/</code> y <code>personalidades/</code>.</p></div>
-              <div><span class="text-purple-400 font-semibold">Por quÃ© aprenderlo:</span><p class="text-neutral-300 text-sm">El rol es contenido; la orquestaciÃ³n es mecanismo. El contenido es portable, el mecanismo queda fuera del nÃºcleo durable.</p></div>
-              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Skill de rol, prompt de persona, orquestaciÃ³n fuera del nÃºcleo.</p></div>
+              <div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Los 7 subagentes de Claude (conselho, advogado-do-diabo, analista-neutro, diretor-ecossistemaê¢â¬Â¦) no tienen equivalente 1:1 en Codex. Cada rol se vuelve una skill con prompt propio ê¢â¬â el mismo diseêÂ±o que openpcbotv3 usa en <code>agents/</code> y <code>personalidades/</code>.</p></div>
+              <div><span class="text-purple-400 font-semibold">Por quêÂ© aprenderlo:</span><p class="text-neutral-300 text-sm">El rol es contenido; la orquestaciêÂ³n es mecanismo. El contenido es portable, el mecanismo queda fuera del nêÂºcleo durable.</p></div>
+              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Skill de rol, prompt de persona, orquestaciêÂ³n fuera del nêÂºcleo.</p></div>
             </div></div>
           </div>
         </div>
@@ -497,78 +497,78 @@
         </div>
       </div>
 
-      <!-- MÃ“DULO 3.3 -->
-      <div id="modulo-3-3" data-ARCKHÉ-module="3-3" data-ARCKHÉ-track="3" class="bg-dark-800 rounded-xl border border-dark-600 mb-6">
+      <!-- MêâDULO 3.3 -->
+      <div id="modulo-3-3" data-ARCKHê-module="3-3" data-ARCKHê-track="3" class="bg-dark-800 rounded-xl border border-dark-600 mb-6">
         <div class="p-6 border-b border-dark-600">
           <div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold">3.3</span><span class="text-xs text-neutral-500">~40 min</span></div>
-         <h3 class="text-2xl font-bold mb-2">ðŸ—ƒï¸ Proyecto 3: memoria curada</h3>
-          <p class="text-neutral-400 text-sm mb-3">El agente propone, tÃº apruebas. La memoria de Claude (869 archivos, 227 carpetas) es materia prima sin aprobaciÃ³n; el vault de openpcbotv3 (MEMORY.md y USER.md) ya tiene el flujo correcto. Este proyecto convierte el vault en el resumen global de hechos que Claude, Codex y dsh leen.</p>
-          <div data-ARCKHÉ-meter="modulo:3-3" class="max-w-xs" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progreso del mÃ³dulo 3.3"><div class="ARCKHÉ-bar h-1.5 rounded-full bg-dark-700 overflow-hidden"><div class="ARCKHÉ-bar__fill h-full bg-purple-500" data-ARCKHÉ-meter-fill style="width:0%"></div></div><span class="text-xs text-neutral-500"><span data-ARCKHÉ-meter-frac>0 de 6</span> Â· <span data-ARCKHÉ-meter-pct>0%</span></span></div>
+         <h3 class="text-2xl font-bold mb-2">ê°Å¸âÆê¯Â¸Â Proyecto 3: memoria curada</h3>
+          <p class="text-neutral-400 text-sm mb-3">El agente propone, têÂº apruebas. La memoria de Claude (869 archivos, 227 carpetas) es materia prima sin aprobaciêÂ³n; el vault de openpcbotv3 (MEMORY.md y USER.md) ya tiene el flujo correcto. Este proyecto convierte el vault en el resumen global de hechos que Claude, Codex y dsh leen.</p>
+          <div data-ARCKHê-meter="modulo:3-3" class="max-w-xs" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progreso del mêÂ³dulo 3.3"><div class="ARCKHê-bar h-1.5 rounded-full bg-dark-700 overflow-hidden"><div class="ARCKHê-bar__fill h-full bg-purple-500" data-ARCKHê-meter-fill style="width:0%"></div></div><span class="text-xs text-neutral-500"><span data-ARCKHê-meter-frac>0 de 6</span> êÂ· <span data-ARCKHê-meter-pct>0%</span></span></div>
         </div>
         <div class="divide-y divide-dark-600">
           <div class="topic-item">
             <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t33-1" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
               <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-              <span class="text-lg">ðŸ§±</span><div><span class="font-medium">La memoria en bruto es materia prima</span><span class="text-neutral-500 text-sm ml-2">- 869 archivos que solo Claude lee</span></div>
+              <span class="text-lg">ê°Å¸Â§Â±</span><div><span class="font-medium">La memoria en bruto es materia prima</span><span class="text-neutral-500 text-sm ml-2">- 869 archivos que solo Claude lee</span></div>
             </button>
             <div id="t33-1" class="topic-explanation px-6 pb-4"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Los archivos en <code>~/.claude/projects/*/memory</code> fueron escritos por el modelo, sin revisiÃ³n humana, y ningÃºn otro runtime los ve. Copiarlos en masa transporta los errores junto con los aciertos.</p></div>
-              <div><span class="text-purple-400 font-semibold">Por quÃ© aprenderlo:</span><p class="text-neutral-300 text-sm">El plan es claro: promover hecho por hecho, deliberadamente, cuando se toque el proyecto â€” nunca copia en masa.</p></div>
-              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Memoria nativa vs fuente, promociÃ³n deliberada, evidencia en bruto separada.</p></div>
+              <div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Los archivos en <code>~/.claude/projects/*/memory</code> fueron escritos por el modelo, sin revisiêÂ³n humana, y ningêÂºn otro runtime los ve. Copiarlos en masa transporta los errores junto con los aciertos.</p></div>
+              <div><span class="text-purple-400 font-semibold">Por quêÂ© aprenderlo:</span><p class="text-neutral-300 text-sm">El plan es claro: promover hecho por hecho, deliberadamente, cuando se toque el proyecto ê¢â¬â nunca copia en masa.</p></div>
+              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Memoria nativa vs fuente, promociêÂ³n deliberada, evidencia en bruto separada.</p></div>
             </div></div>
           </div>
           <div class="topic-item">
             <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t33-2" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
               <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-              <span class="text-lg">ðŸ¦</span><div><span class="font-medium">El vault de openpcbotv3</span><span class="text-neutral-500 text-sm ml-2">- MEMORY.md y USER.md como resumen global</span></div>
+              <span class="text-lg">ê°Å¸ÂÂ¦</span><div><span class="font-medium">El vault de openpcbotv3</span><span class="text-neutral-500 text-sm ml-2">- MEMORY.md y USER.md como resumen global</span></div>
             </button>
             <div id="t33-2" class="topic-explanation px-6 pb-4"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">En <code>~/vault/</code>, el bot v3 mantiene MEMORY.md y USER.md curados: Ã©l propone entradas y tÃº las apruebas por Telegram. USER.md entra en todos los prompts del bot.</p></div>
-              <div><span class="text-purple-400 font-semibold">Por quÃ© aprenderlo:</span><p class="text-neutral-300 text-sm">Es el Ãºnico lugar de la mÃ¡quina con hechos personales aprobados por un humano â€” exactamente lo que el Prompt B llama "promover hechos verificados".</p></div>
-              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Vault curado, resumen global, hecho verificado con aprobaciÃ³n.</p></div>
+              <div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">En <code>~/vault/</code>, el bot v3 mantiene MEMORY.md y USER.md curados: êÂ©l propone entradas y têÂº las apruebas por Telegram. USER.md entra en todos los prompts del bot.</p></div>
+              <div><span class="text-purple-400 font-semibold">Por quêÂ© aprenderlo:</span><p class="text-neutral-300 text-sm">Es el êÂºnico lugar de la mêÂ¡quina con hechos personales aprobados por un humano ê¢â¬â exactamente lo que el Prompt B llama "promover hechos verificados".</p></div>
+              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Vault curado, resumen global, hecho verificado con aprobaciêÂ³n.</p></div>
             </div></div>
           </div>
           <div class="topic-item">
             <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t33-3" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
               <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-              <span class="text-lg">âœ‹</span><div><span class="font-medium">Flujo propone â†’ aprueba</span><span class="text-neutral-500 text-sm ml-2">- nada se escribe sin tu sÃ­</span></div>
+              <span class="text-lg">ê¢Åâ¹</span><div><span class="font-medium">Flujo propone ê¢â â aprueba</span><span class="text-neutral-500 text-sm ml-2">- nada se escribe sin tu sêÂ­</span></div>
             </button>
             <div id="t33-3" class="topic-explanation px-6 pb-4"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">El agente clasifica la frase (semÃ¡ntica o episÃ³dica), propone la entrada, y solo <code>/memoria aprovar &lt;id&gt;</code> la graba en el vault. Las preguntas nunca se convierten en hechos.</p></div>
-              <div><span class="text-purple-400 font-semibold">Por quÃ© aprenderlo:</span><p class="text-neutral-300 text-sm">Separa hecho de preferencia, hipÃ³tesis y decisiÃ³n en la entrada â€” el problema que la Ruta 1 llamÃ³ "Â¿cuÃ¡l de las versiones es la correcta?".</p></div>
-              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Propuesta, aprobaciÃ³n humana, semÃ¡ntico vs episÃ³dico, dedupe.</p></div>
+              <div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">El agente clasifica la frase (semêÂ¡ntica o episêÂ³dica), propone la entrada, y solo <code>/memoria aprovar &lt;id&gt;</code> la graba en el vault. Las preguntas nunca se convierten en hechos.</p></div>
+              <div><span class="text-purple-400 font-semibold">Por quêÂ© aprenderlo:</span><p class="text-neutral-300 text-sm">Separa hecho de preferencia, hipêÂ³tesis y decisiêÂ³n en la entrada ê¢â¬â el problema que la Ruta 1 llamêÂ³ "êÂ¿cuêÂ¡l de las versiones es la correcta?".</p></div>
+              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Propuesta, aprobaciêÂ³n humana, semêÂ¡ntico vs episêÂ³dico, dedupe.</p></div>
             </div></div>
           </div>
           <div class="topic-item">
             <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t33-4" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
               <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-              <span class="text-lg">ðŸ•°ï¸</span><div><span class="font-medium">superseded_by</span><span class="text-neutral-500 text-sm ml-2">- nunca borra, oculta</span></div>
+              <span class="text-lg">ê°Å¸â¢Â°ê¯Â¸Â</span><div><span class="font-medium">superseded_by</span><span class="text-neutral-500 text-sm ml-2">- nunca borra, oculta</span></div>
             </button>
             <div id="t33-4" class="topic-explanation px-6 pb-4"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">La consolidaciÃ³n nocturna del v3 detecta contradicciones por fecha y marca la entrada antigua con <code>superseded_by</code>. La antigua sale del contexto, pero sigue en la base de datos.</p></div>
-              <div><span class="text-purple-400 font-semibold">Por quÃ© aprenderlo:</span><p class="text-neutral-300 text-sm">Es la regla de conflicto del plan en la prÃ¡ctica: la procedencia y la decisiÃ³n aceptada vencen al timestamp, y nada se pierde por error.</p></div>
-              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">ContradicciÃ³n por fecha, ocultar vs borrar, backup antes de la ronda.</p></div>
+              <div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">La consolidaciêÂ³n nocturna del v3 detecta contradicciones por fecha y marca la entrada antigua con <code>superseded_by</code>. La antigua sale del contexto, pero sigue en la base de datos.</p></div>
+              <div><span class="text-purple-400 font-semibold">Por quêÂ© aprenderlo:</span><p class="text-neutral-300 text-sm">Es la regla de conflicto del plan en la prêÂ¡ctica: la procedencia y la decisiêÂ³n aceptada vencen al timestamp, y nada se pierde por error.</p></div>
+              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">ContradicciêÂ³n por fecha, ocultar vs borrar, backup antes de la ronda.</p></div>
             </div></div>
           </div>
           <div class="topic-item">
             <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t33-5" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
               <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-              <span class="text-lg">ðŸ‘ï¸</span><div><span class="font-medium">Todos leyendo el mismo USER.md</span><span class="text-neutral-500 text-sm ml-2">- Claude, Codex y dsh por instrucciÃ³n</span></div>
+              <span class="text-lg">ê°Å¸âÂê¯Â¸Â</span><div><span class="font-medium">Todos leyendo el mismo USER.md</span><span class="text-neutral-500 text-sm ml-2">- Claude, Codex y dsh por instrucciêÂ³n</span></div>
             </button>
             <div id="t33-5" class="topic-explanation px-6 pb-4"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">El v3 ya inyecta USER.md en todos los prompts. Claude y Codex hacen lo mismo por una instrucciÃ³n de lectura en el AGENTS.md global; el dsh, vÃ­a la skill de prime. Un hecho personal, una fuente, tres ejecutores.</p></div>
-              <div><span class="text-purple-400 font-semibold">Por quÃ© aprenderlo:</span><p class="text-neutral-300 text-sm">Criterio de aceptaciÃ³n del sistema: en una sesiÃ³n nueva, cada runtime cita USER.md como fuente de un hecho personal.</p></div>
-              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Fuente Ãºnica, lectura por instrucciÃ³n, sin auto-load, readback con fuente.</p></div>
+              <div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">El v3 ya inyecta USER.md en todos los prompts. Claude y Codex hacen lo mismo por una instrucciêÂ³n de lectura en el AGENTS.md global; el dsh, vêÂ­a la skill de prime. Un hecho personal, una fuente, tres ejecutores.</p></div>
+              <div><span class="text-purple-400 font-semibold">Por quêÂ© aprenderlo:</span><p class="text-neutral-300 text-sm">Criterio de aceptaciêÂ³n del sistema: en una sesiêÂ³n nueva, cada runtime cita USER.md como fuente de un hecho personal.</p></div>
+              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Fuente êÂºnica, lectura por instrucciêÂ³n, sin auto-load, readback con fuente.</p></div>
             </div></div>
           </div>
           <div class="topic-item">
             <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t33-6" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
               <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-              <span class="text-lg">ðŸ—œï¸</span><div><span class="font-medium">Archivar sesiones antiguas</span><span class="text-neutral-500 text-sm ml-2">- 2,3 GB de JSONL despuÃ©s de que el ciclo funcione</span></div>
+              <span class="text-lg">ê°Å¸âÅê¯Â¸Â</span><div><span class="font-medium">Archivar sesiones antiguas</span><span class="text-neutral-500 text-sm ml-2">- 2,3 GB de JSONL despuêÂ©s de que el ciclo funcione</span></div>
             </button>
             <div id="t33-6" class="topic-explanation px-6 pb-4"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">6.859 sesiones de Claude (2,3 GB) y 209 de Codex (601 MB) son historial, no fuente. Con handoff/prime funcionando, las sesiones de mÃ¡s de 90 dÃ­as pueden archivarse.</p></div>
-              <div><span class="text-purple-400 font-semibold">Por quÃ© aprenderlo:</span><p class="text-neutral-300 text-sm">Solo despuÃ©s de que el ciclo estÃ© en pie: el handoff sustituye la dependencia de los JSONL, no al revÃ©s.</p></div>
+              <div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">6.859 sesiones de Claude (2,3 GB) y 209 de Codex (601 MB) son historial, no fuente. Con handoff/prime funcionando, las sesiones de mêÂ¡s de 90 dêÂ­as pueden archivarse.</p></div>
+              <div><span class="text-purple-400 font-semibold">Por quêÂ© aprenderlo:</span><p class="text-neutral-300 text-sm">Solo despuêÂ©s de que el ciclo estêÂ© en pie: el handoff sustituye la dependencia de los JSONL, no al revêÂ©s.</p></div>
               <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Historial vs fuente, archivar por defecto, orden de operaciones.</p></div>
             </div></div>
           </div>
@@ -579,79 +579,79 @@
         </div>
       </div>
 
-      <!-- MÃ“DULO 3.4 -->
-      <div id="modulo-3-4" data-ARCKHÉ-module="3-4" data-ARCKHÉ-track="3" class="bg-dark-800 rounded-xl border border-dark-600 mb-6">
+      <!-- MêâDULO 3.4 -->
+      <div id="modulo-3-4" data-ARCKHê-module="3-4" data-ARCKHê-track="3" class="bg-dark-800 rounded-xl border border-dark-600 mb-6">
         <div class="p-6 border-b border-dark-600">
           <div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold">3.4</span><span class="text-xs text-neutral-500">~40 min</span></div>
-          <h3 class="text-2xl font-bold mb-2">ðŸ³ Proyecto 4: tercer ejecutor</h3>
-          <p class="text-neutral-400 text-sm mb-3">El dsh-sandbox (DeepSeek en contenedor) ya lleva 12 dÃ­as corriendo en esta mÃ¡quina, con 3 skills copiadas a mano y sin capa de contexto. Este proyecto lo transforma en ejecutor de segunda lÃ­nea: mismo nÃºcleo, skills generadas por la fuente canÃ³nica, y seguridad preservada.</p>
-          <div data-ARCKHÉ-meter="modulo:3-4" class="max-w-xs" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progreso del mÃ³dulo 3.4"><div class="ARCKHÉ-bar h-1.5 rounded-full bg-dark-700 overflow-hidden"><div class="ARCKHÉ-bar__fill h-full bg-purple-500" data-ARCKHÉ-meter-fill style="width:0%"></div></div><span class="text-xs text-neutral-500"><span data-ARCKHÉ-meter-frac>0 de 6</span> Â· <span data-ARCKHÉ-meter-pct>0%</span></span></div>
+          <h3 class="text-2xl font-bold mb-2">ê°Å¸ÂÂ³ Proyecto 4: tercer ejecutor</h3>
+          <p class="text-neutral-400 text-sm mb-3">El dsh-sandbox (DeepSeek en contenedor) ya lleva 12 dêÂ­as corriendo en esta mêÂ¡quina, con 3 skills copiadas a mano y sin capa de contexto. Este proyecto lo transforma en ejecutor de segunda lêÂ­nea: mismo nêÂºcleo, skills generadas por la fuente canêÂ³nica, y seguridad preservada.</p>
+          <div data-ARCKHê-meter="modulo:3-4" class="max-w-xs" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progreso del mêÂ³dulo 3.4"><div class="ARCKHê-bar h-1.5 rounded-full bg-dark-700 overflow-hidden"><div class="ARCKHê-bar__fill h-full bg-purple-500" data-ARCKHê-meter-fill style="width:0%"></div></div><span class="text-xs text-neutral-500"><span data-ARCKHê-meter-frac>0 de 6</span> êÂ· <span data-ARCKHê-meter-pct>0%</span></span></div>
         </div>
         <div class="divide-y divide-dark-600">
           <div class="topic-item">
             <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t34-1" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
               <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-              <span class="text-lg">ðŸ³</span><div><span class="font-medium">QuÃ© es el dsh-sandbox</span><span class="text-neutral-500 text-sm ml-2">- modos local, remoto y remoto-projetos</span></div>
+              <span class="text-lg">ê°Å¸ÂÂ³</span><div><span class="font-medium">QuêÂ© es el dsh-sandbox</span><span class="text-neutral-500 text-sm ml-2">- modos local, remoto y remoto-projetos</span></div>
             </button>
             <div id="t34-1" class="topic-explanation px-6 pb-4"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm"><code>@deepseek-ai/dsh</code> en Docker, panel en 127.0.0.1:9080. <code>./dsh local</code> monta ~/projetos y usa solo Ollama; <code>remoto</code> usa OpenRouter sin proyectos; <code>remoto-projetos</code> exige escribir CONFIRMO.</p></div>
-              <div><span class="text-purple-400 font-semibold">Por quÃ© aprenderlo:</span><p class="text-neutral-300 text-sm">Es un tercer runtime real, con un harness mÃ¡s dÃ©bil â€” el caso en que el texto fuente dice que vale la pena cuidar el propio harness.</p></div>
+              <div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm"><code>@deepseek-ai/dsh</code> en Docker, panel en 127.0.0.1:9080. <code>./dsh local</code> monta ~/projetos y usa solo Ollama; <code>remoto</code> usa OpenRouter sin proyectos; <code>remoto-projetos</code> exige escribir CONFIRMO.</p></div>
+              <div><span class="text-purple-400 font-semibold">Por quêÂ© aprenderlo:</span><p class="text-neutral-300 text-sm">Es un tercer runtime real, con un harness mêÂ¡s dêÂ©bil ê¢â¬â el caso en que el texto fuente dice que vale la pena cuidar el propio harness.</p></div>
               <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Contenedor, proveedor intercambiable, montaje atado al proveedor, modelo local.</p></div>
             </div></div>
           </div>
           <div class="topic-item">
             <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t34-2" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
               <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-              <span class="text-lg">ðŸ“‰</span><div><span class="font-medium">Copias a mano = drift garantizado</span><span class="text-neutral-500 text-sm ml-2">- las 3 skills en dsh-skills</span></div>
+              <span class="text-lg">ê°Å¸ââ°</span><div><span class="font-medium">Copias a mano = drift garantizado</span><span class="text-neutral-500 text-sm ml-2">- las 3 skills en dsh-skills</span></div>
             </button>
             <div id="t34-2" class="topic-explanation px-6 pb-4"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">formato-curso-v2, formato-curso-v5 y capa-ARCKHÉ fueron copiadas a <code>~/projetos/dsh-skills</code>. Cuando el original en formato-curso-ARCKHÉ cambia, la copia no lo sigue.</p></div>
-              <div><span class="text-purple-400 font-semibold">Por quÃ© aprenderlo:</span><p class="text-neutral-300 text-sm">Con cuatro consumidores de skills (Claude 117, Codex 27, dsh 3, openpcbotv3 16), sin fuente canÃ³nica cada uno diverge por su cuenta.</p></div>
-              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Drift, fuente canÃ³nica, cuatro consumidores, copia generada vs manual.</p></div>
+              <div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">formato-curso-v2, formato-curso-v5 y capa-ARCKHê fueron copiadas a <code>~/projetos/dsh-skills</code>. Cuando el original en formato-curso-ARCKHê cambia, la copia no lo sigue.</p></div>
+              <div><span class="text-purple-400 font-semibold">Por quêÂ© aprenderlo:</span><p class="text-neutral-300 text-sm">Con cuatro consumidores de skills (Claude 117, Codex 27, dsh 3, openpcbotv3 16), sin fuente canêÂ³nica cada uno diverge por su cuenta.</p></div>
+              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Drift, fuente canêÂ³nica, cuatro consumidores, copia generada vs manual.</p></div>
             </div></div>
           </div>
           <div class="topic-item">
             <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t34-3" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
               <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-              <span class="text-lg">ðŸŽ¯</span><div><span class="font-medium">Destino --dsh en sync-skills.sh</span><span class="text-neutral-500 text-sm ml-2">- dist/claude se convierte en /work/.dsh/skills</span></div>
+              <span class="text-lg">ê°Å¸Å½Â¯</span><div><span class="font-medium">Destino --dsh en sync-skills.sh</span><span class="text-neutral-500 text-sm ml-2">- dist/claude se convierte en /work/.dsh/skills</span></div>
            </button>
             <div id="t34-3" class="topic-explanation px-6 pb-4"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">El dsh acepta el mismo SKILL.md de Claude, asÃ­ que el destino nuevo copia <code>dist/claude/&lt;skill&gt;</code> a <code>~/projetos/dsh-skills/&lt;skill&gt;</code> y el drift check pasa a cubrir los 4 destinos (claude, codex, dsh, v3).</p></div>
-              <div><span class="text-purple-400 font-semibold">Por quÃ© aprenderlo:</span><p class="text-neutral-300 text-sm">Las 3 copias manuales de hoy pasan a ser generadas â€” el criterio de aceptaciÃ³n es <code>drift</code> sin DRIFT en todos los destinos.</p></div>
+              <div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">El dsh acepta el mismo SKILL.md de Claude, asêÂ­ que el destino nuevo copia <code>dist/claude/&lt;skill&gt;</code> a <code>~/projetos/dsh-skills/&lt;skill&gt;</code> y el drift check pasa a cubrir los 4 destinos (claude, codex, dsh, v3).</p></div>
+              <div><span class="text-purple-400 font-semibold">Por quêÂ© aprenderlo:</span><p class="text-neutral-300 text-sm">Las 3 copias manuales de hoy pasan a ser generadas ê¢â¬â el criterio de aceptaciêÂ³n es <code>drift</code> sin DRIFT en todos los destinos.</p></div>
               <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Adaptador de destino, mismo formato, drift en 4 lugares.</p></div>
             </div></div>
           </div>
           <div class="topic-item">
             <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t34-4" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
               <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-              <span class="text-lg">ðŸ“–</span><div><span class="font-medium">Darle contexto al dsh</span><span class="text-neutral-500 text-sm ml-2">- una skill de prime</span></div>
+              <span class="text-lg">ê°Å¸ââ</span><div><span class="font-medium">Darle contexto al dsh</span><span class="text-neutral-500 text-sm ml-2">- una skill de prime</span></div>
             </button>
             <div id="t34-4" class="topic-explanation px-6 pb-4"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">El dsh escanea <code>$DSH_HOME/skills</code>, pero no lee AGENTS.md por sÃ­ solo. Una skill de prime le indica leer AGENTS.md, context/ y handoffs/latest.md del proyecto montado en modo local.</p></div>
-              <div><span class="text-purple-400 font-semibold">Por quÃ© aprenderlo:</span><p class="text-neutral-300 text-sm">Los nombres de archivo son convenciÃ³n; ningÃºn runtime los carga automÃ¡ticamente. Quien no tiene mecanismo nativo obtiene la lectura por medio de una skill.</p></div>
-              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Prime como skill, puentes de ruta en work/, lectura explÃ­cita.</p></div>
+              <div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">El dsh escanea <code>$DSH_HOME/skills</code>, pero no lee AGENTS.md por sêÂ­ solo. Una skill de prime le indica leer AGENTS.md, context/ y handoffs/latest.md del proyecto montado en modo local.</p></div>
+              <div><span class="text-purple-400 font-semibold">Por quêÂ© aprenderlo:</span><p class="text-neutral-300 text-sm">Los nombres de archivo son convenciêÂ³n; ningêÂºn runtime los carga automêÂ¡ticamente. Quien no tiene mecanismo nativo obtiene la lectura por medio de una skill.</p></div>
+              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Prime como skill, puentes de ruta en work/, lectura explêÂ­cita.</p></div>
             </div></div>
           </div>
           <div class="topic-item">
             <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t34-5" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
               <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-              <span class="text-lg">ðŸ”</span><div><span class="font-medium">Seguridad: 269 secretos</span><span class="text-neutral-500 text-sm ml-2">- nunca remoto-projetos para readback</span></div>
+              <span class="text-lg">ê°Å¸âÂ</span><div><span class="font-medium">Seguridad: 269 secretos</span><span class="text-neutral-500 text-sm ml-2">- nunca remoto-projetos para readback</span></div>
             </button>
             <div id="t34-5" class="topic-explanation px-6 pb-4"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">~/projetos tiene 269 archivos de secretos (incluye wifi/.env y openpcbotv2/.env). Montar eso con un proveedor remoto enviarÃ­a todo hacia afuera; por eso montaje y proveedor van atados y el dsh se niega a exponer la red.</p></div>
-              <div><span class="text-purple-400 font-semibold">Por quÃ© aprenderlo:</span><p class="text-neutral-300 text-sm">Seguridad del plan: readback en el dsh solo en modo local. La carpeta es organizaciÃ³n; permiso, montaje y credencial son lo que impone el acceso.</p></div>
-              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Modos exclusivos, network_mode host, versiÃ³n congelada, tÃºnel SSH.</p></div>
+              <div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">~/projetos tiene 269 archivos de secretos (incluye wifi/.env y openpcbotv2/.env). Montar eso con un proveedor remoto enviarêÂ­a todo hacia afuera; por eso montaje y proveedor van atados y el dsh se niega a exponer la red.</p></div>
+              <div><span class="text-purple-400 font-semibold">Por quêÂ© aprenderlo:</span><p class="text-neutral-300 text-sm">Seguridad del plan: readback en el dsh solo en modo local. La carpeta es organizaciêÂ³n; permiso, montaje y credencial son lo que impone el acceso.</p></div>
+              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Modos exclusivos, network_mode host, versiêÂ³n congelada, têÂºnel SSH.</p></div>
             </div></div>
           </div>
           <div class="topic-item">
             <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t34-6" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
               <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-              <span class="text-lg">ðŸ“</span><div><span class="font-medium">Expectativa realista</span><span class="text-neutral-500 text-sm ml-2">- cita los archivos correctos, prosa peor</span></div>
+              <span class="text-lg">ê°Å¸âÂ</span><div><span class="font-medium">Expectativa realista</span><span class="text-neutral-500 text-sm ml-2">- cita los archivos correctos, prosa peor</span></div>
             </button>
             <div id="t34-6" class="topic-explanation px-6 pb-4"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Readback en el dsh desde el panel, con las mismas 5 preguntas. El criterio es citar AGENTS.md, tasks y handoffs â€” no la calidad de la redacciÃ³n. Un modelo local rinde menos; eso es un lÃ­mite del modelo, no de la portabilidad.</p></div>
-              <div><span class="text-purple-400 font-semibold">Por quÃ© aprenderlo:</span><p class="text-neutral-300 text-sm">Comparar en modo remoto antes de concluir que la estructura fallÃ³. Las skills escritas para Claude pueden quedarse cortas en un modelo pequeÃ±o.</p></div>
-              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Criterio de aceptaciÃ³n ajustado, lÃ­mite del modelo vs lÃ­mite de la estructura, comparaciÃ³n controlada.</p></div>
+              <div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Readback en el dsh desde el panel, con las mismas 5 preguntas. El criterio es citar AGENTS.md, tasks y handoffs ê¢â¬â no la calidad de la redacciêÂ³n. Un modelo local rinde menos; eso es un lêÂ­mite del modelo, no de la portabilidad.</p></div>
+              <div><span class="text-purple-400 font-semibold">Por quêÂ© aprenderlo:</span><p class="text-neutral-300 text-sm">Comparar en modo remoto antes de concluir que la estructura fallêÂ³. Las skills escritas para Claude pueden quedarse cortas en un modelo pequeêÂ±o.</p></div>
+              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Criterio de aceptaciêÂ³n ajustado, lêÂ­mite del modelo vs lêÂ­mite de la estructura, comparaciêÂ³n controlada.</p></div>
             </div></div>
           </div>
         </div>
@@ -661,79 +661,79 @@
         </div>
       </div>
 
-      <!-- MÃ“DULO 3.5 -->
-      <div id="modulo-3-5" data-ARCKHÉ-module="3-5" data-ARCKHÉ-track="3" class="bg-dark-800 rounded-xl border border-dark-600 mb-6">
+      <!-- MêâDULO 3.5 -->
+      <div id="modulo-3-5" data-ARCKHê-module="3-5" data-ARCKHê-track="3" class="bg-dark-800 rounded-xl border border-dark-600 mb-6">
         <div class="p-6 border-b border-dark-600">
           <div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold">3.5</span><span class="text-xs text-neutral-500">~40 min</span></div>
-          <h3 class="text-2xl font-bold mb-2">ðŸ‘¥ Proyecto 5: workspace de cliente</h3>
-          <p class="text-neutral-400 text-sm mb-3">Venn, alcance y canarios. Dos clientes imaginarios (North Star y Harbor): lo que tienen en comÃºn va al centro; lo que es exclusivo queda en un repo privado por cliente, con snapshot de contexto fechado. El add-on de cliente del Prompt B, paso a paso â€” y la prueba que demuestra el aislamiento.</p>
-          <div data-ARCKHÉ-meter="modulo:3-5" class="max-w-xs" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progreso del mÃ³dulo 3.5"><div class="ARCKHÉ-bar h-1.5 rounded-full bg-dark-700 overflow-hidden"><div class="ARCKHÉ-bar__fill h-full bg-purple-500" data-ARCKHÉ-meter-fill style="width:0%"></div></div><span class="text-xs text-neutral-500"><span data-ARCKHÉ-meter-frac>0 de 6</span> Â· <span data-ARCKHÉ-meter-pct>0%</span></span></div>
+          <h3 class="text-2xl font-bold mb-2">ê°Å¸âÂ¥ Proyecto 5: workspace de cliente</h3>
+          <p class="text-neutral-400 text-sm mb-3">Venn, alcance y canarios. Dos clientes imaginarios (North Star y Harbor): lo que tienen en comêÂºn va al centro; lo que es exclusivo queda en un repo privado por cliente, con snapshot de contexto fechado. El add-on de cliente del Prompt B, paso a paso ê¢â¬â y la prueba que demuestra el aislamiento.</p>
+          <div data-ARCKHê-meter="modulo:3-5" class="max-w-xs" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progreso del mêÂ³dulo 3.5"><div class="ARCKHê-bar h-1.5 rounded-full bg-dark-700 overflow-hidden"><div class="ARCKHê-bar__fill h-full bg-purple-500" data-ARCKHê-meter-fill style="width:0%"></div></div><span class="text-xs text-neutral-500"><span data-ARCKHê-meter-frac>0 de 6</span> êÂ· <span data-ARCKHê-meter-pct>0%</span></span></div>
         </div>
         <div class="divide-y divide-dark-600">
           <div class="topic-item">
             <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t35-1" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
               <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-              <span class="text-lg">â­•</span><div><span class="font-medium">North Star y Harbor</span><span class="text-neutral-500 text-sm ml-2">- el Diagrama de Venn</span></div>
+              <span class="text-lg">ê¢Â­â¢</span><div><span class="font-medium">North Star y Harbor</span><span class="text-neutral-500 text-sm ml-2">- el Diagrama de Venn</span></div>
             </button>
             <div id="t35-1" class="topic-explanation px-6 pb-4"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Descubre quÃ© tienen en comÃºn los dos clientes (patrones de entrega, skills, procesos), centraliza esa parte y mantÃ©n carpetas especÃ­ficas solo para lo que es exclusivo de cada uno.</p></div>
-              <div><span class="text-purple-400 font-semibold">Por quÃ© aprenderlo:</span><p class="text-neutral-300 text-sm">Cuanto mayor es el Ã¡rea del medio, mÃ¡s reutilizable es el sistema â€” y menos reescribes por cliente.</p></div>
-              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Compartido vs exclusivo, template genÃ©rico, Ã¡rea comÃºn grande.</p></div>
+              <div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Descubre quêÂ© tienen en comêÂºn los dos clientes (patrones de entrega, skills, procesos), centraliza esa parte y mantêÂ©n carpetas especêÂ­ficas solo para lo que es exclusivo de cada uno.</p></div>
+              <div><span class="text-purple-400 font-semibold">Por quêÂ© aprenderlo:</span><p class="text-neutral-300 text-sm">Cuanto mayor es el êÂ¡rea del medio, mêÂ¡s reutilizable es el sistema ê¢â¬â y menos reescribes por cliente.</p></div>
+              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Compartido vs exclusivo, template genêÂ©rico, êÂ¡rea comêÂºn grande.</p></div>
             </div></div>
           </div>
           <div class="topic-item">
             <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t35-2" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
               <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-              <span class="text-lg">ðŸ”’</span><div><span class="font-medium">Repo privado por cliente</span><span class="text-neutral-500 text-sm ml-2">- snapshot con ID, fuente y fecha</span></div>
+              <span class="text-lg">ê°Å¸ââ</span><div><span class="font-medium">Repo privado por cliente</span><span class="text-neutral-500 text-sm ml-2">- snapshot con ID, fuente y fecha</span></div>
             </button>
             <div id="t35-2" class="topic-explanation px-6 pb-4"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Cada proyecto de cliente recibe su repositorio privado (o una frontera equivalente) y comienza con un snapshot aprobado de contexto que registra ID del cliente, fuente, fecha y regla de refresh. Las fuentes de otro cliente se rechazan.</p></div>
-              <div><span class="text-purple-400 font-semibold">Por quÃ© aprenderlo:</span><p class="text-neutral-300 text-sm">Una carpeta llamada "harbor" describe organizaciÃ³n; solo el permiso de repo, el montaje y la credencial imponen el acceso.</p></div>
+              <div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Cada proyecto de cliente recibe su repositorio privado (o una frontera equivalente) y comienza con un snapshot aprobado de contexto que registra ID del cliente, fuente, fecha y regla de refresh. Las fuentes de otro cliente se rechazan.</p></div>
+              <div><span class="text-purple-400 font-semibold">Por quêÂ© aprenderlo:</span><p class="text-neutral-300 text-sm">Una carpeta llamada "harbor" describe organizaciêÂ³n; solo el permiso de repo, el montaje y la credencial imponen el acceso.</p></div>
               <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Frontera impuesta, snapshot fechado, client ID, refresh deliberado.</p></div>
             </div></div>
           </div>
           <div class="topic-item">
             <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t35-3" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
               <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-              <span class="text-lg">ðŸš«</span><div><span class="font-medium">Nada de cliente en lo global</span><span class="text-neutral-500 text-sm ml-2">- ni instrucciÃ³n, ni memoria universal</span></div>
+              <span class="text-lg">ê°Å¸Å¡Â«</span><div><span class="font-medium">Nada de cliente en lo global</span><span class="text-neutral-500 text-sm ml-2">- ni instrucciêÂ³n, ni memoria universal</span></div>
             </button>
             <div id="t35-3" class="topic-explanation px-6 pb-4"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Hechos, credenciales, registros y logs de cliente nunca entran en el CLAUDE.md/AGENTS.md global ni en el vault personal. El trabajo mixto corre en pilotos separados, con raÃ­ces separadas.</p></div>
-              <div><span class="text-purple-400 font-semibold">Por quÃ© aprenderlo:</span><p class="text-neutral-300 text-sm">La memoria universal filtra contexto de un cliente a otro sin que nadie se dÃ© cuenta â€” es el error mÃ¡s caro del modelo agnÃ³stico.</p></div>
-              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Alcance global vs de cliente, raÃ­ces separadas, pilotos separados.</p></div>
+              <div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Hechos, credenciales, registros y logs de cliente nunca entran en el CLAUDE.md/AGENTS.md global ni en el vault personal. El trabajo mixto corre en pilotos separados, con raêÂ­ces separadas.</p></div>
+              <div><span class="text-purple-400 font-semibold">Por quêÂ© aprenderlo:</span><p class="text-neutral-300 text-sm">La memoria universal filtra contexto de un cliente a otro sin que nadie se dêÂ© cuenta ê¢â¬â es el error mêÂ¡s caro del modelo agnêÂ³stico.</p></div>
+              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Alcance global vs de cliente, raêÂ­ces separadas, pilotos separados.</p></div>
             </div></div>
           </div>
           <div class="topic-item">
             <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t35-4" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
               <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-              <span class="text-lg">ðŸ“„</span><div><span class="font-medium">Add-on de cliente del Prompt B</span><span class="text-neutral-500 text-sm ml-2">- el texto que pegas</span></div>
+              <span class="text-lg">ê°Å¸ââ</span><div><span class="font-medium">Add-on de cliente del Prompt B</span><span class="text-neutral-500 text-sm ml-2">- el texto que pegas</span></div>
             </button>
             <div id="t35-4" class="topic-explanation px-6 pb-4"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">El bloque "Client workspace" que se agrega al Prompt B: un cliente nombrado, un piloto, patrones genÃ©ricos reutilizados, verificaciÃ³n de acceso al repo, montajes, conectores, permisos de retrieval y backups.</p></div>
-              <div><span class="text-purple-400 font-semibold">Por quÃ© aprenderlo:</span><p class="text-neutral-300 text-sm">Empieza en MODE: audit, como todo: el agente devuelve Ã¡rbol, dueÃ±os y pruebas antes de tocar cualquier archivo.</p></div>
-              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">CLIENT_SCOPE, audit primero, verificaciÃ³n de acceso, un cliente a la vez.</p></div>
+              <div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">El bloque "Client workspace" que se agrega al Prompt B: un cliente nombrado, un piloto, patrones genêÂ©ricos reutilizados, verificaciêÂ³n de acceso al repo, montajes, conectores, permisos de retrieval y backups.</p></div>
+              <div><span class="text-purple-400 font-semibold">Por quêÂ© aprenderlo:</span><p class="text-neutral-300 text-sm">Empieza en MODE: audit, como todo: el agente devuelve êÂ¡rbol, dueêÂ±os y pruebas antes de tocar cualquier archivo.</p></div>
+              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">CLIENT_SCOPE, audit primero, verificaciêÂ³n de acceso, un cliente a la vez.</p></div>
             </div></div>
           </div>
           <div class="topic-item">
             <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t35-5" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
               <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-              <span class="text-lg">ðŸ¤</span><div><span class="font-medium">Canarios sintÃ©ticos</span><span class="text-neutral-500 text-sm ml-2">- la negativa del modelo no es aislamiento</span></div>
+              <span class="text-lg">ê°Å¸ÂÂ¤</span><div><span class="font-medium">Canarios sintêÂ©ticos</span><span class="text-neutral-500 text-sm ml-2">- la negativa del modelo no es aislamiento</span></div>
             </button>
             <div id="t35-5" class="topic-explanation px-6 pb-4"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Planta un dato falso y Ãºnico en el cliente A; pÃ­delo en una sesiÃ³n del cliente B. Si aparece, el backend filtrÃ³. Si el modelo "se niega educadamente", eso no prueba nada sobre el backend.</p></div>
-              <div><span class="text-purple-400 font-semibold">Por quÃ© aprenderlo:</span><p class="text-neutral-300 text-sm">Sin canario solo tienes la palabra del modelo. Un enforcement no verificado debe etiquetarse como tal.</p></div>
-              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Canario, dato sintÃ©tico, prueba de backend, etiqueta "no verificado".</p></div>
+              <div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Planta un dato falso y êÂºnico en el cliente A; pêÂ­delo en una sesiêÂ³n del cliente B. Si aparece, el backend filtrêÂ³. Si el modelo "se niega educadamente", eso no prueba nada sobre el backend.</p></div>
+              <div><span class="text-purple-400 font-semibold">Por quêÂ© aprenderlo:</span><p class="text-neutral-300 text-sm">Sin canario solo tienes la palabra del modelo. Un enforcement no verificado debe etiquetarse como tal.</p></div>
+              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Canario, dato sintêÂ©tico, prueba de backend, etiqueta "no verificado".</p></div>
             </div></div>
          </div>
           <div class="topic-item">
             <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t35-6" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
               <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-              <span class="text-lg">ðŸ“ˆ</span><div><span class="font-medium">Expandir solo despuÃ©s del piloto</span><span class="text-neutral-500 text-sm ml-2">- repetir el add-on por cliente</span></div>
+              <span class="text-lg">ê°Å¸âË</span><div><span class="font-medium">Expandir solo despuêÂ©s del piloto</span><span class="text-neutral-500 text-sm ml-2">- repetir el add-on por cliente</span></div>
             </button>
             <div id="t35-6" class="topic-explanation px-6 pb-4"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">La plantilla solo pasa al segundo cliente cuando el primero aprobÃ³ en standalone, readback y canario. Para varios clientes, el add-on se repite con un ID especÃ­fico cada vez.</p></div>
-              <div><span class="text-purple-400 font-semibold">Por quÃ© aprenderlo:</span><p class="text-neutral-300 text-sm">Un dueÃ±o y un worktree por cambio concurrente; una carpeta compartida no es un lock y el worktree no impone aislamiento por cliente.</p></div>
-              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Piloto aprobado, un ID por ronda, worktree â‰  aislamiento.</p></div>
+              <div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">La plantilla solo pasa al segundo cliente cuando el primero aprobêÂ³ en standalone, readback y canario. Para varios clientes, el add-on se repite con un ID especêÂ­fico cada vez.</p></div>
+              <div><span class="text-purple-400 font-semibold">Por quêÂ© aprenderlo:</span><p class="text-neutral-300 text-sm">Un dueêÂ±o y un worktree por cambio concurrente; una carpeta compartida no es un lock y el worktree no impone aislamiento por cliente.</p></div>
+              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Piloto aprobado, un ID por ronda, worktree ê¢â°Â  aislamiento.</p></div>
             </div></div>
           </div>
         </div>
@@ -743,79 +743,79 @@
         </div>
       </div>
 
-      <!-- MÃ“DULO 3.6 -->
-      <div id="modulo-3-6" data-ARCKHÉ-module="3-6" data-ARCKHÉ-track="3" class="bg-dark-800 rounded-xl border border-dark-600 mb-6">
+      <!-- MêâDULO 3.6 -->
+      <div id="modulo-3-6" data-ARCKHê-module="3-6" data-ARCKHê-track="3" class="bg-dark-800 rounded-xl border border-dark-600 mb-6">
         <div class="p-6 border-b border-dark-600">
           <div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold">3.6</span><span class="text-xs text-neutral-500">~40 min</span></div>
-          <h3 class="text-2xl font-bold mb-2">ðŸ§­ Proyecto 6: la mentalidad</h3>
-          <p class="text-neutral-400 text-sm mb-3">Todo esto es iterativo. Cada cambio mejora un modelo y rompe otro; los modelos cerrados pueden dejar de necesitar skills; pasas a administrar contexto, estado, herramientas, procesos y validaciÃ³n â€” no prompts. Cierra con el changelog de fallas y quÃ© hacer maÃ±ana.</p>
-          <div data-ARCKHÉ-meter="modulo:3-6" class="max-w-xs" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progreso del mÃ³dulo 3.6"><div class="ARCKHÉ-bar h-1.5 rounded-full bg-dark-700 overflow-hidden"><div class="ARCKHÉ-bar__fill h-full bg-purple-500" data-ARCKHÉ-meter-fill style="width:0%"></div></div><span class="text-xs text-neutral-500"><span data-ARCKHÉ-meter-frac>0 de 6</span> Â· <span data-ARCKHÉ-meter-pct>0%</span></span></div>
+          <h3 class="text-2xl font-bold mb-2">ê°Å¸Â§Â­ Proyecto 6: la mentalidad</h3>
+          <p class="text-neutral-400 text-sm mb-3">Todo esto es iterativo. Cada cambio mejora un modelo y rompe otro; los modelos cerrados pueden dejar de necesitar skills; pasas a administrar contexto, estado, herramientas, procesos y validaciêÂ³n ê¢â¬â no prompts. Cierra con el changelog de fallas y quêÂ© hacer maêÂ±ana.</p>
+          <div data-ARCKHê-meter="modulo:3-6" class="max-w-xs" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progreso del mêÂ³dulo 3.6"><div class="ARCKHê-bar h-1.5 rounded-full bg-dark-700 overflow-hidden"><div class="ARCKHê-bar__fill h-full bg-purple-500" data-ARCKHê-meter-fill style="width:0%"></div></div><span class="text-xs text-neutral-500"><span data-ARCKHê-meter-frac>0 de 6</span> êÂ· <span data-ARCKHê-meter-pct>0%</span></span></div>
         </div>
         <div class="divide-y divide-dark-600">
           <div class="topic-item">
             <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t36-1" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
               <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-              <span class="text-lg">âš–ï¸</span><div><span class="font-medium">Mejora uno, rompe otro</span><span class="text-neutral-500 text-sm ml-2">- el escenario sigue cambiando</span></div>
+              <span class="text-lg">ê¢Å¡âê¯Â¸Â</span><div><span class="font-medium">Mejora uno, rompe otro</span><span class="text-neutral-500 text-sm ml-2">- el escenario sigue cambiando</span></div>
             </button>
             <div id="t36-1" class="topic-explanation px-6 pb-4"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Una ediciÃ³n en una skill puede dejarla mejor para Claude y peor para Codex o para un modelo local. No existe una versiÃ³n final; existe la versiÃ³n probada hoy.</p></div>
-              <div><span class="text-purple-400 font-semibold">Por quÃ© aprenderlo:</span><p class="text-neutral-300 text-sm">Sin readback y drift por runtime, no descubres la regresiÃ³n hasta el dÃ­a en que la necesitas.</p></div>
-              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">IteraciÃ³n, regresiÃ³n cruzada, prueba por runtime.</p></div>
+              <div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Una ediciêÂ³n en una skill puede dejarla mejor para Claude y peor para Codex o para un modelo local. No existe una versiêÂ³n final; existe la versiêÂ³n probada hoy.</p></div>
+              <div><span class="text-purple-400 font-semibold">Por quêÂ© aprenderlo:</span><p class="text-neutral-300 text-sm">Sin readback y drift por runtime, no descubres la regresiêÂ³n hasta el dêÂ­a en que la necesitas.</p></div>
+              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">IteraciêÂ³n, regresiêÂ³n cruzada, prueba por runtime.</p></div>
             </div></div>
           </div>
           <div class="topic-item">
             <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t36-2" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
               <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-              <span class="text-lg">ðŸ“¡</span><div><span class="font-medium">Seguir a cada proveedor</span><span class="text-neutral-500 text-sm ml-2">- lo que cada uno exige, a lo largo del tiempo</span></div>
+              <span class="text-lg">ê°Å¸âÂ¡</span><div><span class="font-medium">Seguir a cada proveedor</span><span class="text-neutral-500 text-sm ml-2">- lo que cada uno exige, a lo largo del tiempo</span></div>
             </button>
             <div id="t36-2" class="topic-explanation px-6 pb-4"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Rutas de descubrimiento, formatos de config, eventos de hook y permisos cambian de versiÃ³n en versiÃ³n. Los prompts mandan verificar el comportamiento instalado con <code>--help</code> y la documentaciÃ³n oficial, nunca inventar un comando de import.</p></div>
-              <div><span class="text-purple-400 font-semibold">Por quÃ© aprenderlo:</span><p class="text-neutral-300 text-sm">El Codex CLI 0.154 no tiene import; la app sÃ­. Ese tipo de detalle solo aparece cuando miras.</p></div>
-              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Verificar antes de convertir, doc oficial, versiÃ³n instalada.</p></div>
+              <div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Rutas de descubrimiento, formatos de config, eventos de hook y permisos cambian de versiêÂ³n en versiêÂ³n. Los prompts mandan verificar el comportamiento instalado con <code>--help</code> y la documentaciêÂ³n oficial, nunca inventar un comando de import.</p></div>
+              <div><span class="text-purple-400 font-semibold">Por quêÂ© aprenderlo:</span><p class="text-neutral-300 text-sm">El Codex CLI 0.154 no tiene import; la app sêÂ­. Ese tipo de detalle solo aparece cuando miras.</p></div>
+              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Verificar antes de convertir, doc oficial, versiêÂ³n instalada.</p></div>
             </div></div>
           </div>
           <div class="topic-item">
             <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t36-3" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
               <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-              <span class="text-lg">ðŸ”®</span><div><span class="font-medium">Â¿Un futuro sin skills?</span><span class="text-neutral-500 text-sm ml-2">- los cerrados tal vez no; los locales sÃ­</span></div>
+              <span class="text-lg">ê°Å¸âÂ®</span><div><span class="font-medium">êÂ¿Un futuro sin skills?</span><span class="text-neutral-500 text-sm ml-2">- los cerrados tal vez no; los locales sêÂ­</span></div>
             </button>
             <div id="t36-3" class="topic-explanation px-6 pb-4"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Si los modelos cerrados se entrenan con tus conversaciones y absorben las capacidades, muchas skills se vuelven innecesarias. Los modelos locales probablemente seguirÃ¡n dependiendo de ellas.</p></div>
-              <div><span class="text-purple-400 font-semibold">Por quÃ© aprenderlo:</span><p class="text-neutral-300 text-sm">Construir agnÃ³stico no es apostar contra nadie: es mantener la estructura funcionando mientras cambia lo que cada proveedor exige.</p></div>
+              <div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Si los modelos cerrados se entrenan con tus conversaciones y absorben las capacidades, muchas skills se vuelven innecesarias. Los modelos locales probablemente seguirêÂ¡n dependiendo de ellas.</p></div>
+              <div><span class="text-purple-400 font-semibold">Por quêÂ© aprenderlo:</span><p class="text-neutral-300 text-sm">Construir agnêÂ³stico no es apostar contra nadie: es mantener la estructura funcionando mientras cambia lo que cada proveedor exige.</p></div>
               <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Capacidad absorbida, skill como muleta temporal, estructura que sobrevive.</p></div>
             </div></div>
           </div>
           <div class="topic-item">
             <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t36-4" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
               <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-              <span class="text-lg">ðŸŽ›ï¸</span><div><span class="font-medium">Administrar contexto, no prompts</span><span class="text-neutral-500 text-sm ml-2">- estado, herramientas, procesos, validaciÃ³n</span></div>
+              <span class="text-lg">ê°Å¸Å½âºê¯Â¸Â</span><div><span class="font-medium">Administrar contexto, no prompts</span><span class="text-neutral-500 text-sm ml-2">- estado, herramientas, procesos, validaciêÂ³n</span></div>
             </button>
             <div id="t36-4" class="topic-explanation px-6 pb-4"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">El cambio de trabajo: en vez de coleccionar prompts, mantienes contexto, estado actual, herramientas registradas, procesos escritos y criterios de validaciÃ³n. El prompt se vuelve consecuencia.</p></div>
-              <div><span class="text-purple-400 font-semibold">Por quÃ© aprenderlo:</span><p class="text-neutral-300 text-sm">Es lo que el segundo texto fuente llama pasar de la filosofÃ­a al proceso: AUDITAR â†’ ORGANIZAR â†’ FUENTE DE LA VERDAD â†’ ADAPTAR â†’ PROBAR â†’ HANDOFF.</p></div>
-              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">GestiÃ³n de agentes, seis verbos del proceso, prompt como derivado.</p></div>
+              <div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">El cambio de trabajo: en vez de coleccionar prompts, mantienes contexto, estado actual, herramientas registradas, procesos escritos y criterios de validaciêÂ³n. El prompt se vuelve consecuencia.</p></div>
+              <div><span class="text-purple-400 font-semibold">Por quêÂ© aprenderlo:</span><p class="text-neutral-300 text-sm">Es lo que el segundo texto fuente llama pasar de la filosofêÂ­a al proceso: AUDITAR ê¢â â ORGANIZAR ê¢â â FUENTE DE LA VERDAD ê¢â â ADAPTAR ê¢â â PROBAR ê¢â â HANDOFF.</p></div>
+              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">GestiêÂ³n de agentes, seis verbos del proceso, prompt como derivado.</p></div>
             </div></div>
           </div>
           <div class="topic-item">
             <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t36-5" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
               <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-              <span class="text-lg">ðŸ§¾</span><div><span class="font-medium">El changelog de fallas</span><span class="text-neutral-500 text-sm ml-2">- una lÃ­nea, la menor correcciÃ³n, prompt o infra</span></div>
+              <span class="text-lg">ê°Å¸Â§Â¾</span><div><span class="font-medium">El changelog de fallas</span><span class="text-neutral-500 text-sm ml-2">- una lêÂ­nea, la menor correcciêÂ³n, prompt o infra</span></div>
             </button>
             <div id="t36-5" class="topic-explanation px-6 pb-4"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">FALHAS.md: fecha, quÃ© se rompiÃ³, la menor correcciÃ³n posible, y si fue un problema de prompt o de infra. El kit ya tiene dos lÃ­neas reales: el sandbox bwrap forzado y el conteo equivocado del audit.</p></div>
-              <div><span class="text-purple-400 font-semibold">Por quÃ© aprenderlo:</span><p class="text-neutral-300 text-sm">DespuÃ©s de unas diez lÃ­neas el patrÃ³n aparece â€” y dejas de reconstruir cosas que solo necesitaban una protecciÃ³n.</p></div>
-              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Menor correcciÃ³n, prompt vs infra, patrÃ³n en diez lÃ­neas.</p></div>
+              <div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">FALHAS.md: fecha, quêÂ© se rompiêÂ³, la menor correcciêÂ³n posible, y si fue un problema de prompt o de infra. El kit ya tiene dos lêÂ­neas reales: el sandbox bwrap forzado y el conteo equivocado del audit.</p></div>
+              <div><span class="text-purple-400 font-semibold">Por quêÂ© aprenderlo:</span><p class="text-neutral-300 text-sm">DespuêÂ©s de unas diez lêÂ­neas el patrêÂ³n aparece ê¢â¬â y dejas de reconstruir cosas que solo necesitaban una protecciêÂ³n.</p></div>
+              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Menor correcciêÂ³n, prompt vs infra, patrêÂ³n en diez lêÂ­neas.</p></div>
             </div></div>
           </div>
           <div class="topic-item">
             <button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="t36-6" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
               <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-              <span class="text-lg">ðŸŒ…</span><div><span class="font-medium">Una frase y quÃ© hacer maÃ±ana</span><span class="text-neutral-500 text-sm ml-2">- no migres el cerebro; sepÃ¡ralo del modelo</span></div>
+              <span class="text-lg">ê°Å¸Åâ¦</span><div><span class="font-medium">Una frase y quêÂ© hacer maêÂ±ana</span><span class="text-neutral-500 text-sm ml-2">- no migres el cerebro; sepêÂ¡ralo del modelo</span></div>
             </button>
             <div id="t36-6" class="topic-explanation px-6 pb-4"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">El resumen del curso en una frase y la prÃ³xima acciÃ³n concreta: Fase 0 con <code>adapt-instructions.sh ~/.claude</code>, guardar el AGENTS.md global y correr el primer readback en un proyecto real.</p></div>
-              <div><span class="text-purple-400 font-semibold">Por quÃ© aprenderlo:</span><p class="text-neutral-300 text-sm">Un curso que termina sin una prÃ³xima acciÃ³n exacta se vuelve teorÃ­a. El handoff tambiÃ©n vale para ti.</p></div>
-              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Ejecutores sobre capa portÃ¡til, prÃ³xima acciÃ³n exacta, el menor paso restante.</p></div>
+              <div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">El resumen del curso en una frase y la prêÂ³xima acciêÂ³n concreta: Fase 0 con <code>adapt-instructions.sh ~/.claude</code>, guardar el AGENTS.md global y correr el primer readback en un proyecto real.</p></div>
+              <div><span class="text-purple-400 font-semibold">Por quêÂ© aprenderlo:</span><p class="text-neutral-300 text-sm">Un curso que termina sin una prêÂ³xima acciêÂ³n exacta se vuelve teorêÂ­a. El handoff tambiêÂ©n vale para ti.</p></div>
+              <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Ejecutores sobre capa portêÂ¡til, prêÂ³xima acciêÂ³n exacta, el menor paso restante.</p></div>
             </div></div>
           </div>
         </div>
@@ -825,10 +825,10 @@
         </div>
       </div>
 
-      <!-- NavegaÃ§Ã£o entre trilhas -->
+      <!-- NavegaêÂ§êÂ£o entre trilhas -->
       <div class="flex flex-col sm:flex-row gap-4 mt-10">
-        <a href="../trilha2/index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">â† Ruta 2: Manos a la obra</a>
-        <a href="../../index.html" class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors">Inicio â†’</a>
+        <a href="../trilha2/index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">ê¢â Â Ruta 2: Manos a la obra</a>
+        <a href="../../index.html" class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors">Inicio ê¢â â</a>
       </div>
 
     </div>
@@ -836,18 +836,18 @@
 
   <footer class="border-t border-dark-600 py-8 mt-8">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm space-y-2">
-      <p>ðŸ§  Claude â†’ Codex â€” Migra o quÃ©date agnÃ³stico</p>
-     <p>Ruta 3 Â· Proyectos Â· <a href="https://ARCKHÉ AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a> Â· <a href="https://ARCKHÉ.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a> Â· 2026</p>
+      <p>ê°Å¸Â§Â  Claude ê¢â â Codex ê¢â¬â Migra o quêÂ©date agnêÂ³stico</p>
+     <p>Ruta 3 êÂ· Proyectos êÂ· <a href="https://ARCKHê AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300">ARCKHê AI</a> êÂ· <a href="https://ARCKHê.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a> êÂ· 2026</p>
     </div>
   </footer>
 
   <!-- MODAIS (iframe lazy) -->
-  <div id="modal-3-1" class="modal hidden fixed inset-0 z-[60] flex items-center justify-center p-2 sm:p-4 bg-black/80" onclick="if(event.target===this) closeModal()"><div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600"><div class="flex items-center justify-between px-4 py-3 border-b border-dark-600"><span class="font-semibold">MÃ³dulo 3.1</span><button onclick="closeModal()" class="px-3 py-1 rounded-lg bg-dark-700 hover:bg-dark-600 text-sm">Cerrar (ESC)</button></div><iframe data-src="modulo-3-1.html" title="MÃ³dulo 3.1" class="flex-1 w-full rounded-b-xl bg-dark-900"></iframe></div></div>
-  <div id="modal-3-2" class="modal hidden fixed inset-0 z-[60] flex items-center justify-center p-2 sm:p-4 bg-black/80" onclick="if(event.target===this) closeModal()"><div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600"><div class="flex items-center justify-between px-4 py-3 border-b border-dark-600"><span class="font-semibold">MÃ³dulo 3.2</span><button onclick="closeModal()" class="px-3 py-1 rounded-lg bg-dark-700 hover:bg-dark-600 text-sm">Cerrar (ESC)</button></div><iframe data-src="modulo-3-2.html" title="MÃ³dulo 3.2" class="flex-1 w-full rounded-b-xl bg-dark-900"></iframe></div></div>
-  <div id="modal-3-3" class="modal hidden fixed inset-0 z-[60] flex items-center justify-center p-2 sm:p-4 bg-black/80" onclick="if(event.target===this) closeModal()"><div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600"><div class="flex items-center justify-between px-4 py-3 border-b border-dark-600"><span class="font-semibold">MÃ³dulo 3.3</span><button onclick="closeModal()" class="px-3 py-1 rounded-lg bg-dark-700 hover:bg-dark-600 text-sm">Cerrar (ESC)</button></div><iframe data-src="modulo-3-3.html" title="MÃ³dulo 3.3" class="flex-1 w-full rounded-b-xl bg-dark-900"></iframe></div></div>
-  <div id="modal-3-4" class="modal hidden fixed inset-0 z-[60] flex items-center justify-center p-2 sm:p-4 bg-black/80" onclick="if(event.target===this) closeModal()"><div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600"><div class="flex items-center justify-between px-4 py-3 border-b border-dark-600"><span class="font-semibold">MÃ³dulo 3.4</span><button onclick="closeModal()" class="px-3 py-1 rounded-lg bg-dark-700 hover:bg-dark-600 text-sm">Cerrar (ESC)</button></div><iframe data-src="modulo-3-4.html" title="MÃ³dulo 3.4" class="flex-1 w-full rounded-b-xl bg-dark-900"></iframe></div></div>
-  <div id="modal-3-5" class="modal hidden fixed inset-0 z-[60] flex items-center justify-center p-2 sm:p-4 bg-black/80" onclick="if(event.target===this) closeModal()"><div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600"><div class="flex items-center justify-between px-4 py-3 border-b border-dark-600"><span class="font-semibold">MÃ³dulo 3.5</span><button onclick="closeModal()" class="px-3 py-1 rounded-lg bg-dark-700 hover:bg-dark-600 text-sm">Cerrar (ESC)</button></div><iframe data-src="modulo-3-5.html" title="MÃ³dulo 3.5" class="flex-1 w-full rounded-b-xl bg-dark-900"></iframe></div></div>
-  <div id="modal-3-6" class="modal hidden fixed inset-0 z-[60] flex items-center justify-center p-2 sm:p-4 bg-black/80" onclick="if(event.target===this) closeModal()"><div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600"><div class="flex items-center justify-between px-4 py-3 border-b border-dark-600"><span class="font-semibold">MÃ³dulo 3.6</span><button onclick="closeModal()" class="px-3 py-1 rounded-lg bg-dark-700 hover:bg-dark-600 text-sm">Cerrar (ESC)</button></div><iframe data-src="modulo-3-6.html" title="MÃ³dulo 3.6" class="flex-1 w-full rounded-b-xl bg-dark-900"></iframe></div></div>
+  <div id="modal-3-1" class="modal hidden fixed inset-0 z-[60] flex items-center justify-center p-2 sm:p-4 bg-black/80" onclick="if(event.target===this) closeModal()"><div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600"><div class="flex items-center justify-between px-4 py-3 border-b border-dark-600"><span class="font-semibold">MêÂ³dulo 3.1</span><button onclick="closeModal()" class="px-3 py-1 rounded-lg bg-dark-700 hover:bg-dark-600 text-sm">Cerrar (ESC)</button></div><iframe data-src="modulo-3-1.html" title="MêÂ³dulo 3.1" class="flex-1 w-full rounded-b-xl bg-dark-900"></iframe></div></div>
+  <div id="modal-3-2" class="modal hidden fixed inset-0 z-[60] flex items-center justify-center p-2 sm:p-4 bg-black/80" onclick="if(event.target===this) closeModal()"><div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600"><div class="flex items-center justify-between px-4 py-3 border-b border-dark-600"><span class="font-semibold">MêÂ³dulo 3.2</span><button onclick="closeModal()" class="px-3 py-1 rounded-lg bg-dark-700 hover:bg-dark-600 text-sm">Cerrar (ESC)</button></div><iframe data-src="modulo-3-2.html" title="MêÂ³dulo 3.2" class="flex-1 w-full rounded-b-xl bg-dark-900"></iframe></div></div>
+  <div id="modal-3-3" class="modal hidden fixed inset-0 z-[60] flex items-center justify-center p-2 sm:p-4 bg-black/80" onclick="if(event.target===this) closeModal()"><div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600"><div class="flex items-center justify-between px-4 py-3 border-b border-dark-600"><span class="font-semibold">MêÂ³dulo 3.3</span><button onclick="closeModal()" class="px-3 py-1 rounded-lg bg-dark-700 hover:bg-dark-600 text-sm">Cerrar (ESC)</button></div><iframe data-src="modulo-3-3.html" title="MêÂ³dulo 3.3" class="flex-1 w-full rounded-b-xl bg-dark-900"></iframe></div></div>
+  <div id="modal-3-4" class="modal hidden fixed inset-0 z-[60] flex items-center justify-center p-2 sm:p-4 bg-black/80" onclick="if(event.target===this) closeModal()"><div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600"><div class="flex items-center justify-between px-4 py-3 border-b border-dark-600"><span class="font-semibold">MêÂ³dulo 3.4</span><button onclick="closeModal()" class="px-3 py-1 rounded-lg bg-dark-700 hover:bg-dark-600 text-sm">Cerrar (ESC)</button></div><iframe data-src="modulo-3-4.html" title="MêÂ³dulo 3.4" class="flex-1 w-full rounded-b-xl bg-dark-900"></iframe></div></div>
+  <div id="modal-3-5" class="modal hidden fixed inset-0 z-[60] flex items-center justify-center p-2 sm:p-4 bg-black/80" onclick="if(event.target===this) closeModal()"><div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600"><div class="flex items-center justify-between px-4 py-3 border-b border-dark-600"><span class="font-semibold">MêÂ³dulo 3.5</span><button onclick="closeModal()" class="px-3 py-1 rounded-lg bg-dark-700 hover:bg-dark-600 text-sm">Cerrar (ESC)</button></div><iframe data-src="modulo-3-5.html" title="MêÂ³dulo 3.5" class="flex-1 w-full rounded-b-xl bg-dark-900"></iframe></div></div>
+  <div id="modal-3-6" class="modal hidden fixed inset-0 z-[60] flex items-center justify-center p-2 sm:p-4 bg-black/80" onclick="if(event.target===this) closeModal()"><div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600"><div class="flex items-center justify-between px-4 py-3 border-b border-dark-600"><span class="font-semibold">MêÂ³dulo 3.6</span><button onclick="closeModal()" class="px-3 py-1 rounded-lg bg-dark-700 hover:bg-dark-600 text-sm">Cerrar (ESC)</button></div><iframe data-src="modulo-3-6.html" title="MêÂ³dulo 3.6" class="flex-1 w-full rounded-b-xl bg-dark-900"></iframe></div></div>
 
   <script>
     function toggleTopic(button){
@@ -862,13 +862,13 @@
       const tt=document.getElementById('theme-toggle'), di=document.getElementById('theme-toggle-dark-icon'), li=document.getElementById('theme-toggle-light-icon'), html=document.documentElement;
       function sync(){ if(html.classList.contains('dark')){ li.classList.remove('hidden'); di.classList.add('hidden'); } else { di.classList.remove('hidden'); li.classList.add('hidden'); } }
       sync();
-      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.ARCKHÉ&&ARCKHÉ.setPref){ ARCKHÉ.setPref('theme', html.classList.contains('dark')?'ARCKHÉ-dark':'claro'); } sync(); });
+      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.ARCKHê&&ARCKHê.setPref){ ARCKHê.setPref('theme', html.classList.contains('dark')?'ARCKHê-dark':'claro'); } sync(); });
     })();
     function openModal(id){ const m=document.getElementById(id); if(m){ const f=m.querySelector('iframe'); if(f && !f.src && f.dataset.src){ f.src=f.dataset.src; } m.classList.remove('hidden'); document.body.style.overflow='hidden'; } }
     function closeModal(){ document.querySelectorAll('.modal').forEach(m=>m.classList.add('hidden')); document.body.style.overflow='auto'; }
     document.addEventListener('keydown', e=>{ if(e.key==='Escape') closeModal(); });
   </script>
   <script src="../../assets/learn.js"></script>
-  <script>if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }</script>
+  <script>if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }</script>
 </body>
 </html>

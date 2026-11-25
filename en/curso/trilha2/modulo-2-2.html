@@ -3,31 +3,31 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="ARCKHÉ-course" content="claude-codex-en">
-  <title>Module 2.2 Â· CLAUDE.md â†’ AGENTS.md | Claude â†’ Codex</title>
+  <meta name="ARCKHê-course" content="claude-codex-en">
+  <title>Module 2.2 êÂ· CLAUDE.md ê¢â â AGENTS.md | Claude ê¢â â Codex</title>
 
   <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind. Default dark no erro. -->
   <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'blue' };
+      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'blue' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('ARCKHê.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHê-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var THEMES = { 'ARCKHê-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'blue');
       var s = html.style, scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale/100).toString());
+      s.setProperty('--ARCKHê-font-scale', (scale/100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -41,8 +41,8 @@
   })();
   </script>
 
-  <!-- MANIFESTO do curso (IDÃŠNTICO em TODA pÃ¡gina) -->
-  <script type="application/json" data-ARCKHÉ-manifest>
+  <!-- MANIFESTO do curso (IDêÅ NTICO em TODA pêÂ¡gina) -->
+  <script type="application/json" data-ARCKHê-manifest>
   {
     "course": "claude-codex-en",
     "tracks": [
@@ -56,7 +56,7 @@
       ]},
       { "n": "2", "title": "Hands-on", "modules": [
         { "id": "2-1", "title": "Environment diagnosis", "topics": 6, "href": "curso/trilha2/modulo-2-1.html" },
-        { "id": "2-2", "title": "CLAUDE.md â†’ AGENTS.md", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
+        { "id": "2-2", "title": "CLAUDE.md ê¢â â AGENTS.md", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
         { "id": "2-3", "title": "Installing the portable core", "topics": 6, "href": "curso/trilha2/modulo-2-3.html" },
         { "id": "2-4", "title": "Canonical skills with polyskill", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
         { "id": "2-5", "title": "Readback: proving it in a fresh session", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
@@ -98,7 +98,7 @@
     html:not(.dark) .text-neutral-500 { color: #9ca3af; }
     html:not(.dark) .border-dark-600 { border-color: #d1d5db; }
     html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
-    /* ===== Acentos das 3 trilhas (nav usa as 3 em toda pÃ¡gina) ===== */
+    /* ===== Acentos das 3 trilhas (nav usa as 3 em toda pêÂ¡gina) ===== */
     html:not(.dark) .text-emerald-400 { color: #059669; }
     html:not(.dark) .bg-emerald-500\/20 { background-color: rgba(5,150,105,0.12); }
     html:not(.dark) .bg-emerald-500\/10 { background-color: rgba(5,150,105,0.08); }
@@ -163,48 +163,48 @@
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex justify-between items-center h-14">
         <div class="flex items-center space-x-3">
-          <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300"><span class="text-2xl">ðŸ§ </span><span class="font-bold text-lg hidden sm:inline">Claude â†’ Codex</span></a>
+          <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300"><span class="text-2xl">ê°Å¸Â§Â </span><span class="font-bold text-lg hidden sm:inline">Claude ê¢â â Codex</span></a>
           <span class="text-neutral-600">|</span>
-          <a href="https://ARCKHÉ AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
+          <a href="https://ARCKHê AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHê AI</a>
           <span class="text-neutral-600">-</span>
-          <a href="https://ARCKHÉ.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a><span class="text-neutral-600">|</span><span class="inline-flex items-center gap-1.5" data-lang-switch><a href="../../../curso/trilha2/modulo-2-2.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="PortuguÃªs">PT</a><span class="text-neutral-600">/</span><a href="../../../en/curso/trilha2/modulo-2-2.html" class="text-yellow-400 text-xs font-semibold" title="English">EN</a><span class="text-neutral-600">/</span><a href="../../../es/curso/trilha2/modulo-2-2.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="EspaÃ±ol">ES</a></span>
+          <a href="https://ARCKHê.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a><span class="text-neutral-600">|</span><span class="inline-flex items-center gap-1.5" data-lang-switch><a href="../../../curso/trilha2/modulo-2-2.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="PortuguêÂªs">PT</a><span class="text-neutral-600">/</span><a href="../../../en/curso/trilha2/modulo-2-2.html" class="text-yellow-400 text-xs font-semibold" title="English">EN</a><span class="text-neutral-600">/</span><a href="../../../es/curso/trilha2/modulo-2-2.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="EspaêÂ±ol">ES</a></span>
         </div>
        <div class="flex items-center space-x-1 sm:space-x-2">
           <a href="../trilha1/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentals</span></a>
           <a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-blue-400 bg-blue-500/10"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Hands-on</span></a>
           <a href="../trilha3/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Projects</span></a>
-          <button type="button" data-ARCKHÉ-journey-open class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="My journey"><span aria-hidden="true">â—·</span><span class="hidden md:inline">Journey</span><span class="ARCKHÉ-journey-badge hidden" data-ARCKHÉ-journey-badge data-count="0"></span></button>
+          <button type="button" data-ARCKHê-journey-open class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="My journey"><span aria-hidden="true">ê¢âÂ·</span><span class="hidden md:inline">Journey</span><span class="ARCKHê-journey-badge hidden" data-ARCKHê-journey-badge data-count="0"></span></button>
           <div class="relative">
-            <button type="button" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Appearance"><span aria-hidden="true">â—‘</span><span class="hidden md:inline">Appearance</span></button>
-            <div data-ARCKHÉ-appearance class="ARCKHÉ-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left">
-              <div><p class="text-xs text-neutral-400 mb-1.5">Theme</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHÉ-set-theme="ARCKHÉ-dark" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Dark</button>
-                <button data-ARCKHÉ-set-theme="claro" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Light</button>
-                <button data-ARCKHÉ-set-theme="sepia" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sepia</button>
-                <button data-ARCKHÉ-set-theme="foco" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Focus</button>
-                <button data-ARCKHÉ-set-theme="contraste" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">High contrast</button>
+            <button type="button" data-ARCKHê-appearance-toggle="[data-ARCKHê-appearance]" aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Appearance"><span aria-hidden="true">ê¢ââ</span><span class="hidden md:inline">Appearance</span></button>
+            <div data-ARCKHê-appearance class="ARCKHê-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left">
+              <div><p class="text-xs text-neutral-400 mb-1.5">Theme</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHê-set-theme="ARCKHê-dark" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Dark</button>
+                <button data-ARCKHê-set-theme="claro" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Light</button>
+                <button data-ARCKHê-set-theme="sepia" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sepia</button>
+                <button data-ARCKHê-set-theme="foco" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Focus</button>
+                <button data-ARCKHê-set-theme="contraste" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">High contrast</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Font</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHÉ-set-font="inter" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Inter</button>
-                <button data-ARCKHÉ-set-font="system" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">System</button>
-                <button data-ARCKHÉ-set-font="leitura" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Reading</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Font</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHê-set-font="inter" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Inter</button>
+                <button data-ARCKHê-set-font="system" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">System</button>
+                <button data-ARCKHê-set-font="leitura" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Reading</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Size</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHÉ-set-fontscale="100" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A</button>
-                <button data-ARCKHÉ-set-fontscale="112" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A+</button>
-                <button data-ARCKHÉ-set-fontscale="125" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A++</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Size</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHê-set-fontscale="100" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A</button>
+                <button data-ARCKHê-set-fontscale="112" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A+</button>
+                <button data-ARCKHê-set-fontscale="125" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A++</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Line spacing</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHÉ-set-leading="1.45" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Compact</button>
-                <button data-ARCKHÉ-set-leading="1.7" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Comfortable</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Line spacing</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHê-set-leading="1.45" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Compact</button>
+                <button data-ARCKHê-set-leading="1.7" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Comfortable</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Accent</p><div class="ARCKHÉ-accent-grid flex flex-wrap gap-2">
-                <button data-ARCKHÉ-set-accent="emerald" class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" title="Emerald"></button>
-                <button data-ARCKHÉ-set-accent="blue" class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" title="Blue"></button>
-                <button data-ARCKHÉ-set-accent="purple" class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" title="Purple"></button>
-                <button data-ARCKHÉ-set-accent="amber" class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" title="Amber"></button>
-                <button data-ARCKHÉ-set-accent="teal" class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" title="Teal"></button>
-                <button data-ARCKHÉ-set-accent="rose" class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" title="Rose"></button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Accent</p><div class="ARCKHê-accent-grid flex flex-wrap gap-2">
+                <button data-ARCKHê-set-accent="emerald" class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" title="Emerald"></button>
+                <button data-ARCKHê-set-accent="blue" class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" title="Blue"></button>
+                <button data-ARCKHê-set-accent="purple" class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" title="Purple"></button>
+                <button data-ARCKHê-set-accent="amber" class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" title="Amber"></button>
+                <button data-ARCKHê-set-accent="teal" class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" title="Teal"></button>
+                <button data-ARCKHê-set-accent="rose" class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" title="Rose"></button>
               </div></div>
             </div>
           </div>
@@ -226,7 +226,7 @@
           <span class="text-blue-400">Module 2.2</span>
         </nav>
         <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MODULE 2.2</span>
-        <h1 class="text-3xl sm:text-4xl font-bold mb-4">âœ‚ï¸ CLAUDE.md â†’ AGENTS.md</h1>
+        <h1 class="text-3xl sm:text-4xl font-bold mb-4">ê¢Åâê¯Â¸Â CLAUDE.md ê¢â â AGENTS.md</h1>
         <p class="text-lg text-neutral-400 max-w-3xl">Portable on one side, residue on the other. Your instructions file has two natures mixed together: rules that hold for any agent, and commands only Claude Code understands. In this module you separate the two with <code class="text-blue-400">adapt-instructions.sh</code>, review the cut by hand, and let Claude keep reading everything through an <code class="text-blue-400">@AGENTS.md</code>.</p>
         <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-8 max-w-2xl">
           <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">6</div><div class="text-xs text-neutral-400">Topics</div></div>
@@ -241,34 +241,34 @@
       <div class="lg:flex lg:gap-10">
 
         <aside class="lg:w-56 lg:flex-shrink-0 mb-8 lg:mb-0">
-          <nav data-ARCKHÉ-toc aria-label="Page index" class="lg:sticky lg:top-20">
-            <p class="text-sm text-neutral-400 mb-2">Section <span class="ARCKHÉ-toc-pos" data-ARCKHÉ-section-counter>1</span> of 6</p>
+          <nav data-ARCKHê-toc aria-label="Page index" class="lg:sticky lg:top-20">
+            <p class="text-sm text-neutral-400 mb-2">Section <span class="ARCKHê-toc-pos" data-ARCKHê-section-counter>1</span> of 6</p>
             <ol class="space-y-1 text-sm">
-              <li><a href="#topico-1" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">1. What is portable</a></li>
-              <li><a href="#topico-2" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">2. What is residue</a></li>
-              <li><a href="#topico-3" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">3. adapt-instructions.sh</a></li>
-              <li><a href="#topico-4" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">4. @AGENTS.md</a></li>
-              <li><a href="#topico-5" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">5. Reading order</a></li>
-              <li><a href="#topico-6" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">6. The sed trap</a></li>
+              <li><a href="#topico-1" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">1. What is portable</a></li>
+              <li><a href="#topico-2" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">2. What is residue</a></li>
+              <li><a href="#topico-3" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">3. adapt-instructions.sh</a></li>
+              <li><a href="#topico-4" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">4. @AGENTS.md</a></li>
+              <li><a href="#topico-5" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">5. Reading order</a></li>
+              <li><a href="#topico-6" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">6. The sed trap</a></li>
             </ol>
-            <div class="mt-4" data-ARCKHÉ-meter="modulo:2-2" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Module 2.2 progress">
-              <div class="ARCKHÉ-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="ARCKHÉ-bar__fill h-full bg-blue-500" data-ARCKHÉ-meter-fill style="width:0%"></div></div>
-              <span class="text-xs text-neutral-500"><span data-ARCKHÉ-meter-frac>0 of 6</span> Â· <span data-ARCKHÉ-meter-pct>0%</span></span>
+            <div class="mt-4" data-ARCKHê-meter="modulo:2-2" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Module 2.2 progress">
+              <div class="ARCKHê-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="ARCKHê-bar__fill h-full bg-blue-500" data-ARCKHê-meter-fill style="width:0%"></div></div>
+              <span class="text-xs text-neutral-500"><span data-ARCKHê-meter-frac>0 of 6</span> êÂ· <span data-ARCKHê-meter-pct>0%</span></span>
             </div>
           </nav>
         </aside>
 
-        <div class="lg:flex-1 min-w-0 ARCKHÉ-prose">
+        <div class="lg:flex-1 min-w-0 ARCKHê-prose">
 
-          <!-- TÃ“PICO 1 -->
-          <section id="topico-1" data-ARCKHÉ-topic="modulo-2-2#topico-1" class="mb-16">
+          <!-- TêâPICO 1 -->
+          <section id="topico-1" data-ARCKHê-topic="modulo-2-2#topico-1" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">1</span>
-              <h2 class="text-2xl font-bold">ðŸ§³ What is portable in an instruction</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸Â§Â³ What is portable in an instruction</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t1-p1">Open your <code>CLAUDE.md</code> and read it line by line asking a single question: <em>would this sentence still be true if the executor were Codex, Gemini CLI or a local model?</em> If the answer is yes, the line is <strong class="text-blue-400">portable</strong>. It speaks about your world â€” the way you publish, your paths, your conventions â€” and not about the program that is reading it.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-2-t1-p1">Open your <code>CLAUDE.md</code> and read it line by line asking a single question: <em>would this sentence still be true if the executor were Codex, Gemini CLI or a local model?</em> If the answer is yes, the line is <strong class="text-blue-400">portable</strong>. It speaks about your world ê¢â¬â the way you publish, your paths, your conventions ê¢â¬â and not about the program that is reading it.</p>
 
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t1-p2">In this machine's global CLAUDE.md, the overwhelming majority of the file is portable. Rules like "publishing = commit + push to git, never poke Vercel directly", "the commit author follows the repo's target GitHub account", "semver versioning <code>vX.XX.YY</code>: minor bumps the XX and carries the YY, never resets it", "API keys always in <code>~/projetos/openpcbotv2/.env</code> or <code>~/projetos/wifi/.env</code>, load at runtime and never print the value" â€” none of them mentions Claude. They are work policy. Any agent that reads them behaves better.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-2-t1-p2">In this machine's global CLAUDE.md, the overwhelming majority of the file is portable. Rules like "publishing = commit + push to git, never poke Vercel directly", "the commit author follows the repo's target GitHub account", "semver versioning <code>vX.XX.YY</code>: minor bumps the XX and carries the YY, never resets it", "API keys always in <code>~/projetos/openpcbotv2/.env</code> or <code>~/projetos/wifi/.env</code>, load at runtime and never print the value" ê¢â¬â none of them mentions Claude. They are work policy. Any agent that reads them behaves better.</p>
 
             <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
               <svg viewBox="0 0 1000 280" class="w-full h-auto" role="img" aria-label="A CLAUDE.md file enters a splitter and comes out divided in two: AGENTS.md with the portable rules, and a small CLAUDE.md with the residue specific to Claude Code">
@@ -312,35 +312,35 @@
                   <text x="435" y="238" text-anchor="middle" fill="#9ca3af" font-size="11">writes *.proposto.md alongside</text>
                 </g>
               </svg>
-              <p class="text-xs text-neutral-400 mt-1 px-1">Look at the two numbers on the right: in this machine's global CLAUDE.md the cut produced <span class="text-blue-400">71 portable lines</span> versus <span class="text-sky-400">7 of residue</span>. Almost everything you wrote was never about Claude â€” it was about your work.</p>
+              <p class="text-xs text-neutral-400 mt-1 px-1">Look at the two numbers on the right: in this machine's global CLAUDE.md the cut produced <span class="text-blue-400">71 portable lines</span> versus <span class="text-sky-400">7 of residue</span>. Almost everything you wrote was never about Claude ê¢â¬â it was about your work.</p>
            </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
               <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-                <h4 class="font-bold text-emerald-400 mb-4">âœ“ Portable (goes into AGENTS.md)</h4>
+                <h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ Portable (goes into AGENTS.md)</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Publishing rules: "publishing = commit + push; the deploy belongs to the webhook, not to me".</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Commit authorship: which account and which e-mail for each target repository.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Versioning: the <code>vX.XX.YY</code> scheme and when each digit resets to zero.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Paths: where the keys live, where the artifacts go, where the portal lives.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Language, tone and expected response format.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Publishing rules: "publishing = commit + push; the deploy belongs to the webhook, not to me".</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Commit authorship: which account and which e-mail for each target repository.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Versioning: the <code>vX.XX.YY</code> scheme and when each digit resets to zero.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Paths: where the keys live, where the artifacts go, where the portal lives.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Language, tone and expected response format.</span></li>
                 </ul>
               </div>
               <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-                <h4 class="font-bold text-red-400 mb-4">âœ— Not portable (stays in the residue)</h4>
+                <h4 class="font-bold text-red-400 mb-4">ê¢Åâ Not portable (stays in the residue)</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Names of exclusive tools: <code>AskUserQuestion</code>, <code>Artifact</code>, <code>advisor</code>.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Plugin names: <code>superpowers</code>, <code>context-mode</code>, <code>claude-mem</code>.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Hook configuration and precedence over hook injections.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Slash commands that only exist in one runtime (<code>/code-review</code>).</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Any secret value â€” that goes nowhere at all.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Names of exclusive tools: <code>AskUserQuestion</code>, <code>Artifact</code>, <code>advisor</code>.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Plugin names: <code>superpowers</code>, <code>context-mode</code>, <code>claude-mem</code>.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Hook configuration and precedence over hook injections.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Slash commands that only exist in one runtime (<code>/code-review</code>).</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Any secret value ê¢â¬â that goes nowhere at all.</span></li>
                 </ul>
               </div>
             </div>
 
             <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> New here?</h3>
-              <p class="text-sm text-neutral-300"><strong class="text-primary">Runtime</strong> is the program that executes the agent: Claude Code, Codex CLI, Gemini CLI, OpenCode. <strong class="text-primary">Instruction</strong> is the Markdown file the runtime reads before acting â€” <code>CLAUDE.md</code> in Claude, <code>AGENTS.md</code> in the rest. <strong class="text-primary">Portable</strong> means the text doesn't depend on which program is reading it. <strong class="text-primary">Residue</strong> is what's left after you remove the portable part: small, specific and disposable when you switch executors.</p>
+              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> New here?</h3>
+              <p class="text-sm text-neutral-300"><strong class="text-primary">Runtime</strong> is the program that executes the agent: Claude Code, Codex CLI, Gemini CLI, OpenCode. <strong class="text-primary">Instruction</strong> is the Markdown file the runtime reads before acting ê¢â¬â <code>CLAUDE.md</code> in Claude, <code>AGENTS.md</code> in the rest. <strong class="text-primary">Portable</strong> means the text doesn't depend on which program is reading it. <strong class="text-primary">Residue</strong> is what's left after you remove the portable part: small, specific and disposable when you switch executors.</p>
             </div>
 
             <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">Key concepts</h3>
@@ -352,28 +352,28 @@
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read ê¢Åâ</span>
               </button>
             </div>
           </section>
 
-          <!-- TÃ“PICO 2 -->
-          <section id="topico-2" data-ARCKHÉ-topic="modulo-2-2#topico-2" class="mb-16">
+          <!-- TêâPICO 2 -->
+          <section id="topico-2" data-ARCKHê-topic="modulo-2-2#topico-2" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">2</span>
-              <h2 class="text-2xl font-bold">ðŸ§ª What Claude residue is</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸Â§Âª What Claude residue is</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t2-p1">Residue is not garbage. These are legitimate, useful instructions â€” they're just tied to one program. The kit's script recognizes residue through a list of keywords, which is literally a regular expression inside the file: <code>AskUserQuestion</code>, <code>superpowers</code>, <code>context-mode</code>, <code>fable-mindset</code>, <code>claude-mem</code>, <code>ultrareview</code>, <code>/code-review</code>, <code>Artifact</code>, <code>advisor</code>, <code>plugin</code> and <code>hook</code>. Every line matching one of these terms goes to the residue; all the others go to the portable file.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-2-t2-p1">Residue is not garbage. These are legitimate, useful instructions ê¢â¬â they're just tied to one program. The kit's script recognizes residue through a list of keywords, which is literally a regular expression inside the file: <code>AskUserQuestion</code>, <code>superpowers</code>, <code>context-mode</code>, <code>fable-mindset</code>, <code>claude-mem</code>, <code>ultrareview</code>, <code>/code-review</code>, <code>Artifact</code>, <code>advisor</code>, <code>plugin</code> and <code>hook</code>. Every line matching one of these terms goes to the residue; all the others go to the portable file.</p>
 
-            <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto mb-6"><code><span class="text-neutral-500"># inside scripts/adapt-instructions.sh â€” the cut rule, in one line:</span>
+            <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto mb-6"><code><span class="text-neutral-500"># inside scripts/adapt-instructions.sh ê¢â¬â the cut rule, in one line:</span>
 CLAUDE_ONLY='AskUserQuestion|superpowers|context-mode|fable-mindset|claude-mem|ultrareview|/code-review|Artifact|advisor|plugin|hook'</code></pre>
 
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t2-p2">Notice what this implies. The rule "never use AskUserQuestion (interactive menu), always ask in free text" is residue because of the tool name â€” but the <em>intent</em> ("I prefer to answer in text, not pick from a menu") is portable. The script can't tell intent from name: it cuts by word. That's why the result is a <strong class="text-blue-400">proposal</strong>, not a final file. When you review it, rewrite the intent in neutral language and leave the tool name in the residue.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-2-t2-p2">Notice what this implies. The rule "never use AskUserQuestion (interactive menu), always ask in free text" is residue because of the tool name ê¢â¬â but the <em>intent</em> ("I prefer to answer in text, not pick from a menu") is portable. The script can't tell intent from name: it cuts by word. That's why the result is a <strong class="text-blue-400">proposal</strong>, not a final file. When you review it, rewrite the intent in neutral language and leave the tool name in the residue.</p>
 
             <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ðŸŽ¯</span> See the residue before cutting</h3>
+              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Å½Â¯</span> See the residue before cutting</h3>
               <p class="text-neutral-300 text-sm mb-3"><strong>Goal:</strong> find out, without writing anything, how many lines of your file are Claude-specific and which ones they are.</p>
               <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto"><code>cd ~/projetos/<span class="text-primary">&lt;your-project&gt;</span>
 
@@ -382,7 +382,7 @@ wc -l CLAUDE.md
 
 <span class="text-neutral-500"># which lines are residue (same regex as the script)</span>
 grep -nE 'AskUserQuestion|superpowers|context-mode|fable-mindset|claude-mem|ultrareview|/code-review|Artifact|advisor|plugin|hook' CLAUDE.md</code></pre>
-              <p class="text-neutral-400 text-xs mt-3"><strong class="text-neutral-300">How to check:</strong> add up the lines <code>grep</code> showed and compare with <code>wc -l</code>. In the global CLAUDE.md on this machine the result was 7 residue out of 78 lines â€” 71 portable. If in your project the residue exceeds a third of the file, there's probably tool configuration where there should be work rules.</p>
+              <p class="text-neutral-400 text-xs mt-3"><strong class="text-neutral-300">How to check:</strong> add up the lines <code>grep</code> showed and compare with <code>wc -l</code>. In the global CLAUDE.md on this machine the result was 7 residue out of 78 lines ê¢â¬â 71 portable. If in your project the residue exceeds a third of the file, there's probably tool configuration where there should be work rules.</p>
             </div>
 
             <div class="space-y-4 mb-6">
@@ -413,23 +413,23 @@ grep -nE 'AskUserQuestion|superpowers|context-mode|fable-mindset|claude-mem|ultr
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read ê¢Åâ</span>
               </button>
             </div>
           </section>
 
-          <!-- TÃ“PICO 3 -->
-          <section id="topico-3" data-ARCKHÉ-topic="modulo-2-2#topico-3" class="mb-16">
+          <!-- TêâPICO 3 -->
+          <section id="topico-3" data-ARCKHê-topic="modulo-2-2#topico-3" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">3</span>
-              <h2 class="text-2xl font-bold">âš™ï¸ adapt-instructions.sh and the .proposto.md files</h2>
+              <h2 class="text-2xl font-bold">ê¢Å¡â¢ê¯Â¸Â adapt-instructions.sh and the .proposto.md files</h2>
            </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t3-p1">The script takes a project folder and looks for a <code>CLAUDE.md</code> inside it. If it doesn't find one, it says so and exits with code 0 â€” that's not an error, it's "nothing to adapt". If it does find one, it writes two files <strong class="text-blue-400">next to</strong> the original, with the suffix <code>.proposto.md</code>. That detail is the safety guarantee of the whole module: <strong>the script never overwrites anything</strong>. You read, fix, and only then rename by hand.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-2-t3-p1">The script takes a project folder and looks for a <code>CLAUDE.md</code> inside it. If it doesn't find one, it says so and exits with code 0 ê¢â¬â that's not an error, it's "nothing to adapt". If it does find one, it writes two files <strong class="text-blue-400">next to</strong> the original, with the suffix <code>.proposto.md</code>. That detail is the safety guarantee of the whole module: <strong>the script never overwrites anything</strong>. You read, fix, and only then rename by hand.</p>
 
             <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ðŸŽ¯</span> Generate the pair of proposals</h3>
+              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Å½Â¯</span> Generate the pair of proposals</h3>
               <p class="text-neutral-300 text-sm mb-3"><strong>Goal:</strong> produce <code>AGENTS.proposto.md</code> and <code>CLAUDE.proposto.md</code> in a project of yours, without touching the original file.</p>
               <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto"><code>cd ~/projetos/agente-claude-codex
 
@@ -450,31 +450,31 @@ diff ~/projetos/<span class="text-primary">&lt;your-project&gt;</span>/CLAUDE.md
             </div>
 
             <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Practical tip</h3>
-              <p class="text-sm text-neutral-300">Always run <code>--dry-run</code> first. It generates, prints the two counts and then removes the files. You learn the project's portable/residue ratio without cluttering the folder â€” useful when you're going to sweep dozens of projects to decide where to start.</p>
+              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Practical tip</h3>
+              <p class="text-sm text-neutral-300">Always run <code>--dry-run</code> first. It generates, prints the two counts and then removes the files. You learn the project's portable/residue ratio without cluttering the folder ê¢â¬â useful when you're going to sweep dozens of projects to decide where to start.</p>
             </div>
 
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t3-p2">This is worth scaling up. On this machine, <strong class="text-blue-400">165 projects</strong> have a <code>CLAUDE.md</code>, <strong class="text-blue-400">54</strong> already have an <code>AGENTS.md</code> and <strong class="text-blue-400">39</strong> have both. In other words: 15 projects have AGENTS.md without CLAUDE.md (born portable) and 126 are still tied to a single runtime. On top of that, <strong class="text-blue-400">13 projects marked as trusted in Codex have no AGENTS.md</strong> â€” those are the obvious pilot candidates, because Codex can already work in them but doesn't yet know the rules.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-2-t3-p2">This is worth scaling up. On this machine, <strong class="text-blue-400">165 projects</strong> have a <code>CLAUDE.md</code>, <strong class="text-blue-400">54</strong> already have an <code>AGENTS.md</code> and <strong class="text-blue-400">39</strong> have both. In other words: 15 projects have AGENTS.md without CLAUDE.md (born portable) and 126 are still tied to a single runtime. On top of that, <strong class="text-blue-400">13 projects marked as trusted in Codex have no AGENTS.md</strong> ê¢â¬â those are the obvious pilot candidates, because Codex can already work in them but doesn't yet know the rules.</p>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
               <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-                <h4 class="font-bold text-emerald-400 mb-4">âœ“ What the script guarantees</h4>
+                <h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ What the script guarantees</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Never overwrites an existing <code>CLAUDE.md</code> or <code>AGENTS.md</code>.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Exits with code 0 and a clear message when there's nothing to adapt.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Always inserts the reading order at the top of the portable file.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Puts <code>@AGENTS.md</code> as the first line of the residue.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span><code>--dry-run</code> cleans up the files it just created.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Never overwrites an existing <code>CLAUDE.md</code> or <code>AGENTS.md</code>.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Exits with code 0 and a clear message when there's nothing to adapt.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Always inserts the reading order at the top of the portable file.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Puts <code>@AGENTS.md</code> as the first line of the residue.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span><code>--dry-run</code> cleans up the files it just created.</span></li>
                 </ul>
               </div>
               <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-                <h4 class="font-bold text-red-400 mb-4">âœ— What it does NOT do</h4>
+                <h4 class="font-bold text-red-400 mb-4">ê¢Åâ What it does NOT do</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Understand paragraphs: the split is line by line, with no context.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Rename <code>.proposto.md</code> to the final name â€” that's on you.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Tell intent apart from a tool name.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Preserve mentions of <code>CLAUDE.md</code> from other projects (see topic 6).</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Prove that any agent read the result â€” that's the readback, in 2.5.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Understand paragraphs: the split is line by line, with no context.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Rename <code>.proposto.md</code> to the final name ê¢â¬â that's on you.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Tell intent apart from a tool name.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Preserve mentions of <code>CLAUDE.md</code> from other projects (see topic 6).</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Prove that any agent read the result ê¢â¬â that's the readback, in 2.5.</span></li>
                 </ul>
               </div>
             </div>
@@ -488,20 +488,20 @@ diff ~/projetos/<span class="text-primary">&lt;your-project&gt;</span>/CLAUDE.md
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read ê¢Åâ</span>
               </button>
             </div>
           </section>
 
-          <!-- TÃ“PICO 4 -->
-          <section id="topico-4" data-ARCKHÉ-topic="modulo-2-2#topico-4" class="mb-16">
+          <!-- TêâPICO 4 -->
+          <section id="topico-4" data-ARCKHê-topic="modulo-2-2#topico-4" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">4</span>
-              <h2 class="text-2xl font-bold">ðŸ”— @AGENTS.md: Claude importing the portable file</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸ââ @AGENTS.md: Claude importing the portable file</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t4-p1">The question everyone asks at this point: "if I pull the rules out of CLAUDE.md, does Claude stop knowing them?". No. Claude Code understands an <strong class="text-blue-400">import</strong> line: an <code>@</code> followed by the path of another Markdown file pulls that file's contents into the instructions. So the new <code>CLAUDE.md</code> starts with <code>@AGENTS.md</code> and continues with the seven lines of residue. Claude reads both. Codex reads only the AGENTS.md. Neither one loses anything that concerns it.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-2-t4-p1">The question everyone asks at this point: "if I pull the rules out of CLAUDE.md, does Claude stop knowing them?". No. Claude Code understands an <strong class="text-blue-400">import</strong> line: an <code>@</code> followed by the path of another Markdown file pulls that file's contents into the instructions. So the new <code>CLAUDE.md</code> starts with <code>@AGENTS.md</code> and continues with the seven lines of residue. Claude reads both. Codex reads only the AGENTS.md. Neither one loses anything that concerns it.</p>
 
             <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
               <svg viewBox="0 0 1000 300" class="w-full h-auto" role="img" aria-label="AGENTS.md in the center is read directly by Codex, Gemini and OpenCode, while Claude Code reaches the same file through an at-AGENTS.md import line inside its CLAUDE.md">
@@ -516,7 +516,7 @@ diff ~/projetos/<span class="text-primary">&lt;your-project&gt;</span>/CLAUDE.md
                 <g font-family="Inter,sans-serif">
                   <g filter="url(#m22b-glow)"><rect x="390" y="110" width="220" height="80" rx="16" fill="#0e1622" stroke="url(#m22b-grad)" stroke-width="3"/></g>
                   <text x="500" y="143" text-anchor="middle" fill="#60a5fa" font-size="18" font-weight="700">AGENTS.md</text>
-                  <text x="500" y="167" text-anchor="middle" fill="#bfdbfe" font-size="12">portable rules Â· single source</text>
+                  <text x="500" y="167" text-anchor="middle" fill="#bfdbfe" font-size="12">portable rules êÂ· single source</text>
 
                   <g class="wf-a"><rect x="760" y="20" width="210" height="52" rx="12" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="865" y="43" text-anchor="middle" fill="#bfe6ff" font-size="14" font-weight="600">Codex CLI</text><text x="865" y="61" text-anchor="middle" fill="#7dd3fc" font-size="11">reads directly</text></g>
                   <g class="wf-a"><rect x="760" y="124" width="210" height="52" rx="12" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="865" y="147" text-anchor="middle" fill="#bfe6ff" font-size="14" font-weight="600">Gemini CLI</text><text x="865" y="165" text-anchor="middle" fill="#7dd3fc" font-size="11">reads directly</text></g>
@@ -541,11 +541,11 @@ diff ~/projetos/<span class="text-primary">&lt;your-project&gt;</span>/CLAUDE.md
                   <text x="500" y="248" text-anchor="middle" fill="#9ca3af" font-size="11">edit here and they all change together</text>
                 </g>
               </svg>
-              <p class="text-xs text-neutral-400 mt-1 px-1">Compare the two sides: on the right, three runtimes reading the file <span class="text-sky-400">directly</span>; on the left, Claude reaching the same file through the dashed <span class="text-blue-400">import</span> arrow. What matters is that there is a single central block â€” if there were two, you'd have two truths to maintain.</p>
+              <p class="text-xs text-neutral-400 mt-1 px-1">Compare the two sides: on the right, three runtimes reading the file <span class="text-sky-400">directly</span>; on the left, Claude reaching the same file through the dashed <span class="text-blue-400">import</span> arrow. What matters is that there is a single central block ê¢â¬â if there were two, you'd have two truths to maintain.</p>
            </div>
 
             <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ðŸŽ¯</span> Accept the proposals safely</h3>
+              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Å½Â¯</span> Accept the proposals safely</h3>
               <p class="text-neutral-300 text-sm mb-3"><strong>Goal:</strong> promote the <code>.proposto.md</code> files to real files, keeping the original as a dated backup.</p>
               <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto"><code>cd ~/projetos/<span class="text-primary">&lt;your-project&gt;</span>
 
@@ -559,7 +559,7 @@ mv CLAUDE.proposto.md CLAUDE.md
 <span class="text-neutral-500"># 3. the new CLAUDE.md must start with the import</span>
 head -1 CLAUDE.md
 <span class="text-neutral-500"># @AGENTS.md</span></code></pre>
-              <p class="text-neutral-400 text-xs mt-3"><strong class="text-neutral-300">How to verify:</strong> open a new Claude session in that folder and ask "quote the commit authorship rule and tell me which file it came from". The answer must cite <code>AGENTS.md</code>. If it cites <code>CLAUDE.md</code>, the import was not resolved â€” check that the path is right and that the <code>@</code> is on the first line.</p>
+              <p class="text-neutral-400 text-xs mt-3"><strong class="text-neutral-300">How to verify:</strong> open a new Claude session in that folder and ask "quote the commit authorship rule and tell me which file it came from". The answer must cite <code>AGENTS.md</code>. If it cites <code>CLAUDE.md</code>, the import was not resolved ê¢â¬â check that the path is right and that the <code>@</code> is on the first line.</p>
             </div>
 
             <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">Key concepts</h3>
@@ -571,22 +571,22 @@ head -1 CLAUDE.md
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read ê¢Åâ</span>
               </button>
             </div>
           </section>
 
-          <!-- TÃ“PICO 5 -->
-          <section id="topico-5" data-ARCKHÉ-topic="modulo-2-2#topico-5" class="mb-16">
+          <!-- TêâPICO 5 -->
+          <section id="topico-5" data-ARCKHê-topic="modulo-2-2#topico-5" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">5</span>
-              <h2 class="text-2xl font-bold">ðŸ§­ Explicit reading order at the top</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸Â§Â­ Explicit reading order at the top</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t5-p1">Here is the detail that separates a workspace that works from one that only looks organized: <strong class="text-blue-400">nothing auto-loads</strong>. The runtime reads the instruction file â€” and that's it. The <code>context/</code>, <code>tasks/</code> and <code>handoffs/</code> folders are a human convention; no program will open them on its own. If you want the agent to read them, you write that it must, at the top of AGENTS.md. That is why the script injects this line automatically into every portable file it generates.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-2-t5-p1">Here is the detail that separates a workspace that works from one that only looks organized: <strong class="text-blue-400">nothing auto-loads</strong>. The runtime reads the instruction file ê¢â¬â and that's it. The <code>context/</code>, <code>tasks/</code> and <code>handoffs/</code> folders are a human convention; no program will open them on its own. If you want the agent to read them, you write that it must, at the top of AGENTS.md. That is why the script injects this line automatically into every portable file it generates.</p>
 
-            <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto mb-6"><code># AGENTS.md â€” portable project instructions
+            <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto mb-6"><code># AGENTS.md ê¢â¬â portable project instructions
 
 &gt; Reading order for any agent: 1) this file, 2) context/overview.md,
 &gt; 3) context/current-state.md, 4) tasks/current.md, 5) handoffs/latest.md.
@@ -617,8 +617,8 @@ head -1 CLAUDE.md
             </div>
 
             <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Practical tip</h3>
-              <p class="text-sm text-neutral-300">Order is a hierarchy of trust, not just a sequence. When <code>tasks/current.md</code> contradicts <code>overview.md</code>, the one that is wrong is the overview â€” it has aged. Write this into AGENTS.md: "in case of conflict, the more specific and more recent one wins, and report the conflict instead of choosing silently". An agent that points out a contradiction is worth more than an agent that guesses.</p>
+              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Practical tip</h3>
+              <p class="text-sm text-neutral-300">Order is a hierarchy of trust, not just a sequence. When <code>tasks/current.md</code> contradicts <code>overview.md</code>, the one that is wrong is the overview ê¢â¬â it has aged. Write this into AGENTS.md: "in case of conflict, the more specific and more recent one wins, and report the conflict instead of choosing silently". An agent that points out a contradiction is worth more than an agent that guesses.</p>
             </div>
 
             <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">Key concepts</h3>
@@ -630,20 +630,20 @@ head -1 CLAUDE.md
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read ê¢Åâ</span>
               </button>
             </div>
           </section>
 
-          <!-- TÃ“PICO 6 -->
-          <section id="topico-6" data-ARCKHÉ-topic="modulo-2-2#topico-6" class="mb-16">
+          <!-- TêâPICO 6 -->
+          <section id="topico-6" data-ARCKHê-topic="modulo-2-2#topico-6" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">6</span>
-              <h2 class="text-2xl font-bold">ðŸª¤ The sed trap</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸ÂªÂ¤ The sed trap</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t6-p1">When building the portable file, the script does two things: it filters out the residue lines and, on what remains, runs <code>sed 's/CLAUDE\.md/AGENTS.md/g'</code>. The replacement is global and blind. It does not distinguish "the CLAUDE.md of <em>this</em> project" from "the CLAUDE.md of <em>that other</em> project" â€” and the second mention should not change, because that other project still has a real CLAUDE.md on disk. The script's own header warns about this in a comment line.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-2-t6-p1">When building the portable file, the script does two things: it filters out the residue lines and, on what remains, runs <code>sed 's/CLAUDE\.md/AGENTS.md/g'</code>. The replacement is global and blind. It does not distinguish "the CLAUDE.md of <em>this</em> project" from "the CLAUDE.md of <em>that other</em> project" ê¢â¬â and the second mention should not change, because that other project still has a real CLAUDE.md on disk. The script's own header warns about this in a comment line.</p>
 
             <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto mb-6"><code><span class="text-neutral-500"># what the script does with the portable part:</span>
 grep -vE "$CLAUDE_ONLY" "$SRC" | sed 's/CLAUDE\.md/AGENTS.md/g'
@@ -651,17 +651,17 @@ grep -vE "$CLAUDE_ONLY" "$SRC" | sed 's/CLAUDE\.md/AGENTS.md/g'
 <span class="text-neutral-500"># before (correct):
 #   See the portal's `CLAUDE.md` for the update step by step.
 #   Each project can have its own `CLAUDE.md` saying which account to use.
-# after (broken â€” these files do not exist):
+# after (broken ê¢â¬â these files do not exist):
 #   See the portal's `AGENTS.md` for the update step by step.
 #   Each project can have its own `AGENTS.md` saying which account to use.</span></code></pre>
 
             <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">âš ï¸</span> Why this really hurts</h3>
-             <p class="text-neutral-300 text-sm">An agent that reads "see the portal's AGENTS.md" will try to open <code>~/projetos/portal/AGENTS.md</code>. The file does not exist. From there it does one of two bad things: it invents the content, or it declares that there are no instructions for the portal and carries on without them â€” which is exactly the scenario where the commit goes out with the wrong author. A harmless text substitution became a lost rule.</p>
+              <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> Why this really hurts</h3>
+             <p class="text-neutral-300 text-sm">An agent that reads "see the portal's AGENTS.md" will try to open <code>~/projetos/portal/AGENTS.md</code>. The file does not exist. From there it does one of two bad things: it invents the content, or it declares that there are no instructions for the portal and carries on without them ê¢â¬â which is exactly the scenario where the commit goes out with the wrong author. A harmless text substitution became a lost rule.</p>
             </div>
 
             <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ðŸŽ¯</span> Review the sed before renaming</h3>
+              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Å½Â¯</span> Review the sed before renaming</h3>
               <p class="text-neutral-300 text-sm mb-3"><strong>Goal:</strong> list every mention that <code>sed</code> replaced and decide, one by one, whether the replacement was right.</p>
               <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto"><code>cd ~/projetos/<span class="text-primary">&lt;your-project&gt;</span>
 
@@ -676,31 +676,31 @@ diff &lt;(grep -c 'CLAUDE\.md' CLAUDE.md) &lt;(grep -c 'AGENTS\.md' AGENTS.propo
 
 <span class="text-neutral-500"># 4. revert a mention that belonged to ANOTHER project</span>
 sed -i 's|AGENTS.md do portal|CLAUDE.md do portal|' AGENTS.proposto.md</code></pre>
-              <p class="text-neutral-400 text-xs mt-3"><strong class="text-neutral-300">How to verify:</strong> after step 4, <code>grep -n 'do portal' AGENTS.proposto.md</code> cites <code>CLAUDE.md</code> again. Rule of thumb: every mention that comes with a project name ("do portal", "do ARCKHÉvox", "de cada projeto", i.e. "the portal's", "ARCKHÉvox's", "each project's") is an external reference and must be reverted; standalone mentions ("this file", "this repo's CLAUDE.md") are internal and the replacement is correct.</p>
+              <p class="text-neutral-400 text-xs mt-3"><strong class="text-neutral-300">How to verify:</strong> after step 4, <code>grep -n 'do portal' AGENTS.proposto.md</code> cites <code>CLAUDE.md</code> again. Rule of thumb: every mention that comes with a project name ("do portal", "do ARCKHêvox", "de cada projeto", i.e. "the portal's", "ARCKHêvox's", "each project's") is an external reference and must be reverted; standalone mentions ("this file", "this repo's CLAUDE.md") are internal and the replacement is correct.</p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
               <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-                <h4 class="font-bold text-emerald-400 mb-4">âœ“ Correct replacement</h4>
+                <h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ Correct replacement</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>"the rules in this CLAUDE.md" â†’ refers to the local file, which became AGENTS.md.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>"write it in the current project's CLAUDE.md" â†’ the current one is precisely the one you migrated.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Section titles that name the file itself.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>"the rules in this CLAUDE.md" ê¢â â refers to the local file, which became AGENTS.md.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>"write it in the current project's CLAUDE.md" ê¢â â the current one is precisely the one you migrated.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Section titles that name the file itself.</span></li>
                 </ul>
               </div>
               <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-                <h4 class="font-bold text-red-400 mb-4">âœ— Replacement to revert</h4>
+                <h4 class="font-bold text-red-400 mb-4">ê¢Åâ Replacement to revert</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>"the portal's CLAUDE.md" â†’ another repository, which was not migrated.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>"each project may have its own CLAUDE.md" â†’ refers to third-party projects.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Literal paths such as <code>~/.claude/CLAUDE.md</code> â€” it is a real path on disk.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Quotes from external documentation that use Claude's file name.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>"the portal's CLAUDE.md" ê¢â â another repository, which was not migrated.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>"each project may have its own CLAUDE.md" ê¢â â refers to third-party projects.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Literal paths such as <code>~/.claude/CLAUDE.md</code> ê¢â¬â it is a real path on disk.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Quotes from external documentation that use Claude's file name.</span></li>
                 </ul>
               </div>
             </div>
 
             <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Practical tip</h3>
+              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Practical tip</h3>
               <p class="text-sm text-neutral-300">When you finish the review, log the round: one line in <code>FALHAS.md</code> if something broke ("the sed replaced the reference to the portal's CLAUDE.md; smallest fix: revert the line; category: prompt") and a paragraph in <code>handoffs/latest.md</code> saying which projects already have a promoted AGENTS.md. Without that, two weeks from now you will not remember which of the 165 projects have already been through this.</p>
             </div>
 
@@ -712,20 +712,20 @@ sed -i 's|AGENTS.md do portal|CLAUDE.md do portal|' AGENTS.proposto.md</code></p
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Review before renaming</span><p class="text-sm text-neutral-400 mt-1">The proposal only becomes the file after you have read it.</p></div>
             </div>
 
-            <div data-ARCKHÉ-check="modulo-2-2#q1" class="ARCKHÉ-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6">
+            <div data-ARCKHê-check="modulo-2-2#q1" class="ARCKHê-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6">
               <p class="font-medium mb-4">Self-check (optional): <code>AGENTS.proposto.md</code> ended up with the sentence "see the portal's AGENTS.md to update the card". What should you do?</p>
-              <div class="ARCKHÉ-check-options space-y-2">
-                <button type="button" data-ARCKHÉ-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Nothing: the script already converted everything correctly, just rename the files.</button>
-                <button type="button" data-ARCKHÉ-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Revert to <code>CLAUDE.md</code>: it is a reference to another project, which was not migrated and whose file still has that name.</button>
-                <button type="button" data-ARCKHÉ-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Create an empty <code>AGENTS.md</code> in the portal just so the reference is not broken.</button>
+              <div class="ARCKHê-check-options space-y-2">
+                <button type="button" data-ARCKHê-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Nothing: the script already converted everything correctly, just rename the files.</button>
+                <button type="button" data-ARCKHê-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Revert to <code>CLAUDE.md</code>: it is a reference to another project, which was not migrated and whose file still has that name.</button>
+                <button type="button" data-ARCKHê-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Create an empty <code>AGENTS.md</code> in the portal just so the reference is not broken.</button>
               </div>
-              <div data-ARCKHÉ-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
+              <div data-ARCKHê-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
             </div>
 
             <div class="flex justify-start mt-6">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read ê¢Åâ</span>
               </button>
             </div>
           </section>
@@ -733,20 +733,20 @@ sed -i 's|AGENTS.md do portal|CLAUDE.md do portal|' AGENTS.proposto.md</code></p
           <!-- RESUMO -->
           <section class="mb-8">
             <div class="bg-gradient-to-br from-blue-900/40 via-dark-800 to-dark-800 rounded-xl border border-blue-500/30 p-8">
-              <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ðŸŽ¯</span> Module summary</h2>
+              <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ê°Å¸Å½Â¯</span> Module summary</h2>
               <div class="space-y-4 mb-8">
-                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Portable vs residue</strong><span class="text-neutral-400"> â€” the question is "would it still be true with another executor?". In this machine's global CLAUDE.md: 71 portable, 7 residue.</span></div></div>
-                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-neutral-100">adapt-instructions.sh</strong><span class="text-neutral-400"> â€” generates <code>AGENTS.proposto.md</code> and <code>CLAUDE.proposto.md</code> next to the original and never overwrites anything.</span></div></div>
-                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-neutral-100">@AGENTS.md</strong><span class="text-neutral-400"> â€” Claude imports the portable part and keeps only the residue; Codex, Gemini and OpenCode read AGENTS.md directly.</span></div></div>
-                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Reading order and the sed trap</strong><span class="text-neutral-400"> â€” nothing auto-loads, so write the order at the top; and review every replaced mention before renaming.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Portable vs residue</strong><span class="text-neutral-400"> ê¢â¬â the question is "would it still be true with another executor?". In this machine's global CLAUDE.md: 71 portable, 7 residue.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">adapt-instructions.sh</strong><span class="text-neutral-400"> ê¢â¬â generates <code>AGENTS.proposto.md</code> and <code>CLAUDE.proposto.md</code> next to the original and never overwrites anything.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">@AGENTS.md</strong><span class="text-neutral-400"> ê¢â¬â Claude imports the portable part and keeps only the residue; Codex, Gemini and OpenCode read AGENTS.md directly.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Reading order and the sed trap</strong><span class="text-neutral-400"> ê¢â¬â nothing auto-loads, so write the order at the top; and review every replaced mention before renaming.</span></div></div>
               </div>
               <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
                 <h3 class="font-semibold text-blue-400 mb-2">Next module:</h3>
-                <p class="text-neutral-300">2.3 â€” Install the portable core: init-core.sh without overwriting</p>
+                <p class="text-neutral-300">2.3 ê¢â¬â Install the portable core: init-core.sh without overwriting</p>
               </div>
               <div class="flex flex-col sm:flex-row gap-4">
-                <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">â† Back to the Track</a>
-                <a href="modulo-2-3.html" class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors">Next module â†’</a>
+                <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">ê¢â Â Back to the Track</a>
+                <a href="modulo-2-3.html" class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors">Next module ê¢â â</a>
               </div>
             </div>
           </section>
@@ -758,8 +758,8 @@ sed -i 's|AGENTS.md do portal|CLAUDE.md do portal|' AGENTS.proposto.md</code></p
 
   <footer class="border-t border-dark-600 py-8 mt-8">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm space-y-2">
-      <p>ðŸ§  Claude â†’ Codex â€” Migrate or go agnostic</p>
-      <p>Module 2.2 Â· Track 2 Â· <a href="https://ARCKHÉ AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a> Â· <a href="https://ARCKHÉ.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a> Â· 2026</p>
+      <p>ê°Å¸Â§Â  Claude ê¢â â Codex ê¢â¬â Migrate or go agnostic</p>
+      <p>Module 2.2 êÂ· Track 2 êÂ· <a href="https://ARCKHê AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300">ARCKHê AI</a> êÂ· <a href="https://ARCKHê.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a> êÂ· 2026</p>
     </div>
   </footer>
 
@@ -776,7 +776,7 @@ sed -i 's|AGENTS.md do portal|CLAUDE.md do portal|' AGENTS.proposto.md</code></p
       const tt=document.getElementById('theme-toggle'), di=document.getElementById('theme-toggle-dark-icon'), li=document.getElementById('theme-toggle-light-icon'), html=document.documentElement;
       function sync(){ if(html.classList.contains('dark')){ li.classList.remove('hidden'); di.classList.add('hidden'); } else { di.classList.remove('hidden'); li.classList.add('hidden'); } }
       sync();
-      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.ARCKHÉ&&ARCKHÉ.setPref){ ARCKHÉ.setPref('theme', html.classList.contains('dark')?'ARCKHÉ-dark':'claro'); } sync(); });
+      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.ARCKHê&&ARCKHê.setPref){ ARCKHê.setPref('theme', html.classList.contains('dark')?'ARCKHê-dark':'claro'); } sync(); });
     })();
     function openModal(id){ const m=document.getElementById(id); if(m){ const f=m.querySelector('iframe'); if(f && !f.src && f.dataset.src){ f.src=f.dataset.src; } m.classList.remove('hidden'); document.body.style.overflow='hidden'; } }
     function closeModal(){ document.querySelectorAll('.modal').forEach(m=>m.classList.add('hidden')); document.body.style.overflow='auto'; }
@@ -784,10 +784,10 @@ sed -i 's|AGENTS.md do portal|CLAUDE.md do portal|' AGENTS.proposto.md</code></p
   </script>
   <script src="../../assets/learn.js"></script>
   <script>
-    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init({ autoResume: false }); }
+    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init({ autoResume: false }); }
     document.addEventListener('DOMContentLoaded', function(){
-      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
-        ARCKHÉ.registerCheck('modulo-2-2#q1', {
+      if (window.ARCKHê && ARCKHê.registerCheck) {
+        ARCKHê.registerCheck('modulo-2-2#q1', {
           answer: 1,
           explain: {
             0: 'No. sed is a global, blind substitution: it even replaces mentions of files from other projects, which still exist under the old name.',

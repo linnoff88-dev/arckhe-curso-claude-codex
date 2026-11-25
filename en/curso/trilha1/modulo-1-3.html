@@ -3,31 +3,31 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="ARCKHÉ-course" content="claude-codex-en">
-  <title>Module 1.3 Â· The three levels of migration | Claude â†’ Codex</title>
+  <meta name="ARCKHê-course" content="claude-codex-en">
+  <title>Module 1.3 êÂ· The three levels of migration | Claude ê¢â â Codex</title>
 
   <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind. Default dark no erro. -->
   <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('ARCKHê.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHê-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var THEMES = { 'ARCKHê-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style, scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale/100).toString());
+      s.setProperty('--ARCKHê-font-scale', (scale/100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -41,8 +41,8 @@
   })();
   </script>
 
-  <!-- MANIFESTO do curso (IDÃŠNTICO em TODA pÃ¡gina) -->
-  <script type="application/json" data-ARCKHÉ-manifest>
+  <!-- MANIFESTO do curso (IDêÅ NTICO em TODA pêÂ¡gina) -->
+  <script type="application/json" data-ARCKHê-manifest>
   {
     "course": "claude-codex-en",
     "tracks": [
@@ -56,7 +56,7 @@
       ]},
       { "n": "2", "title": "Hands-on", "modules": [
         { "id": "2-1", "title": "Environment diagnosis", "topics": 6, "href": "curso/trilha2/modulo-2-1.html" },
-        { "id": "2-2", "title": "CLAUDE.md â†’ AGENTS.md", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
+        { "id": "2-2", "title": "CLAUDE.md ê¢â â AGENTS.md", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
         { "id": "2-3", "title": "Installing the portable core", "topics": 6, "href": "curso/trilha2/modulo-2-3.html" },
         { "id": "2-4", "title": "Canonical skills with polyskill", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
         { "id": "2-5", "title": "Readback: proving it in a fresh session", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
@@ -98,7 +98,7 @@
     html:not(.dark) .text-neutral-500 { color: #9ca3af; }
     html:not(.dark) .border-dark-600 { border-color: #d1d5db; }
     html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
-    /* ===== Acentos das 3 trilhas (nav usa as 3 em toda pÃ¡gina) ===== */
+    /* ===== Acentos das 3 trilhas (nav usa as 3 em toda pêÂ¡gina) ===== */
     html:not(.dark) .text-emerald-400 { color: #059669; }
     html:not(.dark) .bg-emerald-500\/20 { background-color: rgba(5,150,105,0.12); }
     html:not(.dark) .bg-emerald-500\/10 { background-color: rgba(5,150,105,0.08); }
@@ -163,48 +163,48 @@
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex justify-between items-center h-14">
         <div class="flex items-center space-x-3">
-          <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300"><span class="text-2xl">ðŸ§ </span><span class="font-bold text-lg hidden sm:inline">Claude â†’ Codex</span></a>
+          <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300"><span class="text-2xl">ê°Å¸Â§Â </span><span class="font-bold text-lg hidden sm:inline">Claude ê¢â â Codex</span></a>
           <span class="text-neutral-600">|</span>
-          <a href="https://ARCKHÉ AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
+          <a href="https://ARCKHê AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHê AI</a>
           <span class="text-neutral-600">-</span>
-          <a href="https://ARCKHÉ.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a><span class="text-neutral-600">|</span><span class="inline-flex items-center gap-1.5" data-lang-switch><a href="../../../curso/trilha1/modulo-1-3.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="PortuguÃªs">PT</a><span class="text-neutral-600">/</span><a href="../../../en/curso/trilha1/modulo-1-3.html" class="text-yellow-400 text-xs font-semibold" title="English">EN</a><span class="text-neutral-600">/</span><a href="../../../es/curso/trilha1/modulo-1-3.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="EspaÃ±ol">ES</a></span>
+          <a href="https://ARCKHê.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a><span class="text-neutral-600">|</span><span class="inline-flex items-center gap-1.5" data-lang-switch><a href="../../../curso/trilha1/modulo-1-3.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="PortuguêÂªs">PT</a><span class="text-neutral-600">/</span><a href="../../../en/curso/trilha1/modulo-1-3.html" class="text-yellow-400 text-xs font-semibold" title="English">EN</a><span class="text-neutral-600">/</span><a href="../../../es/curso/trilha1/modulo-1-3.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="EspaêÂ±ol">ES</a></span>
         </div>
        <div class="flex items-center space-x-1 sm:space-x-2">
           <a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentals</span></a>
           <a href="../trilha2/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Hands-on</span></a>
           <a href="../trilha3/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Projects</span></a>
-          <button type="button" data-ARCKHÉ-journey-open class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="My journey"><span aria-hidden="true">â—·</span><span class="hidden md:inline">Journey</span><span class="ARCKHÉ-journey-badge hidden" data-ARCKHÉ-journey-badge data-count="0"></span></button>
+          <button type="button" data-ARCKHê-journey-open class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="My journey"><span aria-hidden="true">ê¢âÂ·</span><span class="hidden md:inline">Journey</span><span class="ARCKHê-journey-badge hidden" data-ARCKHê-journey-badge data-count="0"></span></button>
           <div class="relative">
-            <button type="button" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Appearance"><span aria-hidden="true">â—‘</span><span class="hidden md:inline">Appearance</span></button>
-            <div data-ARCKHÉ-appearance class="ARCKHÉ-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left">
-              <div><p class="text-xs text-neutral-400 mb-1.5">Theme</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHÉ-set-theme="ARCKHÉ-dark" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Dark</button>
-                <button data-ARCKHÉ-set-theme="claro" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Light</button>
-                <button data-ARCKHÉ-set-theme="sepia" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sepia</button>
-                <button data-ARCKHÉ-set-theme="foco" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Focus</button>
-                <button data-ARCKHÉ-set-theme="contraste" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">High contrast</button>
+            <button type="button" data-ARCKHê-appearance-toggle="[data-ARCKHê-appearance]" aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Appearance"><span aria-hidden="true">ê¢ââ</span><span class="hidden md:inline">Appearance</span></button>
+            <div data-ARCKHê-appearance class="ARCKHê-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left">
+              <div><p class="text-xs text-neutral-400 mb-1.5">Theme</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHê-set-theme="ARCKHê-dark" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Dark</button>
+                <button data-ARCKHê-set-theme="claro" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Light</button>
+                <button data-ARCKHê-set-theme="sepia" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sepia</button>
+                <button data-ARCKHê-set-theme="foco" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Focus</button>
+                <button data-ARCKHê-set-theme="contraste" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">High contrast</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Font</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHÉ-set-font="inter" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Inter</button>
-                <button data-ARCKHÉ-set-font="system" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">System</button>
-                <button data-ARCKHÉ-set-font="leitura" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Reading</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Font</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHê-set-font="inter" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Inter</button>
+                <button data-ARCKHê-set-font="system" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">System</button>
+                <button data-ARCKHê-set-font="leitura" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Reading</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Size</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHÉ-set-fontscale="100" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A</button>
-                <button data-ARCKHÉ-set-fontscale="112" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A+</button>
-                <button data-ARCKHÉ-set-fontscale="125" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A++</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Size</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHê-set-fontscale="100" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A</button>
+                <button data-ARCKHê-set-fontscale="112" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A+</button>
+                <button data-ARCKHê-set-fontscale="125" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A++</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Line spacing</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHÉ-set-leading="1.45" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Compact</button>
-                <button data-ARCKHÉ-set-leading="1.7" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Comfortable</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Line spacing</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHê-set-leading="1.45" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Compact</button>
+                <button data-ARCKHê-set-leading="1.7" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Comfortable</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Accent</p><div class="ARCKHÉ-accent-grid flex flex-wrap gap-2">
-                <button data-ARCKHÉ-set-accent="emerald" class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" title="Emerald"></button>
-                <button data-ARCKHÉ-set-accent="blue" class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" title="Blue"></button>
-                <button data-ARCKHÉ-set-accent="purple" class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" title="Purple"></button>
-                <button data-ARCKHÉ-set-accent="amber" class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" title="Amber"></button>
-                <button data-ARCKHÉ-set-accent="teal" class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" title="Teal"></button>
-                <button data-ARCKHÉ-set-accent="rose" class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" title="Rose"></button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Accent</p><div class="ARCKHê-accent-grid flex flex-wrap gap-2">
+                <button data-ARCKHê-set-accent="emerald" class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" title="Emerald"></button>
+                <button data-ARCKHê-set-accent="blue" class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" title="Blue"></button>
+                <button data-ARCKHê-set-accent="purple" class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" title="Purple"></button>
+                <button data-ARCKHê-set-accent="amber" class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" title="Amber"></button>
+                <button data-ARCKHê-set-accent="teal" class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" title="Teal"></button>
+                <button data-ARCKHê-set-accent="rose" class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" title="Rose"></button>
               </div></div>
             </div>
           </div>
@@ -226,7 +226,7 @@
           <span class="text-emerald-400">Module 1.3</span>
         </nav>
         <span class="inline-block px-3 py-1 bg-emerald-500/20 text-emerald-400 text-xs font-semibold rounded-full mb-4">MODULE 1.3</span>
-        <h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ—ºï¸ The three levels of migration</h1>
+        <h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸âÂºê¯Â¸Â The three levels of migration</h1>
         <p class="text-lg text-neutral-400 max-w-3xl">One click, one command, personal. The newsletter that gave rise to this course splits the migration from Claude to Codex into three levels. The first two are mechanical and quick; the third is the one that really matters and the one no tool does for you. Here you'll understand each level, what is actually model-specific, why most of the work is a cleanup, and when it's worth building your own harness.</p>
         <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-8 max-w-2xl">
           <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">6</div><div class="text-xs text-neutral-400">Topics</div></div>
@@ -241,33 +241,33 @@
       <div class="lg:flex lg:gap-10">
 
         <aside class="lg:w-56 lg:flex-shrink-0 mb-8 lg:mb-0">
-          <nav data-ARCKHÉ-toc aria-label="Page contents" class="lg:sticky lg:top-20">
-            <p class="text-sm text-neutral-400 mb-2">Section <span class="ARCKHÉ-toc-pos" data-ARCKHÉ-section-counter>1</span> of 6</p>
+          <nav data-ARCKHê-toc aria-label="Page contents" class="lg:sticky lg:top-20">
+            <p class="text-sm text-neutral-400 mb-2">Section <span class="ARCKHê-toc-pos" data-ARCKHê-section-counter>1</span> of 6</p>
             <ol class="space-y-1 text-sm">
-              <li><a href="#topico-1" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">1. Level 1: one click</a></li>
-              <li><a href="#topico-2" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">2. Level 2: one command</a></li>
-              <li><a href="#topico-3" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">3. Level 3: personal</a></li>
-              <li><a href="#topico-4" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">4. The big cleanup</a></li>
-              <li><a href="#topico-5" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">5. What is model-specific</a></li>
-              <li><a href="#topico-6" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">6. Your own harness</a></li>
+              <li><a href="#topico-1" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">1. Level 1: one click</a></li>
+              <li><a href="#topico-2" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">2. Level 2: one command</a></li>
+              <li><a href="#topico-3" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">3. Level 3: personal</a></li>
+              <li><a href="#topico-4" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">4. The big cleanup</a></li>
+              <li><a href="#topico-5" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">5. What is model-specific</a></li>
+              <li><a href="#topico-6" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">6. Your own harness</a></li>
             </ol>
-            <div class="mt-4" data-ARCKHÉ-meter="modulo:1-3" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Module 1.3 progress">
-              <div class="ARCKHÉ-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="ARCKHÉ-bar__fill h-full bg-emerald-500" data-ARCKHÉ-meter-fill style="width:0%"></div></div>
-              <span class="text-xs text-neutral-500"><span data-ARCKHÉ-meter-frac>0 of 6</span> Â· <span data-ARCKHÉ-meter-pct>0%</span></span>
+            <div class="mt-4" data-ARCKHê-meter="modulo:1-3" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Module 1.3 progress">
+              <div class="ARCKHê-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="ARCKHê-bar__fill h-full bg-emerald-500" data-ARCKHê-meter-fill style="width:0%"></div></div>
+              <span class="text-xs text-neutral-500"><span data-ARCKHê-meter-frac>0 of 6</span> êÂ· <span data-ARCKHê-meter-pct>0%</span></span>
             </div>
           </nav>
         </aside>
 
-        <div class="lg:flex-1 min-w-0 ARCKHÉ-prose">
+        <div class="lg:flex-1 min-w-0 ARCKHê-prose">
 
           <!-- TOPICO 1 -->
-          <section id="topico-1" data-ARCKHÉ-topic="modulo-1-3#topico-1" class="mb-16">
+          <section id="topico-1" data-ARCKHê-topic="modulo-1-3#topico-1" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">1</span>
-              <h2 class="text-2xl font-bold">ðŸ–±ï¸ Level 1: import in the Codex app</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸âÂ±ê¯Â¸Â Level 1: import in the Codex app</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-3-t1-p1">The shallowest level is the easiest: you open the <strong>Codex desktop app</strong>, click <strong class="text-emerald-400">Import</strong>, and it pulls your skills, commands, plugins, projects and chat sessions from Claude Code. That's the "one click" promise. It works, and for anyone who just wants to try Codex with what they already have, it does the job.</p>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-3-t1-p2">But there's a catch that the audit of this machine revealed: the <strong>Codex CLI</strong> (the terminal version, 0.154 at the time of the diagnosis) <strong class="text-red-400">has no <code>import</code> command</strong>. The "one click" exists only in the desktop app. If your workflow lives in the terminal, level 1 simply isn't available to you. That's why this course exists: for levels 2 and 3.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-3-t1-p1">The shallowest level is the easiest: you open the <strong>Codex desktop app</strong>, click <strong class="text-emerald-400">Import</strong>, and it pulls your skills, commands, plugins, projects and chat sessions from Claude Code. That's the "one click" promise. It works, and for anyone who just wants to try Codex with what they already have, it does the job.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-3-t1-p2">But there's a catch that the audit of this machine revealed: the <strong>Codex CLI</strong> (the terminal version, 0.154 at the time of the diagnosis) <strong class="text-red-400">has no <code>import</code> command</strong>. The "one click" exists only in the desktop app. If your workflow lives in the terminal, level 1 simply isn't available to you. That's why this course exists: for levels 2 and 3.</p>
 
             <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
               <p class="text-sm text-neutral-300"><strong class="text-primary">New here?</strong> "Native import" is when the destination tool itself offers an official button or command to bring in another tool's configuration. "CLI" is the command-line version (you type <code>codex</code> in the terminal); "desktop app" is the window with a graphical interface. They're the same product, but they don't always have the same features.</p>
@@ -275,20 +275,20 @@
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
               <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-                <h4 class="font-bold text-emerald-400 mb-4">âœ“ What level 1 solves</h4>
+                <h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ What level 1 solves</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Brings in skills, commands and plugins all at once, without you touching a file.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Copies projects and chat sessions, so your history doesn't disappear.</span></li>
-                 <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Ideal for trying out Codex in 5 minutes.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Brings in skills, commands and plugins all at once, without you touching a file.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Copies projects and chat sessions, so your history doesn't disappear.</span></li>
+                 <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Ideal for trying out Codex in 5 minutes.</span></li>
                 </ul>
               </div>
               <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-                <h4 class="font-bold text-red-400 mb-4">âœ— What it doesn't solve</h4>
+                <h4 class="font-bold text-red-400 mb-4">ê¢Åâ What it doesn't solve</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>It doesn't exist in the CLI: anyone working in the terminal is left out.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>It copies the noise along with everything else: dead skills, old sessions, unapproved memory.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>It doesn't separate anything: you still have two brains, now duplicated.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Nothing guarantees Codex will actually <em>use</em> what it imported.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>It doesn't exist in the CLI: anyone working in the terminal is left out.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>It copies the noise along with everything else: dead skills, old sessions, unapproved memory.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>It doesn't separate anything: you still have two brains, now duplicated.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Nothing guarantees Codex will actually <em>use</em> what it imported.</span></li>
                 </ul>
               </div>
             </div>
@@ -302,21 +302,21 @@
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read ê¢Åâ</span>
               </button>
             </div>
           </section>
 
           <!-- TOPICO 2 -->
-          <section id="topico-2" data-ARCKHÉ-topic="modulo-1-3#topico-2" class="mb-16">
+          <section id="topico-2" data-ARCKHê-topic="modulo-1-3#topico-2" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">2</span>
-              <h2 class="text-2xl font-bold">âŒ¨ï¸ Level 2: one command</h2>
+              <h2 class="text-2xl font-bold">ê¢ÅÂ¨ê¯Â¸Â Level 2: one command</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-3-t2-p1">The second level is the idea of <strong>one command</strong> that carries all your Claude Code resources over to Codex. The original text imagines something like <code>npx migrate to codex</code> and suggests it could be adapted for a Gemini stack. It also recommends, before running anything, letting an agent <strong class="text-emerald-400">audit the entire Claude configuration</strong> so that no detail gets lost.</p>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-3-t2-p2">That hypothetical command doesn't exist off the shelf. That's why the <strong>agente-claude-codex</strong> kit was born: it is level 2 of this machine, broken into five scripts that run in order and that you will actually use in Track 2.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-3-t2-p1">The second level is the idea of <strong>one command</strong> that carries all your Claude Code resources over to Codex. The original text imagines something like <code>npx migrate to codex</code> and suggests it could be adapted for a Gemini stack. It also recommends, before running anything, letting an agent <strong class="text-emerald-400">audit the entire Claude configuration</strong> so that no detail gets lost.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-3-t2-p2">That hypothetical command doesn't exist off the shelf. That's why the <strong>agente-claude-codex</strong> kit was born: it is level 2 of this machine, broken into five scripts that run in order and that you will actually use in Track 2.</p>
 
             <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
               <svg viewBox="0 0 1000 250" class="w-full h-auto" role="img" aria-label="Three-step staircase: level 1 one click, level 2 one command, level 3 personal highlighted. The level rises as durable value grows">
@@ -330,24 +330,24 @@
                 <path d="M60,215 L940,40" fill="none" stroke="#34d399" stroke-width="1.8" stroke-dasharray="9 9" opacity="0.45"/>
                 <g font-family="Inter,sans-serif">
                   <rect x="70" y="150" width="220" height="70" rx="14" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/>
-                  <text x="180" y="178" text-anchor="middle" fill="#9ad6ff" font-size="15" font-weight="600">Level 1 Â· one click</text>
+                  <text x="180" y="178" text-anchor="middle" fill="#9ad6ff" font-size="15" font-weight="600">Level 1 êÂ· one click</text>
                   <text x="180" y="200" text-anchor="middle" fill="#bfe6ff" font-size="12">Import in the Codex app</text>
                   <rect x="390" y="95" width="220" height="70" rx="14" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/>
-                  <text x="500" y="123" text-anchor="middle" fill="#9ad6ff" font-size="15" font-weight="600">Level 2 Â· one command</text>
+                  <text x="500" y="123" text-anchor="middle" fill="#9ad6ff" font-size="15" font-weight="600">Level 2 êÂ· one command</text>
                   <text x="500" y="145" text-anchor="middle" fill="#bfe6ff" font-size="12">kit scripts, audit first</text>
                   <g filter="url(#m13-glow)"><rect x="710" y="36" width="230" height="76" rx="16" fill="url(#m13-grad)" opacity="0.16" stroke="url(#m13-grad)" stroke-width="2.5"/></g>
-                  <text x="825" y="66" text-anchor="middle" fill="#34d399" font-size="16" font-weight="700">Level 3 Â· personal</text>
+                  <text x="825" y="66" text-anchor="middle" fill="#34d399" font-size="16" font-weight="700">Level 3 êÂ· personal</text>
                   <text x="825" y="90" text-anchor="middle" fill="#a7f3d0" font-size="12">context, playbooks, handoffs</text>
                   <path d="M290,185 L390,130" fill="none" stroke="#34d399" stroke-width="1.8" opacity="0.6" marker-end="url(#m13-ah)"/>
                   <path d="M610,130 L710,74" fill="none" stroke="#34d399" stroke-width="1.8" opacity="0.6" marker-end="url(#m13-ah)"/>
-                  <text x="500" y="238" text-anchor="middle" fill="#9ca3af" font-size="12">durable value â†’</text>
+                  <text x="500" y="238" text-anchor="middle" fill="#9ca3af" font-size="12">durable value ê¢â â</text>
                 </g>
               </svg>
               <p class="text-xs text-neutral-400 mt-1 px-1">Read it as a staircase: <span class="text-sky-400">level 1</span> is mechanical and shallow, <span class="text-sky-400">level 2</span> automates the switch, and only <span class="text-emerald-400">level 3</span>, highlighted, carries what survives a change of model. The higher up, the more durable.</p>
             </div>
 
             <div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-emerald-400 mb-3 flex items-center"><span class="mr-2">ðŸ§°</span> This machine's "one command": five scripts in order</h3>
+              <h3 class="text-lg font-semibold text-emerald-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Â§Â°</span> This machine's "one command": five scripts in order</h3>
               <div class="space-y-3">
                 <div class="flex items-start space-x-3"><span class="flex-shrink-0 w-7 h-7 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center">1</span><p class="text-sm text-neutral-300"><code>scripts/doctor.sh</code> and <code>scripts/audit.sh</code>: diagnose the environment and inventory skills, hooks and MCP, without changing anything.</p></div>
                 <div class="flex items-start space-x-3"><span class="flex-shrink-0 w-7 h-7 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center">2</span><p class="text-sm text-neutral-300"><code>scripts/adapt-instructions.sh</code>: splits CLAUDE.md into a portable AGENTS.md plus a Claude-only residue.</p></div>
@@ -358,7 +358,7 @@
             </div>
 
             <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Practical tip</h3>
+              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Practical tip</h3>
               <p class="text-sm text-neutral-300">Every level 2 script starts in <strong>audit mode</strong>: it reads and reports, it doesn't change. Only after you've read the report and approved does the next step modify files, and always with a backup alongside. If a "migration command" you find out there has no audit phase, be suspicious.</p>
             </div>
 
@@ -371,26 +371,26 @@
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read ê¢Åâ</span>
               </button>
             </div>
           </section>
 
           <!-- TOPICO 3 -->
-          <section id="topico-3" data-ARCKHÉ-topic="modulo-1-3#topico-3" class="mb-16">
+          <section id="topico-3" data-ARCKHê-topic="modulo-1-3#topico-3" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">3</span>
-              <h2 class="text-2xl font-bold">ðŸ§  Level 3: the durable personal layer</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸Â§Â  Level 3: the durable personal layer</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-3-t3-p1">This is the level that <strong class="text-emerald-400">really matters for most people</strong>. This is where private knowledge, project context, the <code>overview.md</code>, the <code>sources.md</code>, the playbooks, the handoffs and the documentation come in. It is the <strong>durable layer</strong>, the one that isn't tied to any specific model. No import button and no script does this for you, because it is the way you work, not a configuration.</p>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-3-t3-p2">Think about what would happen if Claude and Codex disappeared tomorrow and you had to use a third agent. What would you want to have saved in plain files, readable by anyone? That is level 3.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-3-t3-p1">This is the level that <strong class="text-emerald-400">really matters for most people</strong>. This is where private knowledge, project context, the <code>overview.md</code>, the <code>sources.md</code>, the playbooks, the handoffs and the documentation come in. It is the <strong>durable layer</strong>, the one that isn't tied to any specific model. No import button and no script does this for you, because it is the way you work, not a configuration.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-3-t3-p2">Think about what would happen if Claude and Codex disappeared tomorrow and you had to use a third agent. What would you want to have saved in plain files, readable by anyone? That is level 3.</p>
 
             <div class="space-y-4 mb-6">
               <div class="flex items-start space-x-4">
                 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">1</span></div>
-               <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Private knowledge</h4><p class="text-sm text-neutral-400">Facts about you, your clients, your projects. On this machine: the runbooks for Skool, the ARCKHÉ.PRO login, the Magnific models.</p></div>
+               <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Private knowledge</h4><p class="text-sm text-neutral-400">Facts about you, your clients, your projects. On this machine: the runbooks for Skool, the ARCKHê.PRO login, the Magnific models.</p></div>
               </div>
               <div class="flex items-start space-x-4">
                 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">2</span></div>
@@ -408,21 +408,21 @@
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
               <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-                <h4 class="font-bold text-emerald-400 mb-4">âœ“ Signs that it is at level 3</h4>
+                <h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ Signs that it is at level 3</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>It is plain Markdown, inside the project, with no plugin dependency.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>A person understands it when opening it, not just an agent.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>It has a date, a source and an owner.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>It survives if you switch tools tomorrow.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>It is plain Markdown, inside the project, with no plugin dependency.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>A person understands it when opening it, not just an agent.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>It has a date, a source and an owner.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>It survives if you switch tools tomorrow.</span></li>
                 </ul>
               </div>
               <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-                <h4 class="font-bold text-red-400 mb-4">âœ— Signs that it is still level 1 or 2</h4>
+                <h4 class="font-bold text-red-400 mb-4">ê¢Åâ Signs that it is still level 1 or 2</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>It lives in <code>~/.claude/projects/*/memory</code> and only Claude reads it.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>It sits in 2.3 GB of JSONL sessions that nobody will ever reread.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>It depends on a hook or plugin the other runtime does not have.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>It was imported, but never read or approved.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>It lives in <code>~/.claude/projects/*/memory</code> and only Claude reads it.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>It sits in 2.3 GB of JSONL sessions that nobody will ever reread.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>It depends on a hook or plugin the other runtime does not have.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>It was imported, but never read or approved.</span></li>
                 </ul>
               </div>
             </div>
@@ -436,33 +436,33 @@
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read ê¢Åâ</span>
               </button>
             </div>
           </section>
 
           <!-- TOPICO 4 -->
-          <section id="topico-4" data-ARCKHÉ-topic="modulo-1-3#topico-4" class="mb-16">
+          <section id="topico-4" data-ARCKHê-topic="modulo-1-3#topico-4" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">4</span>
-              <h2 class="text-2xl font-bold">ðŸ§¹ The big cleanup</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸Â§Â¹ The big cleanup</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-3-t4-p1">The main mindset shift, in the words of the original text: <strong class="text-emerald-400">most of this is simply a big cleanup</strong>. It sounds highly scientific, but it is basically <strong>Marie Kondo for your folders</strong>, the same kind of tidying you would do on your computer even if AI did not exist.</p>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-3-t4-p2">Many people's Claude Code brain is full of dead files, old stuff, archived documents and irrelevant information. Migrating that raw only carries the noise across. Before migrating anything: clean up the "second brain", archive by default, and bring information back into context only when it is needed.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-3-t4-p1">The main mindset shift, in the words of the original text: <strong class="text-emerald-400">most of this is simply a big cleanup</strong>. It sounds highly scientific, but it is basically <strong>Marie Kondo for your folders</strong>, the same kind of tidying you would do on your computer even if AI did not exist.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-3-t4-p2">Many people's Claude Code brain is full of dead files, old stuff, archived documents and irrelevant information. Migrating that raw only carries the noise across. Before migrating anything: clean up the "second brain", archive by default, and bring information back into context only when it is needed.</p>
 
             <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
               <p class="text-sm text-neutral-300"><strong class="text-primary">New here?</strong> "Marie Kondo for folders" is the rule of keeping only what is still useful and archiving the rest. "Second brain" is the set of notes and files where you keep what does not fit in your head. "Archive by default" means the rule is to move things out of the way; bringing them back is the exception, done on demand.</p>
             </div>
 
             <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ðŸ“Š</span> The noise on this machine, measured in the 2026-09-14 diagnostic</h3>
+              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸âÅ </span> The noise on this machine, measured in the 2026-09-14 diagnostic</h3>
               <ul class="space-y-2 text-neutral-300 text-sm">
-                <li class="flex items-start gap-2"><span class="text-blue-400">â€¢</span><span><strong>6,859 JSONL sessions</strong> from Claude, 2.3 GB, plus 209 from Codex. History, not source.</span></li>
-                <li class="flex items-start gap-2"><span class="text-blue-400">â€¢</span><span><strong>227 memory folders</strong> with 869 files that only Claude reads and nobody approved.</span></li>
-                <li class="flex items-start gap-2"><span class="text-blue-400">â€¢</span><span><strong>A 1,391-line CLAUDE.md</strong> in one project (ruflo), 542 lines in another. A file that size becomes noise in both runtimes.</span></li>
-                <li class="flex items-start gap-2"><span class="text-blue-400">â€¢</span><span><strong>11 archived skills</strong> and 117 active ones, 89 of which exist only in Claude.</span></li>
+                <li class="flex items-start gap-2"><span class="text-blue-400">ê¢â¬Â¢</span><span><strong>6,859 JSONL sessions</strong> from Claude, 2.3 GB, plus 209 from Codex. History, not source.</span></li>
+                <li class="flex items-start gap-2"><span class="text-blue-400">ê¢â¬Â¢</span><span><strong>227 memory folders</strong> with 869 files that only Claude reads and nobody approved.</span></li>
+                <li class="flex items-start gap-2"><span class="text-blue-400">ê¢â¬Â¢</span><span><strong>A 1,391-line CLAUDE.md</strong> in one project (ruflo), 542 lines in another. A file that size becomes noise in both runtimes.</span></li>
+                <li class="flex items-start gap-2"><span class="text-blue-400">ê¢â¬Â¢</span><span><strong>11 archived skills</strong> and 117 active ones, 89 of which exist only in Claude.</span></li>
               </ul>
             </div>
 
@@ -494,19 +494,19 @@
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read ê¢Åâ</span>
               </button>
             </div>
           </section>
          <!-- TOPICO 5 -->
-          <section id="topico-5" data-ARCKHÉ-topic="modulo-1-3#topico-5" class="mb-16">
+          <section id="topico-5" data-ARCKHê-topic="modulo-1-3#topico-5" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">5</span>
-              <h2 class="text-2xl font-bold">ðŸŽ¯ What is truly model-specific</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸Å½Â¯ What is truly model-specific</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-3-t5-p1">Here is the good news that changes the size of the problem: the part truly tied to the provider is <strong class="text-emerald-400">small</strong>. Basically, only <code>agents.md</code> and <code>claude.md</code> are strongly bound to a tool. Gemini also uses <code>agents.md</code>. GLM can be instructed to respect that file. <code>claude.md</code> is the only truly Claude-specific exception. <strong>Practically everything else is portable Markdown.</strong></p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-3-t5-p1">Here is the good news that changes the size of the problem: the part truly tied to the provider is <strong class="text-emerald-400">small</strong>. Basically, only <code>agents.md</code> and <code>claude.md</code> are strongly bound to a tool. Gemini also uses <code>agents.md</code>. GLM can be instructed to respect that file. <code>claude.md</code> is the only truly Claude-specific exception. <strong>Practically everything else is portable Markdown.</strong></p>
 
             <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
               <svg viewBox="0 0 1000 230" class="w-full h-auto" role="img" aria-label="Size comparison: a small box with CLAUDE.md and AGENTS.md, provider-specific, next to a large box of portable Markdown with context, skills, playbooks, handoffs and decisions">
@@ -523,7 +523,7 @@
                   <text x="150" y="122" text-anchor="middle" fill="#bfe6ff" font-size="13">AGENTS.md</text>
                   <text x="150" y="150" text-anchor="middle" fill="#9ca3af" font-size="11">adapters at the edges</text>
                   <line x1="300" y1="40" x2="300" y2="200" stroke="#374151" stroke-width="1.5" stroke-dasharray="6 6"/>
-                  <text x="650" y="36" text-anchor="middle" fill="#34d399" font-size="13" font-weight="600">PORTABLE MARKDOWN Â· everything else</text>
+                  <text x="650" y="36" text-anchor="middle" fill="#34d399" font-size="13" font-weight="600">PORTABLE MARKDOWN êÂ· everything else</text>
                   <g filter="url(#m13b-glow)"><rect x="340" y="50" width="620" height="150" rx="18" fill="url(#m13b-grad)" opacity="0.14" stroke="url(#m13b-grad)" stroke-width="2.5"/></g>
                   <g font-size="12.5" font-weight="600" fill="#a7f3d0">
                     <g class="wf-a"><rect x="365" y="72" width="130" height="30" rx="8" fill="#0e2018" stroke="#34d399" stroke-width="2"/><text x="430" y="92" text-anchor="middle">context</text></g>
@@ -542,7 +542,7 @@
             </div>
 
             <div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-emerald-400 mb-3 flex items-center"><span class="mr-2">ðŸ§©</span> Who reads what</h3>
+              <h3 class="text-lg font-semibold text-emerald-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Â§Â©</span> Who reads what</h3>
               <div class="grid sm:grid-cols-2 gap-3 text-sm text-neutral-300">
                 <div class="bg-dark-800/60 rounded-lg p-3 border border-dark-600"><strong class="text-neutral-100">Claude Code</strong><br>Reads <code>CLAUDE.md</code>. With <code>@AGENTS.md</code> on the first line, it imports the portable one.</div>
                 <div class="bg-dark-800/60 rounded-lg p-3 border border-dark-600"><strong class="text-neutral-100">Codex</strong><br>Reads <code>AGENTS.md</code>. Without it, it goes in "blind": 13 projects on this machine are like that.</div>
@@ -552,7 +552,7 @@
             </div>
 
             <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">âš ï¸</span> The mistake to avoid</h3>
+              <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> The mistake to avoid</h3>
               <p class="text-neutral-300 text-sm">Keeping two sources of truth: a hand-written CLAUDE.md and a hand-written AGENTS.md, each with different rules. On this machine, 39 projects have both files and nobody knows which one is in charge. The right pattern is a single portable file (AGENTS.md) and the other one importing it (<code>@AGENTS.md</code>) plus the specific residue.</p>
             </div>
 
@@ -565,21 +565,21 @@
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read ê¢Åâ</span>
               </button>
             </div>
           </section>
 
           <!-- TOPICO 6 -->
-          <section id="topico-6" data-ARCKHÉ-topic="modulo-1-3#topico-6" class="mb-16">
+          <section id="topico-6" data-ARCKHê-topic="modulo-1-3#topico-6" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">6</span>
-              <h2 class="text-2xl font-bold">ðŸ”§ When building your own harness is worth it</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸âÂ§ When building your own harness is worth it</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-3-t6-p1">A common temptation is to build an "OmniAgent" or a <strong>super-harness</strong> that wraps every model. For Claude and Codex, the text is blunt: <strong class="text-emerald-400">don't waste time on that</strong>. Their harnesses are already highly optimized, and the vendors themselves do the work of tracking and adapting the harness as new models appear.</p>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-3-t6-p2">Where is it worth building your own? <strong>For local models.</strong> In those cases the default harness is usually much weaker. That is what the author does with PyHarness, training and evolving it from excellent sessions done with strong models. On this machine, the analogous case is dsh-sandbox and openpcbotv3, which you will see in Track 3.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-3-t6-p1">A common temptation is to build an "OmniAgent" or a <strong>super-harness</strong> that wraps every model. For Claude and Codex, the text is blunt: <strong class="text-emerald-400">don't waste time on that</strong>. Their harnesses are already highly optimized, and the vendors themselves do the work of tracking and adapting the harness as new models appear.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-3-t6-p2">Where is it worth building your own? <strong>For local models.</strong> In those cases the default harness is usually much weaker. That is what the author does with PyHarness, training and evolving it from excellent sessions done with strong models. On this machine, the analogous case is dsh-sandbox and openpcbotv3, which you will see in Track 3.</p>
 
             <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
               <p class="text-sm text-neutral-300"><strong class="text-primary">New here?</strong> A "harness" is the structure around the model: the loop that reads your message, decides to call tools, runs commands, reads files and returns the answer. Claude Code and Codex are harnesses. "PyHarness" is the custom harness, in Python, that the author of the text maintains for local models, using good sessions from models like Astra and Fable as a reference. A "super-harness" would be a single harness on top of every model.</p>
@@ -587,28 +587,28 @@
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
               <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-                <h4 class="font-bold text-emerald-400 mb-4">âœ“ Building a harness is worth it when</h4>
+                <h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ Building a harness is worth it when</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>The model is local and its default harness is weak.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>You have excellent sessions from strong models to use as a reference.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Privacy, cost or offline requirements demand running everything at home.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>The model is local and its default harness is weak.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>You have excellent sessions from strong models to use as a reference.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Privacy, cost or offline requirements demand running everything at home.</span></li>
                 </ul>
               </div>
               <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-                <h4 class="font-bold text-red-400 mb-4">âœ— Not worth it when</h4>
+                <h4 class="font-bold text-red-400 mb-4">ê¢Åâ Not worth it when</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>The target is Claude or Codex: the vendor already optimizes and updates it.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>The motivation is "unify everything": what unifies is the context, not the harness.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>You haven't done the cleanup yet or don't have the durable layer in place.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>The target is Claude or Codex: the vendor already optimizes and updates it.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>The motivation is "unify everything": what unifies is the context, not the harness.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>You haven't done the cleanup yet or don't have the durable layer in place.</span></li>
                 </ul>
               </div>
             </div>
 
             <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ðŸ”­</span> Two warnings from the original text</h3>
+              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸âÂ­</span> Two warnings from the original text</h3>
               <ul class="space-y-2 text-neutral-300 text-sm">
-                <li class="flex items-start gap-2"><span class="text-blue-400">â€¢</span><span><strong>All of this is iterative.</strong> Each change can improve a skill for one model and break the same skill for another. Keep track of what each model actually needs.</span></li>
-                <li class="flex items-start gap-2"><span class="text-blue-400">â€¢</span><span><strong>Closed models may no longer need skills.</strong> If they are trained on your conversations, many skills become unnecessary. Local models may still depend on them. Build agnostic, but keep track of each provider.</span></li>
+                <li class="flex items-start gap-2"><span class="text-blue-400">ê¢â¬Â¢</span><span><strong>All of this is iterative.</strong> Each change can improve a skill for one model and break the same skill for another. Keep track of what each model actually needs.</span></li>
+                <li class="flex items-start gap-2"><span class="text-blue-400">ê¢â¬Â¢</span><span><strong>Closed models may no longer need skills.</strong> If they are trained on your conversations, many skills become unnecessary. Local models may still depend on them. Build agnostic, but keep track of each provider.</span></li>
              </ul>
             </div>
 
@@ -620,20 +620,20 @@
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">Iterative</span><p class="text-sm text-neutral-400 mt-1">Improving for one can break another. Always measure.</p></div>
             </div>
 
-            <div data-ARCKHÉ-check="modulo-1-3#q1" class="ARCKHÉ-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6">
+            <div data-ARCKHê-check="modulo-1-3#q1" class="ARCKHê-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6">
               <p class="font-medium mb-4">Self-check (optional): you work in the terminal with the Codex CLI and want to migrate your Claude setup. Which path is available?</p>
-              <div class="ARCKHÉ-check-options space-y-2">
-                <button type="button" data-ARCKHÉ-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Level 1: run <code>codex import</code> in the terminal.</button>
-                <button type="button" data-ARCKHÉ-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Levels 2 and 3: audit with the kit's scripts, do the cleanup and build the durable layer in Markdown.</button>
-                <button type="button" data-ARCKHÉ-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Build a super-harness that runs Claude and Codex inside it.</button>
+              <div class="ARCKHê-check-options space-y-2">
+                <button type="button" data-ARCKHê-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Level 1: run <code>codex import</code> in the terminal.</button>
+                <button type="button" data-ARCKHê-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Levels 2 and 3: audit with the kit's scripts, do the cleanup and build the durable layer in Markdown.</button>
+                <button type="button" data-ARCKHê-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Build a super-harness that runs Claude and Codex inside it.</button>
               </div>
-              <div data-ARCKHÉ-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
+              <div data-ARCKHê-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
             </div>
 
             <div class="flex justify-start mt-6">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read ê¢Åâ</span>
               </button>
             </div>
           </section>
@@ -641,21 +641,21 @@
           <!-- RESUMO -->
           <section class="mb-8">
             <div class="bg-gradient-to-br from-emerald-900/40 via-dark-800 to-dark-800 rounded-xl border border-emerald-500/30 p-8">
-              <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ðŸŽ¯</span> Module summary</h2>
+              <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ê°Å¸Å½Â¯</span> Module summary</h2>
               <div class="space-y-4 mb-8">
-                <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Level 1, one click</strong><span class="text-neutral-400"> â€” only in the Codex desktop app; CLI 0.154 has no import, and importing duplicates without separating.</span></div></div>
-                <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Level 2, one command</strong><span class="text-neutral-400"> â€” the agente-claude-codex kit in five scripts, always in audit mode first.</span></div></div>
-                <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Level 3, personal</strong><span class="text-neutral-400"> â€” context, playbooks and handoffs in Markdown: the durable layer nobody builds for you.</span></div></div>
-                <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Cleanup and what is specific</strong><span class="text-neutral-400"> â€” most of it is Marie Kondo for your folders; only CLAUDE.md and AGENTS.md tie you to the provider.</span></div></div>
-                <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Your own harness only for local</strong><span class="text-neutral-400"> â€” for Claude and Codex, the vendor handles it; for local models, it is worth it.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Level 1, one click</strong><span class="text-neutral-400"> ê¢â¬â only in the Codex desktop app; CLI 0.154 has no import, and importing duplicates without separating.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Level 2, one command</strong><span class="text-neutral-400"> ê¢â¬â the agente-claude-codex kit in five scripts, always in audit mode first.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Level 3, personal</strong><span class="text-neutral-400"> ê¢â¬â context, playbooks and handoffs in Markdown: the durable layer nobody builds for you.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Cleanup and what is specific</strong><span class="text-neutral-400"> ê¢â¬â most of it is Marie Kondo for your folders; only CLAUDE.md and AGENTS.md tie you to the provider.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Your own harness only for local</strong><span class="text-neutral-400"> ê¢â¬â for Claude and Codex, the vendor handles it; for local models, it is worth it.</span></div></div>
               </div>
               <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
                 <h3 class="font-semibold text-emerald-400 mb-2">Next module:</h3>
-                <p class="text-neutral-300">1.4 â€” Anatomy of a portable workspace: AGENTS.md, context/, tasks/, handoffs/</p>
+                <p class="text-neutral-300">1.4 ê¢â¬â Anatomy of a portable workspace: AGENTS.md, context/, tasks/, handoffs/</p>
               </div>
               <div class="flex flex-col sm:flex-row gap-4">
-                <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">â† Back to the Track</a>
-                <a href="modulo-1-4.html" class="flex-1 text-center px-6 py-3 bg-emerald-600 text-white rounded-lg font-semibold hover:bg-emerald-500 transition-colors">Next module â†’</a>
+                <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">ê¢â Â Back to the Track</a>
+                <a href="modulo-1-4.html" class="flex-1 text-center px-6 py-3 bg-emerald-600 text-white rounded-lg font-semibold hover:bg-emerald-500 transition-colors">Next module ê¢â â</a>
               </div>
             </div>
           </section>
@@ -667,8 +667,8 @@
 
   <footer class="border-t border-dark-600 py-8 mt-8">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm space-y-2">
-      <p>ðŸ§  Claude â†’ Codex â€” Migrate or go agnostic</p>
-      <p>Module 1.3 Â· Track 1 Â· <a href="https://ARCKHÉ AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a> Â· <a href="https://ARCKHÉ.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a> Â· 2026</p>
+      <p>ê°Å¸Â§Â  Claude ê¢â â Codex ê¢â¬â Migrate or go agnostic</p>
+      <p>Module 1.3 êÂ· Track 1 êÂ· <a href="https://ARCKHê AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300">ARCKHê AI</a> êÂ· <a href="https://ARCKHê.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a> êÂ· 2026</p>
     </div>
   </footer>
 
@@ -685,7 +685,7 @@
       const tt=document.getElementById('theme-toggle'), di=document.getElementById('theme-toggle-dark-icon'), li=document.getElementById('theme-toggle-light-icon'), html=document.documentElement;
       function sync(){ if(html.classList.contains('dark')){ li.classList.remove('hidden'); di.classList.add('hidden'); } else { di.classList.remove('hidden'); li.classList.add('hidden'); } }
       sync();
-      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.ARCKHÉ&&ARCKHÉ.setPref){ ARCKHÉ.setPref('theme', html.classList.contains('dark')?'ARCKHÉ-dark':'claro'); } sync(); });
+      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.ARCKHê&&ARCKHê.setPref){ ARCKHê.setPref('theme', html.classList.contains('dark')?'ARCKHê-dark':'claro'); } sync(); });
     })();
     function openModal(id){ const m=document.getElementById(id); if(m){ const f=m.querySelector('iframe'); if(f && !f.src && f.dataset.src){ f.src=f.dataset.src; } m.classList.remove('hidden'); document.body.style.overflow='hidden'; } }
     function closeModal(){ document.querySelectorAll('.modal').forEach(m=>m.classList.add('hidden')); document.body.style.overflow='auto'; }
@@ -693,10 +693,10 @@
   </script>
   <script src="../../assets/learn.js"></script>
   <script>
-    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init({ autoResume: false }); }
+    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init({ autoResume: false }); }
     document.addEventListener('DOMContentLoaded', function(){
-      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
-        ARCKHÉ.registerCheck('modulo-1-3#q1', {
+      if (window.ARCKHê && ARCKHê.registerCheck) {
+        ARCKHê.registerCheck('modulo-1-3#q1', {
           answer: 1,
           explain: {
             0: 'It doesn\'t exist: Codex CLI 0.154 has no import command. The "one click" is only in the desktop app.',

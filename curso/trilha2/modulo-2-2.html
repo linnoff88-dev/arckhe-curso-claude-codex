@@ -3,31 +3,31 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="ARCKHÉ-course" content="claude-codex">
-  <title>MÃ³dulo 2.2 Â· CLAUDE.md â†’ AGENTS.md | Claude â†’ Codex</title>
+  <meta name="ARCKHê-course" content="claude-codex">
+  <title>MêÂ³dulo 2.2 êÂ· CLAUDE.md ê¢â â AGENTS.md | Claude ê¢â â Codex</title>
 
   <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind. Default dark no erro. -->
   <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'blue' };
+      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'blue' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('ARCKHê.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHê-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var THEMES = { 'ARCKHê-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'blue');
       var s = html.style, scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale/100).toString());
+      s.setProperty('--ARCKHê-font-scale', (scale/100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -41,31 +41,31 @@
   })();
   </script>
 
-  <!-- MANIFESTO do curso (IDÃŠNTICO em TODA pÃ¡gina) -->
-  <script type="application/json" data-ARCKHÉ-manifest>
+  <!-- MANIFESTO do curso (IDêÅ NTICO em TODA pêÂ¡gina) -->
+  <script type="application/json" data-ARCKHê-manifest>
   {
     "course": "claude-codex",
     "tracks": [
       { "n": "1", "title": "Fundamentos", "modules": [
-        { "id": "1-1", "title": "Por que separar o cÃ©rebro do modelo", "topics": 6, "href": "curso/trilha1/modulo-1-1.html" },
-        { "id": "1-2", "title": "O vocabulÃ¡rio: runtime, harness, skill, MCP, hook, handoff", "topics": 6, "href": "curso/trilha1/modulo-1-2.html" },
-        { "id": "1-3", "title": "Os trÃªs nÃ­veis de migraÃ§Ã£o", "topics": 6, "href": "curso/trilha1/modulo-1-3.html" },
-        { "id": "1-4", "title": "Anatomia de um workspace portÃ¡til", "topics": 6, "href": "curso/trilha1/modulo-1-4.html" },
-        { "id": "1-5", "title": "Donos da informaÃ§Ã£o", "topics": 6, "href": "curso/trilha1/modulo-1-5.html" },
+        { "id": "1-1", "title": "Por que separar o cêÂ©rebro do modelo", "topics": 6, "href": "curso/trilha1/modulo-1-1.html" },
+        { "id": "1-2", "title": "O vocabulêÂ¡rio: runtime, harness, skill, MCP, hook, handoff", "topics": 6, "href": "curso/trilha1/modulo-1-2.html" },
+        { "id": "1-3", "title": "Os trêÂªs nêÂ­veis de migraêÂ§êÂ£o", "topics": 6, "href": "curso/trilha1/modulo-1-3.html" },
+        { "id": "1-4", "title": "Anatomia de um workspace portêÂ¡til", "topics": 6, "href": "curso/trilha1/modulo-1-4.html" },
+        { "id": "1-5", "title": "Donos da informaêÂ§êÂ£o", "topics": 6, "href": "curso/trilha1/modulo-1-5.html" },
         { "id": "1-6", "title": "Audit antes de implement", "topics": 6, "href": "curso/trilha1/modulo-1-6.html" }
       ]},
-      { "n": "2", "title": "MÃ£o na massa", "modules": [
-        { "id": "2-1", "title": "DiagnÃ³stico do ambiente", "topics": 6, "href": "curso/trilha2/modulo-2-1.html" },
-        { "id": "2-2", "title": "CLAUDE.md â†’ AGENTS.md", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
-        { "id": "2-3", "title": "Instalar o nÃºcleo portÃ¡til", "topics": 6, "href": "curso/trilha2/modulo-2-3.html" },
-        { "id": "2-4", "title": "Skills canÃ´nicas com polyskill", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
-        { "id": "2-5", "title": "Readback: provar em sessÃ£o nova", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
-        { "id": "2-6", "title": "Handoff e prime: o ciclo diÃ¡rio", "topics": 6, "href": "curso/trilha2/modulo-2-6.html" }
+      { "n": "2", "title": "MêÂ£o na massa", "modules": [
+        { "id": "2-1", "title": "DiagnêÂ³stico do ambiente", "topics": 6, "href": "curso/trilha2/modulo-2-1.html" },
+        { "id": "2-2", "title": "CLAUDE.md ê¢â â AGENTS.md", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
+        { "id": "2-3", "title": "Instalar o nêÂºcleo portêÂ¡til", "topics": 6, "href": "curso/trilha2/modulo-2-3.html" },
+        { "id": "2-4", "title": "Skills canêÂ´nicas com polyskill", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
+        { "id": "2-5", "title": "Readback: provar em sessêÂ£o nova", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
+        { "id": "2-6", "title": "Handoff e prime: o ciclo diêÂ¡rio", "topics": 6, "href": "curso/trilha2/modulo-2-6.html" }
       ]},
       { "n": "3", "title": "Projetos", "modules": [
         { "id": "3-1", "title": "Projeto 1: migrar seu primeiro projeto real", "topics": 6, "href": "curso/trilha3/modulo-3-1.html" },
         { "id": "3-2", "title": "Projeto 2: MCP e hooks entre Claude e Codex", "topics": 6, "href": "curso/trilha3/modulo-3-2.html" },
-        { "id": "3-3", "title": "Projeto 3: memÃ³ria curada", "topics": 6, "href": "curso/trilha3/modulo-3-3.html" },
+        { "id": "3-3", "title": "Projeto 3: memêÂ³ria curada", "topics": 6, "href": "curso/trilha3/modulo-3-3.html" },
         { "id": "3-4", "title": "Projeto 4: terceiro executor", "topics": 6, "href": "curso/trilha3/modulo-3-4.html" },
         { "id": "3-5", "title": "Projeto 5: workspace de cliente", "topics": 6, "href": "curso/trilha3/modulo-3-5.html" },
         { "id": "3-6", "title": "Projeto 6: a mentalidade", "topics": 6, "href": "curso/trilha3/modulo-3-6.html" }
@@ -98,7 +98,7 @@
     html:not(.dark) .text-neutral-500 { color: #9ca3af; }
     html:not(.dark) .border-dark-600 { border-color: #d1d5db; }
     html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
-    /* ===== Acentos das 3 trilhas (nav usa as 3 em toda pÃ¡gina) ===== */
+    /* ===== Acentos das 3 trilhas (nav usa as 3 em toda pêÂ¡gina) ===== */
     html:not(.dark) .text-emerald-400 { color: #059669; }
     html:not(.dark) .bg-emerald-500\/20 { background-color: rgba(5,150,105,0.12); }
     html:not(.dark) .bg-emerald-500\/10 { background-color: rgba(5,150,105,0.08); }
@@ -157,54 +157,54 @@
 </head>
 <body class="bg-dark-900 text-neutral-100 min-h-screen">
 
-  <a href="#conteudo" class="skip sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-4 focus:py-2 focus:bg-primary focus:text-dark-900 focus:rounded-lg">Pular para o conteÃºdo</a>
+  <a href="#conteudo" class="skip sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-4 focus:py-2 focus:bg-primary focus:text-dark-900 focus:rounded-lg">Pular para o conteêÂºdo</a>
 
   <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex justify-between items-center h-14">
         <div class="flex items-center space-x-3">
-          <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300"><span class="text-2xl">ðŸ§ </span><span class="font-bold text-lg hidden sm:inline">Claude â†’ Codex</span></a>
+          <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300"><span class="text-2xl">ê°Å¸Â§Â </span><span class="font-bold text-lg hidden sm:inline">Claude ê¢â â Codex</span></a>
           <span class="text-neutral-600">|</span>
-          <a href="https://ARCKHÉ AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
+          <a href="https://ARCKHê AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHê AI</a>
           <span class="text-neutral-600">-</span>
-          <a href="https://ARCKHÉ.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a><span class="text-neutral-600">|</span><span class="inline-flex items-center gap-1.5" data-lang-switch><a href="../../curso/trilha2/modulo-2-2.html" class="text-yellow-400 text-xs font-semibold" title="PortuguÃªs">PT</a><span class="text-neutral-600">/</span><a href="../../en/curso/trilha2/modulo-2-2.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="English">EN</a><span class="text-neutral-600">/</span><a href="../../es/curso/trilha2/modulo-2-2.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="EspaÃ±ol">ES</a></span>
+          <a href="https://ARCKHê.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a><span class="text-neutral-600">|</span><span class="inline-flex items-center gap-1.5" data-lang-switch><a href="../../curso/trilha2/modulo-2-2.html" class="text-yellow-400 text-xs font-semibold" title="PortuguêÂªs">PT</a><span class="text-neutral-600">/</span><a href="../../en/curso/trilha2/modulo-2-2.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="English">EN</a><span class="text-neutral-600">/</span><a href="../../es/curso/trilha2/modulo-2-2.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="EspaêÂ±ol">ES</a></span>
         </div>
         <div class="flex items-center space-x-1 sm:space-x-2">
           <a href="../trilha1/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a>
-          <a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-blue-400 bg-blue-500/10"><span class="sm:hidden">T2</span><span class="hidden sm:inline">MÃ£o na massa</span></a>
+          <a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-blue-400 bg-blue-500/10"><span class="sm:hidden">T2</span><span class="hidden sm:inline">MêÂ£o na massa</span></a>
           <a href="../trilha3/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Projetos</span></a>
-          <button type="button" data-ARCKHÉ-journey-open class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Minha jornada"><span aria-hidden="true">â—·</span><span class="hidden md:inline">Jornada</span><span class="ARCKHÉ-journey-badge hidden" data-ARCKHÉ-journey-badge data-count="0"></span></button>
+          <button type="button" data-ARCKHê-journey-open class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Minha jornada"><span aria-hidden="true">ê¢âÂ·</span><span class="hidden md:inline">Jornada</span><span class="ARCKHê-journey-badge hidden" data-ARCKHê-journey-badge data-count="0"></span></button>
           <div class="relative">
-            <button type="button" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="AparÃªncia"><span aria-hidden="true">â—‘</span><span class="hidden md:inline">AparÃªncia</span></button>
-            <div data-ARCKHÉ-appearance class="ARCKHÉ-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left">
-              <div><p class="text-xs text-neutral-400 mb-1.5">Tema</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHÉ-set-theme="ARCKHÉ-dark" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Escuro</button>
-                <button data-ARCKHÉ-set-theme="claro" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Claro</button>
-                <button data-ARCKHÉ-set-theme="sepia" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">SÃ©pia</button>
-                <button data-ARCKHÉ-set-theme="foco" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Foco</button>
-                <button data-ARCKHÉ-set-theme="contraste" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Alto contraste</button>
+            <button type="button" data-ARCKHê-appearance-toggle="[data-ARCKHê-appearance]" aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="AparêÂªncia"><span aria-hidden="true">ê¢ââ</span><span class="hidden md:inline">AparêÂªncia</span></button>
+            <div data-ARCKHê-appearance class="ARCKHê-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left">
+              <div><p class="text-xs text-neutral-400 mb-1.5">Tema</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHê-set-theme="ARCKHê-dark" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Escuro</button>
+                <button data-ARCKHê-set-theme="claro" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Claro</button>
+                <button data-ARCKHê-set-theme="sepia" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">SêÂ©pia</button>
+                <button data-ARCKHê-set-theme="foco" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Foco</button>
+                <button data-ARCKHê-set-theme="contraste" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Alto contraste</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Fonte</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHÉ-set-font="inter" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Inter</button>
-                <button data-ARCKHÉ-set-font="system" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sistema</button>
-                <button data-ARCKHÉ-set-font="leitura" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Leitura</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Fonte</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHê-set-font="inter" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Inter</button>
+                <button data-ARCKHê-set-font="system" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sistema</button>
+                <button data-ARCKHê-set-font="leitura" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Leitura</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Tamanho</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHÉ-set-fontscale="100" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A</button>
-                <button data-ARCKHÉ-set-fontscale="112" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A+</button>
-                <button data-ARCKHÉ-set-fontscale="125" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A++</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Tamanho</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHê-set-fontscale="100" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A</button>
+                <button data-ARCKHê-set-fontscale="112" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A+</button>
+                <button data-ARCKHê-set-fontscale="125" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A++</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Entrelinha</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHÉ-set-leading="1.45" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Compacto</button>
-                <button data-ARCKHÉ-set-leading="1.7" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">ConfortÃ¡vel</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Entrelinha</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHê-set-leading="1.45" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Compacto</button>
+                <button data-ARCKHê-set-leading="1.7" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">ConfortêÂ¡vel</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Acento</p><div class="ARCKHÉ-accent-grid flex flex-wrap gap-2">
-                <button data-ARCKHÉ-set-accent="emerald" class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" title="Emerald"></button>
-                <button data-ARCKHÉ-set-accent="blue" class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" title="Blue"></button>
-                <button data-ARCKHÉ-set-accent="purple" class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" title="Purple"></button>
-                <button data-ARCKHÉ-set-accent="amber" class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" title="Amber"></button>
-                <button data-ARCKHÉ-set-accent="teal" class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" title="Teal"></button>
-                <button data-ARCKHÉ-set-accent="rose" class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" title="Rose"></button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Acento</p><div class="ARCKHê-accent-grid flex flex-wrap gap-2">
+                <button data-ARCKHê-set-accent="emerald" class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" title="Emerald"></button>
+                <button data-ARCKHê-set-accent="blue" class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" title="Blue"></button>
+                <button data-ARCKHê-set-accent="purple" class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" title="Purple"></button>
+                <button data-ARCKHê-set-accent="amber" class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" title="Amber"></button>
+                <button data-ARCKHê-set-accent="teal" class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" title="Teal"></button>
+                <button data-ARCKHê-set-accent="rose" class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" title="Rose"></button>
               </div></div>
             </div>
           </div>
@@ -221,18 +221,18 @@
     <header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <nav class="flex items-center space-x-2 text-sm text-neutral-400 mb-6">
-          <a href="../../index.html" class="hover:text-blue-400">InÃ­cio</a><span>/</span>
+          <a href="../../index.html" class="hover:text-blue-400">InêÂ­cio</a><span>/</span>
           <a href="index.html" class="hover:text-blue-400">Trilha 2</a><span>/</span>
-          <span class="text-blue-400">MÃ³dulo 2.2</span>
+          <span class="text-blue-400">MêÂ³dulo 2.2</span>
         </nav>
-        <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MÃ“DULO 2.2</span>
-        <h1 class="text-3xl sm:text-4xl font-bold mb-4">âœ‚ï¸ CLAUDE.md â†’ AGENTS.md</h1>
-        <p class="text-lg text-neutral-400 max-w-3xl">PortÃ¡til de um lado, resÃ­duo do outro. Seu arquivo de instruÃ§Ãµes tem duas naturezas misturadas: regras que valem pra qualquer agente e comandos que sÃ³ o Claude Code entende. Neste mÃ³dulo vocÃª separa as duas com o <code class="text-blue-400">adapt-instructions.sh</code>, revisa o corte Ã  mÃ£o e deixa o Claude continuar lendo tudo por um <code class="text-blue-400">@AGENTS.md</code>.</p>
+        <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MêâDULO 2.2</span>
+        <h1 class="text-3xl sm:text-4xl font-bold mb-4">ê¢Åâê¯Â¸Â CLAUDE.md ê¢â â AGENTS.md</h1>
+        <p class="text-lg text-neutral-400 max-w-3xl">PortêÂ¡til de um lado, resêÂ­duo do outro. Seu arquivo de instruêÂ§êÂµes tem duas naturezas misturadas: regras que valem pra qualquer agente e comandos que sêÂ³ o Claude Code entende. Neste mêÂ³dulo vocêÂª separa as duas com o <code class="text-blue-400">adapt-instructions.sh</code>, revisa o corte êÂ  mêÂ£o e deixa o Claude continuar lendo tudo por um <code class="text-blue-400">@AGENTS.md</code>.</p>
         <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-8 max-w-2xl">
-          <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">6</div><div class="text-xs text-neutral-400">TÃ³picos</div></div>
+          <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">6</div><div class="text-xs text-neutral-400">TêÂ³picos</div></div>
           <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">~30</div><div class="text-xs text-neutral-400">Minutos</div></div>
-          <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">BÃ¡sico</div><div class="text-xs text-neutral-400">NÃ­vel</div></div>
-          <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">PrÃ¡tica</div><div class="text-xs text-neutral-400">Tipo</div></div>
+          <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">BêÂ¡sico</div><div class="text-xs text-neutral-400">NêÂ­vel</div></div>
+          <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">PrêÂ¡tica</div><div class="text-xs text-neutral-400">Tipo</div></div>
         </div>
       </div>
     </header>
@@ -241,37 +241,37 @@
       <div class="lg:flex lg:gap-10">
 
         <aside class="lg:w-56 lg:flex-shrink-0 mb-8 lg:mb-0">
-          <nav data-ARCKHÉ-toc aria-label="Ãndice da pÃ¡gina" class="lg:sticky lg:top-20">
-            <p class="text-sm text-neutral-400 mb-2">SeÃ§Ã£o <span class="ARCKHÉ-toc-pos" data-ARCKHÉ-section-counter>1</span> de 6</p>
+          <nav data-ARCKHê-toc aria-label="êÂndice da pêÂ¡gina" class="lg:sticky lg:top-20">
+            <p class="text-sm text-neutral-400 mb-2">SeêÂ§êÂ£o <span class="ARCKHê-toc-pos" data-ARCKHê-section-counter>1</span> de 6</p>
             <ol class="space-y-1 text-sm">
-              <li><a href="#topico-1" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">1. O que Ã© portÃ¡til</a></li>
-              <li><a href="#topico-2" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">2. O que Ã© resÃ­duo</a></li>
-              <li><a href="#topico-3" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">3. adapt-instructions.sh</a></li>
-              <li><a href="#topico-4" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">4. @AGENTS.md</a></li>
-              <li><a href="#topico-5" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">5. Ordem de leitura</a></li>
-              <li><a href="#topico-6" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">6. A armadilha do sed</a></li>
+              <li><a href="#topico-1" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">1. O que êÂ© portêÂ¡til</a></li>
+              <li><a href="#topico-2" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">2. O que êÂ© resêÂ­duo</a></li>
+              <li><a href="#topico-3" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">3. adapt-instructions.sh</a></li>
+              <li><a href="#topico-4" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">4. @AGENTS.md</a></li>
+              <li><a href="#topico-5" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">5. Ordem de leitura</a></li>
+              <li><a href="#topico-6" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">6. A armadilha do sed</a></li>
             </ol>
-            <div class="mt-4" data-ARCKHÉ-meter="modulo:2-2" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do mÃ³dulo 2.2">
-              <div class="ARCKHÉ-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="ARCKHÉ-bar__fill h-full bg-blue-500" data-ARCKHÉ-meter-fill style="width:0%"></div></div>
-              <span class="text-xs text-neutral-500"><span data-ARCKHÉ-meter-frac>0 de 6</span> Â· <span data-ARCKHÉ-meter-pct>0%</span></span>
+            <div class="mt-4" data-ARCKHê-meter="modulo:2-2" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do mêÂ³dulo 2.2">
+              <div class="ARCKHê-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="ARCKHê-bar__fill h-full bg-blue-500" data-ARCKHê-meter-fill style="width:0%"></div></div>
+              <span class="text-xs text-neutral-500"><span data-ARCKHê-meter-frac>0 de 6</span> êÂ· <span data-ARCKHê-meter-pct>0%</span></span>
             </div>
           </nav>
         </aside>
 
-        <div class="lg:flex-1 min-w-0 ARCKHÉ-prose">
+        <div class="lg:flex-1 min-w-0 ARCKHê-prose">
 
-          <!-- TÃ“PICO 1 -->
-          <section id="topico-1" data-ARCKHÉ-topic="modulo-2-2#topico-1" class="mb-16">
+          <!-- TêâPICO 1 -->
+          <section id="topico-1" data-ARCKHê-topic="modulo-2-2#topico-1" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">1</span>
-              <h2 class="text-2xl font-bold">ðŸ§³ O que Ã© portÃ¡til numa instruÃ§Ã£o</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸Â§Â³ O que êÂ© portêÂ¡til numa instruêÂ§êÂ£o</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t1-p1">Abra o seu <code>CLAUDE.md</code> e leia linha por linha fazendo uma Ãºnica pergunta: <em>esta frase continuaria verdadeira se o executor fosse o Codex, o Gemini CLI ou um modelo local?</em> Se a resposta for sim, a linha Ã© <strong class="text-blue-400">portÃ¡til</strong>. Ela fala do seu mundo â€” do seu jeito de publicar, dos seus caminhos, das suas convenÃ§Ãµes â€” e nÃ£o do programa que estÃ¡ lendo.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-2-t1-p1">Abra o seu <code>CLAUDE.md</code> e leia linha por linha fazendo uma êÂºnica pergunta: <em>esta frase continuaria verdadeira se o executor fosse o Codex, o Gemini CLI ou um modelo local?</em> Se a resposta for sim, a linha êÂ© <strong class="text-blue-400">portêÂ¡til</strong>. Ela fala do seu mundo ê¢â¬â do seu jeito de publicar, dos seus caminhos, das suas convenêÂ§êÂµes ê¢â¬â e nêÂ£o do programa que estêÂ¡ lendo.</p>
 
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t1-p2">No CLAUDE.md global desta mÃ¡quina, a maioria esmagadora do arquivo Ã© portÃ¡til. Regras como "publicar = commit + push pro git, nunca cutucar o Vercel direto", "o autor do commit segue a conta GitHub de destino do repo", "versionamento semver <code>vX.XX.YY</code>: minor incrementa o XX e carrega o YY, nunca zera", "API keys sempre em <code>~/projetos/openpcbotv2/.env</code> ou <code>~/projetos/wifi/.env</code>, carregar em runtime e nunca imprimir o valor" â€” nenhuma delas menciona o Claude. SÃ£o polÃ­tica de trabalho. Qualquer agente que as leia se comporta melhor.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-2-t1-p2">No CLAUDE.md global desta mêÂ¡quina, a maioria esmagadora do arquivo êÂ© portêÂ¡til. Regras como "publicar = commit + push pro git, nunca cutucar o Vercel direto", "o autor do commit segue a conta GitHub de destino do repo", "versionamento semver <code>vX.XX.YY</code>: minor incrementa o XX e carrega o YY, nunca zera", "API keys sempre em <code>~/projetos/openpcbotv2/.env</code> ou <code>~/projetos/wifi/.env</code>, carregar em runtime e nunca imprimir o valor" ê¢â¬â nenhuma delas menciona o Claude. SêÂ£o polêÂ­tica de trabalho. Qualquer agente que as leia se comporta melhor.</p>
 
             <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
-              <svg viewBox="0 0 1000 280" class="w-full h-auto" role="img" aria-label="Um arquivo CLAUDE.md entra num separador e sai dividido em dois: AGENTS.md com as regras portÃ¡teis, e um CLAUDE.md pequeno com o resÃ­duo especÃ­fico do Claude Code">
+              <svg viewBox="0 0 1000 280" class="w-full h-auto" role="img" aria-label="Um arquivo CLAUDE.md entra num separador e sai dividido em dois: AGENTS.md com as regras portêÂ¡teis, e um CLAUDE.md pequeno com o resêÂ­duo especêÂ­fico do Claude Code">
                 <defs>
                   <linearGradient id="m22-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#60a5fa"/><stop offset="1" stop-color="#3b82f6"/></linearGradient>
                   <filter id="m22-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -285,7 +285,7 @@
                   <text x="125" y="112" text-anchor="middle" fill="#e5e7eb" font-size="15" font-weight="600">CLAUDE.md</text>
                   <text x="125" y="136" text-anchor="middle" fill="#d1d5db" font-size="12">78 linhas</text>
                   <text x="125" y="156" text-anchor="middle" fill="#d1d5db" font-size="12">tudo misturado</text>
-                  <text x="125" y="180" text-anchor="middle" fill="#9ca3af" font-size="11">regras + resÃ­duo</text>
+                  <text x="125" y="180" text-anchor="middle" fill="#9ca3af" font-size="11">regras + resêÂ­duo</text>
 
                   <path d="M220,140 L340,140" fill="none" stroke="#60a5fa" stroke-width="2" opacity="0.6" marker-end="url(#m22-ah)"/>
 
@@ -300,7 +300,7 @@
 
                   <g class="wf-a"><rect x="700" y="30" width="270" height="86" rx="14" fill="#0e1622" stroke="#60a5fa" stroke-width="2.5"/></g>
                   <text x="835" y="58" text-anchor="middle" fill="#60a5fa" font-size="15" font-weight="600">AGENTS.proposto.md</text>
-                  <text x="835" y="80" text-anchor="middle" fill="#bfdbfe" font-size="13">71 linhas portÃ¡teis</text>
+                  <text x="835" y="80" text-anchor="middle" fill="#bfdbfe" font-size="13">71 linhas portêÂ¡teis</text>
                   <text x="835" y="100" text-anchor="middle" fill="#bfdbfe" font-size="11">git, autor, semver, caminhos de key</text>
 
                   <g class="wf-a"><rect x="700" y="170" width="270" height="86" rx="14" fill="#0e1b26" stroke="#38bdf8" stroke-width="2.5"/></g>
@@ -312,124 +312,124 @@
                   <text x="435" y="238" text-anchor="middle" fill="#9ca3af" font-size="11">grava *.proposto.md ao lado</text>
                 </g>
               </svg>
-              <p class="text-xs text-neutral-400 mt-1 px-1">Olhe os dois nÃºmeros da direita: no CLAUDE.md global desta mÃ¡quina o corte deu <span class="text-blue-400">71 linhas portÃ¡teis</span> contra <span class="text-sky-400">7 de resÃ­duo</span>. Quase tudo que vocÃª escreveu nunca foi sobre o Claude â€” era sobre o seu trabalho.</p>
+              <p class="text-xs text-neutral-400 mt-1 px-1">Olhe os dois nêÂºmeros da direita: no CLAUDE.md global desta mêÂ¡quina o corte deu <span class="text-blue-400">71 linhas portêÂ¡teis</span> contra <span class="text-sky-400">7 de resêÂ­duo</span>. Quase tudo que vocêÂª escreveu nunca foi sobre o Claude ê¢â¬â era sobre o seu trabalho.</p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
               <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-                <h4 class="font-bold text-emerald-400 mb-4">âœ“ PortÃ¡til (vai pro AGENTS.md)</h4>
+                <h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ PortêÂ¡til (vai pro AGENTS.md)</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Regras de publicaÃ§Ã£o: "publicar = commit + push; o deploy Ã© do webhook, nÃ£o meu".</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Autoria de commit: qual conta e qual e-mail por repositÃ³rio de destino.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Versionamento: o esquema <code>vX.XX.YY</code> e quando cada dÃ­gito zera.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Caminhos: onde ficam as keys, onde saem os artefatos, onde vive o portal.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Idioma, tom e formato de resposta esperado.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Regras de publicaêÂ§êÂ£o: "publicar = commit + push; o deploy êÂ© do webhook, nêÂ£o meu".</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Autoria de commit: qual conta e qual e-mail por repositêÂ³rio de destino.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Versionamento: o esquema <code>vX.XX.YY</code> e quando cada dêÂ­gito zera.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Caminhos: onde ficam as keys, onde saem os artefatos, onde vive o portal.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Idioma, tom e formato de resposta esperado.</span></li>
                 </ul>
               </div>
               <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-                <h4 class="font-bold text-red-400 mb-4">âœ— NÃ£o portÃ¡til (fica no resÃ­duo)</h4>
+                <h4 class="font-bold text-red-400 mb-4">ê¢Åâ NêÂ£o portêÂ¡til (fica no resêÂ­duo)</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Nome de ferramenta exclusiva: <code>AskUserQuestion</code>, <code>Artifact</code>, <code>advisor</code>.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Nome de plugin: <code>superpowers</code>, <code>context-mode</code>, <code>claude-mem</code>.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>ConfiguraÃ§Ã£o de hook e precedÃªncia sobre injeÃ§Ãµes de hook.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Slash commands que sÃ³ existem num runtime (<code>/code-review</code>).</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Qualquer valor de segredo â€” isso nÃ£o entra em lugar nenhum.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Nome de ferramenta exclusiva: <code>AskUserQuestion</code>, <code>Artifact</code>, <code>advisor</code>.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Nome de plugin: <code>superpowers</code>, <code>context-mode</code>, <code>claude-mem</code>.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>ConfiguraêÂ§êÂ£o de hook e precedêÂªncia sobre injeêÂ§êÂµes de hook.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Slash commands que sêÂ³ existem num runtime (<code>/code-review</code>).</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Qualquer valor de segredo ê¢â¬â isso nêÂ£o entra em lugar nenhum.</span></li>
                 </ul>
               </div>
             </div>
 
             <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Novo aqui?</h3>
-              <p class="text-sm text-neutral-300"><strong class="text-primary">Runtime</strong> Ã© o programa que executa o agente: Claude Code, Codex CLI, Gemini CLI, OpenCode. <strong class="text-primary">InstruÃ§Ã£o</strong> Ã© o arquivo Markdown que o runtime lÃª antes de agir â€” <code>CLAUDE.md</code> no Claude, <code>AGENTS.md</code> no resto. <strong class="text-primary">PortÃ¡til</strong> quer dizer que o texto nÃ£o depende de qual programa estÃ¡ lendo. <strong class="text-primary">ResÃ­duo</strong> Ã© o que sobra depois de tirar o portÃ¡til: pequeno, especÃ­fico e descartÃ¡vel quando vocÃª troca de executor.</p>
+              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Novo aqui?</h3>
+              <p class="text-sm text-neutral-300"><strong class="text-primary">Runtime</strong> êÂ© o programa que executa o agente: Claude Code, Codex CLI, Gemini CLI, OpenCode. <strong class="text-primary">InstruêÂ§êÂ£o</strong> êÂ© o arquivo Markdown que o runtime lêÂª antes de agir ê¢â¬â <code>CLAUDE.md</code> no Claude, <code>AGENTS.md</code> no resto. <strong class="text-primary">PortêÂ¡til</strong> quer dizer que o texto nêÂ£o depende de qual programa estêÂ¡ lendo. <strong class="text-primary">ResêÂ­duo</strong> êÂ© o que sobra depois de tirar o portêÂ¡til: pequeno, especêÂ­fico e descartêÂ¡vel quando vocêÂª troca de executor.</p>
             </div>
 
             <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">Conceitos-chave</h3>
             <div class="grid sm:grid-cols-2 gap-3 mb-6">
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">PortÃ¡til</span><p class="text-sm text-neutral-400 mt-1">Vale pra qualquer executor; fala do seu trabalho.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">ResÃ­duo</span><p class="text-sm text-neutral-400 mt-1">SÃ³ faz sentido dentro de um runtime especÃ­fico.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">PortêÂ¡til</span><p class="text-sm text-neutral-400 mt-1">Vale pra qualquer executor; fala do seu trabalho.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">ResêÂ­duo</span><p class="text-sm text-neutral-400 mt-1">SêÂ³ faz sentido dentro de um runtime especêÂ­fico.</p></div>
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Teste da troca</span><p class="text-sm text-neutral-400 mt-1">"Continua verdadeiro com outro executor?"</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">ProporÃ§Ã£o real</span><p class="text-sm text-neutral-400 mt-1">71 portÃ¡teis para 7 de resÃ­duo nesta mÃ¡quina.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">ProporêÂ§êÂ£o real</span><p class="text-sm text-neutral-400 mt-1">71 portêÂ¡teis para 7 de resêÂ­duo nesta mêÂ¡quina.</p></div>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done">Lido ê¢Åâ</span>
               </button>
             </div>
           </section>
 
-          <!-- TÃ“PICO 2 -->
-          <section id="topico-2" data-ARCKHÉ-topic="modulo-2-2#topico-2" class="mb-16">
+          <!-- TêâPICO 2 -->
+          <section id="topico-2" data-ARCKHê-topic="modulo-2-2#topico-2" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">2</span>
-              <h2 class="text-2xl font-bold">ðŸ§ª O que Ã© resÃ­duo Claude</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸Â§Âª O que êÂ© resêÂ­duo Claude</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t2-p1">O resÃ­duo nÃ£o Ã© lixo. SÃ£o instruÃ§Ãµes legÃ­timas e Ãºteis â€” sÃ³ que amarradas a um programa. O script do kit reconhece o resÃ­duo por uma lista de palavras-chave, que Ã© literalmente uma expressÃ£o regular dentro do arquivo: <code>AskUserQuestion</code>, <code>superpowers</code>, <code>context-mode</code>, <code>fable-mindset</code>, <code>claude-mem</code>, <code>ultrareview</code>, <code>/code-review</code>, <code>Artifact</code>, <code>advisor</code>, <code>plugin</code> e <code>hook</code>. Toda linha que casa com um desses termos vai pro resÃ­duo; todas as outras vÃ£o pro portÃ¡til.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-2-t2-p1">O resêÂ­duo nêÂ£o êÂ© lixo. SêÂ£o instruêÂ§êÂµes legêÂ­timas e êÂºteis ê¢â¬â sêÂ³ que amarradas a um programa. O script do kit reconhece o resêÂ­duo por uma lista de palavras-chave, que êÂ© literalmente uma expressêÂ£o regular dentro do arquivo: <code>AskUserQuestion</code>, <code>superpowers</code>, <code>context-mode</code>, <code>fable-mindset</code>, <code>claude-mem</code>, <code>ultrareview</code>, <code>/code-review</code>, <code>Artifact</code>, <code>advisor</code>, <code>plugin</code> e <code>hook</code>. Toda linha que casa com um desses termos vai pro resêÂ­duo; todas as outras vêÂ£o pro portêÂ¡til.</p>
 
-            <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto mb-6"><code><span class="text-neutral-500"># dentro de scripts/adapt-instructions.sh â€” a regra do corte, em uma linha:</span>
+            <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto mb-6"><code><span class="text-neutral-500"># dentro de scripts/adapt-instructions.sh ê¢â¬â a regra do corte, em uma linha:</span>
 CLAUDE_ONLY='AskUserQuestion|superpowers|context-mode|fable-mindset|claude-mem|ultrareview|/code-review|Artifact|advisor|plugin|hook'</code></pre>
 
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t2-p2">Repare no que isso implica. A regra "nunca usar AskUserQuestion (menu interativo), sempre perguntar em texto livre" Ã© resÃ­duo pelo nome da ferramenta â€” mas a <em>intenÃ§Ã£o</em> ("prefiro responder em texto, nÃ£o escolher de menu") Ã© portÃ¡til. O script nÃ£o sabe distinguir intenÃ§Ã£o de nome: ele corta por palavra. Por isso o resultado Ã© uma <strong class="text-blue-400">proposta</strong>, nÃ£o um arquivo final. Quando vocÃª revisar, reescreva a intenÃ§Ã£o em linguagem neutra e deixe o nome da ferramenta no resÃ­duo.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-2-t2-p2">Repare no que isso implica. A regra "nunca usar AskUserQuestion (menu interativo), sempre perguntar em texto livre" êÂ© resêÂ­duo pelo nome da ferramenta ê¢â¬â mas a <em>intenêÂ§êÂ£o</em> ("prefiro responder em texto, nêÂ£o escolher de menu") êÂ© portêÂ¡til. O script nêÂ£o sabe distinguir intenêÂ§êÂ£o de nome: ele corta por palavra. Por isso o resultado êÂ© uma <strong class="text-blue-400">proposta</strong>, nêÂ£o um arquivo final. Quando vocêÂª revisar, reescreva a intenêÂ§êÂ£o em linguagem neutra e deixe o nome da ferramenta no resêÂ­duo.</p>
 
             <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ðŸŽ¯</span> Ver o resÃ­duo antes de cortar</h3>
-              <p class="text-neutral-300 text-sm mb-3"><strong>Objetivo:</strong> descobrir, sem escrever nada, quantas linhas do seu arquivo sÃ£o especÃ­ficas do Claude e quais sÃ£o.</p>
+              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Å½Â¯</span> Ver o resêÂ­duo antes de cortar</h3>
+              <p class="text-neutral-300 text-sm mb-3"><strong>Objetivo:</strong> descobrir, sem escrever nada, quantas linhas do seu arquivo sêÂ£o especêÂ­ficas do Claude e quais sêÂ£o.</p>
               <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto"><code>cd ~/projetos/<span class="text-primary">&lt;seu-projeto&gt;</span>
 
 <span class="text-neutral-500"># quantas linhas no total</span>
 wc -l CLAUDE.md
 
-<span class="text-neutral-500"># quais linhas sÃ£o resÃ­duo (mesma regex do script)</span>
+<span class="text-neutral-500"># quais linhas sêÂ£o resêÂ­duo (mesma regex do script)</span>
 grep -nE 'AskUserQuestion|superpowers|context-mode|fable-mindset|claude-mem|ultrareview|/code-review|Artifact|advisor|plugin|hook' CLAUDE.md</code></pre>
-              <p class="text-neutral-400 text-xs mt-3"><strong class="text-neutral-300">Como verificar:</strong> some as linhas que o <code>grep</code> mostrou e compare com o <code>wc -l</code>. No CLAUDE.md global desta mÃ¡quina o resultado foi 7 de resÃ­duo em 78 linhas â€” 71 portÃ¡teis. Se no seu projeto o resÃ­duo passar de um terÃ§o do arquivo, provavelmente hÃ¡ configuraÃ§Ã£o de ferramenta onde deveria haver regra de trabalho.</p>
+              <p class="text-neutral-400 text-xs mt-3"><strong class="text-neutral-300">Como verificar:</strong> some as linhas que o <code>grep</code> mostrou e compare com o <code>wc -l</code>. No CLAUDE.md global desta mêÂ¡quina o resultado foi 7 de resêÂ­duo em 78 linhas ê¢â¬â 71 portêÂ¡teis. Se no seu projeto o resêÂ­duo passar de um terêÂ§o do arquivo, provavelmente hêÂ¡ configuraêÂ§êÂ£o de ferramenta onde deveria haver regra de trabalho.</p>
             </div>
 
             <div class="space-y-4 mb-6">
               <div class="flex items-start space-x-4">
                 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">1</span></div>
-                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Ferramentas nomeadas</h4><p class="text-sm text-neutral-400"><code>AskUserQuestion</code>, <code>Artifact</code>, <code>advisor</code>. O Codex nÃ£o tem essas ferramentas; citar o nome delas num AGENTS.md sÃ³ gera confusÃ£o.</p></div>
+                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Ferramentas nomeadas</h4><p class="text-sm text-neutral-400"><code>AskUserQuestion</code>, <code>Artifact</code>, <code>advisor</code>. O Codex nêÂ£o tem essas ferramentas; citar o nome delas num AGENTS.md sêÂ³ gera confusêÂ£o.</p></div>
               </div>
               <div class="flex items-start space-x-4">
                 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">2</span></div>
-                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Plugins</h4><p class="text-sm text-neutral-400"><code>superpowers</code>, <code>context-mode</code>, <code>claude-mem</code>, <code>fable-mindset</code>. Plugin Ã© empacotamento do Claude Code; nÃ£o existe conceito equivalente no Codex CLI.</p></div>
+                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Plugins</h4><p class="text-sm text-neutral-400"><code>superpowers</code>, <code>context-mode</code>, <code>claude-mem</code>, <code>fable-mindset</code>. Plugin êÂ© empacotamento do Claude Code; nêÂ£o existe conceito equivalente no Codex CLI.</p></div>
               </div>
               <div class="flex items-start space-x-4">
                 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">3</span></div>
-                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Hooks e precedÃªncia</h4><p class="text-sm text-neutral-400">Regras do tipo "este arquivo vence o que o hook injetar". Fazem sentido onde existe hook de sessÃ£o; no Codex, <code>SessionStart</code> nem existe.</p></div>
+                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Hooks e precedêÂªncia</h4><p class="text-sm text-neutral-400">Regras do tipo "este arquivo vence o que o hook injetar". Fazem sentido onde existe hook de sessêÂ£o; no Codex, <code>SessionStart</code> nem existe.</p></div>
               </div>
               <div class="flex items-start space-x-4">
                 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">4</span></div>
-                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Slash commands</h4><p class="text-sm text-neutral-400"><code>/code-review</code>, <code>/formato-curso-v5</code>. O roteamento por barra Ã© convenÃ§Ã£o de interface, nÃ£o conteÃºdo. Traduza pro nome da skill quando migrar.</p></div>
+                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Slash commands</h4><p class="text-sm text-neutral-400"><code>/code-review</code>, <code>/formato-curso-v5</code>. O roteamento por barra êÂ© convenêÂ§êÂ£o de interface, nêÂ£o conteêÂºdo. Traduza pro nome da skill quando migrar.</p></div>
               </div>
             </div>
 
             <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">Conceitos-chave</h3>
             <div class="grid sm:grid-cols-2 gap-3 mb-6">
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Regex do corte</span><p class="text-sm text-neutral-400 mt-1">Onze termos decidem o que Ã© resÃ­duo. EstÃ¡ no script, dÃ¡ pra editar.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">IntenÃ§Ã£o vs nome</span><p class="text-sm text-neutral-400 mt-1">A intenÃ§Ã£o quase sempre Ã© portÃ¡til; o nome da ferramenta nÃ£o.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Corte por linha</span><p class="text-sm text-neutral-400 mt-1">O script trabalha linha a linha, sem entender parÃ¡grafo.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Proposta</span><p class="text-sm text-neutral-400 mt-1">O resultado pede revisÃ£o humana; nÃ£o Ã© entrega.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Regex do corte</span><p class="text-sm text-neutral-400 mt-1">Onze termos decidem o que êÂ© resêÂ­duo. EstêÂ¡ no script, dêÂ¡ pra editar.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">IntenêÂ§êÂ£o vs nome</span><p class="text-sm text-neutral-400 mt-1">A intenêÂ§êÂ£o quase sempre êÂ© portêÂ¡til; o nome da ferramenta nêÂ£o.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Corte por linha</span><p class="text-sm text-neutral-400 mt-1">O script trabalha linha a linha, sem entender parêÂ¡grafo.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Proposta</span><p class="text-sm text-neutral-400 mt-1">O resultado pede revisêÂ£o humana; nêÂ£o êÂ© entrega.</p></div>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done">Lido ê¢Åâ</span>
               </button>
             </div>
           </section>
 
-          <!-- TÃ“PICO 3 -->
-          <section id="topico-3" data-ARCKHÉ-topic="modulo-2-2#topico-3" class="mb-16">
+          <!-- TêâPICO 3 -->
+          <section id="topico-3" data-ARCKHê-topic="modulo-2-2#topico-3" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">3</span>
-              <h2 class="text-2xl font-bold">âš™ï¸ adapt-instructions.sh e os .proposto.md</h2>
+              <h2 class="text-2xl font-bold">ê¢Å¡â¢ê¯Â¸Â adapt-instructions.sh e os .proposto.md</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t3-p1">O script recebe a pasta de um projeto e procura um <code>CLAUDE.md</code> lÃ¡ dentro. Se nÃ£o achar, ele avisa e sai com cÃ³digo 0 â€” nÃ£o Ã© erro, Ã© "nada a adaptar". Se achar, grava dois arquivos <strong class="text-blue-400">ao lado</strong> do original, com o sufixo <code>.proposto.md</code>. Esse detalhe Ã© a garantia de seguranÃ§a do mÃ³dulo inteiro: <strong>o script nunca sobrescreve nada</strong>. VocÃª lÃª, corrige e sÃ³ entÃ£o renomeia Ã  mÃ£o.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-2-t3-p1">O script recebe a pasta de um projeto e procura um <code>CLAUDE.md</code> lêÂ¡ dentro. Se nêÂ£o achar, ele avisa e sai com cêÂ³digo 0 ê¢â¬â nêÂ£o êÂ© erro, êÂ© "nada a adaptar". Se achar, grava dois arquivos <strong class="text-blue-400">ao lado</strong> do original, com o sufixo <code>.proposto.md</code>. Esse detalhe êÂ© a garantia de seguranêÂ§a do mêÂ³dulo inteiro: <strong>o script nunca sobrescreve nada</strong>. VocêÂª lêÂª, corrige e sêÂ³ entêÂ£o renomeia êÂ  mêÂ£o.</p>
 
             <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ðŸŽ¯</span> Gerar o par de propostas</h3>
+              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Å½Â¯</span> Gerar o par de propostas</h3>
               <p class="text-neutral-300 text-sm mb-3"><strong>Objetivo:</strong> produzir <code>AGENTS.proposto.md</code> e <code>CLAUDE.proposto.md</code> num projeto seu, sem tocar no arquivo original.</p>
               <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto"><code>cd ~/projetos/agente-claude-codex
 
@@ -446,65 +446,65 @@ scripts/adapt-instructions.sh ~/projetos/<span class="text-primary">&lt;seu-proj
 <span class="text-neutral-500"># 3. veja o que mudou antes de aceitar</span>
 diff ~/projetos/<span class="text-primary">&lt;seu-projeto&gt;</span>/CLAUDE.md \
      ~/projetos/<span class="text-primary">&lt;seu-projeto&gt;</span>/AGENTS.proposto.md | head -40</code></pre>
-              <p class="text-neutral-400 text-xs mt-3"><strong class="text-neutral-300">Como verificar:</strong> o <code>CLAUDE.md</code> original continua idÃªntico (<code>git status</code> nÃ£o mostra modificaÃ§Ã£o nele, sÃ³ dois arquivos novos nÃ£o rastreados). As duas contagens somadas, mais o cabeÃ§alho que o script adiciona, batem aproximadamente com o total do original.</p>
+              <p class="text-neutral-400 text-xs mt-3"><strong class="text-neutral-300">Como verificar:</strong> o <code>CLAUDE.md</code> original continua idêÂªntico (<code>git status</code> nêÂ£o mostra modificaêÂ§êÂ£o nele, sêÂ³ dois arquivos novos nêÂ£o rastreados). As duas contagens somadas, mais o cabeêÂ§alho que o script adiciona, batem aproximadamente com o total do original.</p>
             </div>
 
             <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Dica prÃ¡tica</h3>
-              <p class="text-sm text-neutral-300">Rode sempre o <code>--dry-run</code> primeiro. Ele gera, imprime as duas contagens e remove os arquivos em seguida. VocÃª fica sabendo a proporÃ§Ã£o portÃ¡til/resÃ­duo do projeto sem sujar a pasta â€” Ãºtil quando vocÃª vai varrer dezenas de projetos pra decidir por onde comeÃ§ar.</p>
+              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Dica prêÂ¡tica</h3>
+              <p class="text-sm text-neutral-300">Rode sempre o <code>--dry-run</code> primeiro. Ele gera, imprime as duas contagens e remove os arquivos em seguida. VocêÂª fica sabendo a proporêÂ§êÂ£o portêÂ¡til/resêÂ­duo do projeto sem sujar a pasta ê¢â¬â êÂºtil quando vocêÂª vai varrer dezenas de projetos pra decidir por onde comeêÂ§ar.</p>
             </div>
 
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t3-p2">Vale escalar isso. Nesta mÃ¡quina, <strong class="text-blue-400">165 projetos</strong> tÃªm <code>CLAUDE.md</code>, <strong class="text-blue-400">54</strong> jÃ¡ tÃªm <code>AGENTS.md</code> e <strong class="text-blue-400">39</strong> tÃªm os dois. Ou seja: 15 projetos tÃªm AGENTS.md sem CLAUDE.md (nasceram portÃ¡teis) e 126 ainda estÃ£o presos a um runtime sÃ³. AlÃ©m disso, <strong class="text-blue-400">13 projetos marcados como trusted no Codex nÃ£o tÃªm AGENTS.md</strong> â€” sÃ£o os candidatos Ã³bvios a piloto, porque o Codex jÃ¡ pode trabalhar neles mas ainda nÃ£o sabe as regras.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-2-t3-p2">Vale escalar isso. Nesta mêÂ¡quina, <strong class="text-blue-400">165 projetos</strong> têÂªm <code>CLAUDE.md</code>, <strong class="text-blue-400">54</strong> jêÂ¡ têÂªm <code>AGENTS.md</code> e <strong class="text-blue-400">39</strong> têÂªm os dois. Ou seja: 15 projetos têÂªm AGENTS.md sem CLAUDE.md (nasceram portêÂ¡teis) e 126 ainda estêÂ£o presos a um runtime sêÂ³. AlêÂ©m disso, <strong class="text-blue-400">13 projetos marcados como trusted no Codex nêÂ£o têÂªm AGENTS.md</strong> ê¢â¬â sêÂ£o os candidatos êÂ³bvios a piloto, porque o Codex jêÂ¡ pode trabalhar neles mas ainda nêÂ£o sabe as regras.</p>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
               <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-                <h4 class="font-bold text-emerald-400 mb-4">âœ“ O que o script garante</h4>
+                <h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ O que o script garante</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Nunca sobrescreve <code>CLAUDE.md</code> nem <code>AGENTS.md</code> existentes.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Sai com cÃ³digo 0 e uma mensagem clara quando nÃ£o hÃ¡ o que adaptar.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Insere a ordem de leitura no topo do portÃ¡til, sempre.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>PÃµe <code>@AGENTS.md</code> como primeira linha do resÃ­duo.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span><code>--dry-run</code> limpa os arquivos que acabou de criar.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Nunca sobrescreve <code>CLAUDE.md</code> nem <code>AGENTS.md</code> existentes.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Sai com cêÂ³digo 0 e uma mensagem clara quando nêÂ£o hêÂ¡ o que adaptar.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Insere a ordem de leitura no topo do portêÂ¡til, sempre.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>PêÂµe <code>@AGENTS.md</code> como primeira linha do resêÂ­duo.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span><code>--dry-run</code> limpa os arquivos que acabou de criar.</span></li>
                 </ul>
               </div>
               <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-                <h4 class="font-bold text-red-400 mb-4">âœ— O que ele NÃƒO faz</h4>
+                <h4 class="font-bold text-red-400 mb-4">ê¢Åâ O que ele NêÆO faz</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Entender parÃ¡grafos: o corte Ã© por linha, sem contexto.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Renomear <code>.proposto.md</code> pro nome final â€” isso Ã© seu.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Distinguir intenÃ§Ã£o de nome de ferramenta.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Preservar menÃ§Ãµes a <code>CLAUDE.md</code> de outros projetos (veja o tÃ³pico 6).</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Provar que algum agente leu o resultado â€” isso Ã© o readback, no 2.5.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Entender parêÂ¡grafos: o corte êÂ© por linha, sem contexto.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Renomear <code>.proposto.md</code> pro nome final ê¢â¬â isso êÂ© seu.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Distinguir intenêÂ§êÂ£o de nome de ferramenta.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Preservar menêÂ§êÂµes a <code>CLAUDE.md</code> de outros projetos (veja o têÂ³pico 6).</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Provar que algum agente leu o resultado ê¢â¬â isso êÂ© o readback, no 2.5.</span></li>
                 </ul>
               </div>
             </div>
 
             <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">Conceitos-chave</h3>
             <div class="grid sm:grid-cols-2 gap-3 mb-6">
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">.proposto.md</span><p class="text-sm text-neutral-400 mt-1">SaÃ­da pra revisÃ£o, ao lado do original. VocÃª renomeia.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">--dry-run</span><p class="text-sm text-neutral-400 mt-1">Mede a proporÃ§Ã£o sem deixar arquivo pra trÃ¡s.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">.proposto.md</span><p class="text-sm text-neutral-400 mt-1">SaêÂ­da pra revisêÂ£o, ao lado do original. VocêÂª renomeia.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">--dry-run</span><p class="text-sm text-neutral-400 mt-1">Mede a proporêÂ§êÂ£o sem deixar arquivo pra trêÂ¡s.</p></div>
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Idempotente</span><p class="text-sm text-neutral-400 mt-1">Rodar duas vezes gera o mesmo par; nada acumula.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Escala</span><p class="text-sm text-neutral-400 mt-1">165 CLAUDE.md nesta mÃ¡quina; comece pelos 13 trusted.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Escala</span><p class="text-sm text-neutral-400 mt-1">165 CLAUDE.md nesta mêÂ¡quina; comece pelos 13 trusted.</p></div>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done">Lido ê¢Åâ</span>
               </button>
             </div>
           </section>
 
-          <!-- TÃ“PICO 4 -->
-          <section id="topico-4" data-ARCKHÉ-topic="modulo-2-2#topico-4" class="mb-16">
+          <!-- TêâPICO 4 -->
+          <section id="topico-4" data-ARCKHê-topic="modulo-2-2#topico-4" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">4</span>
-              <h2 class="text-2xl font-bold">ðŸ”— @AGENTS.md: o Claude importando o portÃ¡til</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸ââ @AGENTS.md: o Claude importando o portêÂ¡til</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t4-p1">A pergunta que todo mundo faz nesse ponto: "se eu tirar as regras do CLAUDE.md, o Claude para de saber delas?". NÃ£o. O Claude Code entende uma linha de <strong class="text-blue-400">import</strong>: um <code>@</code> seguido do caminho de outro arquivo Markdown puxa o conteÃºdo daquele arquivo pra dentro das instruÃ§Ãµes. EntÃ£o o novo <code>CLAUDE.md</code> comeÃ§a com <code>@AGENTS.md</code> e continua com as sete linhas de resÃ­duo. O Claude lÃª os dois. O Codex lÃª sÃ³ o AGENTS.md. Nenhum dos dois perde nada que lhe diga respeito.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-2-t4-p1">A pergunta que todo mundo faz nesse ponto: "se eu tirar as regras do CLAUDE.md, o Claude para de saber delas?". NêÂ£o. O Claude Code entende uma linha de <strong class="text-blue-400">import</strong>: um <code>@</code> seguido do caminho de outro arquivo Markdown puxa o conteêÂºdo daquele arquivo pra dentro das instruêÂ§êÂµes. EntêÂ£o o novo <code>CLAUDE.md</code> comeêÂ§a com <code>@AGENTS.md</code> e continua com as sete linhas de resêÂ­duo. O Claude lêÂª os dois. O Codex lêÂª sêÂ³ o AGENTS.md. Nenhum dos dois perde nada que lhe diga respeito.</p>
 
             <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
-              <svg viewBox="0 0 1000 300" class="w-full h-auto" role="img" aria-label="AGENTS.md no centro Ã© lido diretamente por Codex, Gemini e OpenCode, enquanto o Claude Code chega ao mesmo arquivo por uma linha de import arroba-AGENTS.md dentro do seu CLAUDE.md">
+              <svg viewBox="0 0 1000 300" class="w-full h-auto" role="img" aria-label="AGENTS.md no centro êÂ© lido diretamente por Codex, Gemini e OpenCode, enquanto o Claude Code chega ao mesmo arquivo por uma linha de import arroba-AGENTS.md dentro do seu CLAUDE.md">
                 <defs>
                   <linearGradient id="m22b-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#60a5fa"/><stop offset="1" stop-color="#3b82f6"/></linearGradient>
                   <filter id="m22b-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -516,11 +516,11 @@ diff ~/projetos/<span class="text-primary">&lt;seu-projeto&gt;</span>/CLAUDE.md 
                 <g font-family="Inter,sans-serif">
                   <g filter="url(#m22b-glow)"><rect x="390" y="110" width="220" height="80" rx="16" fill="#0e1622" stroke="url(#m22b-grad)" stroke-width="3"/></g>
                   <text x="500" y="143" text-anchor="middle" fill="#60a5fa" font-size="18" font-weight="700">AGENTS.md</text>
-                  <text x="500" y="167" text-anchor="middle" fill="#bfdbfe" font-size="12">regras portÃ¡teis Â· fonte Ãºnica</text>
+                  <text x="500" y="167" text-anchor="middle" fill="#bfdbfe" font-size="12">regras portêÂ¡teis êÂ· fonte êÂºnica</text>
 
-                  <g class="wf-a"><rect x="760" y="20" width="210" height="52" rx="12" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="865" y="43" text-anchor="middle" fill="#bfe6ff" font-size="14" font-weight="600">Codex CLI</text><text x="865" y="61" text-anchor="middle" fill="#7dd3fc" font-size="11">lÃª direto</text></g>
-                  <g class="wf-a"><rect x="760" y="124" width="210" height="52" rx="12" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="865" y="147" text-anchor="middle" fill="#bfe6ff" font-size="14" font-weight="600">Gemini CLI</text><text x="865" y="165" text-anchor="middle" fill="#7dd3fc" font-size="11">lÃª direto</text></g>
-                  <g class="wf-a"><rect x="760" y="228" width="210" height="52" rx="12" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="865" y="251" text-anchor="middle" fill="#bfe6ff" font-size="14" font-weight="600">OpenCode</text><text x="865" y="269" text-anchor="middle" fill="#7dd3fc" font-size="11">lÃª direto</text></g>
+                  <g class="wf-a"><rect x="760" y="20" width="210" height="52" rx="12" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="865" y="43" text-anchor="middle" fill="#bfe6ff" font-size="14" font-weight="600">Codex CLI</text><text x="865" y="61" text-anchor="middle" fill="#7dd3fc" font-size="11">lêÂª direto</text></g>
+                  <g class="wf-a"><rect x="760" y="124" width="210" height="52" rx="12" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="865" y="147" text-anchor="middle" fill="#bfe6ff" font-size="14" font-weight="600">Gemini CLI</text><text x="865" y="165" text-anchor="middle" fill="#7dd3fc" font-size="11">lêÂª direto</text></g>
+                  <g class="wf-a"><rect x="760" y="228" width="210" height="52" rx="12" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="865" y="251" text-anchor="middle" fill="#bfe6ff" font-size="14" font-weight="600">OpenCode</text><text x="865" y="269" text-anchor="middle" fill="#7dd3fc" font-size="11">lêÂª direto</text></g>
 
                   <g fill="none" stroke="#38bdf8" stroke-width="2" opacity="0.6">
                     <path d="M610,135 C690,135 690,46 755,46" marker-end="url(#m22b-ahc)"/>
@@ -532,7 +532,7 @@ diff ~/projetos/<span class="text-primary">&lt;seu-projeto&gt;</span>/CLAUDE.md 
                   <text x="155" y="126" text-anchor="middle" fill="#60a5fa" font-size="15" font-weight="600">Claude Code</text>
                   <text x="155" y="150" text-anchor="middle" fill="#bfdbfe" font-size="13">CLAUDE.md</text>
                   <text x="155" y="172" text-anchor="middle" fill="#93c5fd" font-size="13" font-weight="600">@AGENTS.md</text>
-                  <text x="155" y="192" text-anchor="middle" fill="#bfdbfe" font-size="11">+ 7 linhas de resÃ­duo</text>
+                  <text x="155" y="192" text-anchor="middle" fill="#bfdbfe" font-size="11">+ 7 linhas de resêÂ­duo</text>
 
                   <path d="M280,150 L385,150" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#m22b-ah)"/>
                   <text x="332" y="138" text-anchor="middle" fill="#93c5fd" font-size="11">import</text>
@@ -541,128 +541,128 @@ diff ~/projetos/<span class="text-primary">&lt;seu-projeto&gt;</span>/CLAUDE.md 
                   <text x="500" y="248" text-anchor="middle" fill="#9ca3af" font-size="11">edite aqui e todos mudam junto</text>
                 </g>
               </svg>
-              <p class="text-xs text-neutral-400 mt-1 px-1">Compare os dois lados: Ã  direita, trÃªs runtimes lendo o arquivo <span class="text-sky-400">diretamente</span>; Ã  esquerda, o Claude chegando ao mesmo arquivo pela seta tracejada do <span class="text-blue-400">import</span>. O que importa Ã© que existe um Ãºnico bloco central â€” se houvesse dois, vocÃª teria duas verdades pra manter.</p>
+              <p class="text-xs text-neutral-400 mt-1 px-1">Compare os dois lados: êÂ  direita, trêÂªs runtimes lendo o arquivo <span class="text-sky-400">diretamente</span>; êÂ  esquerda, o Claude chegando ao mesmo arquivo pela seta tracejada do <span class="text-blue-400">import</span>. O que importa êÂ© que existe um êÂºnico bloco central ê¢â¬â se houvesse dois, vocêÂª teria duas verdades pra manter.</p>
             </div>
 
             <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ðŸŽ¯</span> Aceitar as propostas com seguranÃ§a</h3>
+              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Å½Â¯</span> Aceitar as propostas com seguranêÂ§a</h3>
               <p class="text-neutral-300 text-sm mb-3"><strong>Objetivo:</strong> promover os <code>.proposto.md</code> a arquivos reais, guardando o original como backup datado.</p>
               <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto"><code>cd ~/projetos/<span class="text-primary">&lt;seu-projeto&gt;</span>
 
 <span class="text-neutral-500"># 1. backup do original, com data no nome</span>
 cp CLAUDE.md CLAUDE.md.bak-$(date +%Y%m%d)
 
-<span class="text-neutral-500"># 2. promover as propostas JÃ REVISADAS</span>
+<span class="text-neutral-500"># 2. promover as propostas JêÂ REVISADAS</span>
 mv AGENTS.proposto.md AGENTS.md
 mv CLAUDE.proposto.md CLAUDE.md
 
-<span class="text-neutral-500"># 3. o novo CLAUDE.md tem que comeÃ§ar com o import</span>
+<span class="text-neutral-500"># 3. o novo CLAUDE.md tem que comeêÂ§ar com o import</span>
 head -1 CLAUDE.md
 <span class="text-neutral-500"># @AGENTS.md</span></code></pre>
-              <p class="text-neutral-400 text-xs mt-3"><strong class="text-neutral-300">Como verificar:</strong> abra uma sessÃ£o nova do Claude nessa pasta e peÃ§a "cite a regra de autoria de commit e diga de qual arquivo ela veio". A resposta tem que citar <code>AGENTS.md</code>. Se citar <code>CLAUDE.md</code>, o import nÃ£o foi resolvido â€” confira se o caminho estÃ¡ certo e se o <code>@</code> estÃ¡ na primeira linha.</p>
+              <p class="text-neutral-400 text-xs mt-3"><strong class="text-neutral-300">Como verificar:</strong> abra uma sessêÂ£o nova do Claude nessa pasta e peêÂ§a "cite a regra de autoria de commit e diga de qual arquivo ela veio". A resposta tem que citar <code>AGENTS.md</code>. Se citar <code>CLAUDE.md</code>, o import nêÂ£o foi resolvido ê¢â¬â confira se o caminho estêÂ¡ certo e se o <code>@</code> estêÂ¡ na primeira linha.</p>
             </div>
 
             <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">Conceitos-chave</h3>
             <div class="grid sm:grid-cols-2 gap-3 mb-6">
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Import (@)</span><p class="text-sm text-neutral-400 mt-1">Uma linha puxa outro Markdown pras instruÃ§Ãµes do Claude.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Fonte Ãºnica</span><p class="text-sm text-neutral-400 mt-1">As regras existem em um arquivo sÃ³; ninguÃ©m duplica.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Import (@)</span><p class="text-sm text-neutral-400 mt-1">Uma linha puxa outro Markdown pras instruêÂ§êÂµes do Claude.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Fonte êÂºnica</span><p class="text-sm text-neutral-400 mt-1">As regras existem em um arquivo sêÂ³; ninguêÂ©m duplica.</p></div>
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Backup datado</span><p class="text-sm text-neutral-400 mt-1">Antes de promover, guarde o original com a data.</p></div>
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Prova de leitura</span><p class="text-sm text-neutral-400 mt-1">Perguntar de onde veio a regra revela qual arquivo entrou.</p></div>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done">Lido ê¢Åâ</span>
               </button>
             </div>
           </section>
 
-          <!-- TÃ“PICO 5 -->
-          <section id="topico-5" data-ARCKHÉ-topic="modulo-2-2#topico-5" class="mb-16">
+          <!-- TêâPICO 5 -->
+          <section id="topico-5" data-ARCKHê-topic="modulo-2-2#topico-5" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">5</span>
-              <h2 class="text-2xl font-bold">ðŸ§­ Ordem de leitura explÃ­cita no topo</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸Â§Â­ Ordem de leitura explêÂ­cita no topo</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t5-p1">Aqui estÃ¡ o detalhe que separa um workspace que funciona de um que sÃ³ parece organizado: <strong class="text-blue-400">nada auto-carrega</strong>. O runtime lÃª o arquivo de instruÃ§Ã£o â€” e sÃ³. As pastas <code>context/</code>, <code>tasks/</code> e <code>handoffs/</code> sÃ£o convenÃ§Ã£o humana; nenhum programa vai abri-las por conta prÃ³pria. Se vocÃª quer que o agente leia, vocÃª escreve que ele deve ler, no topo do AGENTS.md. Ã‰ por isso que o script injeta essa linha automaticamente em todo portÃ¡til que gera.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-2-t5-p1">Aqui estêÂ¡ o detalhe que separa um workspace que funciona de um que sêÂ³ parece organizado: <strong class="text-blue-400">nada auto-carrega</strong>. O runtime lêÂª o arquivo de instruêÂ§êÂ£o ê¢â¬â e sêÂ³. As pastas <code>context/</code>, <code>tasks/</code> e <code>handoffs/</code> sêÂ£o convenêÂ§êÂ£o humana; nenhum programa vai abri-las por conta prêÂ³pria. Se vocêÂª quer que o agente leia, vocêÂª escreve que ele deve ler, no topo do AGENTS.md. êâ° por isso que o script injeta essa linha automaticamente em todo portêÂ¡til que gera.</p>
 
-            <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto mb-6"><code># AGENTS.md â€” instruÃ§Ãµes portÃ¡teis do projeto
+            <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto mb-6"><code># AGENTS.md ê¢â¬â instruêÂ§êÂµes portêÂ¡teis do projeto
 
 &gt; Ordem de leitura para qualquer agente: 1) este arquivo, 2) context/overview.md,
 &gt; 3) context/current-state.md, 4) tasks/current.md, 5) handoffs/latest.md.
-&gt; Estes nomes sÃ£o convenÃ§Ã£o: nada Ã© carregado automaticamente fora do
+&gt; Estes nomes sêÂ£o convenêÂ§êÂ£o: nada êÂ© carregado automaticamente fora do
 &gt; AGENTS.md/CLAUDE.md.</code></pre>
 
             <div class="space-y-4 mb-6">
               <div class="flex items-start space-x-4">
                 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">1</span></div>
-                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">AGENTS.md</h4><p class="text-sm text-neutral-400">As regras. Como trabalhar, o que nunca fazer, onde ficam as coisas. O Ãºnico arquivo que o runtime realmente carrega sozinho.</p></div>
+                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">AGENTS.md</h4><p class="text-sm text-neutral-400">As regras. Como trabalhar, o que nunca fazer, onde ficam as coisas. O êÂºnico arquivo que o runtime realmente carrega sozinho.</p></div>
               </div>
               <div class="flex items-start space-x-4">
                 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">2</span></div>
-                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">context/overview.md</h4><p class="text-sm text-neutral-400">O que Ã© este projeto, pra quem, com quais fatos datados. EstÃ¡vel: muda em semanas, nÃ£o em horas.</p></div>
+                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">context/overview.md</h4><p class="text-sm text-neutral-400">O que êÂ© este projeto, pra quem, com quais fatos datados. EstêÂ¡vel: muda em semanas, nêÂ£o em horas.</p></div>
               </div>
               <div class="flex items-start space-x-4">
                 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">3</span></div>
-                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">context/current-state.md</h4><p class="text-sm text-neutral-400">Onde a coisa estÃ¡ agora: o que jÃ¡ roda, o que estÃ¡ quebrado, o que foi decidido e ainda nÃ£o implementado.</p></div>
+                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">context/current-state.md</h4><p class="text-sm text-neutral-400">Onde a coisa estêÂ¡ agora: o que jêÂ¡ roda, o que estêÂ¡ quebrado, o que foi decidido e ainda nêÂ£o implementado.</p></div>
               </div>
               <div class="flex items-start space-x-4">
                 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">4</span></div>
-                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">tasks/current.md</h4><p class="text-sm text-neutral-400">Objetivo, dono, critÃ©rio de pronto, prÃ³xima aÃ§Ã£o concreta, bloqueios. Uma tarefa por vez, com nome de arquivo de verdade.</p></div>
+                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">tasks/current.md</h4><p class="text-sm text-neutral-400">Objetivo, dono, critêÂ©rio de pronto, prêÂ³xima aêÂ§êÂ£o concreta, bloqueios. Uma tarefa por vez, com nome de arquivo de verdade.</p></div>
               </div>
               <div class="flex items-start space-x-4">
                 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">5</span></div>
-                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">handoffs/latest.md</h4><p class="text-sm text-neutral-400">O que a Ãºltima sessÃ£o fez e o que a prÃ³xima deve saber. Ã‰ a ponte entre runtimes: o Claude escreve, o Codex retoma.</p></div>
+                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">handoffs/latest.md</h4><p class="text-sm text-neutral-400">O que a êÂºltima sessêÂ£o fez e o que a prêÂ³xima deve saber. êâ° a ponte entre runtimes: o Claude escreve, o Codex retoma.</p></div>
               </div>
             </div>
 
             <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Dica prÃ¡tica</h3>
-              <p class="text-sm text-neutral-300">Ordem Ã© hierarquia de confianÃ§a, nÃ£o sÃ³ sequÃªncia. Quando <code>tasks/current.md</code> contradiz o <code>overview.md</code>, quem estÃ¡ errado Ã© o overview â€” ele envelheceu. Escreva isso no AGENTS.md: "em caso de conflito, o mais especÃ­fico e mais recente vence, e avise o conflito em vez de escolher em silÃªncio". Agente que aponta contradiÃ§Ã£o vale mais que agente que adivinha.</p>
+              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Dica prêÂ¡tica</h3>
+              <p class="text-sm text-neutral-300">Ordem êÂ© hierarquia de confianêÂ§a, nêÂ£o sêÂ³ sequêÂªncia. Quando <code>tasks/current.md</code> contradiz o <code>overview.md</code>, quem estêÂ¡ errado êÂ© o overview ê¢â¬â ele envelheceu. Escreva isso no AGENTS.md: "em caso de conflito, o mais especêÂ­fico e mais recente vence, e avise o conflito em vez de escolher em silêÂªncio". Agente que aponta contradiêÂ§êÂ£o vale mais que agente que adivinha.</p>
             </div>
 
             <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">Conceitos-chave</h3>
             <div class="grid sm:grid-cols-2 gap-3 mb-6">
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Nada auto-carrega</span><p class="text-sm text-neutral-400 mt-1">Fora do AGENTS.md/CLAUDE.md, ninguÃ©m abre nada sozinho.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">ConvenÃ§Ã£o</span><p class="text-sm text-neutral-400 mt-1">Os nomes das pastas sÃ£o acordo entre humanos.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Ordem = confianÃ§a</span><p class="text-sm text-neutral-400 mt-1">O mais especÃ­fico e recente vence no conflito.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Injetada pelo script</span><p class="text-sm text-neutral-400 mt-1">Todo AGENTS.proposto.md jÃ¡ nasce com a ordem no topo.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Nada auto-carrega</span><p class="text-sm text-neutral-400 mt-1">Fora do AGENTS.md/CLAUDE.md, ninguêÂ©m abre nada sozinho.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">ConvenêÂ§êÂ£o</span><p class="text-sm text-neutral-400 mt-1">Os nomes das pastas sêÂ£o acordo entre humanos.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Ordem = confianêÂ§a</span><p class="text-sm text-neutral-400 mt-1">O mais especêÂ­fico e recente vence no conflito.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Injetada pelo script</span><p class="text-sm text-neutral-400 mt-1">Todo AGENTS.proposto.md jêÂ¡ nasce com a ordem no topo.</p></div>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done">Lido ê¢Åâ</span>
               </button>
             </div>
           </section>
 
-          <!-- TÃ“PICO 6 -->
-          <section id="topico-6" data-ARCKHÉ-topic="modulo-2-2#topico-6" class="mb-16">
+          <!-- TêâPICO 6 -->
+          <section id="topico-6" data-ARCKHê-topic="modulo-2-2#topico-6" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">6</span>
-              <h2 class="text-2xl font-bold">ðŸª¤ A armadilha do sed</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸ÂªÂ¤ A armadilha do sed</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t6-p1">Na hora de montar o portÃ¡til, o script faz duas coisas: filtra as linhas de resÃ­duo e, no que sobra, roda <code>sed 's/CLAUDE\.md/AGENTS.md/g'</code>. A troca Ã© global e cega. Ela nÃ£o distingue "o CLAUDE.md <em>deste</em> projeto" de "o CLAUDE.md <em>daquele outro</em> projeto" â€” e a segunda menÃ§Ã£o nÃ£o deveria mudar, porque aquele outro projeto continua com um CLAUDE.md de verdade no disco. O prÃ³prio cabeÃ§alho do script avisa disso em uma linha de comentÃ¡rio.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-2-t6-p1">Na hora de montar o portêÂ¡til, o script faz duas coisas: filtra as linhas de resêÂ­duo e, no que sobra, roda <code>sed 's/CLAUDE\.md/AGENTS.md/g'</code>. A troca êÂ© global e cega. Ela nêÂ£o distingue "o CLAUDE.md <em>deste</em> projeto" de "o CLAUDE.md <em>daquele outro</em> projeto" ê¢â¬â e a segunda menêÂ§êÂ£o nêÂ£o deveria mudar, porque aquele outro projeto continua com um CLAUDE.md de verdade no disco. O prêÂ³prio cabeêÂ§alho do script avisa disso em uma linha de comentêÂ¡rio.</p>
 
-            <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto mb-6"><code><span class="text-neutral-500"># o que o script faz com a parte portÃ¡til:</span>
+            <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto mb-6"><code><span class="text-neutral-500"># o que o script faz com a parte portêÂ¡til:</span>
 grep -vE "$CLAUDE_ONLY" "$SRC" | sed 's/CLAUDE\.md/AGENTS.md/g'
 
 <span class="text-neutral-500"># antes (correto):
-#   Ver o `CLAUDE.md` do portal para o passo a passo de atualizaÃ§Ã£o.
-#   Cada projeto pode ter seu prÃ³prio `CLAUDE.md` dizendo qual conta usar.
-# depois (quebrado â€” esses arquivos nÃ£o existem):
-#   Ver o `AGENTS.md` do portal para o passo a passo de atualizaÃ§Ã£o.
-#   Cada projeto pode ter seu prÃ³prio `AGENTS.md` dizendo qual conta usar.</span></code></pre>
+#   Ver o `CLAUDE.md` do portal para o passo a passo de atualizaêÂ§êÂ£o.
+#   Cada projeto pode ter seu prêÂ³prio `CLAUDE.md` dizendo qual conta usar.
+# depois (quebrado ê¢â¬â esses arquivos nêÂ£o existem):
+#   Ver o `AGENTS.md` do portal para o passo a passo de atualizaêÂ§êÂ£o.
+#   Cada projeto pode ter seu prêÂ³prio `AGENTS.md` dizendo qual conta usar.</span></code></pre>
 
             <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">âš ï¸</span> Por que isso machuca de verdade</h3>
-              <p class="text-neutral-300 text-sm">Um agente que lÃª "veja o AGENTS.md do portal" vai tentar abrir <code>~/projetos/portal/AGENTS.md</code>. O arquivo nÃ£o existe. A partir daÃ­ ele faz uma de duas coisas ruins: inventa o conteÃºdo, ou declara que nÃ£o hÃ¡ instruÃ§Ãµes para o portal e segue sem elas â€” que Ã© exatamente o cenÃ¡rio em que o commit sai com o autor errado. Uma substituiÃ§Ã£o de texto inofensiva virou uma regra perdida.</p>
+              <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> Por que isso machuca de verdade</h3>
+              <p class="text-neutral-300 text-sm">Um agente que lêÂª "veja o AGENTS.md do portal" vai tentar abrir <code>~/projetos/portal/AGENTS.md</code>. O arquivo nêÂ£o existe. A partir daêÂ­ ele faz uma de duas coisas ruins: inventa o conteêÂºdo, ou declara que nêÂ£o hêÂ¡ instruêÂ§êÂµes para o portal e segue sem elas ê¢â¬â que êÂ© exatamente o cenêÂ¡rio em que o commit sai com o autor errado. Uma substituiêÂ§êÂ£o de texto inofensiva virou uma regra perdida.</p>
             </div>
 
             <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ðŸŽ¯</span> Revisar o sed antes de renomear</h3>
-              <p class="text-neutral-300 text-sm mb-3"><strong>Objetivo:</strong> listar toda menÃ§Ã£o que o <code>sed</code> trocou e decidir, uma a uma, se a troca estava certa.</p>
+              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Å½Â¯</span> Revisar o sed antes de renomear</h3>
+              <p class="text-neutral-300 text-sm mb-3"><strong>Objetivo:</strong> listar toda menêÂ§êÂ£o que o <code>sed</code> trocou e decidir, uma a uma, se a troca estava certa.</p>
               <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto"><code>cd ~/projetos/<span class="text-primary">&lt;seu-projeto&gt;</span>
 
 <span class="text-neutral-500"># 1. onde o original falava de CLAUDE.md</span>
@@ -671,61 +671,61 @@ grep -n 'CLAUDE\.md' CLAUDE.md
 <span class="text-neutral-500"># 2. onde a proposta passou a falar de AGENTS.md</span>
 grep -n 'AGENTS\.md' AGENTS.proposto.md
 
-<span class="text-neutral-500"># 3. as duas listas lado a lado: cada linha a mais Ã© uma troca a conferir</span>
+<span class="text-neutral-500"># 3. as duas listas lado a lado: cada linha a mais êÂ© uma troca a conferir</span>
 diff &lt;(grep -c 'CLAUDE\.md' CLAUDE.md) &lt;(grep -c 'AGENTS\.md' AGENTS.proposto.md)
 
-<span class="text-neutral-500"># 4. reverter uma menÃ§Ã£o que era de OUTRO projeto</span>
+<span class="text-neutral-500"># 4. reverter uma menêÂ§êÂ£o que era de OUTRO projeto</span>
 sed -i 's|AGENTS.md do portal|CLAUDE.md do portal|' AGENTS.proposto.md</code></pre>
-              <p class="text-neutral-400 text-xs mt-3"><strong class="text-neutral-300">Como verificar:</strong> depois do passo 4, <code>grep -n 'do portal' AGENTS.proposto.md</code> volta a citar <code>CLAUDE.md</code>. Regra de bolso: toda menÃ§Ã£o que vem acompanhada de um nome de projeto ("do portal", "do ARCKHÉvox", "de cada projeto") Ã© referÃªncia externa e deve ser revertida; menÃ§Ãµes soltas ("este arquivo", "o CLAUDE.md deste repo") sÃ£o internas e a troca estÃ¡ correta.</p>
+              <p class="text-neutral-400 text-xs mt-3"><strong class="text-neutral-300">Como verificar:</strong> depois do passo 4, <code>grep -n 'do portal' AGENTS.proposto.md</code> volta a citar <code>CLAUDE.md</code>. Regra de bolso: toda menêÂ§êÂ£o que vem acompanhada de um nome de projeto ("do portal", "do ARCKHêvox", "de cada projeto") êÂ© referêÂªncia externa e deve ser revertida; menêÂ§êÂµes soltas ("este arquivo", "o CLAUDE.md deste repo") sêÂ£o internas e a troca estêÂ¡ correta.</p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
               <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-                <h4 class="font-bold text-emerald-400 mb-4">âœ“ Troca correta</h4>
+                <h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ Troca correta</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>"as regras deste CLAUDE.md" â†’ fala do arquivo local, que virou AGENTS.md.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>"escreva no CLAUDE.md do projeto atual" â†’ o atual Ã© justamente o que vocÃª migrou.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>TÃ­tulos de seÃ§Ã£o que nomeiam o prÃ³prio arquivo.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>"as regras deste CLAUDE.md" ê¢â â fala do arquivo local, que virou AGENTS.md.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>"escreva no CLAUDE.md do projeto atual" ê¢â â o atual êÂ© justamente o que vocêÂª migrou.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>TêÂ­tulos de seêÂ§êÂ£o que nomeiam o prêÂ³prio arquivo.</span></li>
                 </ul>
               </div>
               <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-                <h4 class="font-bold text-red-400 mb-4">âœ— Troca a reverter</h4>
+                <h4 class="font-bold text-red-400 mb-4">ê¢Åâ Troca a reverter</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>"o CLAUDE.md do portal" â†’ outro repositÃ³rio, que nÃ£o foi migrado.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>"cada projeto pode ter seu CLAUDE.md" â†’ fala de projetos de terceiros.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Caminhos literais como <code>~/.claude/CLAUDE.md</code> â€” Ã© um caminho real no disco.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>CitaÃ§Ãµes de documentaÃ§Ã£o externa que usam o nome do arquivo do Claude.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>"o CLAUDE.md do portal" ê¢â â outro repositêÂ³rio, que nêÂ£o foi migrado.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>"cada projeto pode ter seu CLAUDE.md" ê¢â â fala de projetos de terceiros.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Caminhos literais como <code>~/.claude/CLAUDE.md</code> ê¢â¬â êÂ© um caminho real no disco.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>CitaêÂ§êÂµes de documentaêÂ§êÂ£o externa que usam o nome do arquivo do Claude.</span></li>
                 </ul>
               </div>
             </div>
 
             <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Dica prÃ¡tica</h3>
-              <p class="text-sm text-neutral-300">Quando terminar a revisÃ£o, registre a rodada: uma linha em <code>FALHAS.md</code> se algo quebrou ("o sed trocou a referÃªncia ao CLAUDE.md do portal; menor correÃ§Ã£o: reverter a linha; categoria: prompt") e um parÃ¡grafo em <code>handoffs/latest.md</code> dizendo quais projetos jÃ¡ tÃªm AGENTS.md promovido. Sem isso, daqui a duas semanas vocÃª nÃ£o vai lembrar quais dos 165 projetos jÃ¡ passaram por aqui.</p>
+              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Dica prêÂ¡tica</h3>
+              <p class="text-sm text-neutral-300">Quando terminar a revisêÂ£o, registre a rodada: uma linha em <code>FALHAS.md</code> se algo quebrou ("o sed trocou a referêÂªncia ao CLAUDE.md do portal; menor correêÂ§êÂ£o: reverter a linha; categoria: prompt") e um parêÂ¡grafo em <code>handoffs/latest.md</code> dizendo quais projetos jêÂ¡ têÂªm AGENTS.md promovido. Sem isso, daqui a duas semanas vocêÂª nêÂ£o vai lembrar quais dos 165 projetos jêÂ¡ passaram por aqui.</p>
             </div>
 
             <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">Conceitos-chave</h3>
             <div class="grid sm:grid-cols-2 gap-3 mb-6">
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">SubstituiÃ§Ã£o cega</span><p class="text-sm text-neutral-400 mt-1">O <code>sed</code> troca texto, nÃ£o entende referÃªncia.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">ReferÃªncia externa</span><p class="text-sm text-neutral-400 mt-1">MenÃ§Ã£o a arquivo de outro projeto: nÃ£o deve mudar.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">SubstituiêÂ§êÂ£o cega</span><p class="text-sm text-neutral-400 mt-1">O <code>sed</code> troca texto, nêÂ£o entende referêÂªncia.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">ReferêÂªncia externa</span><p class="text-sm text-neutral-400 mt-1">MenêÂ§êÂ£o a arquivo de outro projeto: nêÂ£o deve mudar.</p></div>
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Caminho literal</span><p class="text-sm text-neutral-400 mt-1"><code>~/.claude/CLAUDE.md</code> existe no disco; preserve.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Revisar antes de renomear</span><p class="text-sm text-neutral-400 mt-1">A proposta sÃ³ vira arquivo depois da sua leitura.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Revisar antes de renomear</span><p class="text-sm text-neutral-400 mt-1">A proposta sêÂ³ vira arquivo depois da sua leitura.</p></div>
             </div>
 
-            <div data-ARCKHÉ-check="modulo-2-2#q1" class="ARCKHÉ-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6">
+            <div data-ARCKHê-check="modulo-2-2#q1" class="ARCKHê-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6">
               <p class="font-medium mb-4">Auto-checagem (opcional): o <code>AGENTS.proposto.md</code> ficou com a frase "consulte o AGENTS.md do portal para atualizar o card". O que fazer?</p>
-              <div class="ARCKHÉ-check-options space-y-2">
-                <button type="button" data-ARCKHÉ-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Nada: o script jÃ¡ converteu tudo corretamente, Ã© sÃ³ renomear os arquivos.</button>
-                <button type="button" data-ARCKHÉ-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Reverter para <code>CLAUDE.md</code>: Ã© referÃªncia a outro projeto, que nÃ£o foi migrado e cujo arquivo continua com esse nome.</button>
-                <button type="button" data-ARCKHÉ-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Criar um <code>AGENTS.md</code> vazio no portal sÃ³ para a referÃªncia nÃ£o ficar quebrada.</button>
+              <div class="ARCKHê-check-options space-y-2">
+                <button type="button" data-ARCKHê-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Nada: o script jêÂ¡ converteu tudo corretamente, êÂ© sêÂ³ renomear os arquivos.</button>
+                <button type="button" data-ARCKHê-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Reverter para <code>CLAUDE.md</code>: êÂ© referêÂªncia a outro projeto, que nêÂ£o foi migrado e cujo arquivo continua com esse nome.</button>
+                <button type="button" data-ARCKHê-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Criar um <code>AGENTS.md</code> vazio no portal sêÂ³ para a referêÂªncia nêÂ£o ficar quebrada.</button>
               </div>
-              <div data-ARCKHÉ-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
+              <div data-ARCKHê-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
             </div>
 
             <div class="flex justify-start mt-6">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done">Lido ê¢Åâ</span>
               </button>
             </div>
           </section>
@@ -733,20 +733,20 @@ sed -i 's|AGENTS.md do portal|CLAUDE.md do portal|' AGENTS.proposto.md</code></p
           <!-- RESUMO -->
           <section class="mb-8">
             <div class="bg-gradient-to-br from-blue-900/40 via-dark-800 to-dark-800 rounded-xl border border-blue-500/30 p-8">
-              <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ðŸŽ¯</span> Resumo do mÃ³dulo</h2>
+              <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ê°Å¸Å½Â¯</span> Resumo do mêÂ³dulo</h2>
               <div class="space-y-4 mb-8">
-                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-neutral-100">PortÃ¡til vs resÃ­duo</strong><span class="text-neutral-400"> â€” a pergunta Ã© "continuaria verdadeiro com outro executor?". No CLAUDE.md global desta mÃ¡quina: 71 portÃ¡teis, 7 de resÃ­duo.</span></div></div>
-                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-neutral-100">adapt-instructions.sh</strong><span class="text-neutral-400"> â€” gera <code>AGENTS.proposto.md</code> e <code>CLAUDE.proposto.md</code> ao lado do original e nunca sobrescreve nada.</span></div></div>
-                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-neutral-100">@AGENTS.md</strong><span class="text-neutral-400"> â€” o Claude importa o portÃ¡til e mantÃ©m sÃ³ o resÃ­duo; Codex, Gemini e OpenCode leem o AGENTS.md direto.</span></div></div>
-                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Ordem de leitura e a armadilha do sed</strong><span class="text-neutral-400"> â€” nada auto-carrega, entÃ£o escreva a ordem no topo; e revise cada menÃ§Ã£o trocada antes de renomear.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">PortêÂ¡til vs resêÂ­duo</strong><span class="text-neutral-400"> ê¢â¬â a pergunta êÂ© "continuaria verdadeiro com outro executor?". No CLAUDE.md global desta mêÂ¡quina: 71 portêÂ¡teis, 7 de resêÂ­duo.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">adapt-instructions.sh</strong><span class="text-neutral-400"> ê¢â¬â gera <code>AGENTS.proposto.md</code> e <code>CLAUDE.proposto.md</code> ao lado do original e nunca sobrescreve nada.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">@AGENTS.md</strong><span class="text-neutral-400"> ê¢â¬â o Claude importa o portêÂ¡til e mantêÂ©m sêÂ³ o resêÂ­duo; Codex, Gemini e OpenCode leem o AGENTS.md direto.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Ordem de leitura e a armadilha do sed</strong><span class="text-neutral-400"> ê¢â¬â nada auto-carrega, entêÂ£o escreva a ordem no topo; e revise cada menêÂ§êÂ£o trocada antes de renomear.</span></div></div>
               </div>
               <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
-                <h3 class="font-semibold text-blue-400 mb-2">PrÃ³ximo mÃ³dulo:</h3>
-                <p class="text-neutral-300">2.3 â€” Instalar o nÃºcleo portÃ¡til: init-core.sh sem sobrescrever</p>
+                <h3 class="font-semibold text-blue-400 mb-2">PrêÂ³ximo mêÂ³dulo:</h3>
+                <p class="text-neutral-300">2.3 ê¢â¬â Instalar o nêÂºcleo portêÂ¡til: init-core.sh sem sobrescrever</p>
               </div>
               <div class="flex flex-col sm:flex-row gap-4">
-                <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">â† Voltar para a Trilha</a>
-                <a href="modulo-2-3.html" class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors">PrÃ³ximo mÃ³dulo â†’</a>
+                <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">ê¢â Â Voltar para a Trilha</a>
+                <a href="modulo-2-3.html" class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors">PrêÂ³ximo mêÂ³dulo ê¢â â</a>
               </div>
             </div>
           </section>
@@ -758,8 +758,8 @@ sed -i 's|AGENTS.md do portal|CLAUDE.md do portal|' AGENTS.proposto.md</code></p
 
   <footer class="border-t border-dark-600 py-8 mt-8">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm space-y-2">
-      <p>ðŸ§  Claude â†’ Codex â€” Migre ou fique agnÃ³stico</p>
-      <p>MÃ³dulo 2.2 Â· Trilha 2 Â· <a href="https://ARCKHÉ AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a> Â· <a href="https://ARCKHÉ.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a> Â· 2026</p>
+      <p>ê°Å¸Â§Â  Claude ê¢â â Codex ê¢â¬â Migre ou fique agnêÂ³stico</p>
+      <p>MêÂ³dulo 2.2 êÂ· Trilha 2 êÂ· <a href="https://ARCKHê AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300">ARCKHê AI</a> êÂ· <a href="https://ARCKHê.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a> êÂ· 2026</p>
     </div>
   </footer>
 
@@ -776,7 +776,7 @@ sed -i 's|AGENTS.md do portal|CLAUDE.md do portal|' AGENTS.proposto.md</code></p
       const tt=document.getElementById('theme-toggle'), di=document.getElementById('theme-toggle-dark-icon'), li=document.getElementById('theme-toggle-light-icon'), html=document.documentElement;
       function sync(){ if(html.classList.contains('dark')){ li.classList.remove('hidden'); di.classList.add('hidden'); } else { di.classList.remove('hidden'); li.classList.add('hidden'); } }
       sync();
-      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.ARCKHÉ&&ARCKHÉ.setPref){ ARCKHÉ.setPref('theme', html.classList.contains('dark')?'ARCKHÉ-dark':'claro'); } sync(); });
+      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.ARCKHê&&ARCKHê.setPref){ ARCKHê.setPref('theme', html.classList.contains('dark')?'ARCKHê-dark':'claro'); } sync(); });
     })();
     function openModal(id){ const m=document.getElementById(id); if(m){ const f=m.querySelector('iframe'); if(f && !f.src && f.dataset.src){ f.src=f.dataset.src; } m.classList.remove('hidden'); document.body.style.overflow='hidden'; } }
     function closeModal(){ document.querySelectorAll('.modal').forEach(m=>m.classList.add('hidden')); document.body.style.overflow='auto'; }
@@ -784,15 +784,15 @@ sed -i 's|AGENTS.md do portal|CLAUDE.md do portal|' AGENTS.proposto.md</code></p
   </script>
   <script src="../../assets/learn.js"></script>
   <script>
-    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init({ autoResume: false }); }
+    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init({ autoResume: false }); }
     document.addEventListener('DOMContentLoaded', function(){
-      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
-        ARCKHÉ.registerCheck('modulo-2-2#q1', {
+      if (window.ARCKHê && ARCKHê.registerCheck) {
+        ARCKHê.registerCheck('modulo-2-2#q1', {
           answer: 1,
           explain: {
-            0: 'NÃ£o. O sed Ã© uma substituiÃ§Ã£o global e cega: ele troca atÃ© menÃ§Ãµes a arquivos de outros projetos, que continuam existindo com o nome antigo.',
-            1: 'Isso. MenÃ§Ã£o acompanhada de nome de projeto Ã© referÃªncia externa; reverta para CLAUDE.md antes de renomear a proposta.',
-            2: 'NÃ£o. Criar arquivo vazio em outro repositÃ³rio sÃ³ espalha o problema. O portal tem o prÃ³prio CLAUDE.md e ele deve ser citado pelo nome real.'
+            0: 'NêÂ£o. O sed êÂ© uma substituiêÂ§êÂ£o global e cega: ele troca atêÂ© menêÂ§êÂµes a arquivos de outros projetos, que continuam existindo com o nome antigo.',
+            1: 'Isso. MenêÂ§êÂ£o acompanhada de nome de projeto êÂ© referêÂªncia externa; reverta para CLAUDE.md antes de renomear a proposta.',
+            2: 'NêÂ£o. Criar arquivo vazio em outro repositêÂ³rio sêÂ³ espalha o problema. O portal tem o prêÂ³prio CLAUDE.md e ele deve ser citado pelo nome real.'
           }
         });
       }

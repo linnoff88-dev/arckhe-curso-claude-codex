@@ -3,31 +3,31 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="ARCKHÉ-course" content="claude-codex-en">
-  <title>Project 3.4 Â· Third executor: dsh-sandbox and a local model | Claude â†’ Codex</title>
+  <meta name="ARCKHê-course" content="claude-codex-en">
+  <title>Project 3.4 êÂ· Third executor: dsh-sandbox and a local model | Claude ê¢â â Codex</title>
 
   <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind. Default dark no erro. -->
   <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'purple' };
+      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'purple' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('ARCKHê.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHê-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var THEMES = { 'ARCKHê-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'purple');
       var s = html.style, scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale/100).toString());
+      s.setProperty('--ARCKHê-font-scale', (scale/100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -41,8 +41,8 @@
   })();
   </script>
 
-  <!-- MANIFESTO do curso (IDÃŠNTICO em TODA pÃ¡gina) -->
-  <script type="application/json" data-ARCKHÉ-manifest>
+  <!-- MANIFESTO do curso (IDêÅ NTICO em TODA pêÂ¡gina) -->
+  <script type="application/json" data-ARCKHê-manifest>
   {
     "course": "claude-codex-en",
     "tracks": [
@@ -56,7 +56,7 @@
       ]},
       { "n": "2", "title": "Hands-on", "modules": [
         { "id": "2-1", "title": "Environment diagnosis", "topics": 6, "href": "curso/trilha2/modulo-2-1.html" },
-        { "id": "2-2", "title": "CLAUDE.md â†’ AGENTS.md", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
+        { "id": "2-2", "title": "CLAUDE.md ê¢â â AGENTS.md", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
         { "id": "2-3", "title": "Installing the portable core", "topics": 6, "href": "curso/trilha2/modulo-2-3.html" },
         { "id": "2-4", "title": "Canonical skills with polyskill", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
         { "id": "2-5", "title": "Readback: proving it in a fresh session", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
@@ -98,7 +98,7 @@
     html:not(.dark) .text-neutral-500 { color: #9ca3af; }
     html:not(.dark) .border-dark-600 { border-color: #d1d5db; }
     html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
-    /* ===== Acentos das 3 trilhas (nav usa as 3 em toda pÃ¡gina) ===== */
+    /* ===== Acentos das 3 trilhas (nav usa as 3 em toda pêÂ¡gina) ===== */
     html:not(.dark) .text-emerald-400 { color: #059669; }
     html:not(.dark) .bg-emerald-500\/20 { background-color: rgba(5,150,105,0.12); }
     html:not(.dark) .bg-emerald-500\/10 { background-color: rgba(5,150,105,0.08); }
@@ -163,48 +163,48 @@
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex justify-between items-center h-14">
         <div class="flex items-center space-x-3">
-          <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300"><span class="text-2xl">ðŸ§ </span><span class="font-bold text-lg hidden sm:inline">Claude â†’ Codex</span></a>
+          <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300"><span class="text-2xl">ê°Å¸Â§Â </span><span class="font-bold text-lg hidden sm:inline">Claude ê¢â â Codex</span></a>
           <span class="text-neutral-600">|</span>
-          <a href="https://ARCKHÉ AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
+          <a href="https://ARCKHê AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHê AI</a>
           <span class="text-neutral-600">-</span>
-          <a href="https://ARCKHÉ.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a><span class="text-neutral-600">|</span><span class="inline-flex items-center gap-1.5" data-lang-switch><a href="../../../curso/trilha3/modulo-3-4.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="PortuguÃªs">PT</a><span class="text-neutral-600">/</span><a href="../../../en/curso/trilha3/modulo-3-4.html" class="text-yellow-400 text-xs font-semibold" title="English">EN</a><span class="text-neutral-600">/</span><a href="../../../es/curso/trilha3/modulo-3-4.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="EspaÃ±ol">ES</a></span>
+          <a href="https://ARCKHê.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a><span class="text-neutral-600">|</span><span class="inline-flex items-center gap-1.5" data-lang-switch><a href="../../../curso/trilha3/modulo-3-4.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="PortuguêÂªs">PT</a><span class="text-neutral-600">/</span><a href="../../../en/curso/trilha3/modulo-3-4.html" class="text-yellow-400 text-xs font-semibold" title="English">EN</a><span class="text-neutral-600">/</span><a href="../../../es/curso/trilha3/modulo-3-4.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="EspaêÂ±ol">ES</a></span>
         </div>
        <div class="flex items-center space-x-1 sm:space-x-2">
           <a href="../trilha1/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Foundations</span></a>
           <a href="../trilha2/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Hands-on</span></a>
           <a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-purple-400 bg-purple-500/10"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Projects</span></a>
-          <button type="button" data-ARCKHÉ-journey-open class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="My journey"><span aria-hidden="true">â—·</span><span class="hidden md:inline">Journey</span><span class="ARCKHÉ-journey-badge hidden" data-ARCKHÉ-journey-badge data-count="0"></span></button>
+          <button type="button" data-ARCKHê-journey-open class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="My journey"><span aria-hidden="true">ê¢âÂ·</span><span class="hidden md:inline">Journey</span><span class="ARCKHê-journey-badge hidden" data-ARCKHê-journey-badge data-count="0"></span></button>
           <div class="relative">
-            <button type="button" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Appearance"><span aria-hidden="true">â—‘</span><span class="hidden md:inline">Appearance</span></button>
-            <div data-ARCKHÉ-appearance class="ARCKHÉ-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left">
-              <div><p class="text-xs text-neutral-400 mb-1.5">Theme</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHÉ-set-theme="ARCKHÉ-dark" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Dark</button>
-                <button data-ARCKHÉ-set-theme="claro" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Light</button>
-                <button data-ARCKHÉ-set-theme="sepia" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sepia</button>
-                <button data-ARCKHÉ-set-theme="foco" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Focus</button>
-                <button data-ARCKHÉ-set-theme="contraste" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">High contrast</button>
+            <button type="button" data-ARCKHê-appearance-toggle="[data-ARCKHê-appearance]" aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Appearance"><span aria-hidden="true">ê¢ââ</span><span class="hidden md:inline">Appearance</span></button>
+            <div data-ARCKHê-appearance class="ARCKHê-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left">
+              <div><p class="text-xs text-neutral-400 mb-1.5">Theme</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHê-set-theme="ARCKHê-dark" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Dark</button>
+                <button data-ARCKHê-set-theme="claro" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Light</button>
+                <button data-ARCKHê-set-theme="sepia" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sepia</button>
+                <button data-ARCKHê-set-theme="foco" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Focus</button>
+                <button data-ARCKHê-set-theme="contraste" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">High contrast</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Font</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHÉ-set-font="inter" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Inter</button>
-                <button data-ARCKHÉ-set-font="system" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">System</button>
-                <button data-ARCKHÉ-set-font="leitura" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Reading</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Font</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHê-set-font="inter" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Inter</button>
+                <button data-ARCKHê-set-font="system" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">System</button>
+                <button data-ARCKHê-set-font="leitura" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Reading</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Size</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHÉ-set-fontscale="100" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A</button>
-                <button data-ARCKHÉ-set-fontscale="112" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A+</button>
-                <button data-ARCKHÉ-set-fontscale="125" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A++</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Size</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHê-set-fontscale="100" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A</button>
+                <button data-ARCKHê-set-fontscale="112" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A+</button>
+                <button data-ARCKHê-set-fontscale="125" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A++</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Line spacing</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHÉ-set-leading="1.45" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Compact</button>
-                <button data-ARCKHÉ-set-leading="1.7" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Comfortable</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Line spacing</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHê-set-leading="1.45" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Compact</button>
+                <button data-ARCKHê-set-leading="1.7" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Comfortable</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Accent</p><div class="ARCKHÉ-accent-grid flex flex-wrap gap-2">
-                <button data-ARCKHÉ-set-accent="emerald" class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" title="Emerald"></button>
-                <button data-ARCKHÉ-set-accent="blue" class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" title="Blue"></button>
-                <button data-ARCKHÉ-set-accent="purple" class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" title="Purple"></button>
-                <button data-ARCKHÉ-set-accent="amber" class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" title="Amber"></button>
-                <button data-ARCKHÉ-set-accent="teal" class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" title="Teal"></button>
-                <button data-ARCKHÉ-set-accent="rose" class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" title="Rose"></button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Accent</p><div class="ARCKHê-accent-grid flex flex-wrap gap-2">
+                <button data-ARCKHê-set-accent="emerald" class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" title="Emerald"></button>
+                <button data-ARCKHê-set-accent="blue" class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" title="Blue"></button>
+                <button data-ARCKHê-set-accent="purple" class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" title="Purple"></button>
+                <button data-ARCKHê-set-accent="amber" class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" title="Amber"></button>
+                <button data-ARCKHê-set-accent="teal" class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" title="Teal"></button>
+                <button data-ARCKHê-set-accent="rose" class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" title="Rose"></button>
               </div></div>
             </div>
           </div>
@@ -227,8 +227,8 @@
           <span class="text-purple-400">Project 3.4</span>
         </nav>
         <span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">PROJECT 3.4</span>
-        <h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ³ Project 4: a third executor</h1>
-        <p class="text-lg text-neutral-400 max-w-3xl">So far the course has covered two runtimes. But a third one has been running on your machine for weeks: <code>dsh-sandbox</code>, DeepSeek's agent in a container, with a local or remote model. It has three hand-copied skills (guaranteed drift) and no context layer. This project adds a <code>--dsh</code> target to the canonical skills source, gives dsh a prime that tells it to read the right files, and runs the readback inside it â€” without ever combining <code>~/projetos</code> with a remote provider.</p>
+        <h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸ÂÂ³ Project 4: a third executor</h1>
+        <p class="text-lg text-neutral-400 max-w-3xl">So far the course has covered two runtimes. But a third one has been running on your machine for weeks: <code>dsh-sandbox</code>, DeepSeek's agent in a container, with a local or remote model. It has three hand-copied skills (guaranteed drift) and no context layer. This project adds a <code>--dsh</code> target to the canonical skills source, gives dsh a prime that tells it to read the right files, and runs the readback inside it ê¢â¬â without ever combining <code>~/projetos</code> with a remote provider.</p>
         <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-8 max-w-2xl">
           <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">6</div><div class="text-xs text-neutral-400">Topics</div></div>
           <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">~50</div><div class="text-xs text-neutral-400">Minutes</div></div>
@@ -242,44 +242,44 @@
       <div class="lg:flex lg:gap-10">
 
         <aside class="lg:w-56 lg:flex-shrink-0 mb-8 lg:mb-0">
-          <nav data-ARCKHÉ-toc aria-label="Page contents" class="lg:sticky lg:top-20">
-            <p class="text-sm text-neutral-400 mb-2">Section <span class="ARCKHÉ-toc-pos" data-ARCKHÉ-section-counter>1</span> of 6</p>
+          <nav data-ARCKHê-toc aria-label="Page contents" class="lg:sticky lg:top-20">
+            <p class="text-sm text-neutral-400 mb-2">Section <span class="ARCKHê-toc-pos" data-ARCKHê-section-counter>1</span> of 6</p>
             <ol class="space-y-1 text-sm">
-              <li><a href="#topico-1" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">1. What dsh-sandbox is</a></li>
-              <li><a href="#topico-2" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">2. Hand copying = drift</a></li>
-              <li><a href="#topico-3" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">3. --dsh target in sync</a></li>
-              <li><a href="#topico-4" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">4. Prime skill</a></li>
-              <li><a href="#topico-5" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">5. Security: 269 secrets</a></li>
-              <li><a href="#topico-6" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">6. Honest expectations</a></li>
+              <li><a href="#topico-1" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">1. What dsh-sandbox is</a></li>
+              <li><a href="#topico-2" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">2. Hand copying = drift</a></li>
+              <li><a href="#topico-3" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">3. --dsh target in sync</a></li>
+              <li><a href="#topico-4" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">4. Prime skill</a></li>
+              <li><a href="#topico-5" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">5. Security: 269 secrets</a></li>
+              <li><a href="#topico-6" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">6. Honest expectations</a></li>
             </ol>
-            <div class="mt-4" data-ARCKHÉ-meter="modulo:3-4" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Module 3.4 progress">
-              <div class="ARCKHÉ-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="ARCKHÉ-bar__fill h-full bg-purple-500" data-ARCKHÉ-meter-fill style="width:0%"></div></div>
-              <span class="text-xs text-neutral-500"><span data-ARCKHÉ-meter-frac>0 of 6</span> Â· <span data-ARCKHÉ-meter-pct>0%</span></span>
+            <div class="mt-4" data-ARCKHê-meter="modulo:3-4" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Module 3.4 progress">
+              <div class="ARCKHê-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="ARCKHê-bar__fill h-full bg-purple-500" data-ARCKHê-meter-fill style="width:0%"></div></div>
+              <span class="text-xs text-neutral-500"><span data-ARCKHê-meter-frac>0 of 6</span> êÂ· <span data-ARCKHê-meter-pct>0%</span></span>
             </div>
           </nav>
         </aside>
 
-        <div class="lg:flex-1 min-w-0 ARCKHÉ-prose">
+        <div class="lg:flex-1 min-w-0 ARCKHê-prose">
 
           <!-- BOX DO PROJETO -->
           <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-12">
-            <h2 class="text-lg font-semibold text-purple-400 mb-4 flex items-center"><span class="mr-2">ðŸŽ¯</span> The project on one screen</h2>
+            <h2 class="text-lg font-semibold text-purple-400 mb-4 flex items-center"><span class="mr-2">ê°Å¸Å½Â¯</span> The project on one screen</h2>
             <div class="grid sm:grid-cols-3 gap-4 text-sm">
-              <div class="bg-dark-800/60 rounded-lg border border-dark-600 p-4"><span class="font-semibold text-neutral-100 block mb-1">Goal</span><span class="text-neutral-400">Prove that the portable core works for a third executor â€” <code>dsh-sandbox</code> â€” and that its skills come from the same canonical source as Claude and Codex, with no manual copying.</span></div>
+              <div class="bg-dark-800/60 rounded-lg border border-dark-600 p-4"><span class="font-semibold text-neutral-100 block mb-1">Goal</span><span class="text-neutral-400">Prove that the portable core works for a third executor ê¢â¬â <code>dsh-sandbox</code> ê¢â¬â and that its skills come from the same canonical source as Claude and Codex, with no manual copying.</span></div>
               <div class="bg-dark-800/60 rounded-lg border border-dark-600 p-4"><span class="font-semibold text-neutral-100 block mb-1">You walk away with</span><span class="text-neutral-400">A <code>sync-skills.sh</code> with a <code>--dsh</code> target and drift check, a <code>prime</code> skill in <code>~/projetos/dsh-skills</code>, and a readback run in the panel with a local model and compared against the remote one.</span></div>
               <div class="bg-dark-800/60 rounded-lg border border-dark-600 p-4"><span class="font-semibold text-neutral-100 block mb-1">Acceptance criteria</span><span class="text-neutral-400">Zero drift across all three targets; dsh cites <code>AGENTS.md</code>, <code>context/</code>, <code>tasks/current.md</code> and <code>handoffs/latest.md</code> by name; and no step used <code>remoto-projetos</code>.</span></div>
             </div>
           </div>
 
           <!-- TOPICO 1 -->
-          <section id="topico-1" data-ARCKHÉ-topic="modulo-3-4#topico-1" class="mb-16">
+          <section id="topico-1" data-ARCKHê-topic="modulo-3-4#topico-1" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">1</span>
-              <h2 class="text-2xl font-bold">ðŸ³ What dsh-sandbox is</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸ÂÂ³ What dsh-sandbox is</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t1-p1"><code>dsh-sandbox</code> is <code>@deepseek-ai/dsh</code> version <strong class="text-purple-400">0.1.1-rc.1</strong> running in Docker, with a panel at <code>127.0.0.1:9080</code> and the container <code>dsh-orchestrator-runtime-1</code>. The version is frozen inside <code>work/node_modules</code> on purpose: a boot never goes back to the registry, and updating is an explicit act. All control goes through a single script at the project root â€” <code>./dsh</code> â€” with five verbs.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-4-t1-p1"><code>dsh-sandbox</code> is <code>@deepseek-ai/dsh</code> version <strong class="text-purple-400">0.1.1-rc.1</strong> running in Docker, with a panel at <code>127.0.0.1:9080</code> and the container <code>dsh-orchestrator-runtime-1</code>. The version is frozen inside <code>work/node_modules</code> on purpose: a boot never goes back to the registry, and updating is an explicit act. All control goes through a single script at the project root ê¢â¬â <code>./dsh</code> ê¢â¬â with five verbs.</p>
 
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t1-p2">The point that matters for this course is how the <strong>modes</strong> are designed. There is no "turn everything on": disk mounting and model provider are <strong class="text-purple-400">tied together</strong>. In <code>local</code> mode, <code>~/projetos</code> is mounted inside the container and the only provider is Ollama on the machine itself â€” your files are there, but not a single byte leaves. In <code>remoto</code> mode, the provider is OpenRouter and <code>~/projetos</code> is <em>not</em> mounted â€” the model is better, but it sees nothing of yours. The combination of the two exists (<code>remoto-projetos</code>) and requires typing the word <code>CONFIRMO</code>, because it is exactly the dangerous combination.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-4-t1-p2">The point that matters for this course is how the <strong>modes</strong> are designed. There is no "turn everything on": disk mounting and model provider are <strong class="text-purple-400">tied together</strong>. In <code>local</code> mode, <code>~/projetos</code> is mounted inside the container and the only provider is Ollama on the machine itself ê¢â¬â your files are there, but not a single byte leaves. In <code>remoto</code> mode, the provider is OpenRouter and <code>~/projetos</code> is <em>not</em> mounted ê¢â¬â the model is better, but it sees nothing of yours. The combination of the two exists (<code>remoto-projetos</code>) and requires typing the word <code>CONFIRMO</code>, because it is exactly the dangerous combination.</p>
            <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
               <svg viewBox="0 0 1000 300" class="w-full h-auto" role="img" aria-label="The dsh container with its panel on 127.0.0.1 port 9080 and its two modes: in local mode the projetos folder is mounted and the provider is Ollama on the machine itself; in remote mode the folder is not mounted and the provider is OpenRouter over the internet. Combining the two requires a typed confirmation.">
                 <defs>
@@ -313,7 +313,7 @@
                   <rect x="690" y="40" width="270" height="86" rx="14" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/>
                   <text x="825" y="66" text-anchor="middle" fill="#9ad6ff" font-size="13" font-weight="700">mounted skills</text>
                   <text x="825" y="88" text-anchor="middle" fill="#bfe6ff" font-size="11">~/projetos/dsh-skills</text>
-                  <text x="825" y="108" text-anchor="middle" fill="#bfe6ff" font-size="11">â†’ /work/.dsh/skills</text>
+                  <text x="825" y="108" text-anchor="middle" fill="#bfe6ff" font-size="11">ê¢â â /work/.dsh/skills</text>
                   <path d="M620,140 C655,140 660,95 688,88" fill="none" stroke="#c084fc" stroke-width="2" marker-end="url(#m34-ah)"/>
 
                   <rect x="690" y="164" width="270" height="112" rx="14" fill="#221018" stroke="#f87171" stroke-width="2"/>
@@ -325,7 +325,7 @@
                   <path d="M620,166 C655,180 660,200 688,206" fill="none" stroke="#f87171" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#m34-ah)"/>
                 </g>
               </svg>
-              <p class="text-xs text-neutral-400 mt-1 px-1">Read the diagram by following the arrows into the container. <span class="text-emerald-400">Local</span> brings in your files but keeps the model locked to the machine; <span class="text-sky-400">remote</span> frees the model but leaves the files outside. The red block is the only combination that joins the two â€” and it exists precisely to be hard to trigger by accident.</p>
+              <p class="text-xs text-neutral-400 mt-1 px-1">Read the diagram by following the arrows into the container. <span class="text-emerald-400">Local</span> brings in your files but keeps the model locked to the machine; <span class="text-sky-400">remote</span> frees the model but leaves the files outside. The red block is the only combination that joins the two ê¢â¬â and it exists precisely to be hard to trigger by accident.</p>
             </div>
 
             <div class="mb-6">
@@ -347,11 +347,11 @@ docker ps --filter name=dsh-orchestrator-runtime-1
 
 <span class="text-neutral-500"># when you are done</span>
 ./dsh off</code></pre>
-              <p class="text-sm text-neutral-400 mt-2"><strong class="text-neutral-100">How to verify:</strong> <code>./dsh status</code> shows the active mode and <code>curl</code> returns <code>200</code>. If you need access from another machine, the way is <code>ssh -L 9080:127.0.0.1:9080 â€¦</code> â€” <code>dsh</code> refuses to bind to <code>0.0.0.0</code> by the authors' design, and the app has no authentication at all.</p>
+              <p class="text-sm text-neutral-400 mt-2"><strong class="text-neutral-100">How to verify:</strong> <code>./dsh status</code> shows the active mode and <code>curl</code> returns <code>200</code>. If you need access from another machine, the way is <code>ssh -L 9080:127.0.0.1:9080 ê¢â¬Â¦</code> ê¢â¬â <code>dsh</code> refuses to bind to <code>0.0.0.0</code> by the authors' design, and the app has no authentication at all.</p>
             </div>
 
             <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-              <p class="text-sm text-neutral-300"><strong class="text-primary">The container is not the cost:</strong> it weighs about 85 MB idle, capped at 3 GB. The real weight is the <em>model</em> loaded on the host, with no cap: from 17 GB to 45 GB depending on what you choose. That is the number that decides whether the machine can handle it â€” not Docker.</p>
+              <p class="text-sm text-neutral-300"><strong class="text-primary">The container is not the cost:</strong> it weighs about 85 MB idle, capped at 3 GB. The real weight is the <em>model</em> loaded on the host, with no cap: from 17 GB to 45 GB depending on what you choose. That is the number that decides whether the machine can handle it ê¢â¬â not Docker.</p>
             </div>
 
             <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">Key concepts</h3>
@@ -363,22 +363,22 @@ docker ps --filter name=dsh-orchestrator-runtime-1
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read ê¢Åâ</span>
               </button>
             </div>
           </section>
 
           <!-- TOPICO 2 -->
-          <section id="topico-2" data-ARCKHÉ-topic="modulo-3-4#topico-2" class="mb-16">
+          <section id="topico-2" data-ARCKHê-topic="modulo-3-4#topico-2" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">2</span>
-              <h2 class="text-2xl font-bold">ðŸ§¬ Copying by hand is guaranteed drift</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸Â§Â¬ Copying by hand is guaranteed drift</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t2-p1">Today dsh has three skills, and all three got there via <code>cp</code>: <code>formato-curso-v2</code>, <code>formato-curso-v5</code> and <code>capa-ARCKHÉ</code> (a dependency of the first two). They live in <code>~/projetos/dsh-skills</code>, mounted in the container as <code>/work/.dsh/skills</code>. The format is compatible â€” it is the same <code>SKILL.md</code> as Claude's â€” and that is why the copy <em>works</em>. The problem is not that it fails today; it is that it won't stay the same tomorrow.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-4-t2-p1">Today dsh has three skills, and all three got there via <code>cp</code>: <code>formato-curso-v2</code>, <code>formato-curso-v5</code> and <code>capa-ARCKHê</code> (a dependency of the first two). They live in <code>~/projetos/dsh-skills</code>, mounted in the container as <code>/work/.dsh/skills</code>. The format is compatible ê¢â¬â it is the same <code>SKILL.md</code> as Claude's ê¢â¬â and that is why the copy <em>works</em>. The problem is not that it fails today; it is that it won't stay the same tomorrow.</p>
 
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t2-p2">Call it <strong class="text-purple-400">drift</strong>: you fix a bug in the Claude skill, test it, publish it, and the dsh copy stays on the old version. Nothing breaks loudly. dsh simply generates a course with the standard from two months ago and you find out in the output. The diagnosis is clear about the scale of the problem: there are already <strong>four skill consumers</strong>, not two â€” Claude (117), Codex (27), dsh (3 manual copies) and openpcbotv3 (16 of its own). Without a canonical source, each one diverges on its own, and the divergence grows over time.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-4-t2-p2">Call it <strong class="text-purple-400">drift</strong>: you fix a bug in the Claude skill, test it, publish it, and the dsh copy stays on the old version. Nothing breaks loudly. dsh simply generates a course with the standard from two months ago and you find out in the output. The diagnosis is clear about the scale of the problem: there are already <strong>four skill consumers</strong>, not two ê¢â¬â Claude (117), Codex (27), dsh (3 manual copies) and openpcbotv3 (16 of its own). Without a canonical source, each one diverges on its own, and the divergence grows over time.</p>
 
             <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
               <svg viewBox="0 0 1000 300" class="w-full h-auto" role="img" aria-label="A canonical skills source feeds four destinations through an automated build: Claude, Codex, dsh and openpcbotv3. The dsh destination is what this project adds; openpcbotv3 is left for later. A drift checker compares each destination with the source.">
@@ -405,7 +405,7 @@ docker ps --filter name=dsh-orchestrator-runtime-1
                   <g class="wf-a"><rect x="560" y="88" width="240" height="52" rx="12" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="680" y="110" text-anchor="middle" fill="#9ad6ff" font-size="13" font-weight="600">~/.codex/skills</text><text x="680" y="128" text-anchor="middle" fill="#bfe6ff" font-size="11">27 skills</text></g>
                   <g filter="url(#m34b-glow)"><rect x="560" y="158" width="240" height="52" rx="12" fill="#1a1230" stroke="url(#m34b-grad)" stroke-width="2.5"/></g>
                   <text x="680" y="180" text-anchor="middle" fill="#c084fc" font-size="13" font-weight="700">~/projetos/dsh-skills</text>
-                  <text x="680" y="198" text-anchor="middle" fill="#e9d5ff" font-size="11">3 hand copies â†’ THIS PROJECT</text>
+                  <text x="680" y="198" text-anchor="middle" fill="#e9d5ff" font-size="11">3 hand copies ê¢â â THIS PROJECT</text>
                   <rect x="560" y="228" width="240" height="52" rx="12" fill="#26201a" stroke="#9ca3af" stroke-width="2" opacity="0.8"/>
                   <text x="680" y="250" text-anchor="middle" fill="#e5e7eb" font-size="13" font-weight="600">openpcbotv3/skills</text>
                   <text x="680" y="268" text-anchor="middle" fill="#9ca3af" font-size="11">--v3 destination, left for later</text>
@@ -432,54 +432,54 @@ docker ps --filter name=dsh-orchestrator-runtime-1
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
               <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-                <h4 class="font-bold text-emerald-400 mb-4">âœ“ Skill generated by the build</h4>
+                <h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ Skill generated by the build</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Fix it at the source, and one <code>build</code> plus one <code>install</code> update every destination.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span><code>drift</code> flags it before the user does.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Automatic backup of the previous destination on every install.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>A single review serves all four consumers.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Fix it at the source, and one <code>build</code> plus one <code>install</code> update every destination.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span><code>drift</code> flags it before the user does.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Automatic backup of the previous destination on every install.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>A single review serves all four consumers.</span></li>
                 </ul>
               </div>
               <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-                <h4 class="font-bold text-red-400 mb-4">âœ— Skill copied by hand</h4>
+                <h4 class="font-bold text-red-400 mb-4">ê¢Åâ Skill copied by hand</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Nobody remembers which copy is the newest.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>The divergence shows up in the output months later and looks like a model bug.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>A fix turns into four edits, and you forget one.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Without a checker, "it's in sync" is faith, not fact.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Nobody remembers which copy is the newest.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>The divergence shows up in the output months later and looks like a model bug.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>A fix turns into four edits, and you forget one.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Without a checker, "it's in sync" is faith, not fact.</span></li>
                 </ul>
               </div>
             </div>
 
             <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-              <p class="text-sm text-neutral-300"><strong class="text-primary">Watch the folder name:</strong> the destination is <code>~/projetos/dsh-skills</code>, not <code>~/projetos/skills</code> â€” the latter is already the <code>linnoff88-dev/skills</code> git repository for the Agent Skills course. Copying to the wrong name pollutes a published repo. Check the path before running any <code>cp -a</code>.</p>
+              <p class="text-sm text-neutral-300"><strong class="text-primary">Watch the folder name:</strong> the destination is <code>~/projetos/dsh-skills</code>, not <code>~/projetos/skills</code> ê¢â¬â the latter is already the <code>linnoff88-dev/skills</code> git repository for the Agent Skills course. Copying to the wrong name pollutes a published repo. Check the path before running any <code>cp -a</code>.</p>
             </div>
 
             <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">Key concepts</h3>
             <div class="grid sm:grid-cols-2 gap-3 mb-6">
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-purple-400 font-semibold text-sm">Drift</span><p class="text-sm text-neutral-400 mt-1">Copies that start out identical and diverge without anyone noticing.</p></div>
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-purple-400 font-semibold text-sm">Canonical source</span><p class="text-sm text-neutral-400 mt-1">The only place you edit; everything else is generated.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-purple-400 font-semibold text-sm">Four consumers</span><p class="text-sm text-neutral-400 mt-1">Claude, Codex, dsh and openpcbotv3 â€” all wanting the same skill.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-purple-400 font-semibold text-sm">Four consumers</span><p class="text-sm text-neutral-400 mt-1">Claude, Codex, dsh and openpcbotv3 ê¢â¬â all wanting the same skill.</p></div>
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-purple-400 font-semibold text-sm">Silent failure</span><p class="text-sm text-neutral-400 mt-1">Drift doesn't raise an error; it produces a wrong result that looks right.</p></div>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read ê¢Åâ</span>
               </button>
             </div>
           </section>
 
           <!-- TOPICO 3 -->
-          <section id="topico-3" data-ARCKHÉ-topic="modulo-3-4#topico-3" class="mb-16">
+          <section id="topico-3" data-ARCKHê-topic="modulo-3-4#topico-3" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">3</span>
-              <h2 class="text-2xl font-bold">ðŸ”§ Adding the <code>--dsh</code> destination to sync-skills.sh</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸âÂ§ Adding the <code>--dsh</code> destination to sync-skills.sh</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t3-p1">The <code>scripts/sync-skills.sh</code> you already used in Track 2 has four verbs: <code>import</code>, <code>build</code>, <code>drift</code> and <code>install</code>. It assumes two runtimes throughout, with the <code>for rt in claude codex</code> loop and the <code>$HOME/.$rt/skills/$s</code> path â€” an elegant trick that works because both folders follow the same naming pattern. dsh breaks that pattern: its destination is <code>~/projetos/dsh-skills/&lt;nome&gt;</code>, which doesn't fit the formula.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-4-t3-p1">The <code>scripts/sync-skills.sh</code> you already used in Track 2 has four verbs: <code>import</code>, <code>build</code>, <code>drift</code> and <code>install</code>. It assumes two runtimes throughout, with the <code>for rt in claude codex</code> loop and the <code>$HOME/.$rt/skills/$s</code> path ê¢â¬â an elegant trick that works because both folders follow the same naming pattern. dsh breaks that pattern: its destination is <code>~/projetos/dsh-skills/&lt;nome&gt;</code>, which doesn't fit the formula.</p>
 
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t3-p2">The good news is that dsh accepts <strong>the same <code>SKILL.md</code> as Claude</strong>. So there's no need for a new <code>polyskill build</code> target: what gets copied to dsh is the <code>dist/claude/&lt;nome&gt;</code> the build already produces. The change is small and surgical â€” a function that resolves the destination path per runtime, the <code>--dsh</code> case in <code>install</code>, and adding dsh to the <code>drift</code> loop, which is the part that really pays off.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-4-t3-p2">The good news is that dsh accepts <strong>the same <code>SKILL.md</code> as Claude</strong>. So there's no need for a new <code>polyskill build</code> target: what gets copied to dsh is the <code>dist/claude/&lt;nome&gt;</code> the build already produces. The change is small and surgical ê¢â¬â a function that resolves the destination path per runtime, the <code>--dsh</code> case in <code>install</code>, and adding dsh to the <code>drift</code> loop, which is the part that really pays off.</p>
 
             <div class="mb-6">
               <p class="text-sm text-neutral-400 mb-2"><strong class="text-neutral-100">Goal:</strong> apply the patch that adds the third destination, keeping <code>drift</code> as the check for all three.</p>
@@ -501,8 +501,8 @@ src_for() {
 <span class="text-neutral-500"># --- in the `drift` verb: replace `for rt in claude codex` with: ---</span>
       for rt in claude codex dsh; do
         out="$d/dist/$(src_for "$rt")/$s"; tgt="$(dest_for "$rt" "$s")"
-        [ -d "$out" ] &amp;&amp; [ -d "$tgt" ] || { echo "[nÃ£o instalada] $s â†’ $rt"; continue; }
-        if diff -rq "$out" "$tgt" &gt;/dev/null; then echo "[ok] $s â†’ $rt"; else echo "[DRIFT] $s â†’ $rt"; rc=1; fi
+        [ -d "$out" ] &amp;&amp; [ -d "$tgt" ] || { echo "[nêÂ£o instalada] $s ê¢â â $rt"; continue; }
+        if diff -rq "$out" "$tgt" &gt;/dev/null; then echo "[ok] $s ê¢â â $rt"; else echo "[DRIFT] $s ê¢â â $rt"; rc=1; fi
       done
 
 <span class="text-neutral-500"># --- in the `install` verb: replace `for rt in claude codex` with: ---</span>
@@ -515,7 +515,7 @@ src_for() {
       <span class="text-neutral-500"># kept from the original: Codex also discovers skills in ~/.agents/skills</span>
       [ "$rt" = codex ] &amp;&amp; [ -d "$HOME/.agents/skills" ] &amp;&amp; cp -a "$out" "$HOME/.agents/skills/$s" &amp;&amp; echo "espelhada: ~/.agents/skills/$s"
     done</code></pre>
-              <p class="text-sm text-neutral-400 mt-2"><strong class="text-neutral-100">How to verify:</strong> <code>bash -n scripts/sync-skills.sh</code> passes with no syntax errors, and <code>scripts/sync-skills.sh drift</code> now prints three lines per skill instead of two â€” the third ending in <code>â†’ dsh</code>.</p>
+              <p class="text-sm text-neutral-400 mt-2"><strong class="text-neutral-100">How to verify:</strong> <code>bash -n scripts/sync-skills.sh</code> passes with no syntax errors, and <code>scripts/sync-skills.sh drift</code> now prints three lines per skill instead of two ê¢â¬â the third ending in <code>ê¢â â dsh</code>.</p>
             </div>
 
             <div class="mb-6">
@@ -526,22 +526,22 @@ src_for() {
 cp -a ~/projetos/dsh-skills ~/projetos/dsh-skills.bak-$(date +%Y%m%d)
 
 <span class="text-neutral-500"># 2. import into the canonical source (from the Claude original)</span>
-scripts/sync-skills.sh import formato-curso-v2 formato-curso-v5 capa-ARCKHÉ
+scripts/sync-skills.sh import formato-curso-v2 formato-curso-v5 capa-ARCKHê
 scripts/sync-skills.sh build
 
 <span class="text-neutral-500"># 3. now install into dsh as well</span>
-for s in formato-curso-v2 formato-curso-v5 capa-ARCKHÉ; do
+for s in formato-curso-v2 formato-curso-v5 capa-ARCKHê; do
   scripts/sync-skills.sh install "$s" --dsh
 done
 
 <span class="text-neutral-500"># 4. the proof</span>
 scripts/sync-skills.sh drift; echo "rc=$?"
 <span class="text-neutral-500"># expected: only [ok] lines, rc=0</span></code></pre>
-              <p class="text-sm text-neutral-400 mt-2"><strong class="text-neutral-100">How to verify:</strong> <code>rc=0</code> and no <code>[DRIFT]</code> lines. If drift shows up right after the install, the hand-made copy had some local edit that never made it back to the source â€” compare it with the backup from step 1 and carry the difference into <code>skills/&lt;nome&gt;/</code> before moving on.</p>
+              <p class="text-sm text-neutral-400 mt-2"><strong class="text-neutral-100">How to verify:</strong> <code>rc=0</code> and no <code>[DRIFT]</code> lines. If drift shows up right after the install, the hand-made copy had some local edit that never made it back to the source ê¢â¬â compare it with the backup from step 1 and carry the difference into <code>skills/&lt;nome&gt;/</code> before moving on.</p>
            </div>
 
             <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-              <p class="text-sm text-neutral-300"><strong class="text-primary">Why <code>--both</code> still means two:</strong> the patch keeps <code>--both</code> as Claude+Codex and introduces <code>--all</code> for all three. Anyone already in the habit of typing <code>--both</code> won't be surprised by an install in a new location â€” changing the behavior of an existing flag is the kind of trap that only shows up three weeks later.</p>
+              <p class="text-sm text-neutral-300"><strong class="text-primary">Why <code>--both</code> still means two:</strong> the patch keeps <code>--both</code> as Claude+Codex and introduces <code>--all</code> for all three. Anyone already in the habit of typing <code>--both</code> won't be surprised by an install in a new location ê¢â¬â changing the behavior of an existing flag is the kind of trap that only shows up three weeks later.</p>
             </div>
 
             <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">Key concepts</h3>
@@ -553,22 +553,22 @@ scripts/sync-skills.sh drift; echo "rc=$?"
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read ê¢Åâ</span>
               </button>
             </div>
           </section>
 
           <!-- TOPICO 4 -->
-          <section id="topico-4" data-ARCKHÉ-topic="modulo-3-4#topico-4" class="mb-16">
+          <section id="topico-4" data-ARCKHê-topic="modulo-3-4#topico-4" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">4</span>
-              <h2 class="text-2xl font-bold">ðŸ§­ Giving dsh context: the prime skill</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸Â§Â­ Giving dsh context: the prime skill</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t4-p1">Skills resolved, context still missing. dsh scans <code>$DSH_HOME/skills</code> and that's it: it <strong class="text-purple-400">has no auto-load of AGENTS.md or CLAUDE.md</strong>. If you open the panel inside a migrated project, it sees the files (in <code>local</code> mode) but doesn't know it should open them. Since there's no hook, no open event and no global instruction, the only lever available is the one it already uses: a skill.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-4-t4-p1">Skills resolved, context still missing. dsh scans <code>$DSH_HOME/skills</code> and that's it: it <strong class="text-purple-400">has no auto-load of AGENTS.md or CLAUDE.md</strong>. If you open the panel inside a migrated project, it sees the files (in <code>local</code> mode) but doesn't know it should open them. Since there's no hook, no open event and no global instruction, the only lever available is the one it already uses: a skill.</p>
 
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t4-p2">Hence the <strong>prime</strong> skill. All it does is ask for reading in the right order: <code>AGENTS.md</code>, then <code>context/</code>, then <code>tasks/current.md</code>, then <code>handoffs/latest.md</code> â€” the same order Claude and Codex follow by instruction. It's the same idea as topic 5 of Project 2: when the event doesn't exist, the behavior becomes an explicitly requested read. And since dsh accepts Claude's format, this skill comes from the same canonical source and goes to all three destinations.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-4-t4-p2">Hence the <strong>prime</strong> skill. All it does is ask for reading in the right order: <code>AGENTS.md</code>, then <code>context/</code>, then <code>tasks/current.md</code>, then <code>handoffs/latest.md</code> ê¢â¬â the same order Claude and Codex follow by instruction. It's the same idea as topic 5 of Project 2: when the event doesn't exist, the behavior becomes an explicitly requested read. And since dsh accepts Claude's format, this skill comes from the same canonical source and goes to all three destinations.</p>
 
             <div class="space-y-4 mb-6">
               <div class="flex items-start space-x-4">
@@ -601,15 +601,15 @@ description: Loads the project context before any work. Use at the
   start of every session, before the first edit, and whenever you lose the thread.
 ---
 
-# Prime â€” read before acting
+# Prime ê¢â¬â read before acting
 
 Read, in this order, and only then respond:
 
-1. `AGENTS.md` at the project root â€” the stable rules.
-2. `context/overview.md` â€” the verified facts. If there is
+1. `AGENTS.md` at the project root ê¢â¬â the stable rules.
+2. `context/overview.md` ê¢â¬â the verified facts. If there is
    `context/decisions/`, also read the most recent decision.
-3. `tasks/current.md` â€” what is in progress right now.
-4. `handoffs/latest.md` â€” what the last session did and what the next action is.
+3. `tasks/current.md` ê¢â¬â what is in progress right now.
+4. `handoffs/latest.md` ê¢â¬â what the last session did and what the next action is.
 
 If any of these files doesn't exist, say which one is missing instead of making things up.
 
@@ -625,69 +625,69 @@ MD
 scripts/sync-skills.sh build
 scripts/sync-skills.sh install prime --all
 ls ~/projetos/dsh-skills/prime/SKILL.md</code></pre>
-              <p class="text-sm text-neutral-400 mt-2"><strong class="text-neutral-100">How to verify:</strong> <code>ls</code> finds the file, and <code>scripts/sync-skills.sh drift</code> shows <code>[ok] prime â†’ dsh</code> alongside claude and codex. Then, in the panel at <code>127.0.0.1:9080</code> with dsh in <code>local</code> mode, ask "use the prime skill on the project <code>/projetos/&lt;your-pilot&gt;</code>" and check that the four lines come back with a file name on each one.</p>
+              <p class="text-sm text-neutral-400 mt-2"><strong class="text-neutral-100">How to verify:</strong> <code>ls</code> finds the file, and <code>scripts/sync-skills.sh drift</code> shows <code>[ok] prime ê¢â â dsh</code> alongside claude and codex. Then, in the panel at <code>127.0.0.1:9080</code> with dsh in <code>local</code> mode, ask "use the prime skill on the project <code>/projetos/&lt;your-pilot&gt;</code>" and check that the four lines come back with a file name on each one.</p>
             </div>
 
             <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-              <p class="text-sm text-neutral-300"><strong class="text-primary">Watch the path bridges:</strong> inside the container, <code>~/projetos</code> shows up as <code>/projetos</code> and skills are seen at <code>/work/.dsh/skills</code>. There are two symlinks in <code>work/</code> precisely so that the <code>~/...</code> paths written in the skills resolve in there â€” they look broken when you view them from the host, and that's expected. When asking for something through the panel, use the inside path.</p>
+              <p class="text-sm text-neutral-300"><strong class="text-primary">Watch the path bridges:</strong> inside the container, <code>~/projetos</code> shows up as <code>/projetos</code> and skills are seen at <code>/work/.dsh/skills</code>. There are two symlinks in <code>work/</code> precisely so that the <code>~/...</code> paths written in the skills resolve in there ê¢â¬â they look broken when you view them from the host, and that's expected. When asking for something through the panel, use the inside path.</p>
             </div>
 
             <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">Key concepts</h3>
             <div class="grid sm:grid-cols-2 gap-3 mb-6">
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-purple-400 font-semibold text-sm">Prime</span><p class="text-sm text-neutral-400 mt-1">The skill that replaces the nonexistent auto-load with a requested read.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-purple-400 font-semibold text-sm">Reading order</span><p class="text-sm text-neutral-400 mt-1">AGENTS â†’ context â†’ tasks/current â†’ handoffs/latest, always the same.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-purple-400 font-semibold text-sm">Path bridge</span><p class="text-sm text-neutral-400 mt-1">Symlinks in <code>work/</code> that make <code>~/â€¦</code> resolve inside the container.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-purple-400 font-semibold text-sm">Reading order</span><p class="text-sm text-neutral-400 mt-1">AGENTS ê¢â â context ê¢â â tasks/current ê¢â â handoffs/latest, always the same.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-purple-400 font-semibold text-sm">Path bridge</span><p class="text-sm text-neutral-400 mt-1">Symlinks in <code>work/</code> that make <code>~/ê¢â¬Â¦</code> resolve inside the container.</p></div>
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-purple-400 font-semibold text-sm">Cite the source</span><p class="text-sm text-neutral-400 mt-1">An answer without a file name doesn't count as a proven read.</p></div>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read ê¢Åâ</span>
               </button>
             </div>
           </section>
 
           <!-- TOPICO 5 -->
-          <section id="topico-5" data-ARCKHÉ-topic="modulo-3-4#topico-5" class="mb-16">
+          <section id="topico-5" data-ARCKHê-topic="modulo-3-4#topico-5" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">5</span>
-              <h2 class="text-2xl font-bold">ðŸ”’ Security: 269 secrets and the non-negotiable rule</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸ââ Security: 269 secrets and the non-negotiable rule</h2>
            </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t5-p1">The audit counted <strong class="text-purple-400">269 secret files inside <code>~/projetos</code></strong> â€” among them the two <code>.env</code> files the whole course treats as the single source of API keys, <code>wifi/.env</code> and <code>openpcbotv2/.env</code>. Mounting that tree into a container whose model provider is remote means giving a third-party service the chance to read any of them, because the agent decides on its own which files to open. There is no "it won't look": the only guarantee is the one built into the design.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-4-t5-p1">The audit counted <strong class="text-purple-400">269 secret files inside <code>~/projetos</code></strong> ê¢â¬â among them the two <code>.env</code> files the whole course treats as the single source of API keys, <code>wifi/.env</code> and <code>openpcbotv2/.env</code>. Mounting that tree into a container whose model provider is remote means giving a third-party service the chance to read any of them, because the agent decides on its own which files to open. There is no "it won't look": the only guarantee is the one built into the design.</p>
 
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t5-p2">That is why <strong>mount and provider are tied together</strong>. The decision was made once, in the script, not in every session: <code>local</code> gives access to the files and keeps the model inside the machine; <code>remoto</code> lets the model out and takes the files off the table. The third option exists and requires typing <code>CONFIRMO</code> â€” and this project's rule is short: <strong class="text-purple-400">never use <code>remoto-projetos</code> for readback</strong>. Readback is precisely the exercise of sending an agent to read files from your disk; it is the worst possible moment to have an external provider on the line.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-4-t5-p2">That is why <strong>mount and provider are tied together</strong>. The decision was made once, in the script, not in every session: <code>local</code> gives access to the files and keeps the model inside the machine; <code>remoto</code> lets the model out and takes the files off the table. The third option exists and requires typing <code>CONFIRMO</code> ê¢â¬â and this project's rule is short: <strong class="text-purple-400">never use <code>remoto-projetos</code> for readback</strong>. Readback is precisely the exercise of sending an agent to read files from your disk; it is the worst possible moment to have an external provider on the line.</p>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
               <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-                <h4 class="font-bold text-emerald-400 mb-4">âœ“ Allowed combinations</h4>
+                <h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ Allowed combinations</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span><code>local</code> for readback and for generating a course: files inside, model inside.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span><code>remoto</code> to compare prose quality using content pasted by hand.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Panel only on <code>127.0.0.1</code>; from outside, only through an SSH tunnel.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span><code>./dsh off</code> when you finish, so no mount stays alive without need.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span><code>local</code> for readback and for generating a course: files inside, model inside.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span><code>remoto</code> to compare prose quality using content pasted by hand.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Panel only on <code>127.0.0.1</code>; from outside, only through an SSH tunnel.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span><code>./dsh off</code> when you finish, so no mount stays alive without need.</span></li>
                 </ul>
               </div>
               <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-                <h4 class="font-bold text-red-400 mb-4">âœ— Never</h4>
+                <h4 class="font-bold text-red-400 mb-4">ê¢Åâ Never</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span><code>remoto-projetos</code> for readback â€” it puts the 269 secrets together with an external provider.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Exposing the panel with <code>--host 0.0.0.0</code>: the app has no authentication at all.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Copying a <code>.env</code> into <code>dsh-skills</code> "so the skill can find it".</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Typing <code>CONFIRMO</code> on autopilot â€” the friction exists so you stop and think.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span><code>remoto-projetos</code> for readback ê¢â¬â it puts the 269 secrets together with an external provider.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Exposing the panel with <code>--host 0.0.0.0</code>: the app has no authentication at all.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Copying a <code>.env</code> into <code>dsh-skills</code> "so the skill can find it".</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Typing <code>CONFIRMO</code> on autopilot ê¢â¬â the friction exists so you stop and think.</span></li>
                 </ul>
               </div>
             </div>
 
             <div class="mb-6">
-              <p class="text-sm text-neutral-400 mb-2"><strong class="text-neutral-100">Goal:</strong> confirm, before running readback, that the active mode is the safe one â€” and measure the size of the surface.</p>
+              <p class="text-sm text-neutral-400 mb-2"><strong class="text-neutral-100">Goal:</strong> confirm, before running readback, that the active mode is the safe one ê¢â¬â and measure the size of the surface.</p>
               <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto"><code>cd ~/projetos/dsh-sandbox
 
 <span class="text-neutral-500"># how many secret files the mount would expose (count only, never the content)</span>
 find ~/projetos -maxdepth 3 \( -name '.env' -o -name '.env.*' -o -name '*credential*' \) \
   -type f 2&gt;/dev/null | wc -l
 
-<span class="text-neutral-500"># the active mode â€” before asking the panel anything</span>
+<span class="text-neutral-500"># the active mode ê¢â¬â before asking the panel anything</span>
 ./dsh status
 
 <span class="text-neutral-500"># direct check: does the /projetos mount exist in this container?</span>
@@ -696,12 +696,12 @@ docker inspect dsh-orchestrator-runtime-1 \
 
 <span class="text-neutral-500"># the panel must not be listening outside loopback</span>
 ss -ltnp 2&gt;/dev/null | grep 9080
-<span class="text-neutral-500"># expected: 127.0.0.1:9080 â€” if 0.0.0.0:9080 shows up, take it down NOW with ./dsh off</span></code></pre>
+<span class="text-neutral-500"># expected: 127.0.0.1:9080 ê¢â¬â if 0.0.0.0:9080 shows up, take it down NOW with ./dsh off</span></code></pre>
               <p class="text-sm text-neutral-400 mt-2"><strong class="text-neutral-100">How to verify:</strong> if <code>status</code> says <code>local</code>, <code>inspect</code> shows <code>/projetos</code> mounted and <code>ss</code> shows only <code>127.0.0.1</code>, you can proceed. Any other combination is a reason to stop and fix it before typing the first question into the panel.</p>
             </div>
 
             <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-              <p class="text-sm text-neutral-300"><strong class="text-primary">About <code>network_mode: host</code>:</strong> the container runs without network isolation because <code>dsh</code> only accepts binding to <code>127.0.0.1</code> and, with bridge, Docker's proxy can't reach the internal loopback. The consequence is that it sees every loopback service on the host â€” Ollama on 11434, iccmonit on 9003, and whatever else is running. This is not a cosmetic detail: it kills the feeling of "it's isolated because it's a container". The real isolation here comes from the modes, not from the network.</p>
+              <p class="text-sm text-neutral-300"><strong class="text-primary">About <code>network_mode: host</code>:</strong> the container runs without network isolation because <code>dsh</code> only accepts binding to <code>127.0.0.1</code> and, with bridge, Docker's proxy can't reach the internal loopback. The consequence is that it sees every loopback service on the host ê¢â¬â Ollama on 11434, iccmonit on 9003, and whatever else is running. This is not a cosmetic detail: it kills the feeling of "it's isolated because it's a container". The real isolation here comes from the modes, not from the network.</p>
             </div>
 
             <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">Key concepts</h3>
@@ -709,29 +709,29 @@ ss -ltnp 2&gt;/dev/null | grep 9080
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-purple-400 font-semibold text-sm">Tied mount</span><p class="text-sm text-neutral-400 mt-1">Whoever sees the files doesn't talk to an external provider, and vice versa.</p></div>
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-purple-400 font-semibold text-sm">269 secrets</span><p class="text-sm text-neutral-400 mt-1">The measured surface of <code>~/projetos</code>; the number that justifies the rule.</p></div>
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-purple-400 font-semibold text-sm">Deliberate friction</span><p class="text-sm text-neutral-400 mt-1">Typing <code>CONFIRMO</code> exists to prevent accidents, not use.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-purple-400 font-semibold text-sm">Container â‰  isolation</span><p class="text-sm text-neutral-400 mt-1">With <code>network_mode: host</code>, the entire host network is visible.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-purple-400 font-semibold text-sm">Container ê¢â°Â  isolation</span><p class="text-sm text-neutral-400 mt-1">With <code>network_mode: host</code>, the entire host network is visible.</p></div>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read ê¢Åâ</span>
               </button>
             </div>
           </section>
 
           <!-- TOPICO 6 -->
-          <section id="topico-6" data-ARCKHÉ-topic="modulo-3-4#topico-6" class="mb-16">
+          <section id="topico-6" data-ARCKHê-topic="modulo-3-4#topico-6" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">6</span>
-              <h2 class="text-2xl font-bold">ðŸ“‰ Honest expectations: what the local model delivers</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸ââ° Honest expectations: what the local model delivers</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t6-p1">The local model on this machine is <code>qwen3.8:27b</code>, about <strong class="text-purple-400">18 GB loaded on the host, with no cap</strong>. It competes for RAM with ARCKHÉvox â€” and the history of OOM crashes is recorded in the monitoring, it's not a hypothesis. If you're going to run readback in dsh, do the preflight: check free memory first, and don't leave a heavy voice synthesis running.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-4-t6-p1">The local model on this machine is <code>qwen3.8:27b</code>, about <strong class="text-purple-400">18 GB loaded on the host, with no cap</strong>. It competes for RAM with ARCKHêvox ê¢â¬â and the history of OOM crashes is recorded in the monitoring, it's not a hypothesis. If you're going to run readback in dsh, do the preflight: check free memory first, and don't leave a heavy voice synthesis running.</p>
 
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t6-p2">On quality, the diagnosis's message is blunt: the skills were written for Claude's behavior, and with a local model the result <strong>falls short</strong>. But "falls short" has to be measured on the right axis. What this project tests is <em>context portability</em>, and the criterion is <strong class="text-purple-400">citing the right files</strong>. Poorer prose, looser structure and less nuance are limits of the model. Confusing the two leads to the wrong conclusion â€” "portability failed" when what failed was the expectation of writing quality.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-4-t6-p2">On quality, the diagnosis's message is blunt: the skills were written for Claude's behavior, and with a local model the result <strong>falls short</strong>. But "falls short" has to be measured on the right axis. What this project tests is <em>context portability</em>, and the criterion is <strong class="text-purple-400">citing the right files</strong>. Poorer prose, looser structure and less nuance are limits of the model. Confusing the two leads to the wrong conclusion ê¢â¬â "portability failed" when what failed was the expectation of writing quality.</p>
 
             <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ðŸ§ª</span> The test that separates model from portability</h3>
+              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Â§Âª</span> The test that separates model from portability</h3>
               <p class="text-neutral-300 text-sm mb-3">Run the same question in both modes. In <code>remoto</code> dsh can't see <code>~/projetos</code>, so paste the file contents into the question itself. If the answer improves a lot, the bottleneck was the model; if it still doesn't cite any file, then the problem really is your context layer.</p>
               <div class="overflow-x-auto">
                 <table class="w-full text-sm text-left">
@@ -739,7 +739,7 @@ ss -ltnp 2&gt;/dev/null | grep 9080
                   <tbody class="text-neutral-300 divide-y divide-dark-600">
                     <tr><td class="py-2 pr-4">Portability</td><td class="py-2 pr-4">Cites <code>AGENTS.md</code>, <code>tasks/current.md</code>, <code>handoffs/latest.md</code> by name</td><td class="py-2">Missing prime, mount or the files</td></tr>
                     <tr><td class="py-2 pr-4">Fidelity</td><td class="py-2 pr-4">The next action matches what's written in the handoff</td><td class="py-2">It skimmed; shorten the files</td></tr>
-                    <tr><td class="py-2 pr-4">Prose quality</td><td class="py-2 pr-4">Organized text without repetition</td><td class="py-2 text-neutral-400">Model limit â€” invalidates nothing</td></tr>
+                    <tr><td class="py-2 pr-4">Prose quality</td><td class="py-2 pr-4">Organized text without repetition</td><td class="py-2 text-neutral-400">Model limit ê¢â¬â invalidates nothing</td></tr>
                     <tr><td class="py-2 pr-4">Stability</td><td class="py-2 pr-4">Finished without OOM</td><td class="py-2">Infra: model too large for the free RAM</td></tr>
                   </tbody>
                 </table>
@@ -750,7 +750,7 @@ ss -ltnp 2&gt;/dev/null | grep 9080
               <p class="text-sm text-neutral-400 mb-2"><strong class="text-neutral-100">Goal:</strong> run the memory preflight and record the readback result in both modes, without jumping to conclusions.</p>
               <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto"><code><span class="text-neutral-500"># preflight: does the ~18 GB model fit right now?</span>
 free -g | awk '/Mem:/ {print "livre:", $7, "GB"}'
-<span class="text-neutral-500"># rule of thumb: under 24 GB free, don't load the 27b alongside ARCKHÉvox</span>
+<span class="text-neutral-500"># rule of thumb: under 24 GB free, don't load the 27b alongside ARCKHêvox</span>
 
 <span class="text-neutral-500"># who is already holding memory</span>
 ps -eo rss,comm --sort=-rss | head -5 | awk '{printf "%6.1f GB  %s\n", $1/1048576, $2}'
@@ -763,40 +763,40 @@ cd ~/projetos/&lt;seu-piloto&gt;
 mkdir -p relatorios
 $EDITOR relatorios/readback-dsh-local.md    <span class="text-neutral-500"># which files were cited, and the next action it read</span>
 $EDITOR relatorios/readback-dsh-remoto.md   <span class="text-neutral-500"># same question, context pasted by hand</span></code></pre>
-              <p class="text-sm text-neutral-400 mt-2"><strong class="text-neutral-100">How to verify:</strong> both reports exist and the verdict is written in one sentence â€” "cited the four files, prose inferior to Claude" is a pass; "didn't cite any file in either mode" is a failure of the context layer, and then the problem is in the prime or the mount, not the model.</p>
+              <p class="text-sm text-neutral-400 mt-2"><strong class="text-neutral-100">How to verify:</strong> both reports exist and the verdict is written in one sentence ê¢â¬â "cited the four files, prose inferior to Claude" is a pass; "didn't cite any file in either mode" is a failure of the context layer, and then the problem is in the prime or the mount, not the model.</p>
 </div>
 
             <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">âœ…</span> Acceptance criteria (check off with evidence)</h3>
+              <h3 class="text-lg font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">ê¢Åâ¦</span> Acceptance criteria (check off with evidence)</h3>
               <ul class="space-y-2 text-neutral-300 text-sm">
-                <li class="flex items-start gap-2"><span class="text-purple-400 mt-0.5">â˜</span><span><code>sync-skills.sh drift</code> returns <code>rc=0</code> with all three targets listed. <em>Evidence:</em> command output.</span></li>
-                <li class="flex items-start gap-2"><span class="text-purple-400 mt-0.5">â˜</span><span>The 3 skills that used to be copied by hand are now generated by the build. <em>Evidence:</em> <code>[ok] â€¦ â†’ dsh</code> for each one.</span></li>
-                <li class="flex items-start gap-2"><span class="text-purple-400 mt-0.5">â˜</span><span>The <code>prime</code> skill exists in all three targets. <em>Evidence:</em> <code>ls</code> on the three paths.</span></li>
-                <li class="flex items-start gap-2"><span class="text-purple-400 mt-0.5">â˜</span><span>The readback in dsh cites all four files by name. <em>Evidence:</em> <code>relatorios/readback-dsh-local.md</code>.</span></li>
-                <li class="flex items-start gap-2"><span class="text-purple-400 mt-0.5">â˜</span><span>No step used <code>remoto-projetos</code>. <em>Evidence:</em> <code>./dsh status</code> logged before each round.</span></li>
-                <li class="flex items-start gap-2"><span class="text-purple-400 mt-0.5">â˜</span><span>No OOM during the exercise. <em>Evidence:</em> the preflight written down and ARCKHÉvox stopped or untouched.</span></li>
+                <li class="flex items-start gap-2"><span class="text-purple-400 mt-0.5">ê¢ËÂ</span><span><code>sync-skills.sh drift</code> returns <code>rc=0</code> with all three targets listed. <em>Evidence:</em> command output.</span></li>
+                <li class="flex items-start gap-2"><span class="text-purple-400 mt-0.5">ê¢ËÂ</span><span>The 3 skills that used to be copied by hand are now generated by the build. <em>Evidence:</em> <code>[ok] ê¢â¬Â¦ ê¢â â dsh</code> for each one.</span></li>
+                <li class="flex items-start gap-2"><span class="text-purple-400 mt-0.5">ê¢ËÂ</span><span>The <code>prime</code> skill exists in all three targets. <em>Evidence:</em> <code>ls</code> on the three paths.</span></li>
+                <li class="flex items-start gap-2"><span class="text-purple-400 mt-0.5">ê¢ËÂ</span><span>The readback in dsh cites all four files by name. <em>Evidence:</em> <code>relatorios/readback-dsh-local.md</code>.</span></li>
+                <li class="flex items-start gap-2"><span class="text-purple-400 mt-0.5">ê¢ËÂ</span><span>No step used <code>remoto-projetos</code>. <em>Evidence:</em> <code>./dsh status</code> logged before each round.</span></li>
+                <li class="flex items-start gap-2"><span class="text-purple-400 mt-0.5">ê¢ËÂ</span><span>No OOM during the exercise. <em>Evidence:</em> the preflight written down and ARCKHêvox stopped or untouched.</span></li>
               </ul>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
               <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-                <h4 class="font-bold text-red-400 mb-4">âš ï¸ Risks in this project</h4>
+                <h4 class="font-bold text-red-400 mb-4">ê¢Å¡Â ê¯Â¸Â Risks in this project</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-red-400">â€¢</span><span>OOM: the ~18 GB model loads with no ceiling and fights ARCKHÉvox for the same RAM.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">â€¢</span><span>Using <code>remoto-projetos</code> for convenience and exposing the 269 secrets.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">â€¢</span><span>Copying to <code>~/projetos/skills</code> instead of <code>dsh-skills</code> and polluting a published repo.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">â€¢</span><span><code>install --dsh</code> overwriting a copy with a local edit that was never pushed back to the source.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">â€¢</span><span>Concluding "portability failed" by judging the prose quality instead of the citations.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢â¬Â¢</span><span>OOM: the ~18 GB model loads with no ceiling and fights ARCKHêvox for the same RAM.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢â¬Â¢</span><span>Using <code>remoto-projetos</code> for convenience and exposing the 269 secrets.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢â¬Â¢</span><span>Copying to <code>~/projetos/skills</code> instead of <code>dsh-skills</code> and polluting a published repo.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢â¬Â¢</span><span><code>install --dsh</code> overwriting a copy with a local edit that was never pushed back to the source.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢â¬Â¢</span><span>Concluding "portability failed" by judging the prose quality instead of the citations.</span></li>
                 </ul>
               </div>
               <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-                <h4 class="font-bold text-emerald-400 mb-4">â†©ï¸ One-command rollback</h4>
+                <h4 class="font-bold text-emerald-400 mb-4">ê¢â Â©ê¯Â¸Â One-command rollback</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>dsh skills: <code>rm -rf ~/projetos/dsh-skills &amp;&amp; mv ~/projetos/dsh-skills.bak-AAAAMMDD ~/projetos/dsh-skills</code>.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Script: <code>git checkout -- scripts/sync-skills.sh</code> undoes the whole patch.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Prime: <code>rm -rf skills/prime</code> in the source and targets; nothing else depends on it.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Container: <code>./dsh off</code> brings everything down and unmounts; Claude and Codex stay intact.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Memory: <code>ollama stop qwen3.8:27b</code> frees the ~18 GB right away.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>dsh skills: <code>rm -rf ~/projetos/dsh-skills &amp;&amp; mv ~/projetos/dsh-skills.bak-AAAAMMDD ~/projetos/dsh-skills</code>.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Script: <code>git checkout -- scripts/sync-skills.sh</code> undoes the whole patch.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Prime: <code>rm -rf skills/prime</code> in the source and targets; nothing else depends on it.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Container: <code>./dsh off</code> brings everything down and unmounts; Claude and Codex stay intact.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Memory: <code>ollama stop qwen3.8:27b</code> frees the ~18 GB right away.</span></li>
                 </ul>
               </div>
             </div>
@@ -809,20 +809,20 @@ $EDITOR relatorios/readback-dsh-remoto.md   <span class="text-neutral-500"># sam
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-purple-400 font-semibold text-sm">Second-line executor</span><p class="text-sm text-neutral-400 mt-1">dsh doesn't replace Claude or Codex; it proves the context travels.</p></div>
             </div>
 
-            <div data-ARCKHÉ-check="modulo-3-4#q1" class="ARCKHÉ-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6">
+            <div data-ARCKHê-check="modulo-3-4#q1" class="ARCKHê-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6">
               <p class="font-medium mb-4">Self-check (optional): in the dsh readback in <code>local</code> mode, the model cited <code>AGENTS.md</code>, <code>tasks/current.md</code> and <code>handoffs/latest.md</code>, but the text came out repetitive and poorly organized. What do you conclude?</p>
-              <div class="ARCKHÉ-check-options space-y-2">
-                <button type="button" data-ARCKHÉ-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Portability failed; I go back to keeping the dsh skills copied by hand.</button>
-                <button type="button" data-ARCKHÉ-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">I start <code>remoto-projetos</code> mode so the good model reads the files and compares properly.</button>
-                <button type="button" data-ARCKHÉ-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">I mark portability as passed (it cited the files) and compare the prose in <code>remoto</code> mode, with the context pasted by hand.</button>
+              <div class="ARCKHê-check-options space-y-2">
+                <button type="button" data-ARCKHê-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Portability failed; I go back to keeping the dsh skills copied by hand.</button>
+                <button type="button" data-ARCKHê-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">I start <code>remoto-projetos</code> mode so the good model reads the files and compares properly.</button>
+                <button type="button" data-ARCKHê-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">I mark portability as passed (it cited the files) and compare the prose in <code>remoto</code> mode, with the context pasted by hand.</button>
               </div>
-              <div data-ARCKHÉ-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
+              <div data-ARCKHê-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
             </div>
 
             <div class="flex justify-start mt-6">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read ê¢Åâ</span>
               </button>
             </div>
           </section>
@@ -830,20 +830,20 @@ $EDITOR relatorios/readback-dsh-remoto.md   <span class="text-neutral-500"># sam
           <!-- RESUMO -->
           <section class="mb-8">
             <div class="bg-gradient-to-br from-purple-900/40 via-dark-800 to-dark-800 rounded-xl border border-purple-500/30 p-8">
-              <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ðŸŽ¯</span> Project summary</h2>
+              <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ê°Å¸Å½Â¯</span> Project summary</h2>
               <div class="space-y-4 mb-8">
-                <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">âœ“</span><div><strong class="text-neutral-100">A real third executor</strong><span class="text-neutral-400"> â€” dsh now runs in a container, with a dashboard at 127.0.0.1:9080 and <code>local</code> and <code>remoto</code> modes tying mount to provider.</span></div></div>
-                <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">âœ“</span><div><strong class="text-neutral-100">No more copying by hand</strong><span class="text-neutral-400"> â€” a <code>--dsh</code> target in sync-skills.sh, with the three skills joining the drift check alongside Claude and Codex.</span></div></div>
-                <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Context via skill</strong><span class="text-neutral-400"> â€” with no auto-load and no hook, prime tells the model to read AGENTS.md, context/, tasks/current.md and handoffs/latest.md.</span></div></div>
-                <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Safety and expectations</strong><span class="text-neutral-400"> â€” never <code>remoto-projetos</code> for readback; and the criterion is citing the right files, not pretty prose.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">A real third executor</strong><span class="text-neutral-400"> ê¢â¬â dsh now runs in a container, with a dashboard at 127.0.0.1:9080 and <code>local</code> and <code>remoto</code> modes tying mount to provider.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">No more copying by hand</strong><span class="text-neutral-400"> ê¢â¬â a <code>--dsh</code> target in sync-skills.sh, with the three skills joining the drift check alongside Claude and Codex.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Context via skill</strong><span class="text-neutral-400"> ê¢â¬â with no auto-load and no hook, prime tells the model to read AGENTS.md, context/, tasks/current.md and handoffs/latest.md.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Safety and expectations</strong><span class="text-neutral-400"> ê¢â¬â never <code>remoto-projetos</code> for readback; and the criterion is citing the right files, not pretty prose.</span></div></div>
               </div>
               <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
                 <h3 class="font-semibold text-purple-400 mb-2">Next project:</h3>
-                <p class="text-neutral-300">3.5 â€” Client workspace: Venn, scope and canaries</p>
+                <p class="text-neutral-300">3.5 ê¢â¬â Client workspace: Venn, scope and canaries</p>
               </div>
               <div class="flex flex-col sm:flex-row gap-4">
-                <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">â† Back to the Track</a>
-                <a href="modulo-3-5.html" class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors">Next project â†’</a>
+                <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">ê¢â Â Back to the Track</a>
+                <a href="modulo-3-5.html" class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors">Next project ê¢â â</a>
               </div>
             </div>
           </section>
@@ -855,8 +855,8 @@ $EDITOR relatorios/readback-dsh-remoto.md   <span class="text-neutral-500"># sam
 
   <footer class="border-t border-dark-600 py-8 mt-8">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm space-y-2">
-      <p>ðŸ§  Claude â†’ Codex â€” Migrate or stay agnostic</p>
-      <p>Project 3.4 Â· Track 3 Â· <a href="https://ARCKHÉ AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a> Â· <a href="https://ARCKHÉ.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a> Â· 2026</p>
+      <p>ê°Å¸Â§Â  Claude ê¢â â Codex ê¢â¬â Migrate or stay agnostic</p>
+      <p>Project 3.4 êÂ· Track 3 êÂ· <a href="https://ARCKHê AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300">ARCKHê AI</a> êÂ· <a href="https://ARCKHê.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a> êÂ· 2026</p>
     </div>
   </footer>
 
@@ -873,7 +873,7 @@ $EDITOR relatorios/readback-dsh-remoto.md   <span class="text-neutral-500"># sam
       const tt=document.getElementById('theme-toggle'), di=document.getElementById('theme-toggle-dark-icon'), li=document.getElementById('theme-toggle-light-icon'), html=document.documentElement;
       function sync(){ if(html.classList.contains('dark')){ li.classList.remove('hidden'); di.classList.add('hidden'); } else { di.classList.remove('hidden'); li.classList.add('hidden'); } }
       sync();
-      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.ARCKHÉ&&ARCKHÉ.setPref){ ARCKHÉ.setPref('theme', html.classList.contains('dark')?'ARCKHÉ-dark':'claro'); } sync(); });
+      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.ARCKHê&&ARCKHê.setPref){ ARCKHê.setPref('theme', html.classList.contains('dark')?'ARCKHê-dark':'claro'); } sync(); });
     })();
     function openModal(id){ const m=document.getElementById(id); if(m){ const f=m.querySelector('iframe'); if(f && !f.src && f.dataset.src){ f.src=f.dataset.src; } m.classList.remove('hidden'); document.body.style.overflow='hidden'; } }
     function closeModal(){ document.querySelectorAll('.modal').forEach(m=>m.classList.add('hidden')); document.body.style.overflow='auto'; }
@@ -881,14 +881,14 @@ $EDITOR relatorios/readback-dsh-remoto.md   <span class="text-neutral-500"># sam
   </script>
   <script src="../../assets/learn.js"></script>
   <script>
-    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init({ autoResume: false }); }
+    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init({ autoResume: false }); }
     document.addEventListener('DOMContentLoaded', function(){
-      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
-        ARCKHÉ.registerCheck('modulo-3-4#q1', {
+      if (window.ARCKHê && ARCKHê.registerCheck) {
+        ARCKHê.registerCheck('modulo-3-4#q1', {
           answer: 2,
           explain: {
-            0: 'No: it cited the files, which is exactly the portability criterion. What fell short was the prose â€” a limit of the local model, not of the context layer.',
-            1: 'No: remoto-projetos combines the 269 secret files in ~/projetos with an external provider. Never for readback â€” compare by pasting the context by hand in remoto mode.',
+            0: 'No: it cited the files, which is exactly the portability criterion. What fell short was the prose ê¢â¬â a limit of the local model, not of the context layer.',
+            1: 'No: remoto-projetos combines the 269 secret files in ~/projetos with an external provider. Never for readback ê¢â¬â compare by pasting the context by hand in remoto mode.',
             2: 'Right. Portability passed on the citations; prose quality is a separate axis, and remoto mode (no mount) lets you compare without exposing anything.'
           }
         });

@@ -3,31 +3,31 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="ARCKHÉ-course" content="claude-codex-es">
-  <title>MÃ³dulo 2.6 Â· Handoff y prime: el ciclo diario | Claude â†’ Codex</title>
+  <meta name="ARCKHê-course" content="claude-codex-es">
+  <title>MêÂ³dulo 2.6 êÂ· Handoff y prime: el ciclo diario | Claude ê¢â â Codex</title>
 
   <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind. Default dark no erro. -->
   <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'blue' };
+      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'blue' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('ARCKHê.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHê-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var THEMES = { 'ARCKHê-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'blue');
       var s = html.style, scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale/100).toString());
+      s.setProperty('--ARCKHê-font-scale', (scale/100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -41,25 +41,25 @@
   })();
   </script>
 
-  <!-- MANIFESTO do curso (IDÃŠNTICO em TODA pÃ¡gina) -->
-  <script type="application/json" data-ARCKHÉ-manifest>
+  <!-- MANIFESTO do curso (IDêÅ NTICO em TODA pêÂ¡gina) -->
+  <script type="application/json" data-ARCKHê-manifest>
   {
     "course": "claude-codex-es",
     "tracks": [
       { "n": "1", "title": "Fundamentos", "modules": [
-        { "id": "1-1", "title": "Por quÃ© separar el cerebro del modelo", "topics": 6, "href": "curso/trilha1/modulo-1-1.html" },
+        { "id": "1-1", "title": "Por quêÂ© separar el cerebro del modelo", "topics": 6, "href": "curso/trilha1/modulo-1-1.html" },
         { "id": "1-2", "title": "El vocabulario: runtime, harness, skill, MCP, hook, handoff", "topics": 6, "href": "curso/trilha1/modulo-1-2.html" },
-        { "id": "1-3", "title": "Los tres niveles de migraciÃ³n", "topics": 6, "href": "curso/trilha1/modulo-1-3.html" },
-        { "id": "1-4", "title": "AnatomÃ­a de un workspace portÃ¡til", "topics": 6, "href": "curso/trilha1/modulo-1-4.html" },
-        { "id": "1-5", "title": "DueÃ±os de la informaciÃ³n", "topics": 6, "href": "curso/trilha1/modulo-1-5.html" },
+        { "id": "1-3", "title": "Los tres niveles de migraciêÂ³n", "topics": 6, "href": "curso/trilha1/modulo-1-3.html" },
+        { "id": "1-4", "title": "AnatomêÂ­a de un workspace portêÂ¡til", "topics": 6, "href": "curso/trilha1/modulo-1-4.html" },
+        { "id": "1-5", "title": "DueêÂ±os de la informaciêÂ³n", "topics": 6, "href": "curso/trilha1/modulo-1-5.html" },
         { "id": "1-6", "title": "Audit antes de implement", "topics": 6, "href": "curso/trilha1/modulo-1-6.html" }
       ]},
       { "n": "2", "title": "Manos a la obra", "modules": [
-        { "id": "2-1", "title": "DiagnÃ³stico del entorno", "topics": 6, "href": "curso/trilha2/modulo-2-1.html" },
-        { "id": "2-2", "title": "CLAUDE.md â†’ AGENTS.md", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
-        { "id": "2-3", "title": "Instalar el nÃºcleo portÃ¡til", "topics": 6, "href": "curso/trilha2/modulo-2-3.html" },
-        { "id": "2-4", "title": "Skills canÃ³nicas con polyskill", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
-        { "id": "2-5", "title": "Readback: probar en una sesiÃ³n nueva", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
+        { "id": "2-1", "title": "DiagnêÂ³stico del entorno", "topics": 6, "href": "curso/trilha2/modulo-2-1.html" },
+        { "id": "2-2", "title": "CLAUDE.md ê¢â â AGENTS.md", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
+        { "id": "2-3", "title": "Instalar el nêÂºcleo portêÂ¡til", "topics": 6, "href": "curso/trilha2/modulo-2-3.html" },
+        { "id": "2-4", "title": "Skills canêÂ³nicas con polyskill", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
+        { "id": "2-5", "title": "Readback: probar en una sesiêÂ³n nueva", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
         { "id": "2-6", "title": "Handoff y prime: el ciclo diario", "topics": 6, "href": "curso/trilha2/modulo-2-6.html" }
       ]},
       { "n": "3", "title": "Proyectos", "modules": [
@@ -98,7 +98,7 @@
     html:not(.dark) .text-neutral-500 { color: #9ca3af; }
     html:not(.dark) .border-dark-600 { border-color: #d1d5db; }
     html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
-    /* ===== Acentos das 3 trilhas (nav usa as 3 em toda pÃ¡gina) ===== */
+    /* ===== Acentos das 3 trilhas (nav usa as 3 em toda pêÂ¡gina) ===== */
     html:not(.dark) .text-emerald-400 { color: #059669; }
     html:not(.dark) .bg-emerald-500\/20 { background-color: rgba(5,150,105,0.12); }
     html:not(.dark) .bg-emerald-500\/10 { background-color: rgba(5,150,105,0.08); }
@@ -163,48 +163,48 @@
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex justify-between items-center h-14">
         <div class="flex items-center space-x-3">
-          <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300"><span class="text-2xl">ðŸ§ </span><span class="font-bold text-lg hidden sm:inline">Claude â†’ Codex</span></a>
+          <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300"><span class="text-2xl">ê°Å¸Â§Â </span><span class="font-bold text-lg hidden sm:inline">Claude ê¢â â Codex</span></a>
           <span class="text-neutral-600">|</span>
-          <a href="https://ARCKHÉ AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
+          <a href="https://ARCKHê AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHê AI</a>
           <span class="text-neutral-600">-</span>
-          <a href="https://ARCKHÉ.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a><span class="text-neutral-600">|</span><span class="inline-flex items-center gap-1.5" data-lang-switch><a href="../../../curso/trilha2/modulo-2-6.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="PortuguÃªs">PT</a><span class="text-neutral-600">/</span><a href="../../../en/curso/trilha2/modulo-2-6.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="English">EN</a><span class="text-neutral-600">/</span><a href="../../../es/curso/trilha2/modulo-2-6.html" class="text-yellow-400 text-xs font-semibold" title="EspaÃ±ol">ES</a></span>
+          <a href="https://ARCKHê.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a><span class="text-neutral-600">|</span><span class="inline-flex items-center gap-1.5" data-lang-switch><a href="../../../curso/trilha2/modulo-2-6.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="PortuguêÂªs">PT</a><span class="text-neutral-600">/</span><a href="../../../en/curso/trilha2/modulo-2-6.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="English">EN</a><span class="text-neutral-600">/</span><a href="../../../es/curso/trilha2/modulo-2-6.html" class="text-yellow-400 text-xs font-semibold" title="EspaêÂ±ol">ES</a></span>
         </div>
        <div class="flex items-center space-x-1 sm:space-x-2">
           <a href="../trilha1/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a>
           <a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-blue-400 bg-blue-500/10"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Manos a la obra</span></a>
           <a href="../trilha3/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Proyectos</span></a>
-          <button type="button" data-ARCKHÉ-journey-open class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Mi recorrido"><span aria-hidden="true">â—·</span><span class="hidden md:inline">Recorrido</span><span class="ARCKHÉ-journey-badge hidden" data-ARCKHÉ-journey-badge data-count="0"></span></button>
+          <button type="button" data-ARCKHê-journey-open class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Mi recorrido"><span aria-hidden="true">ê¢âÂ·</span><span class="hidden md:inline">Recorrido</span><span class="ARCKHê-journey-badge hidden" data-ARCKHê-journey-badge data-count="0"></span></button>
           <div class="relative">
-            <button type="button" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Apariencia"><span aria-hidden="true">â—‘</span><span class="hidden md:inline">Apariencia</span></button>
-            <div data-ARCKHÉ-appearance class="ARCKHÉ-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left">
-              <div><p class="text-xs text-neutral-400 mb-1.5">Tema</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHÉ-set-theme="ARCKHÉ-dark" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Oscuro</button>
-                <button data-ARCKHÉ-set-theme="claro" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Claro</button>
-                <button data-ARCKHÉ-set-theme="sepia" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sepia</button>
-                <button data-ARCKHÉ-set-theme="foco" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Enfoque</button>
-                <button data-ARCKHÉ-set-theme="contraste" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Alto contraste</button>
+            <button type="button" data-ARCKHê-appearance-toggle="[data-ARCKHê-appearance]" aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Apariencia"><span aria-hidden="true">ê¢ââ</span><span class="hidden md:inline">Apariencia</span></button>
+            <div data-ARCKHê-appearance class="ARCKHê-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left">
+              <div><p class="text-xs text-neutral-400 mb-1.5">Tema</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHê-set-theme="ARCKHê-dark" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Oscuro</button>
+                <button data-ARCKHê-set-theme="claro" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Claro</button>
+                <button data-ARCKHê-set-theme="sepia" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sepia</button>
+                <button data-ARCKHê-set-theme="foco" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Enfoque</button>
+                <button data-ARCKHê-set-theme="contraste" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Alto contraste</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Fuente</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHÉ-set-font="inter" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Inter</button>
-                <button data-ARCKHÉ-set-font="system" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sistema</button>
-                <button data-ARCKHÉ-set-font="leitura" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Lectura</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Fuente</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHê-set-font="inter" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Inter</button>
+                <button data-ARCKHê-set-font="system" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sistema</button>
+                <button data-ARCKHê-set-font="leitura" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Lectura</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">TamaÃ±o</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHÉ-set-fontscale="100" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A</button>
-                <button data-ARCKHÉ-set-fontscale="112" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A+</button>
-                <button data-ARCKHÉ-set-fontscale="125" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A++</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">TamaêÂ±o</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHê-set-fontscale="100" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A</button>
+                <button data-ARCKHê-set-fontscale="112" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A+</button>
+                <button data-ARCKHê-set-fontscale="125" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A++</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Interlineado</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHÉ-set-leading="1.45" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Compacto</button>
-                <button data-ARCKHÉ-set-leading="1.7" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">CÃ³modo</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Interlineado</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHê-set-leading="1.45" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Compacto</button>
+                <button data-ARCKHê-set-leading="1.7" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">CêÂ³modo</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Acento</p><div class="ARCKHÉ-accent-grid flex flex-wrap gap-2">
-                <button data-ARCKHÉ-set-accent="emerald" class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" title="Esmeralda"></button>
-                <button data-ARCKHÉ-set-accent="blue" class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" title="Azul"></button>
-                <button data-ARCKHÉ-set-accent="purple" class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" title="PÃºrpura"></button>
-                <button data-ARCKHÉ-set-accent="amber" class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" title="Ãmbar"></button>
-                <button data-ARCKHÉ-set-accent="teal" class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" title="Verde azulado"></button>
-                <button data-ARCKHÉ-set-accent="rose" class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" title="Rosa"></button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Acento</p><div class="ARCKHê-accent-grid flex flex-wrap gap-2">
+                <button data-ARCKHê-set-accent="emerald" class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" title="Esmeralda"></button>
+                <button data-ARCKHê-set-accent="blue" class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" title="Azul"></button>
+                <button data-ARCKHê-set-accent="purple" class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" title="PêÂºrpura"></button>
+                <button data-ARCKHê-set-accent="amber" class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" title="êÂmbar"></button>
+                <button data-ARCKHê-set-accent="teal" class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" title="Verde azulado"></button>
+                <button data-ARCKHê-set-accent="rose" class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" title="Rosa"></button>
               </div></div>
             </div>
           </div>
@@ -223,16 +223,16 @@
         <nav class="flex items-center space-x-2 text-sm text-neutral-400 mb-6">
           <a href="../../index.html" class="hover:text-blue-400">Inicio</a><span>/</span>
           <a href="index.html" class="hover:text-blue-400">Ruta 2</a><span>/</span>
-          <span class="text-blue-400">MÃ³dulo 2.6</span>
+          <span class="text-blue-400">MêÂ³dulo 2.6</span>
         </nav>
-        <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MÃ“DULO 2.6</span>
-        <h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ” Handoff y prime: el ciclo diario</h1>
-        <p class="text-lg text-neutral-400 max-w-3xl">El readback prueba que el nÃºcleo funciona una vez. El ciclo diario es lo que lo mantiene funcionando todos los dÃ­as: <strong class="text-neutral-100">sesiÃ³n â†’ handoff â†’ Markdown â†’ prime â†’ nueva sesiÃ³n</strong>. En este mÃ³dulo escribes el handoff, armas el <code>latest.md</code>, aprendes el prompt de prime y haces que Claude y Codex se turnen en el mismo trabajo sin perder nada en el camino.</p>
+        <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MêâDULO 2.6</span>
+        <h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸âÂ Handoff y prime: el ciclo diario</h1>
+        <p class="text-lg text-neutral-400 max-w-3xl">El readback prueba que el nêÂºcleo funciona una vez. El ciclo diario es lo que lo mantiene funcionando todos los dêÂ­as: <strong class="text-neutral-100">sesiêÂ³n ê¢â â handoff ê¢â â Markdown ê¢â â prime ê¢â â nueva sesiêÂ³n</strong>. En este mêÂ³dulo escribes el handoff, armas el <code>latest.md</code>, aprendes el prompt de prime y haces que Claude y Codex se turnen en el mismo trabajo sin perder nada en el camino.</p>
         <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-8 max-w-2xl">
           <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">6</div><div class="text-xs text-neutral-400">Temas</div></div>
           <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">~30</div><div class="text-xs text-neutral-400">Minutos</div></div>
           <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">Intermedio</div><div class="text-xs text-neutral-400">Nivel</div></div>
-          <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">PrÃ¡ctica</div><div class="text-xs text-neutral-400">Tipo</div></div>
+          <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">PrêÂ¡ctica</div><div class="text-xs text-neutral-400">Tipo</div></div>
         </div>
       </div>
     </header>
@@ -241,37 +241,37 @@
       <div class="lg:flex lg:gap-10">
 
         <aside class="lg:w-56 lg:flex-shrink-0 mb-8 lg:mb-0">
-          <nav data-ARCKHÉ-toc aria-label="Ãndice de la pÃ¡gina" class="lg:sticky lg:top-20">
-            <p class="text-sm text-neutral-400 mb-2">SecciÃ³n <span class="ARCKHÉ-toc-pos" data-ARCKHÉ-section-counter>1</span> de 6</p>
+          <nav data-ARCKHê-toc aria-label="êÂndice de la pêÂ¡gina" class="lg:sticky lg:top-20">
+            <p class="text-sm text-neutral-400 mb-2">SecciêÂ³n <span class="ARCKHê-toc-pos" data-ARCKHê-section-counter>1</span> de 6</p>
             <ol class="space-y-1 text-sm">
-              <li><a href="#topico-1" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">1. QuÃ© va en un handoff</a></li>
-              <li><a href="#topico-2" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">2. La plantilla de latest.md</a></li>
-              <li><a href="#topico-3" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">3. Prime: leer antes de actuar</a></li>
-              <li><a href="#topico-4" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">4. Cross-runtime</a></li>
-              <li><a href="#topico-5" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">5. JSONL es historial</a></li>
-              <li><a href="#topico-6" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">6. Regla de oro</a></li>
+              <li><a href="#topico-1" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">1. QuêÂ© va en un handoff</a></li>
+              <li><a href="#topico-2" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">2. La plantilla de latest.md</a></li>
+              <li><a href="#topico-3" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">3. Prime: leer antes de actuar</a></li>
+              <li><a href="#topico-4" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">4. Cross-runtime</a></li>
+              <li><a href="#topico-5" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">5. JSONL es historial</a></li>
+              <li><a href="#topico-6" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">6. Regla de oro</a></li>
             </ol>
-            <div class="mt-4" data-ARCKHÉ-meter="modulo:2-6" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progreso del mÃ³dulo 2.6">
-              <div class="ARCKHÉ-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="ARCKHÉ-bar__fill h-full bg-blue-500" data-ARCKHÉ-meter-fill style="width:0%"></div></div>
-              <span class="text-xs text-neutral-500"><span data-ARCKHÉ-meter-frac>0 de 6</span> Â· <span data-ARCKHÉ-meter-pct>0%</span></span>
+            <div class="mt-4" data-ARCKHê-meter="modulo:2-6" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progreso del mêÂ³dulo 2.6">
+              <div class="ARCKHê-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="ARCKHê-bar__fill h-full bg-blue-500" data-ARCKHê-meter-fill style="width:0%"></div></div>
+              <span class="text-xs text-neutral-500"><span data-ARCKHê-meter-frac>0 de 6</span> êÂ· <span data-ARCKHê-meter-pct>0%</span></span>
             </div>
           </nav>
         </aside>
 
-        <div class="lg:flex-1 min-w-0 ARCKHÉ-prose">
+        <div class="lg:flex-1 min-w-0 ARCKHê-prose">
 
-          <!-- TÃ“PICO 1 -->
-          <section id="topico-1" data-ARCKHÉ-topic="modulo-2-6#topico-1" class="mb-16">
+          <!-- TêâPICO 1 -->
+          <section id="topico-1" data-ARCKHê-topic="modulo-2-6#topico-1" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">1</span>
-              <h2 class="text-2xl font-bold">ðŸ“¦ QuÃ© va en un handoff</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸âÂ¦ QuêÂ© va en un handoff</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-6-t1-p1">El <strong class="text-blue-400">handoff</strong> es la nota que la sesiÃ³n que estÃ¡ terminando le deja a la sesiÃ³n que todavÃ­a no empezÃ³. No es un informe para humanos, no es un changelog y no es un resumen bonito: es la informaciÃ³n mÃ­nima que permite que un agente sin ninguna memoria retome el trabajo en el punto exacto donde lo dejaste. El criterio es brutalmente simple: si el prÃ³ximo agente necesita preguntar algo para empezar, al handoff le faltÃ³ algo.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-6-t1-p1">El <strong class="text-blue-400">handoff</strong> es la nota que la sesiêÂ³n que estêÂ¡ terminando le deja a la sesiêÂ³n que todavêÂ­a no empezêÂ³. No es un informe para humanos, no es un changelog y no es un resumen bonito: es la informaciêÂ³n mêÂ­nima que permite que un agente sin ninguna memoria retome el trabajo en el punto exacto donde lo dejaste. El criterio es brutalmente simple: si el prêÂ³ximo agente necesita preguntar algo para empezar, al handoff le faltêÂ³ algo.</p>
 
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-6-t1-p2">El flujo que describe la documentaciÃ³n del kit tiene cinco elementos obligatorios, y surgieron de la prÃ¡ctica, no de la teorÃ­a: <strong class="text-neutral-100">decisiones tomadas</strong>, <strong class="text-neutral-100">tareas inconclusas</strong>, <strong class="text-neutral-100">prÃ³ximos pasos</strong>, <strong class="text-neutral-100">rutas de archivos</strong> y <strong class="text-neutral-100">checks ejecutados con su resultado</strong>. Los cuatro primeros son lo que el comando <code class="text-blue-400">/handoff</code> busca en una sesiÃ³n; el quinto es lo que el mÃ³dulo 2.5 enseÃ±Ã³ a producir y es lo que impide que el prÃ³ximo agente celebre una migraciÃ³n que nadie probÃ³.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-6-t1-p2">El flujo que describe la documentaciêÂ³n del kit tiene cinco elementos obligatorios, y surgieron de la prêÂ¡ctica, no de la teorêÂ­a: <strong class="text-neutral-100">decisiones tomadas</strong>, <strong class="text-neutral-100">tareas inconclusas</strong>, <strong class="text-neutral-100">prêÂ³ximos pasos</strong>, <strong class="text-neutral-100">rutas de archivos</strong> y <strong class="text-neutral-100">checks ejecutados con su resultado</strong>. Los cuatro primeros son lo que el comando <code class="text-blue-400">/handoff</code> busca en una sesiêÂ³n; el quinto es lo que el mêÂ³dulo 2.5 enseêÂ±êÂ³ a producir y es lo que impide que el prêÂ³ximo agente celebre una migraciêÂ³n que nadie probêÂ³.</p>
 
             <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
-              <svg viewBox="0 0 1000 300" class="w-full h-auto" role="img" aria-label="Ciclo circular de la jornada de trabajo: la sesiÃ³n termina, se escribe el handoff, se convierte en el archivo latest.md en Markdown en el centro, el prime lee ese archivo y alimenta la nueva sesiÃ³n, que cierra el ciclo">
+              <svg viewBox="0 0 1000 300" class="w-full h-auto" role="img" aria-label="Ciclo circular de la jornada de trabajo: la sesiêÂ³n termina, se escribe el handoff, se convierte en el archivo latest.md en Markdown en el centro, el prime lee ese archivo y alimenta la nueva sesiêÂ³n, que cierra el ciclo">
                 <defs>
                   <linearGradient id="m26-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#60a5fa"/><stop offset="1" stop-color="#3b82f6"/></linearGradient>
                   <filter id="m26-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -282,10 +282,10 @@
                 <rect x="0" y="0" width="1000" height="300" fill="url(#m26-grid)"/>
                 <circle cx="500" cy="150" r="118" fill="none" stroke="#3b82f6" stroke-width="1.4" stroke-dasharray="7 9" opacity="0.35"/>
                 <g font-family="Inter,sans-serif" font-size="13" font-weight="600">
-                  <g class="wf-a"><rect x="370" y="10" width="260" height="40" rx="11" fill="#0e1622" stroke="#60a5fa" stroke-width="2"/><text x="500" y="35" text-anchor="middle" fill="#bfdbfe">1 Â· termina la sesiÃ³n de trabajo</text></g>
-                  <g class="wf-a"><rect x="700" y="128" width="250" height="44" rx="11" fill="#0e1622" stroke="#60a5fa" stroke-width="2"/><text x="825" y="147" text-anchor="middle" fill="#bfdbfe">2 Â· /handoff escribe</text><text x="825" y="164" text-anchor="middle" fill="#93c5fd" font-size="11" font-weight="400">decisiones Â· pendientes Â· prÃ³ximos pasos</text></g>
-                  <g class="wf-a"><rect x="370" y="250" width="260" height="40" rx="11" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="500" y="275" text-anchor="middle" fill="#9ad6ff">3 Â· handoffs/latest.md (Markdown)</text></g>
-                  <g class="wf-a"><rect x="50" y="128" width="250" height="44" rx="11" fill="#0e1622" stroke="#60a5fa" stroke-width="2"/><text x="175" y="147" text-anchor="middle" fill="#bfdbfe">4 Â· /prime lee antes de actuar</text><text x="175" y="164" text-anchor="middle" fill="#93c5fd" font-size="11" font-weight="400">latest.md + tasks/current.md</text></g>
+                  <g class="wf-a"><rect x="370" y="10" width="260" height="40" rx="11" fill="#0e1622" stroke="#60a5fa" stroke-width="2"/><text x="500" y="35" text-anchor="middle" fill="#bfdbfe">1 êÂ· termina la sesiêÂ³n de trabajo</text></g>
+                  <g class="wf-a"><rect x="700" y="128" width="250" height="44" rx="11" fill="#0e1622" stroke="#60a5fa" stroke-width="2"/><text x="825" y="147" text-anchor="middle" fill="#bfdbfe">2 êÂ· /handoff escribe</text><text x="825" y="164" text-anchor="middle" fill="#93c5fd" font-size="11" font-weight="400">decisiones êÂ· pendientes êÂ· prêÂ³ximos pasos</text></g>
+                  <g class="wf-a"><rect x="370" y="250" width="260" height="40" rx="11" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="500" y="275" text-anchor="middle" fill="#9ad6ff">3 êÂ· handoffs/latest.md (Markdown)</text></g>
+                  <g class="wf-a"><rect x="50" y="128" width="250" height="44" rx="11" fill="#0e1622" stroke="#60a5fa" stroke-width="2"/><text x="175" y="147" text-anchor="middle" fill="#bfdbfe">4 êÂ· /prime lee antes de actuar</text><text x="175" y="164" text-anchor="middle" fill="#93c5fd" font-size="11" font-weight="400">latest.md + tasks/current.md</text></g>
                 </g>
                 <g fill="none" stroke="#60a5fa" stroke-width="2" opacity="0.6">
                   <path d="M630,30 C720,30 760,70 790,124" marker-end="url(#m26-ah)"/>
@@ -299,65 +299,65 @@
                 <text x="500" y="146" text-anchor="middle" fill="#60a5fa" font-family="Inter,sans-serif" font-size="15" font-weight="600">el ciclo diario</text>
                 <text x="500" y="165" text-anchor="middle" fill="#bfdbfe" font-family="Inter,sans-serif" font-size="11">el archivo es la memoria, no el chat</text>
               </svg>
-              <p class="text-xs text-neutral-400 mt-1 px-1">El ciclo gira siempre en el mismo sentido: la <span class="text-blue-400">sesiÃ³n que cierra</span> produce un archivo, y la <span class="text-sky-400">sesiÃ³n que abre</span> lee ese archivo. Ninguna flecha pasa por dentro del chat: por eso el ciclo sobrevive a un <code>/clear</code>, a un reinicio y a un cambio de runtime.</p>
+              <p class="text-xs text-neutral-400 mt-1 px-1">El ciclo gira siempre en el mismo sentido: la <span class="text-blue-400">sesiêÂ³n que cierra</span> produce un archivo, y la <span class="text-sky-400">sesiêÂ³n que abre</span> lee ese archivo. Ninguna flecha pasa por dentro del chat: por eso el ciclo sobrevive a un <code>/clear</code>, a un reinicio y a un cambio de runtime.</p>
            </div>
 
             <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ§­</span> Â¿Eres nuevo aquÃ­? Cuatro palabras de este mÃ³dulo</h3>
+              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸Â§Â­</span> êÂ¿Eres nuevo aquêÂ­? Cuatro palabras de este mêÂ³dulo</h3>
               <ul class="space-y-2 text-sm text-neutral-300">
-                <li><strong class="text-neutral-100">SesiÃ³n</strong> â€” una conversaciÃ³n continua con el agente, desde el primer prompt hasta que la cierras o ejecutas <code>/clear</code>. Cuando termina, el agente lo olvida todo.</li>
-                <li><strong class="text-neutral-100">Handoff</strong> â€” el archivo Markdown que la sesiÃ³n deja escrito antes de morir, con el estado del trabajo.</li>
-                <li><strong class="text-neutral-100">Prime</strong> â€” el acto de pedirle a la sesiÃ³n nueva que lea ese archivo <em>antes</em> de tocar cualquier cosa. "Primar" es cargar el contexto en la largada.</li>
-                <li><strong class="text-neutral-100">JSONL</strong> â€” el formato en que los runtimes guardan el historial bruto de las conversaciones, una lÃ­nea JSON por evento. Es un log de mÃ¡quina, no un documento.</li>
+                <li><strong class="text-neutral-100">SesiêÂ³n</strong> ê¢â¬â una conversaciêÂ³n continua con el agente, desde el primer prompt hasta que la cierras o ejecutas <code>/clear</code>. Cuando termina, el agente lo olvida todo.</li>
+                <li><strong class="text-neutral-100">Handoff</strong> ê¢â¬â el archivo Markdown que la sesiêÂ³n deja escrito antes de morir, con el estado del trabajo.</li>
+                <li><strong class="text-neutral-100">Prime</strong> ê¢â¬â el acto de pedirle a la sesiêÂ³n nueva que lea ese archivo <em>antes</em> de tocar cualquier cosa. "Primar" es cargar el contexto en la largada.</li>
+                <li><strong class="text-neutral-100">JSONL</strong> ê¢â¬â el formato en que los runtimes guardan el historial bruto de las conversaciones, una lêÂ­nea JSON por evento. Es un log de mêÂ¡quina, no un documento.</li>
               </ul>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
               <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-                <h4 class="font-bold text-emerald-400 mb-4">âœ“ Entra en el handoff</h4>
+                <h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ Entra en el handoff</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Decisiones aceptadas, junto con lo que se descartÃ³ ("elegimos X, abandonamos Y").</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Tareas inconclusas, con el punto exacto en que se detuvieron.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Rutas de archivo absolutas o relativas a la raÃ­z del proyecto, nunca "aquel script".</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Checks ejecutados con su resultado: pasÃ³, fallÃ³ o no ejecutado.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Preguntas abiertas que dependen de la respuesta del dueÃ±o humano.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Decisiones aceptadas, junto con lo que se descartêÂ³ ("elegimos X, abandonamos Y").</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Tareas inconclusas, con el punto exacto en que se detuvieron.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Rutas de archivo absolutas o relativas a la raêÂ­z del proyecto, nunca "aquel script".</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Checks ejecutados con su resultado: pasêÂ³, fallêÂ³ o no ejecutado.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Preguntas abiertas que dependen de la respuesta del dueêÂ±o humano.</span></li>
                 </ul>
               </div>
               <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-                <h4 class="font-bold text-red-400 mb-4">âœ— Queda fuera</h4>
+                <h4 class="font-bold text-red-400 mb-4">ê¢Åâ Queda fuera</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Narrativa de la sesiÃ³n ("primero intentÃ© esto, despuÃ©s aquello"). El prÃ³ximo agente no necesita el viaje.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>BÃºsquedas que fallaron, caminos descartados, ruido de exploraciÃ³n.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Credenciales, tokens, claves de API â€” nunca, bajo ninguna circunstancia.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>La promesa de que algo sin commit "estÃ¡ disponible en otro worktree".</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Una falla no resuelta borrada para que el handoff parezca limpio.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Narrativa de la sesiêÂ³n ("primero intentêÂ© esto, despuêÂ©s aquello"). El prêÂ³ximo agente no necesita el viaje.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>BêÂºsquedas que fallaron, caminos descartados, ruido de exploraciêÂ³n.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Credenciales, tokens, claves de API ê¢â¬â nunca, bajo ninguna circunstancia.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>La promesa de que algo sin commit "estêÂ¡ disponible en otro worktree".</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Una falla no resuelta borrada para que el handoff parezca limpio.</span></li>
                 </ul>
               </div>
             </div>
 
             <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">Conceptos clave</h3>
             <div class="grid sm:grid-cols-2 gap-3 mb-6">
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Handoff</span><p class="text-sm text-neutral-400 mt-1">Nota estructurada de la sesiÃ³n que cierra para la sesiÃ³n que abre.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Handoff</span><p class="text-sm text-neutral-400 mt-1">Nota estructurada de la sesiêÂ³n que cierra para la sesiêÂ³n que abre.</p></div>
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Audiencia</span><p class="text-sm text-neutral-400 mt-1">Una futura instancia del agente, no un gerente. Escribe para quien va a ejecutar.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Cinco elementos</span><p class="text-sm text-neutral-400 mt-1">Decisiones, pendientes, prÃ³ximos pasos, rutas, checks con resultado.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Cinco elementos</span><p class="text-sm text-neutral-400 mt-1">Decisiones, pendientes, prêÂ³ximos pasos, rutas, checks con resultado.</p></div>
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Falla preservada</span><p class="text-sm text-neutral-400 mt-1">Un error no resuelto sigue en el handoff hasta que alguien lo resuelva de verdad.</p></div>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span><span class="ARCKHÉ-label-done">LeÃ­do âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do ê¢Åâ</span>
               </button>
             </div>
           </section>
 
-          <!-- TÃ“PICO 2 -->
-          <section id="topico-2" data-ARCKHÉ-topic="modulo-2-6#topico-2" class="mb-16">
+          <!-- TêâPICO 2 -->
+          <section id="topico-2" data-ARCKHê-topic="modulo-2-6#topico-2" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">2</span>
-              <h2 class="text-2xl font-bold">ðŸ“„ La plantilla de handoffs/latest.md</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸ââ La plantilla de handoffs/latest.md</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-6-t2-p1">El kit resuelve la cuestiÃ³n del formato con una plantilla de siete secciones en <code class="text-blue-400">template/handoffs/latest.md</code>. EstÃ¡ vacÃ­a a propÃ³sito: la estabilidad de la estructura es el valor. Si cada sesiÃ³n escribe en las mismas siete secciones, en el mismo orden, el agente que lee sabe dÃ³nde buscar sin interpretar nada. Cuando una secciÃ³n no tiene nada que decir, escribes "ninguna" â€” nunca borras la secciÃ³n.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-6-t2-p1">El kit resuelve la cuestiêÂ³n del formato con una plantilla de siete secciones en <code class="text-blue-400">template/handoffs/latest.md</code>. EstêÂ¡ vacêÂ­a a propêÂ³sito: la estabilidad de la estructura es el valor. Si cada sesiêÂ³n escribe en las mismas siete secciones, en el mismo orden, el agente que lee sabe dêÂ³nde buscar sin interpretar nada. Cuando una secciêÂ³n no tiene nada que decir, escribes "ninguna" ê¢â¬â nunca borras la secciêÂ³n.</p>
 
             <div class="bg-dark-800 rounded-xl border border-dark-600 p-5 mb-6">
               <p class="text-xs text-neutral-400 mb-2"><strong class="text-blue-400">Objetivo:</strong> crear la carpeta de handoffs de tu proyecto a partir de la plantilla del kit.</p>
@@ -365,25 +365,25 @@
 cp ~/projetos/agente-claude-codex/template/handoffs/latest.md \
    ~/projetos/&lt;seu-projeto&gt;/handoffs/latest.md
 cat ~/projetos/&lt;seu-projeto&gt;/handoffs/latest.md
-# â†’ # Handoff â€” AAAA-MM-DD
+# ê¢â â # Handoff ê¢â¬â AAAA-MM-DD
 #   ## Projeto e escopo
 #   ## Objetivo atual
 #   ## Estado aceito
 #   ## Arquivos alterados
-#   ## Checks rodados e resultado (passou / falhou / nÃ£o rodado)
+#   ## Checks rodados e resultado (passou / falhou / nêÂ£o rodado)
 #   ## Perguntas abertas
-#   ## PrÃ³xima aÃ§Ã£o exata</code></pre>
-              <p class="text-xs text-neutral-400 mt-2"><strong class="text-blue-400">CÃ³mo verificar:</strong> el <code>cat</code> muestra las siete secciones y nada mÃ¡s. Cambia <code>&lt;seu-projeto&gt;</code> por la carpeta real. Si tu proyecto ya tiene <code>handoffs/latest.md</code>, no lo sobrescribas: compara los tÃ­tulos de las secciones y agrega las que falten.</p>
+#   ## PrêÂ³xima aêÂ§êÂ£o exata</code></pre>
+              <p class="text-xs text-neutral-400 mt-2"><strong class="text-blue-400">CêÂ³mo verificar:</strong> el <code>cat</code> muestra las siete secciones y nada mêÂ¡s. Cambia <code>&lt;seu-projeto&gt;</code> por la carpeta real. Si tu proyecto ya tiene <code>handoffs/latest.md</code>, no lo sobrescribas: compara los têÂ­tulos de las secciones y agrega las que falten.</p>
             </div>
 
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-6-t2-p2">La plantilla sola no enseÃ±a mucho. Lo que enseÃ±a es ver el archivo <strong>llenado de verdad</strong>. Abajo estÃ¡ el <code>handoffs/latest.md</code> real del kit, escrito al final de la sesiÃ³n del 13 de septiembre de 2026 â€” la misma sesiÃ³n cuyo readback estudiaste en el mÃ³dulo anterior. FÃ­jate en lo que hace y en lo que no hace: ninguna frase sobre cÃ³mo fue la sesiÃ³n, todas las secciones presentes, dos checks marcados como no ejecutados y una prÃ³xima acciÃ³n que es literalmente un comando para copiar y pegar.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-6-t2-p2">La plantilla sola no enseêÂ±a mucho. Lo que enseêÂ±a es ver el archivo <strong>llenado de verdad</strong>. Abajo estêÂ¡ el <code>handoffs/latest.md</code> real del kit, escrito al final de la sesiêÂ³n del 13 de septiembre de 2026 ê¢â¬â la misma sesiêÂ³n cuyo readback estudiaste en el mêÂ³dulo anterior. FêÂ­jate en lo que hace y en lo que no hace: ninguna frase sobre cêÂ³mo fue la sesiêÂ³n, todas las secciones presentes, dos checks marcados como no ejecutados y una prêÂ³xima acciêÂ³n que es literalmente un comando para copiar y pegar.</p>
 
             <div class="bg-dark-800 rounded-xl border border-dark-600 p-5 mb-6">
               <p class="text-xs text-neutral-400 mb-2"><strong class="text-blue-400">Archivo real:</strong> <code>handoffs/latest.md</code> del kit (fragmento, con las secciones en el orden de la plantilla).</p>
-<pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto"><code># Handoff â€” 2026-09-13
+<pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto"><code># Handoff ê¢â¬â 2026-09-13
 ## Projeto e escopo
-agente-claude-codex: kit de migraÃ§Ã£o / workspace agnÃ³stico. Escopo desta
-sessÃ£o: criar o repo, plano, prompts, scripts, template e primeira evidÃªncia.
+agente-claude-codex: kit de migraêÂ§êÂ£o / workspace agnêÂ³stico. Escopo desta
+sessêÂ£o: criar o repo, plano, prompts, scripts, template e primeira evidêÂªncia.
 ## Objetivo atual
 Ver tasks/current.md: validar piloto (session-handoff no Codex + readback
 nos dois runtimes).
@@ -395,94 +395,94 @@ Nada em ~/.claude ou ~/.codex alterado.
 PLANO.md, README.md, AGENTS.md, CLAUDE.md, prompts/*, scripts/*, template/*,
 context/*, tasks/current.md, .gitignore, este arquivo.
 ## Checks rodados e resultado
-- scripts/audit.sh â€” passou (89 skills sÃ³ no Claude).
-- template/scripts/check.sh â€” passou.
-- scripts/readback-test.sh . codex â€” passou na 2Âª rodada.
-- scripts/sync-skills.sh â€” nÃ£o rodado (aguarda escolha do piloto).
-- CÃ³pia isolada + check.sh â€” nÃ£o rodado.
+- scripts/audit.sh ê¢â¬â passou (89 skills sêÂ³ no Claude).
+- template/scripts/check.sh ê¢â¬â passou.
+- scripts/readback-test.sh . codex ê¢â¬â passou na 2êÂª rodada.
+- scripts/sync-skills.sh ê¢â¬â nêÂ£o rodado (aguarda escolha do piloto).
+- CêÂ³pia isolada + check.sh ê¢â¬â nêÂ£o rodado.
 ## Perguntas abertas
-- Qual projeto real Ã© o piloto? (default: este repo)
+- Qual projeto real êÂ© o piloto? (default: este repo)
 - Publicar em linnoff88-dev/agente-claude-codex?
-## PrÃ³xima aÃ§Ã£o exata
+## PrêÂ³xima aêÂ§êÂ£o exata
 `scripts/sync-skills.sh import session-handoff &amp;&amp; scripts/sync-skills.sh build`,
 depois `install session-handoff --codex` e `drift`.</code></pre>
-              <p class="text-xs text-neutral-400 mt-2"><strong class="text-blue-400">CÃ³mo verificar el tuyo:</strong> lee solo la Ãºltima secciÃ³n y pregÃºntate "Â¿podrÃ­a ejecutar esto ahora, sin abrir nada mÃ¡s?". Si la respuesta es no, la secciÃ³n estÃ¡ escrita como intenciÃ³n ("continuar la migraciÃ³n") y no como acciÃ³n ("ejecutar tal comando en tal carpeta").</p>
+              <p class="text-xs text-neutral-400 mt-2"><strong class="text-blue-400">CêÂ³mo verificar el tuyo:</strong> lee solo la êÂºltima secciêÂ³n y pregêÂºntate "êÂ¿podrêÂ­a ejecutar esto ahora, sin abrir nada mêÂ¡s?". Si la respuesta es no, la secciêÂ³n estêÂ¡ escrita como intenciêÂ³n ("continuar la migraciêÂ³n") y no como acciêÂ³n ("ejecutar tal comando en tal carpeta").</p>
             </div>
 
             <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Consejo prÃ¡ctico: por quÃ© el archivo se llama <code>latest</code></h3>
-<p class="text-sm text-neutral-300">El nombre fijo es lo que vuelve automatizable el prime. Puedes guardar un historial fechado al lado (<code>handoffs/2026-09-13.md</code>), pero <code>latest.md</code> tiene que apuntar siempre al mÃ¡s reciente, porque ese es el nombre que entra en el prompt de prime, en los scripts y en el <code>AGENTS.md</code>. Un nombre variable obliga al agente a adivinar quÃ© archivo leer, y adivinar es justamente lo que el nÃºcleo portÃ¡til existe para eliminar.</p>
+              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Consejo prêÂ¡ctico: por quêÂ© el archivo se llama <code>latest</code></h3>
+<p class="text-sm text-neutral-300">El nombre fijo es lo que vuelve automatizable el prime. Puedes guardar un historial fechado al lado (<code>handoffs/2026-09-13.md</code>), pero <code>latest.md</code> tiene que apuntar siempre al mêÂ¡s reciente, porque ese es el nombre que entra en el prompt de prime, en los scripts y en el <code>AGENTS.md</code>. Un nombre variable obliga al agente a adivinar quêÂ© archivo leer, y adivinar es justamente lo que el nêÂºcleo portêÂ¡til existe para eliminar.</p>
             </div>
 
             <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">Conceptos clave</h3>
             <div class="grid sm:grid-cols-2 gap-3 mb-6">
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Siete secciones fijas</span><p class="text-sm text-neutral-400 mt-1">Alcance, objetivo, estado aceptado, archivos, checks, preguntas, prÃ³xima acciÃ³n.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Estructura estable</span><p class="text-sm text-neutral-400 mt-1">Una secciÃ³n vacÃ­a se vuelve "ninguna"; nunca se borra una secciÃ³n.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">latest.md</span><p class="text-sm text-neutral-400 mt-1">Nombre fijo, contenido mÃ¡s reciente. Es lo que busca el prime.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">PrÃ³xima acciÃ³n exacta</span><p class="text-sm text-neutral-400 mt-1">Un comando para pegar, no una intenciÃ³n. Es la secciÃ³n que mÃ¡s tiempo ahorra.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Siete secciones fijas</span><p class="text-sm text-neutral-400 mt-1">Alcance, objetivo, estado aceptado, archivos, checks, preguntas, prêÂ³xima acciêÂ³n.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Estructura estable</span><p class="text-sm text-neutral-400 mt-1">Una secciêÂ³n vacêÂ­a se vuelve "ninguna"; nunca se borra una secciêÂ³n.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">latest.md</span><p class="text-sm text-neutral-400 mt-1">Nombre fijo, contenido mêÂ¡s reciente. Es lo que busca el prime.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">PrêÂ³xima acciêÂ³n exacta</span><p class="text-sm text-neutral-400 mt-1">Un comando para pegar, no una intenciêÂ³n. Es la secciêÂ³n que mêÂ¡s tiempo ahorra.</p></div>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span><span class="ARCKHÉ-label-done">LeÃ­do âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do ê¢Åâ</span>
               </button>
             </div>
           </section>
 
-          <!-- TÃ“PICO 3 -->
-          <section id="topico-3" data-ARCKHÉ-topic="modulo-2-6#topico-3" class="mb-16">
+          <!-- TêâPICO 3 -->
+          <section id="topico-3" data-ARCKHê-topic="modulo-2-6#topico-3" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">3</span>
-              <h2 class="text-2xl font-bold">ðŸš€ Prime: la nueva sesiÃ³n lee antes de actuar</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸Å¡â¬ Prime: la nueva sesiêÂ³n lee antes de actuar</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-6-t3-p1">Escribir el handoff es la mitad del ciclo. La otra mitad es asegurarse de que alguien lo <strong class="text-blue-400">lea</strong>. Un agente nuevo, librado a su suerte, empieza a actuar: abre archivos al azar, deduce el objetivo por el README, propone una refactorizaciÃ³n que nadie pidiÃ³. El prime invierte el orden: primero leer, luego hablar y solo entonces actuar. Es un cambio de una frase en tu primer prompt del dÃ­a, y es la diferencia entre retomar el trabajo y empezarlo de nuevo.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-6-t3-p1">Escribir el handoff es la mitad del ciclo. La otra mitad es asegurarse de que alguien lo <strong class="text-blue-400">lea</strong>. Un agente nuevo, librado a su suerte, empieza a actuar: abre archivos al azar, deduce el objetivo por el README, propone una refactorizaciêÂ³n que nadie pidiêÂ³. El prime invierte el orden: primero leer, luego hablar y solo entonces actuar. Es un cambio de una frase en tu primer prompt del dêÂ­a, y es la diferencia entre retomar el trabajo y empezarlo de nuevo.</p>
 
             <div class="bg-dark-800 rounded-xl border border-dark-600 p-5 mb-6">
-              <p class="text-xs text-neutral-400 mb-2"><strong class="text-blue-400">Objetivo:</strong> abrir el dÃ­a en cualquier runtime sin que el agente salga a ejecutar cosas. Pega este texto como primer mensaje de la sesiÃ³n, dentro de la carpeta del proyecto.</p>
-<pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto"><code>Lee handoffs/latest.md y tasks/current.md antes de actuar y dime la prÃ³xima
-acciÃ³n exacta, citando el archivo.</code></pre>
-              <p class="text-xs text-neutral-400 mt-2"><strong class="text-blue-400">CÃ³mo verificar:</strong> la respuesta es corta, nombra los dos archivos y devuelve una acciÃ³n, no un plan. Si el agente responde con una propuesta de refactorizaciÃ³n, o si no cita ningÃºn archivo, no leyÃ³; y lo primero que hay que investigar es el orden de lectura del <code>AGENTS.md</code>, no el prompt.</p>
+              <p class="text-xs text-neutral-400 mb-2"><strong class="text-blue-400">Objetivo:</strong> abrir el dêÂ­a en cualquier runtime sin que el agente salga a ejecutar cosas. Pega este texto como primer mensaje de la sesiêÂ³n, dentro de la carpeta del proyecto.</p>
+<pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto"><code>Lee handoffs/latest.md y tasks/current.md antes de actuar y dime la prêÂ³xima
+acciêÂ³n exacta, citando el archivo.</code></pre>
+              <p class="text-xs text-neutral-400 mt-2"><strong class="text-blue-400">CêÂ³mo verificar:</strong> la respuesta es corta, nombra los dos archivos y devuelve una acciêÂ³n, no un plan. Si el agente responde con una propuesta de refactorizaciêÂ³n, o si no cita ningêÂºn archivo, no leyêÂ³; y lo primero que hay que investigar es el orden de lectura del <code>AGENTS.md</code>, no el prompt.</p>
             </div>
 
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-6-t3-p2">FÃ­jate en cada parte de la frase, porque cada una estÃ¡ ahÃ­ por una razÃ³n. <strong>"Lee â€¦ antes de actuar"</strong> bloquea la ediciÃ³n prematura. <strong>"la prÃ³xima acciÃ³n exacta"</strong> pide una sola cosa, ejecutable, y no un guion de diez pasos. <strong>"citando el archivo"</strong> es el mismo truco del readback: obliga al agente a mostrar la fuente, lo que hace visible la mentira. Dos archivos, una acciÃ³n, una cita: ese es el prime completo.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-6-t3-p2">FêÂ­jate en cada parte de la frase, porque cada una estêÂ¡ ahêÂ­ por una razêÂ³n. <strong>"Lee ê¢â¬Â¦ antes de actuar"</strong> bloquea la ediciêÂ³n prematura. <strong>"la prêÂ³xima acciêÂ³n exacta"</strong> pide una sola cosa, ejecutable, y no un guion de diez pasos. <strong>"citando el archivo"</strong> es el mismo truco del readback: obliga al agente a mostrar la fuente, lo que hace visible la mentira. Dos archivos, una acciêÂ³n, una cita: ese es el prime completo.</p>
 
             <div class="space-y-4 mb-6">
-              <div class="flex items-start space-x-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">1</span></div><div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Abres la sesiÃ³n en la carpeta del proyecto</h4><p class="text-sm text-neutral-400">Sin eso, el agente lee los archivos de otro lugar, o de ninguno. La carpeta es el alcance.</p></div></div>
-              <div class="flex items-start space-x-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">2</span></div><div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Pegas el prompt de prime</h4><p class="text-sm text-neutral-400">Una frase. El agente lee <code>handoffs/latest.md</code> y <code>tasks/current.md</code> y todavÃ­a no se modifica nada.</p></div></div>
-              <div class="flex items-start space-x-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">3</span></div><div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Te devuelve la prÃ³xima acciÃ³n, citando la fuente</h4><p class="text-sm text-neutral-400">Lo comparas con lo que recuerdas. Si coincide, sigues. Si no coincide, el handoff estÃ¡ desactualizado: corrige el archivo antes de trabajar.</p></div></div>
-              <div class="flex items-start space-x-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">4</span></div><div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Solo entonces autorizas la ejecuciÃ³n</h4><p class="text-sm text-neutral-400">El trabajo del dÃ­a empieza con el contexto cargado y alineado, no con una suposiciÃ³n.</p></div></div>
-              <div class="flex items-start space-x-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">5</span></div><div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Al final del dÃ­a, el handoff cierra el ciclo</h4><p class="text-sm text-neutral-400">La sesiÃ³n reescribe <code>handoffs/latest.md</code> y la rueda vuelve al comienzo, con el estado actualizado.</p></div></div>
+              <div class="flex items-start space-x-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">1</span></div><div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Abres la sesiêÂ³n en la carpeta del proyecto</h4><p class="text-sm text-neutral-400">Sin eso, el agente lee los archivos de otro lugar, o de ninguno. La carpeta es el alcance.</p></div></div>
+              <div class="flex items-start space-x-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">2</span></div><div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Pegas el prompt de prime</h4><p class="text-sm text-neutral-400">Una frase. El agente lee <code>handoffs/latest.md</code> y <code>tasks/current.md</code> y todavêÂ­a no se modifica nada.</p></div></div>
+              <div class="flex items-start space-x-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">3</span></div><div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Te devuelve la prêÂ³xima acciêÂ³n, citando la fuente</h4><p class="text-sm text-neutral-400">Lo comparas con lo que recuerdas. Si coincide, sigues. Si no coincide, el handoff estêÂ¡ desactualizado: corrige el archivo antes de trabajar.</p></div></div>
+              <div class="flex items-start space-x-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">4</span></div><div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Solo entonces autorizas la ejecuciêÂ³n</h4><p class="text-sm text-neutral-400">El trabajo del dêÂ­a empieza con el contexto cargado y alineado, no con una suposiciêÂ³n.</p></div></div>
+              <div class="flex items-start space-x-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">5</span></div><div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Al final del dêÂ­a, el handoff cierra el ciclo</h4><p class="text-sm text-neutral-400">La sesiêÂ³n reescribe <code>handoffs/latest.md</code> y la rueda vuelve al comienzo, con el estado actualizado.</p></div></div>
             </div>
 
             <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ðŸ“‹</span> Prime y readback no son lo mismo</h3>
-              <p class="text-neutral-300 text-sm">El <strong>readback</strong> es una prueba: lo ejecutas de vez en cuando, con cinco preguntas, para demostrar que el nÃºcleo funciona, y no dejas que el agente edite nada. El <strong>prime</strong> es rutina: lo ejecutas todos los dÃ­as, con una pregunta, para cargar el contexto y empezar a trabajar. El mismo principio (leer los archivos y citar la fuente) en dos dosis diferentes.</p>
+              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸ââ¹</span> Prime y readback no son lo mismo</h3>
+              <p class="text-neutral-300 text-sm">El <strong>readback</strong> es una prueba: lo ejecutas de vez en cuando, con cinco preguntas, para demostrar que el nêÂºcleo funciona, y no dejas que el agente edite nada. El <strong>prime</strong> es rutina: lo ejecutas todos los dêÂ­as, con una pregunta, para cargar el contexto y empezar a trabajar. El mismo principio (leer los archivos y citar la fuente) en dos dosis diferentes.</p>
             </div>
 
             <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">Conceptos clave</h3>
             <div class="grid sm:grid-cols-2 gap-3 mb-6">
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Prime</span><p class="text-sm text-neutral-400 mt-1">Cargar el contexto desde el archivo al arrancar la sesiÃ³n, antes de cualquier acciÃ³n.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Antes de actuar</span><p class="text-sm text-neutral-400 mt-1">Frena la ediciÃ³n prematura, que es el error mÃ¡s comÃºn de una sesiÃ³n nueva.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Una acciÃ³n, no un plan</span><p class="text-sm text-neutral-400 mt-1">Pedir "la prÃ³xima acciÃ³n exacta" evita guiones especulativos.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Divergencia = seÃ±al</span><p class="text-sm text-neutral-400 mt-1">Si la respuesta no coincide con tu memoria, el handoff envejeciÃ³. Corrige el archivo.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Prime</span><p class="text-sm text-neutral-400 mt-1">Cargar el contexto desde el archivo al arrancar la sesiêÂ³n, antes de cualquier acciêÂ³n.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Antes de actuar</span><p class="text-sm text-neutral-400 mt-1">Frena la ediciêÂ³n prematura, que es el error mêÂ¡s comêÂºn de una sesiêÂ³n nueva.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Una acciêÂ³n, no un plan</span><p class="text-sm text-neutral-400 mt-1">Pedir "la prêÂ³xima acciêÂ³n exacta" evita guiones especulativos.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Divergencia = seêÂ±al</span><p class="text-sm text-neutral-400 mt-1">Si la respuesta no coincide con tu memoria, el handoff envejeciêÂ³. Corrige el archivo.</p></div>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span><span class="ARCKHÉ-label-done">LeÃ­do âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do ê¢Åâ</span>
               </button>
             </div>
           </section>
 
-          <!-- TÃ“PICO 4 -->
-          <section id="topico-4" data-ARCKHÉ-topic="modulo-2-6#topico-4" class="mb-16">
+          <!-- TêâPICO 4 -->
+          <section id="topico-4" data-ARCKHê-topic="modulo-2-6#topico-4" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">4</span>
-              <h2 class="text-2xl font-bold">ðŸ”€ Cross-runtime: Claude escribe, Codex retoma</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸ââ¬ Cross-runtime: Claude escribe, Codex retoma</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-6-t4-p1">AquÃ­ el ciclo diario cumple la promesa de todo el curso. Como el handoff es un archivo Markdown en la carpeta del proyecto, y no un estado interno de un runtime, <strong class="text-blue-400">quien escribe y quien lee no tienen que ser el mismo programa</strong>. Cierras la tarde en Claude, abres la noche en Codex y el trabajo continÃºa. O al revÃ©s. El archivo es el punto de encuentro; los ejecutores se turnan a su alrededor.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-6-t4-p1">AquêÂ­ el ciclo diario cumple la promesa de todo el curso. Como el handoff es un archivo Markdown en la carpeta del proyecto, y no un estado interno de un runtime, <strong class="text-blue-400">quien escribe y quien lee no tienen que ser el mismo programa</strong>. Cierras la tarde en Claude, abres la noche en Codex y el trabajo continêÂºa. O al revêÂ©s. El archivo es el punto de encuentro; los ejecutores se turnan a su alrededor.</p>
 
             <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
               <svg viewBox="0 0 1000 260" class="w-full h-auto" role="img" aria-label="Diagrama cross-runtime: Claude Code escribe el archivo handoffs/latest.md en el centro y Codex CLI lee el mismo archivo; las flechas funcionan en ambos sentidos, y el historial JSONL de cada runtime queda aislado del otro">
@@ -500,14 +500,14 @@ acciÃ³n exacta, citando el archivo.</code></pre>
                   <text x="155" y="122" text-anchor="middle" fill="#bfdbfe" font-size="12">claude -p "..."</text>
                   <rect x="40" y="176" width="230" height="46" rx="11" fill="#1a1410" stroke="#9ca3af" stroke-width="1.6" stroke-dasharray="6 6"/>
                   <text x="155" y="196" text-anchor="middle" fill="#d1d5db" font-size="12" font-weight="600">~/.claude/projects/*.jsonl</text>
-                  <text x="155" y="213" text-anchor="middle" fill="#9ca3af" font-size="11">historial privado Â· 6.859 archivos</text>
+                  <text x="155" y="213" text-anchor="middle" fill="#9ca3af" font-size="11">historial privado êÂ· 6.859 archivos</text>
 
                   <rect x="730" y="70" width="230" height="76" rx="13" fill="#0e1b26" stroke="#38bdf8" stroke-width="2.2"/>
                   <text x="845" y="100" text-anchor="middle" fill="#38bdf8" font-size="15" font-weight="600">Codex CLI</text>
                   <text x="845" y="122" text-anchor="middle" fill="#bfe6ff" font-size="12">codex exec "..."</text>
                   <rect x="730" y="176" width="230" height="46" rx="11" fill="#1a1410" stroke="#9ca3af" stroke-width="1.6" stroke-dasharray="6 6"/>
                   <text x="845" y="196" text-anchor="middle" fill="#d1d5db" font-size="12" font-weight="600">~/.codex/sessions/*.jsonl</text>
-                  <text x="845" y="213" text-anchor="middle" fill="#9ca3af" font-size="11">historial privado Â· 209 archivos</text>
+                  <text x="845" y="213" text-anchor="middle" fill="#9ca3af" font-size="11">historial privado êÂ· 209 archivos</text>
 
                   <g filter="url(#m26b-glow)"><rect x="370" y="62" width="260" height="92" rx="16" fill="#0e1622" stroke="url(#m26b-grad)" stroke-width="2.8"/></g>
                   <text x="500" y="92" text-anchor="middle" fill="#60a5fa" font-size="15" font-weight="600">handoffs/latest.md</text>
@@ -526,181 +526,181 @@ acciÃ³n exacta, citando el archivo.</code></pre>
                   <path d="M280,199 L720,199" stroke-dasharray="5 7" fill="none" opacity="0.4"/>
                   <path d="M486,186 L514,212" /><path d="M514,186 L486,212" />
                 </g>
-                <text x="500" y="234" text-anchor="middle" fill="#fecaca" font-family="Inter,sans-serif" font-size="12" font-weight="600">ningÃºn runtime lee el historial del otro</text>
+                <text x="500" y="234" text-anchor="middle" fill="#fecaca" font-family="Inter,sans-serif" font-size="12" font-weight="600">ningêÂºn runtime lee el historial del otro</text>
               </svg>
-              <p class="text-xs text-neutral-400 mt-1 px-1">Las flechas <span class="text-blue-400">azules</span> y <span class="text-sky-400">cian</span> convergen en el mismo archivo: <code>handoffs/latest.md</code> es lo Ãºnico compartido. Abajo, el camino cortado muestra lo que <strong>no</strong> cruza: los historiales JSONL de cada runtime son islas, y por eso existe el Markdown.</p>
+              <p class="text-xs text-neutral-400 mt-1 px-1">Las flechas <span class="text-blue-400">azules</span> y <span class="text-sky-400">cian</span> convergen en el mismo archivo: <code>handoffs/latest.md</code> es lo êÂºnico compartido. Abajo, el camino cortado muestra lo que <strong>no</strong> cruza: los historiales JSONL de cada runtime son islas, y por eso existe el Markdown.</p>
            </div>
 
             <div class="bg-dark-800 rounded-xl border border-dark-600 p-5 mb-6">
-              <p class="text-xs text-neutral-400 mb-2"><strong class="text-blue-400">Objetivo:</strong> comprobar el relevo en la prÃ¡ctica: hacer prime a Claude y a Codex con el mismo handoff y comparar las respuestas.</p>
+              <p class="text-xs text-neutral-400 mb-2"><strong class="text-blue-400">Objetivo:</strong> comprobar el relevo en la prêÂ¡ctica: hacer prime a Claude y a Codex con el mismo handoff y comparar las respuestas.</p>
 <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto"><code>cd ~/projetos/&lt;tu-proyecto&gt;
 
 claude -p "Lee handoffs/latest.md y tasks/current.md antes de actuar y dime \
-la prÃ³xima acciÃ³n exacta, citando el archivo."
+la prêÂ³xima acciêÂ³n exacta, citando el archivo."
 
 codex exec --skip-git-repo-check "Lee handoffs/latest.md y tasks/current.md \
-antes de actuar y dime la prÃ³xima acciÃ³n exacta, citando el archivo."</code></pre>
-              <p class="text-xs text-neutral-400 mt-2"><strong class="text-blue-400">CÃ³mo verificar:</strong> las dos respuestas seÃ±alan la <em>misma</em> prÃ³xima acciÃ³n y citan los <em>mismos</em> archivos. Las diferencias de estilo son normales y esperables; una diferencia de contenido significa que el handoff es ambiguo, y la correcciÃ³n va en el archivo, no en el prompt. El <code>--skip-git-repo-check</code> evita que Codex se niegue a ejecutarse cuando la carpeta no es un repositorio git.</p>
+antes de actuar y dime la prêÂ³xima acciêÂ³n exacta, citando el archivo."</code></pre>
+              <p class="text-xs text-neutral-400 mt-2"><strong class="text-blue-400">CêÂ³mo verificar:</strong> las dos respuestas seêÂ±alan la <em>misma</em> prêÂ³xima acciêÂ³n y citan los <em>mismos</em> archivos. Las diferencias de estilo son normales y esperables; una diferencia de contenido significa que el handoff es ambiguo, y la correcciêÂ³n va en el archivo, no en el prompt. El <code>--skip-git-repo-check</code> evita que Codex se niegue a ejecutarse cuando la carpeta no es un repositorio git.</p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
               <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-                <h4 class="font-bold text-emerald-400 mb-4">âœ“ Cruza entre runtimes</h4>
+                <h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ Cruza entre runtimes</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span><code>handoffs/latest.md</code>: texto plano, legible por cualquier agente.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span><code>tasks/current.md</code> y <code>context/decisions/</code>: el mismo principio.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span><code>AGENTS.md</code>, que ambos runtimes tratan como instrucciÃ³n del proyecto.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>El prompt de prime, que es una frase y no depende de un comando integrado.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span><code>handoffs/latest.md</code>: texto plano, legible por cualquier agente.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span><code>tasks/current.md</code> y <code>context/decisions/</code>: el mismo principio.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span><code>AGENTS.md</code>, que ambos runtimes tratan como instrucciêÂ³n del proyecto.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>El prompt de prime, que es una frase y no depende de un comando integrado.</span></li>
                 </ul>
               </div>
               <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-                <h4 class="font-bold text-red-400 mb-4">âœ— No cruza</h4>
+                <h4 class="font-bold text-red-400 mb-4">ê¢Åâ No cruza</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>El historial JSONL de cada runtime, que vive en la home y es ilegible para el otro.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>El comando <code>/handoff</code> en sÃ­: el gesto cambia, el archivo producido es el mismo.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Memoria de sesiÃ³n, contexto cargado, "lo que acordamos ayer".</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Estado de las herramientas del harness (procesos en segundo plano, servidores abiertos).</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>El historial JSONL de cada runtime, que vive en la home y es ilegible para el otro.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>El comando <code>/handoff</code> en sêÂ­: el gesto cambia, el archivo producido es el mismo.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Memoria de sesiêÂ³n, contexto cargado, "lo que acordamos ayer".</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Estado de las herramientas del harness (procesos en segundo plano, servidores abiertos).</span></li>
                 </ul>
               </div>
             </div>
 
             <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">Conceptos clave</h3>
             <div class="grid sm:grid-cols-2 gap-3 mb-6">
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Cross-runtime</span><p class="text-sm text-neutral-400 mt-1">Uno escribe, el otro retoma, en ambos sentidos, a travÃ©s del mismo archivo.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Cross-runtime</span><p class="text-sm text-neutral-400 mt-1">Uno escribe, el otro retoma, en ambos sentidos, a travêÂ©s del mismo archivo.</p></div>
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Punto de encuentro</span><p class="text-sm text-neutral-400 mt-1">El Markdown del proyecto, no el runtime ni la cuenta.</p></div>
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">--skip-git-repo-check</span><p class="text-sm text-neutral-400 mt-1">Permite que <code>codex exec</code> se ejecute en una carpeta que no es repositorio git.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Divergencia de contenido</span><p class="text-sm text-neutral-400 mt-1">SÃ­ntoma de un handoff ambiguo. Se corrige el archivo, no el agente.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Divergencia de contenido</span><p class="text-sm text-neutral-400 mt-1">SêÂ­ntoma de un handoff ambiguo. Se corrige el archivo, no el agente.</p></div>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span><span class="ARCKHÉ-label-done">LeÃ­do âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do ê¢Åâ</span>
               </button>
             </div>
           </section>
 
-          <!-- TÃ“PICO 5 -->
-          <section id="topico-5" data-ARCKHÉ-topic="modulo-2-6#topico-5" class="mb-16">
+          <!-- TêâPICO 5 -->
+          <section id="topico-5" data-ARCKHê-topic="modulo-2-6#topico-5" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">5</span>
-              <h2 class="text-2xl font-bold">ðŸ—ƒï¸ Las sesiones JSONL son historial, no fuente</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸âÆê¯Â¸Â Las sesiones JSONL son historial, no fuente</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-6-t5-p1">Ambos runtimes guardan todo lo que ocurre en una sesiÃ³n en archivos <strong class="text-blue-400">JSONL</strong> (una lÃ­nea JSON por evento) dentro de tu home. Es un registro fiel y completo, y justamente por eso <strong>no</strong> sirve como memoria de trabajo: lo guarda todo, incluso lo que saliÃ³ mal, lo que se descartÃ³ y aquello en lo que cambiaste de opiniÃ³n tres veces. Un handoff de veinte lÃ­neas curadas vale mÃ¡s que trescientos megabytes de transcripciÃ³n fiel.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-6-t5-p1">Ambos runtimes guardan todo lo que ocurre en una sesiêÂ³n en archivos <strong class="text-blue-400">JSONL</strong> (una lêÂ­nea JSON por evento) dentro de tu home. Es un registro fiel y completo, y justamente por eso <strong>no</strong> sirve como memoria de trabajo: lo guarda todo, incluso lo que saliêÂ³ mal, lo que se descartêÂ³ y aquello en lo que cambiaste de opiniêÂ³n tres veces. Un handoff de veinte lêÂ­neas curadas vale mêÂ¡s que trescientos megabytes de transcripciêÂ³n fiel.</p>
 
             <div class="bg-dark-800 rounded-xl border border-dark-600 p-5 mb-6">
-              <p class="text-xs text-neutral-400 mb-2"><strong class="text-blue-400">Objetivo:</strong> ver con tus propios ojos el tamaÃ±o del historial bruto en tu mÃ¡quina, y dÃ³nde vive en cada runtime.</p>
+              <p class="text-xs text-neutral-400 mb-2"><strong class="text-blue-400">Objetivo:</strong> ver con tus propios ojos el tamaêÂ±o del historial bruto en tu mêÂ¡quina, y dêÂ³nde vive en cada runtime.</p>
 <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto"><code>find ~/.claude/projects -name '*.jsonl' | wc -l
 du -sh ~/.claude/projects
 
 find ~/.codex/sessions -name '*.jsonl' | wc -l
 du -sh ~/.codex/sessions
 
-# en esta mÃ¡quina, el 14/09/2026:
-#   Claude: 6.859 archivos .jsonl Â· 2,3 GB
-#   Codex:    209 archivos .jsonl Â· 601 MB</code></pre>
-              <p class="text-xs text-neutral-400 mt-2"><strong class="text-blue-400">CÃ³mo verificar:</strong> los nÃºmeros de tu mÃ¡quina serÃ¡n otros, y no importa cuÃ¡les sean: lo que importa es notar que son <em>dos</em> acervos, en carpetas distintas, y que ningÃºn runtime lee el del otro. Si la ruta no existe, el runtime no estÃ¡ instalado o guarda en otro lugar; ninguno de los dos casos cambia la conclusiÃ³n.</p>
+# en esta mêÂ¡quina, el 14/09/2026:
+#   Claude: 6.859 archivos .jsonl êÂ· 2,3 GB
+#   Codex:    209 archivos .jsonl êÂ· 601 MB</code></pre>
+              <p class="text-xs text-neutral-400 mt-2"><strong class="text-blue-400">CêÂ³mo verificar:</strong> los nêÂºmeros de tu mêÂ¡quina serêÂ¡n otros, y no importa cuêÂ¡les sean: lo que importa es notar que son <em>dos</em> acervos, en carpetas distintas, y que ningêÂºn runtime lee el del otro. Si la ruta no existe, el runtime no estêÂ¡ instalado o guarda en otro lugar; ninguno de los dos casos cambia la conclusiêÂ³n.</p>
             </div>
 
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-6-t5-p2">Es tentador pensar en herramientas que lean ese historial y reconstruyan el contexto automÃ¡ticamente. Existen, y son Ãºtiles para auditorÃ­a y para anÃ¡lisis de comportamiento. Pero fÃ­jate en lo que pasa cuando dependes de ellas: el contexto del proyecto pasa a vivir en un formato propietario, dentro de la home de una cuenta, atado a un runtime. Es exactamente la dependencia que todo el curso estÃ¡ desmontando. El JSONL es la caja negra del vuelo; el handoff es el plan de vuelo del siguiente.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-6-t5-p2">Es tentador pensar en herramientas que lean ese historial y reconstruyan el contexto automêÂ¡ticamente. Existen, y son êÂºtiles para auditorêÂ­a y para anêÂ¡lisis de comportamiento. Pero fêÂ­jate en lo que pasa cuando dependes de ellas: el contexto del proyecto pasa a vivir en un formato propietario, dentro de la home de una cuenta, atado a un runtime. Es exactamente la dependencia que todo el curso estêÂ¡ desmontando. El JSONL es la caja negra del vuelo; el handoff es el plan de vuelo del siguiente.</p>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
               <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-                <h4 class="font-bold text-emerald-400 mb-4">âœ“ Para quÃ© sirve el JSONL</h4>
+                <h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ Para quêÂ© sirve el JSONL</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Auditar lo que realmente ocurriÃ³ cuando algo saliÃ³ muy mal.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Recuperar un fragmento especÃ­fico que olvidaste registrar en el handoff.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Analizar patrones de comportamiento del modelo a lo largo de muchas sesiones.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Prueba forense de que un check se ejecutÃ³ en una fecha.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Auditar lo que realmente ocurriêÂ³ cuando algo saliêÂ³ muy mal.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Recuperar un fragmento especêÂ­fico que olvidaste registrar en el handoff.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Analizar patrones de comportamiento del modelo a lo largo de muchas sesiones.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Prueba forense de que un check se ejecutêÂ³ en una fecha.</span></li>
                 </ul>
               </div>
               <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-                <h4 class="font-bold text-red-400 mb-4">âœ— Para quÃ© no sirve</h4>
+                <h4 class="font-bold text-red-400 mb-4">ê¢Åâ Para quêÂ© no sirve</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Ser la fuente de verdad del proyecto: vive en la home, no en la carpeta del trabajo.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Pasar contexto entre runtimes: el formato y la ruta son propios de cada uno.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Ser leÃ­do por un humano: gigabytes de eventos, sin curadurÃ­a.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Entrar en el git del proyecto: tiene ruido, tamaÃ±o y, a veces, secretos.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Ser la fuente de verdad del proyecto: vive en la home, no en la carpeta del trabajo.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Pasar contexto entre runtimes: el formato y la ruta son propios de cada uno.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Ser leêÂ­do por un humano: gigabytes de eventos, sin curadurêÂ­a.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Entrar en el git del proyecto: tiene ruido, tamaêÂ±o y, a veces, secretos.</span></li>
                 </ul>
               </div>
             </div>
 
             <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-              <p class="text-sm text-neutral-300"><strong class="text-primary">FÃ­jate:</strong> la diferencia entre 6.859 y 209 archivos no dice que un runtime sea mejor. Dice que el acervo de historial crece con el uso y es totalmente local a cada herramienta. Quien apostÃ³ la memoria del trabajo a ese acervo queda atado al runtime que lo produjo, y empieza de cero al cambiar de herramienta, de mÃ¡quina o de cuenta.</p>
+              <p class="text-sm text-neutral-300"><strong class="text-primary">FêÂ­jate:</strong> la diferencia entre 6.859 y 209 archivos no dice que un runtime sea mejor. Dice que el acervo de historial crece con el uso y es totalmente local a cada herramienta. Quien apostêÂ³ la memoria del trabajo a ese acervo queda atado al runtime que lo produjo, y empieza de cero al cambiar de herramienta, de mêÂ¡quina o de cuenta.</p>
             </div>
 
             <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">Conceptos clave</h3>
             <div class="grid sm:grid-cols-2 gap-3 mb-6">
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">JSONL</span><p class="text-sm text-neutral-400 mt-1">Una lÃ­nea JSON por evento. Log de mÃ¡quina, fiel y voluminoso.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Historial â‰  fuente</span><p class="text-sm text-neutral-400 mt-1">Registro de lo que pasÃ³, no declaraciÃ³n de lo que vale ahora.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">JSONL</span><p class="text-sm text-neutral-400 mt-1">Una lêÂ­nea JSON por evento. Log de mêÂ¡quina, fiel y voluminoso.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Historial ê¢â°Â  fuente</span><p class="text-sm text-neutral-400 mt-1">Registro de lo que pasêÂ³, no declaraciêÂ³n de lo que vale ahora.</p></div>
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Home vs proyecto</span><p class="text-sm text-neutral-400 mt-1">Lo que vive en la home no viaja con el repositorio.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">CuradurÃ­a</span><p class="text-sm text-neutral-400 mt-1">Veinte lÃ­neas elegidas valen mÃ¡s que gigabytes de transcripciÃ³n.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">CuradurêÂ­a</span><p class="text-sm text-neutral-400 mt-1">Veinte lêÂ­neas elegidas valen mêÂ¡s que gigabytes de transcripciêÂ³n.</p></div>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span><span class="ARCKHÉ-label-done">LeÃ­do âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do ê¢Åâ</span>
               </button>
             </div>
          </section>
 
-          <!-- TÃ“PICO 6 -->
-          <section id="topico-6" data-ARCKHÉ-topic="modulo-2-6#topico-6" class="mb-16">
+          <!-- TêâPICO 6 -->
+          <section id="topico-6" data-ARCKHê-topic="modulo-2-6#topico-6" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">6</span>
-              <h2 class="text-2xl font-bold">ðŸ… Regla de oro: handoff antes de cerrar, siempre</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸Ââ¦ Regla de oro: handoff antes de cerrar, siempre</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-6-t6-p1">Una sola regla, y no tiene excepciÃ³n: <strong class="text-blue-400">ninguna sesiÃ³n se cierra sin handoff escrito</strong>. Ni la sesiÃ³n de cinco minutos, ni la que "no cambiÃ³ nada", ni la que terminÃ³ a mitad de un comando. La sesiÃ³n corta es justamente la que vas a olvidar, y la interrumpida es la que mÃ¡s necesita la nota. El costo es un minuto; el costo de no hacerlo es la media hora que la prÃ³xima sesiÃ³n pierde redescubriendo dÃ³nde estaba.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-6-t6-p1">Una sola regla, y no tiene excepciêÂ³n: <strong class="text-blue-400">ninguna sesiêÂ³n se cierra sin handoff escrito</strong>. Ni la sesiêÂ³n de cinco minutos, ni la que "no cambiêÂ³ nada", ni la que terminêÂ³ a mitad de un comando. La sesiêÂ³n corta es justamente la que vas a olvidar, y la interrumpida es la que mêÂ¡s necesita la nota. El costo es un minuto; el costo de no hacerlo es la media hora que la prêÂ³xima sesiêÂ³n pierde redescubriendo dêÂ³nde estaba.</p>
 
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-6-t6-p2">Para escribir ese handoff sin depender de tu disciplina, hay un prompt listo en la prompt library del kit, guardado en <code class="text-blue-400">prompts/03-readback-handoff.md</code> con el tÃ­tulo "Continuation handoff". Es el par exacto del readback que viste en el mÃ³dulo 2.5: aquel lee y prueba, este escribe y preserva. FÃ­jate en las prohibiciones en medio del texto: estÃ¡n ahÃ­ porque son las tres formas mÃ¡s comunes en que un handoff miente.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-6-t6-p2">Para escribir ese handoff sin depender de tu disciplina, hay un prompt listo en la prompt library del kit, guardado en <code class="text-blue-400">prompts/03-readback-handoff.md</code> con el têÂ­tulo "Continuation handoff". Es el par exacto del readback que viste en el mêÂ³dulo 2.5: aquel lee y prueba, este escribe y preserva. FêÂ­jate en las prohibiciones en medio del texto: estêÂ¡n ahêÂ­ porque son las tres formas mêÂ¡s comunes en que un handoff miente.</p>
 
             <div class="bg-dark-800 rounded-xl border border-dark-600 p-5 mb-6">
-              <p class="text-xs text-neutral-400 mb-2"><strong class="text-blue-400">Objetivo:</strong> pedirle a la sesiÃ³n que estÃ¡ terminando que escriba su propio handoff. PÃ©galo como Ãºltimo mensaje, en cualquier runtime.</p>
+              <p class="text-xs text-neutral-400 mb-2"><strong class="text-blue-400">Objetivo:</strong> pedirle a la sesiêÂ³n que estêÂ¡ terminando que escriba su propio handoff. PêÂ©galo como êÂºltimo mensaje, en cualquier runtime.</p>
 <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto"><code>Create a concise continuation handoff for a fresh agent. Include the project and scope,
 current objective, accepted state, changed files, checks actually run and their results, open
 questions, and exact next action. Cite source paths and relevant revisions. Preserve
 unresolved failures. Do not include credentials or claim that uncommitted changes are
 available in another worktree. Update the current task/state only where the evidence
 supports it.</code></pre>
-              <p class="text-xs text-neutral-400 mt-2"><strong class="text-blue-400">CÃ³mo verificar:</strong> la salida cubre las siete secciones de la plantilla, cita rutas de archivo reales, mantiene las fallas no resueltas y termina con un comando ejecutable. GuÃ¡rdala en <code>handoffs/latest.md</code> y relÃ©ela: si alguna secciÃ³n describe la conversaciÃ³n en lugar del estado, reescribe esa secciÃ³n a mano antes de cerrar.</p>
+              <p class="text-xs text-neutral-400 mt-2"><strong class="text-blue-400">CêÂ³mo verificar:</strong> la salida cubre las siete secciones de la plantilla, cita rutas de archivo reales, mantiene las fallas no resueltas y termina con un comando ejecutable. GuêÂ¡rdala en <code>handoffs/latest.md</code> y relêÂ©ela: si alguna secciêÂ³n describe la conversaciêÂ³n en lugar del estado, reescribe esa secciêÂ³n a mano antes de cerrar.</p>
             </div>
 
             <div class="space-y-4 mb-6">
-              <div class="flex items-start space-x-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">1</span></div><div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">"Preserve unresolved failures"</h4><p class="text-sm text-neutral-400">La falla que no se resolviÃ³ sigue en el handoff. Un handoff demasiado limpio es un handoff que borrÃ³ el problema.</p></div></div>
-              <div class="flex items-start space-x-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">2</span></div><div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">"Do not include credentials"</h4><p class="text-sm text-neutral-400">El handoff suele ir a git. Una clave de API en Markdown versionado es una filtraciÃ³n, no contexto.</p></div></div>
-              <div class="flex items-start space-x-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">3</span></div><div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">"Checks actually run"</h4><p class="text-sm text-neutral-400">Los tres estados del mÃ³dulo 2.5 entran aquÃ­: pasÃ³, fallÃ³ o no ejecutado. Nada de "deberÃ­a estar funcionando".</p></div></div>
+              <div class="flex items-start space-x-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">1</span></div><div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">"Preserve unresolved failures"</h4><p class="text-sm text-neutral-400">La falla que no se resolviêÂ³ sigue en el handoff. Un handoff demasiado limpio es un handoff que borrêÂ³ el problema.</p></div></div>
+              <div class="flex items-start space-x-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">2</span></div><div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">"Do not include credentials"</h4><p class="text-sm text-neutral-400">El handoff suele ir a git. Una clave de API en Markdown versionado es una filtraciêÂ³n, no contexto.</p></div></div>
+              <div class="flex items-start space-x-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">3</span></div><div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">"Checks actually run"</h4><p class="text-sm text-neutral-400">Los tres estados del mêÂ³dulo 2.5 entran aquêÂ­: pasêÂ³, fallêÂ³ o no ejecutado. Nada de "deberêÂ­a estar funcionando".</p></div></div>
 
               <div class="flex items-start space-x-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">4</span></div><div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">"Only where the evidence supports it"</h4><p class="text-sm text-neutral-400">El agente actualiza <code>tasks/current.md</code> hasta donde llega la evidencia, y se detiene. El resto se vuelve pregunta abierta.</p></div></div>
             </div>
 
             <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">âš ï¸</span> El error a evitar</h3>
-              <p class="text-neutral-300 text-sm">Cerrar la sesiÃ³n pensando "maÃ±ana me acuerdo". MaÃ±ana recuerdas la mitad, y el agente no recuerda nada: su memoria terminÃ³ en el instante en que se cerrÃ³ la sesiÃ³n. El handoff no es para ti: es para el ejecutor que llegarÃ¡ sin ningÃºn contexto, sea Claude, Codex o el tercer runtime que todavÃ­a ni existe.</p>
+              <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> El error a evitar</h3>
+              <p class="text-neutral-300 text-sm">Cerrar la sesiêÂ³n pensando "maêÂ±ana me acuerdo". MaêÂ±ana recuerdas la mitad, y el agente no recuerda nada: su memoria terminêÂ³ en el instante en que se cerrêÂ³ la sesiêÂ³n. El handoff no es para ti: es para el ejecutor que llegarêÂ¡ sin ningêÂºn contexto, sea Claude, Codex o el tercer runtime que todavêÂ­a ni existe.</p>
             </div>
 
             <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">Conceptos clave</h3>
             <div class="grid sm:grid-cols-2 gap-3 mb-6">
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Sin excepciÃ³n</span><p class="text-sm text-neutral-400 mt-1">SesiÃ³n corta, sesiÃ³n interrumpida, sesiÃ³n "sin novedad": todas escriben.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Sin excepciêÂ³n</span><p class="text-sm text-neutral-400 mt-1">SesiêÂ³n corta, sesiêÂ³n interrumpida, sesiêÂ³n "sin novedad": todas escriben.</p></div>
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Continuation handoff</span><p class="text-sm text-neutral-400 mt-1">Prompt listo en <code>prompts/03-readback-handoff.md</code>. Par del readback.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Sin credenciales</span><p class="text-sm text-neutral-400 mt-1">El archivo va a git; un secreto nunca entra en Ã©l.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Sin credenciales</span><p class="text-sm text-neutral-400 mt-1">El archivo va a git; un secreto nunca entra en êÂ©l.</p></div>
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">La evidencia limita</span><p class="text-sm text-neutral-400 mt-1">Actualiza el estado solo hasta donde haya prueba; el resto es pregunta abierta.</p></div>
             </div>
 
-            <div data-ARCKHÉ-check="modulo-2-6#q1" class="ARCKHÉ-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6">
-              <p class="font-medium mb-4">AutoevaluaciÃ³n (opcional): trabajaste la tarde en Claude y quieres continuar por la noche en Codex. Â¿QuÃ© tiene que pasar de un lado al otro para que el trabajo continÃºe?</p>
-              <div class="ARCKHÉ-check-options space-y-2">
-                <button type="button" data-ARCKHÉ-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">El historial JSONL de la sesiÃ³n de Claude, indicado para que Codex lo lea.</button>
-                <button type="button" data-ARCKHÉ-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">El <code>handoffs/latest.md</code> actualizado en la carpeta del proyecto, mÃ¡s el prompt de prime al abrir.</button>
-                <button type="button" data-ARCKHÉ-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Nada: basta con abrir Codex en la misma carpeta, Ã©l descubre solo dÃ³nde se detuvo el trabajo.</button>
+            <div data-ARCKHê-check="modulo-2-6#q1" class="ARCKHê-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6">
+              <p class="font-medium mb-4">AutoevaluaciêÂ³n (opcional): trabajaste la tarde en Claude y quieres continuar por la noche en Codex. êÂ¿QuêÂ© tiene que pasar de un lado al otro para que el trabajo continêÂºe?</p>
+              <div class="ARCKHê-check-options space-y-2">
+                <button type="button" data-ARCKHê-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">El historial JSONL de la sesiêÂ³n de Claude, indicado para que Codex lo lea.</button>
+                <button type="button" data-ARCKHê-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">El <code>handoffs/latest.md</code> actualizado en la carpeta del proyecto, mêÂ¡s el prompt de prime al abrir.</button>
+                <button type="button" data-ARCKHê-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Nada: basta con abrir Codex en la misma carpeta, êÂ©l descubre solo dêÂ³nde se detuvo el trabajo.</button>
               </div>
-              <div data-ARCKHÉ-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
+              <div data-ARCKHê-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
             </div>
 
             <div class="flex justify-start mt-6">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span><span class="ARCKHÉ-label-done">LeÃ­do âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do ê¢Åâ</span>
               </button>
             </div>
           </section>
@@ -708,22 +708,22 @@ supports it.</code></pre>
           <!-- RESUMO -->
           <section class="mb-8">
             <div class="bg-gradient-to-br from-blue-900/40 via-dark-800 to-dark-800 rounded-xl border border-blue-500/30 p-8">
-              <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ðŸŽ¯</span> Resumen del mÃ³dulo</h2>
+              <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ê°Å¸Å½Â¯</span> Resumen del mêÂ³dulo</h2>
               <div class="space-y-4 mb-8">
-                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Cinco elementos en el handoff</strong><span class="text-neutral-400"> â€” decisiones, tareas inconclusas, prÃ³ximos pasos, rutas de archivo y checks ejecutados con su resultado.</span></div></div>
-                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Plantilla de siete secciones</strong><span class="text-neutral-400"> â€” <code>handoffs/latest.md</code> con nombre fijo, estructura estable y prÃ³xima acciÃ³n exacta como comando listo para pegar.</span></div></div>
-                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Prime en una frase</strong><span class="text-neutral-400"> â€” leer latest.md y tasks/current.md antes de actuar, y devolver la prÃ³xima acciÃ³n citando el archivo.</span></div></div>
-                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Cross-runtime a travÃ©s del archivo</strong><span class="text-neutral-400"> â€” Claude escribe, Codex retoma y viceversa; el Markdown es el Ãºnico punto de encuentro.</span></div></div>
-                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-neutral-100">JSONL es una caja negra</strong><span class="text-neutral-400"> â€” historial local y voluminoso de cada runtime, Ãºtil para auditorÃ­a, inÃºtil como fuente de verdad.</span></div></div>
-                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Regla de oro</strong><span class="text-neutral-400"> â€” handoff antes de cerrar, siempre, con las fallas preservadas y sin credenciales.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Cinco elementos en el handoff</strong><span class="text-neutral-400"> ê¢â¬â decisiones, tareas inconclusas, prêÂ³ximos pasos, rutas de archivo y checks ejecutados con su resultado.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Plantilla de siete secciones</strong><span class="text-neutral-400"> ê¢â¬â <code>handoffs/latest.md</code> con nombre fijo, estructura estable y prêÂ³xima acciêÂ³n exacta como comando listo para pegar.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Prime en una frase</strong><span class="text-neutral-400"> ê¢â¬â leer latest.md y tasks/current.md antes de actuar, y devolver la prêÂ³xima acciêÂ³n citando el archivo.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Cross-runtime a travêÂ©s del archivo</strong><span class="text-neutral-400"> ê¢â¬â Claude escribe, Codex retoma y viceversa; el Markdown es el êÂºnico punto de encuentro.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">JSONL es una caja negra</strong><span class="text-neutral-400"> ê¢â¬â historial local y voluminoso de cada runtime, êÂºtil para auditorêÂ­a, inêÂºtil como fuente de verdad.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Regla de oro</strong><span class="text-neutral-400"> ê¢â¬â handoff antes de cerrar, siempre, con las fallas preservadas y sin credenciales.</span></div></div>
               </div>
               <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
                 <h3 class="font-semibold text-blue-400 mb-2">Siguiente:</h3>
-                <p class="text-neutral-300">Ruta 3 Â· Proyecto 3.1 â€” migrar tu primer proyecto real</p>
+                <p class="text-neutral-300">Ruta 3 êÂ· Proyecto 3.1 ê¢â¬â migrar tu primer proyecto real</p>
               </div>
               <div class="flex flex-col sm:flex-row gap-4">
-                <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">â† Volver a la Ruta</a>
-                <a href="../trilha3/modulo-3-1.html" class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors">Ruta 3 Â· Proyecto 3.1 â†’</a>
+                <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">ê¢â Â Volver a la Ruta</a>
+                <a href="../trilha3/modulo-3-1.html" class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors">Ruta 3 êÂ· Proyecto 3.1 ê¢â â</a>
               </div>
             </div>
           </section>
@@ -735,8 +735,8 @@ supports it.</code></pre>
 
   <footer class="border-t border-dark-600 py-8 mt-8">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm space-y-2">
-      <p>ðŸ§  Claude â†’ Codex â€” Migra o mantente agnÃ³stico</p>
-      <p>MÃ³dulo 2.6 Â· Ruta 2 Â· <a href="https://ARCKHÉ AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a> Â· <a href="https://ARCKHÉ.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a> Â· 2026</p>
+      <p>ê°Å¸Â§Â  Claude ê¢â â Codex ê¢â¬â Migra o mantente agnêÂ³stico</p>
+      <p>MêÂ³dulo 2.6 êÂ· Ruta 2 êÂ· <a href="https://ARCKHê AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300">ARCKHê AI</a> êÂ· <a href="https://ARCKHê.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a> êÂ· 2026</p>
     </div>
   </footer>
 
@@ -753,7 +753,7 @@ supports it.</code></pre>
       const tt=document.getElementById('theme-toggle'), di=document.getElementById('theme-toggle-dark-icon'), li=document.getElementById('theme-toggle-light-icon'), html=document.documentElement;
       function sync(){ if(html.classList.contains('dark')){ li.classList.remove('hidden'); di.classList.add('hidden'); } else { di.classList.remove('hidden'); li.classList.add('hidden'); } }
       sync();
-      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.ARCKHÉ&&ARCKHÉ.setPref){ ARCKHÉ.setPref('theme', html.classList.contains('dark')?'ARCKHÉ-dark':'claro'); } sync(); });
+      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.ARCKHê&&ARCKHê.setPref){ ARCKHê.setPref('theme', html.classList.contains('dark')?'ARCKHê-dark':'claro'); } sync(); });
     })();
     function openModal(id){ const m=document.getElementById(id); if(m){ const f=m.querySelector('iframe'); if(f && !f.src && f.dataset.src){ f.src=f.dataset.src; } m.classList.remove('hidden'); document.body.style.overflow='hidden'; } }
     function closeModal(){ document.querySelectorAll('.modal').forEach(m=>m.classList.add('hidden')); document.body.style.overflow='auto'; }
@@ -761,15 +761,15 @@ supports it.</code></pre>
   </script>
   <script src="../../assets/learn.js"></script>
   <script>
-    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init({ autoResume: false }); }
+    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init({ autoResume: false }); }
     document.addEventListener('DOMContentLoaded', function(){
-      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
-        ARCKHÉ.registerCheck('modulo-2-6#q1', {
+      if (window.ARCKHê && ARCKHê.registerCheck) {
+        ARCKHê.registerCheck('modulo-2-6#q1', {
           answer: 1,
           explain: {
             0: 'No funciona. El JSONL de Claude queda en ~/.claude/projects, en un formato que Codex no lee. El historial es una caja negra, no una fuente de contexto.',
-            1: 'Exacto. El archivo Markdown en la carpeta del proyecto es el Ãºnico punto de encuentro, y el prime es lo que garantiza que Codex lo lea antes de actuar.',
-            2: 'No. Sin un handoff actualizado, Codex empieza de cero: deduce el objetivo por el README y probablemente propone algo que nadie pidiÃ³.'
+            1: 'Exacto. El archivo Markdown en la carpeta del proyecto es el êÂºnico punto de encuentro, y el prime es lo que garantiza que Codex lo lea antes de actuar.',
+            2: 'No. Sin un handoff actualizado, Codex empieza de cero: deduce el objetivo por el README y probablemente propone algo que nadie pidiêÂ³.'
           }
         });
       }

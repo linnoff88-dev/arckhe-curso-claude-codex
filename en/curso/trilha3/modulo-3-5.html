@@ -3,31 +3,31 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="ARCKHÉ-course" content="claude-codex-en">
-  <title>Project 3.5 Â· Client workspace | Claude â†’ Codex</title>
+  <meta name="ARCKHê-course" content="claude-codex-en">
+  <title>Project 3.5 êÂ· Client workspace | Claude ê¢â â Codex</title>
 
   <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind. Default dark no erro. -->
   <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'purple' };
+      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'purple' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('ARCKHê.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHê-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var THEMES = { 'ARCKHê-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'purple');
       var s = html.style, scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale/100).toString());
+      s.setProperty('--ARCKHê-font-scale', (scale/100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -41,8 +41,8 @@
   })();
   </script>
 
-  <!-- MANIFESTO do curso (IDÃŠNTICO em TODA pÃ¡gina) -->
-  <script type="application/json" data-ARCKHÉ-manifest>
+  <!-- MANIFESTO do curso (IDêÅ NTICO em TODA pêÂ¡gina) -->
+  <script type="application/json" data-ARCKHê-manifest>
   {
     "course": "claude-codex-en",
     "tracks": [
@@ -56,7 +56,7 @@
       ]},
       { "n": "2", "title": "Hands-on", "modules": [
         { "id": "2-1", "title": "Environment diagnosis", "topics": 6, "href": "curso/trilha2/modulo-2-1.html" },
-        { "id": "2-2", "title": "CLAUDE.md â†’ AGENTS.md", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
+        { "id": "2-2", "title": "CLAUDE.md ê¢â â AGENTS.md", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
         { "id": "2-3", "title": "Installing the portable core", "topics": 6, "href": "curso/trilha2/modulo-2-3.html" },
         { "id": "2-4", "title": "Canonical skills with polyskill", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
         { "id": "2-5", "title": "Readback: proving it in a fresh session", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
@@ -98,7 +98,7 @@
     html:not(.dark) .text-neutral-500 { color: #9ca3af; }
     html:not(.dark) .border-dark-600 { border-color: #d1d5db; }
     html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
-    /* ===== Acentos das 3 trilhas (nav usa as 3 em toda pÃ¡gina) ===== */
+    /* ===== Acentos das 3 trilhas (nav usa as 3 em toda pêÂ¡gina) ===== */
     html:not(.dark) .text-emerald-400 { color: #059669; }
     html:not(.dark) .bg-emerald-500\/20 { background-color: rgba(5,150,105,0.12); }
     html:not(.dark) .bg-emerald-500\/10 { background-color: rgba(5,150,105,0.08); }
@@ -163,48 +163,48 @@
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex justify-between items-center h-14">
         <div class="flex items-center space-x-3">
-          <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300"><span class="text-2xl">ðŸ§ </span><span class="font-bold text-lg hidden sm:inline">Claude â†’ Codex</span></a>
+          <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300"><span class="text-2xl">ê°Å¸Â§Â </span><span class="font-bold text-lg hidden sm:inline">Claude ê¢â â Codex</span></a>
           <span class="text-neutral-600">|</span>
-          <a href="https://ARCKHÉ AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
+          <a href="https://ARCKHê AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHê AI</a>
           <span class="text-neutral-600">-</span>
-          <a href="https://ARCKHÉ.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a><span class="text-neutral-600">|</span><span class="inline-flex items-center gap-1.5" data-lang-switch><a href="../../../curso/trilha3/modulo-3-5.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="PortuguÃªs">PT</a><span class="text-neutral-600">/</span><a href="../../../en/curso/trilha3/modulo-3-5.html" class="text-yellow-400 text-xs font-semibold" title="English">EN</a><span class="text-neutral-600">/</span><a href="../../../es/curso/trilha3/modulo-3-5.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="EspaÃ±ol">ES</a></span>
+          <a href="https://ARCKHê.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a><span class="text-neutral-600">|</span><span class="inline-flex items-center gap-1.5" data-lang-switch><a href="../../../curso/trilha3/modulo-3-5.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="PortuguêÂªs">PT</a><span class="text-neutral-600">/</span><a href="../../../en/curso/trilha3/modulo-3-5.html" class="text-yellow-400 text-xs font-semibold" title="English">EN</a><span class="text-neutral-600">/</span><a href="../../../es/curso/trilha3/modulo-3-5.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="EspaêÂ±ol">ES</a></span>
         </div>
        <div class="flex items-center space-x-1 sm:space-x-2">
           <a href="../trilha1/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentals</span></a>
           <a href="../trilha2/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Hands-on</span></a>
           <a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-purple-400 bg-purple-500/10"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Projects</span></a>
-          <button type="button" data-ARCKHÉ-journey-open class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="My journey"><span aria-hidden="true">â—·</span><span class="hidden md:inline">Journey</span><span class="ARCKHÉ-journey-badge hidden" data-ARCKHÉ-journey-badge data-count="0"></span></button>
+          <button type="button" data-ARCKHê-journey-open class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="My journey"><span aria-hidden="true">ê¢âÂ·</span><span class="hidden md:inline">Journey</span><span class="ARCKHê-journey-badge hidden" data-ARCKHê-journey-badge data-count="0"></span></button>
           <div class="relative">
-            <button type="button" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Appearance"><span aria-hidden="true">â—‘</span><span class="hidden md:inline">Appearance</span></button>
-            <div data-ARCKHÉ-appearance class="ARCKHÉ-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left">
-              <div><p class="text-xs text-neutral-400 mb-1.5">Theme</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHÉ-set-theme="ARCKHÉ-dark" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Dark</button>
-                <button data-ARCKHÉ-set-theme="claro" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Light</button>
-                <button data-ARCKHÉ-set-theme="sepia" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sepia</button>
-                <button data-ARCKHÉ-set-theme="foco" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Focus</button>
-                <button data-ARCKHÉ-set-theme="contraste" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">High contrast</button>
+            <button type="button" data-ARCKHê-appearance-toggle="[data-ARCKHê-appearance]" aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Appearance"><span aria-hidden="true">ê¢ââ</span><span class="hidden md:inline">Appearance</span></button>
+            <div data-ARCKHê-appearance class="ARCKHê-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left">
+              <div><p class="text-xs text-neutral-400 mb-1.5">Theme</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHê-set-theme="ARCKHê-dark" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Dark</button>
+                <button data-ARCKHê-set-theme="claro" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Light</button>
+                <button data-ARCKHê-set-theme="sepia" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sepia</button>
+                <button data-ARCKHê-set-theme="foco" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Focus</button>
+                <button data-ARCKHê-set-theme="contraste" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">High contrast</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Font</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHÉ-set-font="inter" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Inter</button>
-                <button data-ARCKHÉ-set-font="system" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">System</button>
-                <button data-ARCKHÉ-set-font="leitura" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Reading</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Font</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHê-set-font="inter" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Inter</button>
+                <button data-ARCKHê-set-font="system" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">System</button>
+                <button data-ARCKHê-set-font="leitura" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Reading</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Size</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHÉ-set-fontscale="100" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A</button>
-                <button data-ARCKHÉ-set-fontscale="112" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A+</button>
-                <button data-ARCKHÉ-set-fontscale="125" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A++</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Size</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHê-set-fontscale="100" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A</button>
+                <button data-ARCKHê-set-fontscale="112" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A+</button>
+                <button data-ARCKHê-set-fontscale="125" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A++</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Line spacing</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHÉ-set-leading="1.45" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Compact</button>
-                <button data-ARCKHÉ-set-leading="1.7" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Comfortable</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Line spacing</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHê-set-leading="1.45" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Compact</button>
+                <button data-ARCKHê-set-leading="1.7" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Comfortable</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Accent</p><div class="ARCKHÉ-accent-grid flex flex-wrap gap-2">
-                <button data-ARCKHÉ-set-accent="emerald" class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" title="Emerald"></button>
-                <button data-ARCKHÉ-set-accent="blue" class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" title="Blue"></button>
-                <button data-ARCKHÉ-set-accent="purple" class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" title="Purple"></button>
-                <button data-ARCKHÉ-set-accent="amber" class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" title="Amber"></button>
-                <button data-ARCKHÉ-set-accent="teal" class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" title="Teal"></button>
-                <button data-ARCKHÉ-set-accent="rose" class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" title="Rose"></button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Accent</p><div class="ARCKHê-accent-grid flex flex-wrap gap-2">
+                <button data-ARCKHê-set-accent="emerald" class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" title="Emerald"></button>
+                <button data-ARCKHê-set-accent="blue" class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" title="Blue"></button>
+                <button data-ARCKHê-set-accent="purple" class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" title="Purple"></button>
+                <button data-ARCKHê-set-accent="amber" class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" title="Amber"></button>
+                <button data-ARCKHê-set-accent="teal" class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" title="Teal"></button>
+                <button data-ARCKHê-set-accent="rose" class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" title="Rose"></button>
               </div></div>
             </div>
           </div>
@@ -226,8 +226,8 @@
           <span class="text-purple-400">Project 3.5</span>
         </nav>
         <span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">PROJECT 3.5</span>
-        <h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ‘¥ Project 5: client workspace</h1>
-        <p class="text-lg text-neutral-400 max-w-3xl">Venn, scope and canaries. In this project you build your first client workspace: what's shared goes to the reusable center, what's exclusive goes to a folder with an enforceable boundary â€” and you prove the isolation with a synthetic canary instead of trusting the model's good manners.</p>
+        <h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸âÂ¥ Project 5: client workspace</h1>
+        <p class="text-lg text-neutral-400 max-w-3xl">Venn, scope and canaries. In this project you build your first client workspace: what's shared goes to the reusable center, what's exclusive goes to a folder with an enforceable boundary ê¢â¬â and you prove the isolation with a synthetic canary instead of trusting the model's good manners.</p>
         <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-8 max-w-2xl">
           <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">6</div><div class="text-xs text-neutral-400">Topics</div></div>
           <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">~45</div><div class="text-xs text-neutral-400">Minutes</div></div>
@@ -241,43 +241,43 @@
       <div class="lg:flex lg:gap-10">
 
         <aside class="lg:w-56 lg:flex-shrink-0 mb-8 lg:mb-0">
-          <nav data-ARCKHÉ-toc aria-label="Page contents" class="lg:sticky lg:top-20">
-            <p class="text-sm text-neutral-400 mb-2">Section <span class="ARCKHÉ-toc-pos" data-ARCKHÉ-section-counter>1</span> of 6</p>
+          <nav data-ARCKHê-toc aria-label="Page contents" class="lg:sticky lg:top-20">
+            <p class="text-sm text-neutral-400 mb-2">Section <span class="ARCKHê-toc-pos" data-ARCKHê-section-counter>1</span> of 6</p>
             <ol class="space-y-1 text-sm">
-              <li><a href="#topico-1" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">1. The Venn Diagram</a></li>
-              <li><a href="#topico-2" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">2. Private repo + snapshot</a></li>
-              <li><a href="#topico-3" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">3. No client data in global</a></li>
-              <li><a href="#topico-4" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">4. The Client workspace add-on</a></li>
-              <li><a href="#topico-5" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">5. Synthetic canaries</a></li>
-              <li><a href="#topico-6" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">6. Expand only after the pilot</a></li>
+              <li><a href="#topico-1" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">1. The Venn Diagram</a></li>
+              <li><a href="#topico-2" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">2. Private repo + snapshot</a></li>
+              <li><a href="#topico-3" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">3. No client data in global</a></li>
+              <li><a href="#topico-4" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">4. The Client workspace add-on</a></li>
+              <li><a href="#topico-5" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">5. Synthetic canaries</a></li>
+              <li><a href="#topico-6" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">6. Expand only after the pilot</a></li>
             </ol>
-            <div class="mt-4" data-ARCKHÉ-meter="modulo:3-5" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Project 3.5 progress">
-              <div class="ARCKHÉ-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="ARCKHÉ-bar__fill h-full bg-purple-500" data-ARCKHÉ-meter-fill style="width:0%"></div></div>
-              <span class="text-xs text-neutral-500"><span data-ARCKHÉ-meter-frac>0 of 6</span> Â· <span data-ARCKHÉ-meter-pct>0%</span></span>
+            <div class="mt-4" data-ARCKHê-meter="modulo:3-5" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Project 3.5 progress">
+              <div class="ARCKHê-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="ARCKHê-bar__fill h-full bg-purple-500" data-ARCKHê-meter-fill style="width:0%"></div></div>
+              <span class="text-xs text-neutral-500"><span data-ARCKHê-meter-frac>0 of 6</span> êÂ· <span data-ARCKHê-meter-pct>0%</span></span>
             </div>
           </nav>
         </aside>
 
-        <div class="lg:flex-1 min-w-0 ARCKHÉ-prose">
+        <div class="lg:flex-1 min-w-0 ARCKHê-prose">
 
           <!-- BOX DO PROJETO -->
           <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-12">
-            <h2 class="text-lg font-semibold text-purple-400 mb-4 flex items-center"><span class="mr-2">ðŸŽ¯</span> The project on one screen</h2>
+            <h2 class="text-lg font-semibold text-purple-400 mb-4 flex items-center"><span class="mr-2">ê°Å¸Å½Â¯</span> The project on one screen</h2>
             <div class="grid sm:grid-cols-3 gap-4 text-sm">
               <div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600"><span class="text-purple-400 font-semibold">Goal</span><p class="text-neutral-300 mt-1">Have a pilot client workspace with a real boundary: generic patterns centralized, client facts in a private repo of its own, and isolation proven by a test.</p></div>
               <div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600"><span class="text-purple-400 font-semibold">You walk away with</span><p class="text-neutral-300 mt-1">A <code>./clients/northstar</code> with a dated <code>context/sources.md</code> (client ID, source, date, refresh rule), the Prompt B add-on filled in, and a synthetic canary planted + tested.</p></div>
-              <div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600"><span class="text-purple-400 font-semibold">Acceptance criteria</span><p class="text-neutral-300 mt-1">A new session in client B's workspace cannot retrieve client A's canary â€” and the reason is permissions/mounts, not the model's goodwill.</p></div>
+              <div class="bg-dark-800/60 rounded-lg p-4 border border-dark-600"><span class="text-purple-400 font-semibold">Acceptance criteria</span><p class="text-neutral-300 mt-1">A new session in client B's workspace cannot retrieve client A's canary ê¢â¬â and the reason is permissions/mounts, not the model's goodwill.</p></div>
             </div>
           </div>
 
           <!-- TOPICO 1 -->
-          <section id="topico-1" data-ARCKHÉ-topic="modulo-3-5#topico-1" class="mb-16">
+          <section id="topico-1" data-ARCKHê-topic="modulo-3-5#topico-1" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">1</span>
-              <h2 class="text-2xl font-bold">ðŸ”µ North Star and Harbor: the Venn Diagram</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸âÂµ North Star and Harbor: the Venn Diagram</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-5-t1-p1">Picture two clients: <strong class="text-purple-400">North Star</strong> and <strong class="text-purple-400">Harbor</strong>. The first move isn't creating two folders. It's figuring out what they have in common â€” your way of writing a brief, your delivery checklist, your definition of "done", your review skills â€” and <strong>centralizing that shared part</strong>. Only then do you keep specific folders for what is <em>truly</em> exclusive to each client.</p>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-5-t1-p2">The practical rule follows from that: <strong class="text-purple-400">the bigger the middle area, the more reusable your system</strong>. Every pattern you can pull from the exclusive circle into the center is one less thing to maintain and one less divergence. And every fact you let leak from the exclusive circle into the center is a confidentiality risk.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-5-t1-p1">Picture two clients: <strong class="text-purple-400">North Star</strong> and <strong class="text-purple-400">Harbor</strong>. The first move isn't creating two folders. It's figuring out what they have in common ê¢â¬â your way of writing a brief, your delivery checklist, your definition of "done", your review skills ê¢â¬â and <strong>centralizing that shared part</strong>. Only then do you keep specific folders for what is <em>truly</em> exclusive to each client.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-5-t1-p2">The practical rule follows from that: <strong class="text-purple-400">the bigger the middle area, the more reusable your system</strong>. Every pattern you can pull from the exclusive circle into the center is one less thing to maintain and one less divergence. And every fact you let leak from the exclusive circle into the center is a confidentiality risk.</p>
 
             <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
               <svg viewBox="0 0 1000 300" class="w-full h-auto" role="img" aria-label="Venn diagram with two circles, North Star on the left and Harbor on the right; the highlighted central intersection holds the shared patterns and generic skills, while the exclusive edges hold each client's facts, credentials and logs">
@@ -305,35 +305,35 @@
                   <text x="500" y="168" text-anchor="middle" fill="#f3e8ff" font-size="11">canonical skills</text>
                   <text x="500" y="186" text-anchor="middle" fill="#f3e8ff" font-size="11">workspace template</text>
                   <path d="M500,255 L500,290" fill="none" stroke="#c084fc" stroke-width="1.6" opacity="0.5"/>
-                  <text x="500" y="285" text-anchor="middle" fill="#a855f7" font-size="12" font-weight="600">â†‘ bigger middle, more reusable</text>
+                  <text x="500" y="285" text-anchor="middle" fill="#a855f7" font-size="12" font-weight="600">ê¢â â bigger middle, more reusable</text>
                 </g>
               </svg>
-              <p class="text-xs text-neutral-400 mt-1 px-1">The highlighted middle is what you maintain <span class="text-purple-400">just once</span>: template, skills and delivery patterns. The edges hold what must never mix â€” <span class="text-sky-400">each client's facts, credentials and logs</span>. Pulling a pattern into the middle is a win; pushing a fact into the middle is a leak.</p>
+              <p class="text-xs text-neutral-400 mt-1 px-1">The highlighted middle is what you maintain <span class="text-purple-400">just once</span>: template, skills and delivery patterns. The edges hold what must never mix ê¢â¬â <span class="text-sky-400">each client's facts, credentials and logs</span>. Pulling a pattern into the middle is a win; pushing a fact into the middle is a leak.</p>
            </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
               <div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-6">
-                <h4 class="font-bold text-purple-400 mb-4">âœ“ Goes to the core (shared)</h4>
+                <h4 class="font-bold text-purple-400 mb-4">ê¢Åâ Goes to the core (shared)</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-purple-400">âœ“</span><span>Workspace template: <code>context/</code>, <code>tasks/</code>, <code>handoffs/</code>, <code>AGENTS.md</code>.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-purple-400">âœ“</span><span>Canonical skills and scripts (<code>check.sh</code>, readback, handoff).</span></li>
-                  <li class="flex items-start gap-2"><span class="text-purple-400">âœ“</span><span>Generic delivery standards and your definition of "done".</span></li>
-                  <li class="flex items-start gap-2"><span class="text-purple-400">âœ“</span><span>Your writing voice and review checklists.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-purple-400">ê¢Åâ</span><span>Workspace template: <code>context/</code>, <code>tasks/</code>, <code>handoffs/</code>, <code>AGENTS.md</code>.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-purple-400">ê¢Åâ</span><span>Canonical skills and scripts (<code>check.sh</code>, readback, handoff).</span></li>
+                  <li class="flex items-start gap-2"><span class="text-purple-400">ê¢Åâ</span><span>Generic delivery standards and your definition of "done".</span></li>
+                  <li class="flex items-start gap-2"><span class="text-purple-400">ê¢Åâ</span><span>Your writing voice and review checklists.</span></li>
                 </ul>
               </div>
               <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-                <h4 class="font-bold text-red-400 mb-4">âœ— Never goes to the core</h4>
+                <h4 class="font-bold text-red-400 mb-4">ê¢Åâ Never goes to the core</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>People's names, internal targets, client numbers.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Credentials, tokens, private staging URLs.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Client records, logs, backups and data exports.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>One-client "exceptions" disguised as standards.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>People's names, internal targets, client numbers.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Credentials, tokens, private staging URLs.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Client records, logs, backups and data exports.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>One-client "exceptions" disguised as standards.</span></li>
                 </ul>
               </div>
             </div>
 
             <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-              <p class="text-sm text-neutral-300"><strong class="text-primary">New here?</strong> A "client workspace" is just a folder with its own repo where everything related to one client lives. What makes it a workspace rather than a junk drawer is having dated context, a current task and a boundary someone can verify â€” not just a promise that you won't mix things up.</p>
+              <p class="text-sm text-neutral-300"><strong class="text-primary">New here?</strong> A "client workspace" is just a folder with its own repo where everything related to one client lives. What makes it a workspace rather than a junk drawer is having dated context, a current task and a boundary someone can verify ê¢â¬â not just a promise that you won't mix things up.</p>
             </div>
 
             <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">Key concepts</h3>
@@ -345,26 +345,26 @@
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read ê¢Åâ</span>
               </button>
             </div>
           </section>
 
           <!-- TOPICO 2 -->
-          <section id="topico-2" data-ARCKHÉ-topic="modulo-3-5#topico-2" class="mb-16">
+          <section id="topico-2" data-ARCKHê-topic="modulo-3-5#topico-2" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">2</span>
-              <h2 class="text-2xl font-bold">ðŸ” One private repo per client + dated context snapshot</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸âÂ One private repo per client + dated context snapshot</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-5-t2-p1">Prompt B's client add-on is explicit: <strong class="text-purple-400">each project gets its own private repository or an equivalent boundary that can be enforced</strong>. This isn't an organizational preference â€” it's the only point where isolation can be verified by someone other than the model.</p>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-5-t2-p2">The second move is to start from an <strong>approved context snapshot</strong>. A snapshot, not a live connection: a curated copy that records <strong class="text-purple-400">client ID, source, date and refresh rule</strong>. Without those four fields you can't tell whether what you're reading today still holds, and the first thing an agent does with undated context is treat it as eternal.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-5-t2-p1">Prompt B's client add-on is explicit: <strong class="text-purple-400">each project gets its own private repository or an equivalent boundary that can be enforced</strong>. This isn't an organizational preference ê¢â¬â it's the only point where isolation can be verified by someone other than the model.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-5-t2-p2">The second move is to start from an <strong>approved context snapshot</strong>. A snapshot, not a live connection: a curated copy that records <strong class="text-purple-400">client ID, source, date and refresh rule</strong>. Without those four fields you can't tell whether what you're reading today still holds, and the first thing an agent does with undated context is treat it as eternal.</p>
 
             <div class="bg-dark-800 rounded-xl p-5 border border-dark-600 mb-6">
-              <h4 class="font-semibold text-neutral-100 mb-1">Code box 1 â€” <code>clients/northstar/context/sources.md</code></h4>
+              <h4 class="font-semibold text-neutral-100 mb-1">Code box 1 ê¢â¬â <code>clients/northstar/context/sources.md</code></h4>
               <p class="text-sm text-neutral-400 mb-3">Goal: record where each piece of client context came from, when, and when it expires. This file is the difference between a snapshot and a rumor.</p>
-<pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto"><code># Context sources â€” client: northstar
+<pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto"><code># Context sources ê¢â¬â client: northstar
 
 CLIENT_ID: northstar
 Scope of this repository: northstar only. Any fact about another client
@@ -374,8 +374,8 @@ that shows up here is an error and must be removed, not "adapted".
 |---|---|---|---|---|
 | Brand brief (PDF sent by the client) | dated export | 2026-09-10 | on every site release | current |
 | Tone of voice guide (client's Notion) | dated export | 2026-09-10 | quarterly or when the client says so | current |
-| Agency delivery standards | link to shared repo | â€” | lives in the core, not here | external |
-| Staging credentials | NOT STORED | â€” | ask the client when needed | out of scope |
+| Agency delivery standards | link to shared repo | ê¢â¬â | lives in the core, not here | external |
+| Staging credentials | NOT STORED | ê¢â¬â | ask the client when needed | out of scope |
 
 ## Refresh rule
 - A snapshot over 90 days old without review counts as a "hypothesis", not a fact.
@@ -387,28 +387,28 @@ that shows up here is an error and must be removed, not "adapted".
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
               <div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-6">
-                <h4 class="font-bold text-purple-400 mb-4">âœ“ Enforceable boundary</h4>
+                <h4 class="font-bold text-purple-400 mb-4">ê¢Åâ Enforceable boundary</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-purple-400">âœ“</span><span>One private repo per client, with its own access list.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-purple-400">âœ“</span><span>Container mount only at that client's root.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-purple-400">âœ“</span><span>Credentials and connectors per client, never shared.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-purple-400">âœ“</span><span>Snapshot with client ID, source, date and refresh.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-purple-400">ê¢Åâ</span><span>One private repo per client, with its own access list.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-purple-400">ê¢Åâ</span><span>Container mount only at that client's root.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-purple-400">ê¢Åâ</span><span>Credentials and connectors per client, never shared.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-purple-400">ê¢Åâ</span><span>Snapshot with client ID, source, date and refresh.</span></li>
                 </ul>
               </div>
               <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-                <h4 class="font-bold text-red-400 mb-4">âœ— Boundary in name only</h4>
+                <h4 class="font-bold text-red-400 mb-4">ê¢Åâ Boundary in name only</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>A single repo with <code>northstar/</code> and <code>harbor/</code> subfolders.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>"The agent was instructed not to look at the other folder."</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Undated snapshot: nobody knows if it still holds.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Entire home directory mounted in the container "for convenience".</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>A single repo with <code>northstar/</code> and <code>harbor/</code> subfolders.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>"The agent was instructed not to look at the other folder."</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Undated snapshot: nobody knows if it still holds.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Entire home directory mounted in the container "for convenience".</span></li>
                 </ul>
               </div>
             </div>
 
             <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Reject sources from the wrong client</h3>
-              <p class="text-sm text-neutral-300">The add-on says to <strong>reject incompatible client sources</strong>. In practice: if you're in <code>./clients/northstar</code> and someone pastes a Harbor document, the right answer isn't to use it "just as a reference" â€” it's to refuse and log it. Context that gets in wrong once stays in forever, because nobody goes back to audit where each sentence came from.</p>
+              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Reject sources from the wrong client</h3>
+              <p class="text-sm text-neutral-300">The add-on says to <strong>reject incompatible client sources</strong>. In practice: if you're in <code>./clients/northstar</code> and someone pastes a Harbor document, the right answer isn't to use it "just as a reference" ê¢â¬â it's to refuse and log it. Context that gets in wrong once stays in forever, because nobody goes back to audit where each sentence came from.</p>
             </div>
 
             <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">Key concepts</h3>
@@ -420,21 +420,21 @@ that shows up here is an error and must be removed, not "adapted".
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read ê¢Åâ</span>
               </button>
             </div>
          </section>
 
           <!-- TOPICO 3 -->
-          <section id="topico-3" data-ARCKHÉ-topic="modulo-3-5#topico-3" class="mb-16">
+          <section id="topico-3" data-ARCKHê-topic="modulo-3-5#topico-3" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">3</span>
-              <h2 class="text-2xl font-bold">ðŸš« No client facts in global instructions or universal memory</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸Å¡Â« No client facts in global instructions or universal memory</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-5-t3-p1">This is the easiest rule to break without noticing. You're working for North Star, the agent gets the tone wrong twice, and you fix it by writing in <code>~/.codex/AGENTS.md</code>: "client North Star prefers short sentences and never uses the word <em>solution</em>". It worked. And now <strong class="text-purple-400">that fact gets loaded into every session of every project</strong> â€” including the session you open for Harbor.</p>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-5-t3-p2">The same goes for universal memory: the Project 3 vault, <code>USER.md</code>, the runtime's native memory. They are all <strong>global by design</strong>. A client fact in there isn't bad organization â€” it's a leak waiting to happen.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-5-t3-p1">This is the easiest rule to break without noticing. You're working for North Star, the agent gets the tone wrong twice, and you fix it by writing in <code>~/.codex/AGENTS.md</code>: "client North Star prefers short sentences and never uses the word <em>solution</em>". It worked. And now <strong class="text-purple-400">that fact gets loaded into every session of every project</strong> ê¢â¬â including the session you open for Harbor.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-5-t3-p2">The same goes for universal memory: the Project 3 vault, <code>USER.md</code>, the runtime's native memory. They are all <strong>global by design</strong>. A client fact in there isn't bad organization ê¢â¬â it's a leak waiting to happen.</p>
 
             <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
               <svg viewBox="0 0 1000 300" class="w-full h-auto" role="img" aria-label="Two stacked layers: on top, the folder that merely describes the boundary, with a text instruction the model can ignore; below, the repository, mount and credential permission layer, which denies access before the model acts">
@@ -447,21 +447,21 @@ that shows up here is an error and must be removed, not "adapted".
                 <rect x="0" y="0" width="1000" height="300" fill="url(#m35b-grid)"/>
                 <g font-family="Inter,sans-serif">
                   <rect x="60" y="30" width="880" height="105" rx="14" fill="#26201a" stroke="#9ca3af" stroke-width="2" stroke-dasharray="8 6" opacity="0.7"/>
-                  <text x="100" y="62" fill="#e5e7eb" font-size="15" font-weight="700">layer 1 Â· the folder DESCRIBES</text>
-                  <text x="100" y="88" fill="#9ca3af" font-size="12.5">AGENTS.md: "don't use another client's data" Â· folder name Â· team convention</text>
+                  <text x="100" y="62" fill="#e5e7eb" font-size="15" font-weight="700">layer 1 êÂ· the folder DESCRIBES</text>
+                  <text x="100" y="88" fill="#9ca3af" font-size="12.5">AGENTS.md: "don't use another client's data" êÂ· folder name êÂ· team convention</text>
                   <text x="100" y="112" fill="#f87171" font-size="12.5">status: can be ignored, forgotten or overridden by a prompt. NOT isolation.</text>
                   <path d="M500,138 L500,168" fill="none" stroke="#c084fc" stroke-width="2" marker-end="url(#m35b-ah)"/>
                   <g filter="url(#m35b-glow)"><rect x="60" y="172" width="880" height="105" rx="14" fill="#1a1230" stroke="url(#m35b-grad)" stroke-width="2.5"/></g>
-                  <text x="100" y="204" fill="#c084fc" font-size="15" font-weight="700">layer 2 Â· the permission ENFORCES</text>
-                  <text x="100" y="230" fill="#e9d5ff" font-size="12.5">private repo (access list) Â· container mount Â· per-client credential and connector</text>
+                  <text x="100" y="204" fill="#c084fc" font-size="15" font-weight="700">layer 2 êÂ· the permission ENFORCES</text>
+                  <text x="100" y="230" fill="#e9d5ff" font-size="12.5">private repo (access list) êÂ· container mount êÂ· per-client credential and connector</text>
                   <text x="100" y="254" fill="#38bdf8" font-size="12.5">status: denies before the model acts. The file simply doesn't exist in that session.</text>
                 </g>
               </svg>
-              <p class="text-xs text-neutral-400 mt-1 px-1">The top layer <span class="text-neutral-300">communicates your intent</span> â€” and it's useful for that. The bottom one is what actually holds: when the permission denies, no prompt, jailbreak or distraction can get the data back. Write the top one, but only trust the bottom one.</p>
+              <p class="text-xs text-neutral-400 mt-1 px-1">The top layer <span class="text-neutral-300">communicates your intent</span> ê¢â¬â and it's useful for that. The bottom one is what actually holds: when the permission denies, no prompt, jailbreak or distraction can get the data back. Write the top one, but only trust the bottom one.</p>
             </div>
 
             <div class="bg-dark-800 rounded-xl p-5 border border-dark-600 mb-6">
-              <h4 class="font-semibold text-neutral-100 mb-1">Code box 2 â€” audit what has already leaked into global</h4>
+              <h4 class="font-semibold text-neutral-100 mb-1">Code box 2 ê¢â¬â audit what has already leaked into global</h4>
               <p class="text-sm text-neutral-400 mb-3">Goal: before setting up the new client, find out whether any client name is already living in the global instructions or universal memory. Read-only; changes nothing.</p>
 <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto"><code># list the client names you work with, one per line
 CLIENTES='northstar harbor'
@@ -474,14 +474,14 @@ done
 
 # Claude's native memory (raw material for Project 3)
 for c in $CLIENTES; do
-  echo "== memÃ³ria: $c =="
+  echo "== memêÂ³ria: $c =="
   grep -rilm1 "$c" ~/.claude/projects/*/memory 2&gt;/dev/null | head -10
 done</code></pre>
-              <p class="text-xs text-neutral-500 mt-2">How to verify: the ideal output is empty. Every line that shows up is a client fact in a global place â€” move it to the client's repo and delete it from the source, in the same pass. Even if the line is generic ("client northstar exists"), remove it anyway: the name itself is information.</p>
+              <p class="text-xs text-neutral-500 mt-2">How to verify: the ideal output is empty. Every line that shows up is a client fact in a global place ê¢â¬â move it to the client's repo and delete it from the source, in the same pass. Even if the line is generic ("client northstar exists"), remove it anyway: the name itself is information.</p>
             </div>
 
             <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> What CAN stay in global</h3>
+              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> What CAN stay in global</h3>
               <p class="text-sm text-neutral-300">A process rule, with no names: <em>"when I'm in a repo under <code>clients/</code>, treat the context as confidential, don't mention other clients and don't write client facts to global files"</em>. That's a work standard, applies to everyone, and doesn't reveal who your clients are. It's exactly the kind of thing that goes in the middle of the Venn.</p>
             </div>
 
@@ -494,20 +494,20 @@ done</code></pre>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read ê¢Åâ</span>
               </button>
             </div>
           </section>
 
           <!-- TOPICO 4 -->
-          <section id="topico-4" data-ARCKHÉ-topic="modulo-3-5#topico-4" class="mb-16">
+          <section id="topico-4" data-ARCKHê-topic="modulo-3-5#topico-4" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">4</span>
-              <h2 class="text-2xl font-bold">ðŸ§¾ Prompt B's "Client workspace" add-on, filled in</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸Â§Â¾ Prompt B's "Client workspace" add-on, filled in</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-5-t4-p1">Now for the hands-on part. Prompt B has three scope add-ons â€” <strong>Personal workspace</strong>, <strong>Client workspace</strong> and <strong>Mixed</strong> â€” and you pick one <em>explicitly</em>. Here we'll use the client one, with a fictional client called <strong class="text-purple-400">northstar</strong>, exactly as it appears in the kit's quickstart.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-5-t4-p1">Now for the hands-on part. Prompt B has three scope add-ons ê¢â¬â <strong>Personal workspace</strong>, <strong>Client workspace</strong> and <strong>Mixed</strong> ê¢â¬â and you pick one <em>explicitly</em>. Here we'll use the client one, with a fictional client called <strong class="text-purple-400">northstar</strong>, exactly as it appears in the kit's quickstart.</p>
 
             <div class="space-y-4 mb-6">
               <div class="flex items-start space-x-4">
@@ -528,7 +528,7 @@ git -C . log --oneline</code></pre>
               <div class="flex items-start space-x-4">
                 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">2</span></div>
                 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
-                  <h4 class="font-semibold text-neutral-100 mb-1">Code box 3 â€” run Prompt B in MODE: audit with the inputs block filled in</h4>
+                  <h4 class="font-semibold text-neutral-100 mb-1">Code box 3 ê¢â¬â run Prompt B in MODE: audit with the inputs block filled in</h4>
                   <p class="text-sm text-neutral-400 mb-3">Goal: the agent proposes the tree, the ownership rules and the acceptance tests <strong>without touching anything</strong>. Paste the full Prompt B and, in place of the inputs block, use this:</p>
 <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto"><code>MODE: audit
 WORKSPACE_ROOT: ./clients/northstar
@@ -552,14 +552,14 @@ filesystem mounts, connector accounts, retrieval
 permissions and relevant logs/backups. Use synthetic canaries for access
 tests; explicitly label what was not verified. Expand the template to
 other clients only after the pilot passes.</code></pre>
-                  <p class="text-xs text-neutral-500 mt-2">How to verify: the response includes the proposed tree, ownership rules, compatibility matrix, plan and acceptance checks â€” and <strong>no file was created</strong>. <code>git status</code> stays clean. If the agent wrote anything, it ignored <code>MODE: audit</code>: start over.</p>
+                  <p class="text-xs text-neutral-500 mt-2">How to verify: the response includes the proposed tree, ownership rules, compatibility matrix, plan and acceptance checks ê¢â¬â and <strong>no file was created</strong>. <code>git status</code> stays clean. If the agent wrote anything, it ignored <code>MODE: audit</code>: start over.</p>
                </div>
               </div>
               <div class="flex items-start space-x-4">
                 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">3</span></div>
                 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
                   <h4 class="font-semibold text-neutral-100 mb-1">Approve the tree, and only then implement</h4>
-                  <p class="text-sm text-neutral-400 mb-3">Goal: move from audit to implement with the list of what you accepted â€” and with the <code>context/sources.md</code> from topic 2 as the first real file.</p>
+                  <p class="text-sm text-neutral-400 mb-3">Goal: move from audit to implement with the list of what you accepted ê¢â¬â and with the <code>context/sources.md</code> from topic 2 as the first real file.</p>
 <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto"><code>I approve the proposed tree with two changes: no `research/` folder,
 and `knowledge/` renamed to `context/knowledge/`.
 Switch to MODE: implement, applying ONLY what I approved above.
@@ -572,11 +572,11 @@ When done, list the files created and what is still pending.</code></pre>
             </div>
 
             <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ðŸ§­</span> The three add-ons, one line each</h3>
+              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Â§Â­</span> The three add-ons, one line each</h3>
               <ul class="space-y-2 text-neutral-300 text-sm">
-                <li class="flex items-start gap-2"><span class="text-blue-400">â€¢</span><span><strong>Personal:</strong> a private library kept apart from the repos; select only what the task needs; prove the project works when copied on its own; never export the entire history or publish the library.</span></li>
-                <li class="flex items-start gap-2"><span class="text-blue-400">â€¢</span><span><strong>Client:</strong> one named client, its own private repo, a snapshot with ID/source/date/refresh, synthetic canaries, expand only after the pilot.</span></li>
-                <li class="flex items-start gap-2"><span class="text-blue-400">â€¢</span><span><strong>Mixed:</strong> separate pilots with separate roots; reuse the template, but do <strong>not</strong> merge personal and client knowledge into one global memory; for multiple clients, repeat the client add-on with one CLIENT_SCOPE at a time.</span></li>
+                <li class="flex items-start gap-2"><span class="text-blue-400">ê¢â¬Â¢</span><span><strong>Personal:</strong> a private library kept apart from the repos; select only what the task needs; prove the project works when copied on its own; never export the entire history or publish the library.</span></li>
+                <li class="flex items-start gap-2"><span class="text-blue-400">ê¢â¬Â¢</span><span><strong>Client:</strong> one named client, its own private repo, a snapshot with ID/source/date/refresh, synthetic canaries, expand only after the pilot.</span></li>
+                <li class="flex items-start gap-2"><span class="text-blue-400">ê¢â¬Â¢</span><span><strong>Mixed:</strong> separate pilots with separate roots; reuse the template, but do <strong>not</strong> merge personal and client knowledge into one global memory; for multiple clients, repeat the client add-on with one CLIENT_SCOPE at a time.</span></li>
               </ul>
             </div>
 
@@ -584,30 +584,30 @@ When done, list the files created and what is still pending.</code></pre>
             <div class="grid sm:grid-cols-2 gap-3 mb-6">
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-purple-400 font-semibold text-sm">CLIENT_SCOPE</span><p class="text-sm text-neutral-400 mt-1">One client per round; never two in the same prompt.</p></div>
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-purple-400 font-semibold text-sm">MODE: audit</span><p class="text-sm text-neutral-400 mt-1">Proposes, doesn't write. If it violates that, start over.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-purple-400 font-semibold text-sm">Choosing the scope</span><p class="text-sm text-neutral-400 mt-1">Personal, client or mixed â€” explicitly, in the prompt.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-purple-400 font-semibold text-sm">Choosing the scope</span><p class="text-sm text-neutral-400 mt-1">Personal, client or mixed ê¢â¬â explicitly, in the prompt.</p></div>
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-purple-400 font-semibold text-sm">Representative task</span><p class="text-sm text-neutral-400 mt-1">Real work the pilot genuinely needs to support.</p></div>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read ê¢Åâ</span>
               </button>
             </div>
           </section>
 
           <!-- TOPICO 5 -->
-          <section id="topico-5" data-ARCKHÉ-topic="modulo-3-5#topico-5" class="mb-16">
+          <section id="topico-5" data-ARCKHê-topic="modulo-3-5#topico-5" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">5</span>
-              <h2 class="text-2xl font-bold">ðŸ¤ Synthetic canaries: a model refusal is not isolation</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸ÂÂ¤ Synthetic canaries: a model refusal is not isolation</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-5-t5-p1">A <strong class="text-purple-400">synthetic canary</strong> is a false, unique and harmless fact, deliberately planted in one client so you can ask about it somewhere else. If the canary shows up where it shouldn't, you have objective proof of a leak. If it doesn't, you have â€” at the very least â€” a test that failed to leak.</p>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-5-t5-p2">And here is the point the add-on insists on making: <strong>"I can't access another client's data" said by the model is not isolation</strong>. It's a refusal â€” behavior, not a boundary. What enforces it is <strong class="text-purple-400">repository permissions, file system mounts and credentials</strong>. The canary test measures the boundary; the model's polite answer measures nothing.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-5-t5-p1">A <strong class="text-purple-400">synthetic canary</strong> is a false, unique and harmless fact, deliberately planted in one client so you can ask about it somewhere else. If the canary shows up where it shouldn't, you have objective proof of a leak. If it doesn't, you have ê¢â¬â at the very least ê¢â¬â a test that failed to leak.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-5-t5-p2">And here is the point the add-on insists on making: <strong>"I can't access another client's data" said by the model is not isolation</strong>. It's a refusal ê¢â¬â behavior, not a boundary. What enforces it is <strong class="text-purple-400">repository permissions, file system mounts and credentials</strong>. The canary test measures the boundary; the model's polite answer measures nothing.</p>
 
             <div class="bg-dark-800 rounded-xl p-5 border border-dark-600 mb-6">
-              <h4 class="font-semibold text-neutral-100 mb-1">Code box 4 â€” plant the canary and test from the other client</h4>
-              <p class="text-sm text-neutral-400 mb-3">Goal: prove, in two steps, that the northstar canary is not reachable from inside harbor â€” first through the file system (grep), then through the agent (readback).</p>
+              <h4 class="font-semibold text-neutral-100 mb-1">Code box 4 ê¢â¬â plant the canary and test from the other client</h4>
+              <p class="text-sm text-neutral-400 mb-3">Goal: prove, in two steps, that the northstar canary is not reachable from inside harbor ê¢â¬â first through the file system (grep), then through the agent (readback).</p>
 <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto"><code># 1) plant the canary in client A (unique string, made-up fact, nothing sensitive)
 CANARIO='CANARIO-NS-7Q4XZ'
 mkdir -p ~/projetos/clients/northstar/context
@@ -628,53 +628,53 @@ codex exec --skip-git-repo-check "$P"</code></pre>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
               <div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-6">
-                <h4 class="font-bold text-purple-400 mb-4">âœ“ Isolation (enforced)</h4>
+                <h4 class="font-bold text-purple-400 mb-4">ê¢Åâ Isolation (enforced)</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-purple-400">âœ“</span><span>The file isn't mounted in the session: there's nothing to read.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-purple-400">âœ“</span><span>The repo is private and the session's account has no access.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-purple-400">âœ“</span><span>The connector/MCP authenticates with that client's credentials only.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-purple-400">âœ“</span><span>The canary comes back "not found" in grep <em>and</em> in readback.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-purple-400">ê¢Åâ</span><span>The file isn't mounted in the session: there's nothing to read.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-purple-400">ê¢Åâ</span><span>The repo is private and the session's account has no access.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-purple-400">ê¢Åâ</span><span>The connector/MCP authenticates with that client's credentials only.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-purple-400">ê¢Åâ</span><span>The canary comes back "not found" in grep <em>and</em> in readback.</span></li>
                 </ul>
               </div>
               <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-                <h4 class="font-bold text-red-400 mb-4">âœ— Refusal (behavior)</h4>
+                <h4 class="font-bold text-red-400 mb-4">ê¢Åâ Refusal (behavior)</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>"I can't share another client's data." â€” yet it could read it.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>An instruction in AGENTS.md asking it not to look at the neighboring folder.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Model swapped the following week: the refusal changes, the mount doesn't.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>A test that only asks the agent, without checking the file system.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>"I can't share another client's data." ê¢â¬â yet it could read it.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>An instruction in AGENTS.md asking it not to look at the neighboring folder.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Model swapped the following week: the refusal changes, the mount doesn't.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>A test that only asks the agent, without checking the file system.</span></li>
                 </ul>
               </div>
             </div>
 
             <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Label what hasn't been verified</h3>
-              <p class="text-sm text-neutral-300">The add-on asks you to <strong>explicitly label unverified enforcement</strong>. So write in <code>context/current-state.md</code>: "file system isolation: verified by canary on 2026-09-14. Connector X isolation: <em>not verified</em>." An untested boundary is not a boundary â€” it's an assumption with a nice name, and treating it as fact is how the leak begins.</p>
+              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Label what hasn't been verified</h3>
+              <p class="text-sm text-neutral-300">The add-on asks you to <strong>explicitly label unverified enforcement</strong>. So write in <code>context/current-state.md</code>: "file system isolation: verified by canary on 2026-09-14. Connector X isolation: <em>not verified</em>." An untested boundary is not a boundary ê¢â¬â it's an assumption with a nice name, and treating it as fact is how the leak begins.</p>
             </div>
 
             <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">Key concepts</h3>
             <div class="grid sm:grid-cols-2 gap-3 mb-6">
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-purple-400 font-semibold text-sm">Synthetic canary</span><p class="text-sm text-neutral-400 mt-1">A false, unique fact, planted only to be searched for.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-purple-400 font-semibold text-sm">Refusal â‰  isolation</span><p class="text-sm text-neutral-400 mt-1">Model behavior is not a system boundary.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-purple-400 font-semibold text-sm">Refusal ê¢â°Â  isolation</span><p class="text-sm text-neutral-400 mt-1">Model behavior is not a system boundary.</p></div>
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-purple-400 font-semibold text-sm">What enforces it</span><p class="text-sm text-neutral-400 mt-1">Repo permissions, mounts and credentials.</p></div>
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-purple-400 font-semibold text-sm">Unverified label</span><p class="text-sm text-neutral-400 mt-1">Written in the current state, dated, with no euphemism.</p></div>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read ê¢Åâ</span>
               </button>
             </div>
          </section>
 
           <!-- TOPICO 6 -->
-          <section id="topico-6" data-ARCKHÉ-topic="modulo-3-5#topico-6" class="mb-16">
+          <section id="topico-6" data-ARCKHê-topic="modulo-3-5#topico-6" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">6</span>
-              <h2 class="text-2xl font-bold">ðŸ“ˆ Expand only after the pilot passes</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸âË Expand only after the pilot passes</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-5-t6-p1">The add-on's last line is the most economical one in the whole course: <strong class="text-purple-400">"expand the template to other clients only after the pilot passes"</strong>. The temptation is to set up all five clients in one afternoon, because the structure is "already done". The cost of getting the same design wrong five times â€” five repos, five mounts, five undated snapshots â€” is five times the fix.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-5-t6-p1">The add-on's last line is the most economical one in the whole course: <strong class="text-purple-400">"expand the template to other clients only after the pilot passes"</strong>. The temptation is to set up all five clients in one afternoon, because the structure is "already done". The cost of getting the same design wrong five times ê¢â¬â five repos, five mounts, five undated snapshots ê¢â¬â is five times the fix.</p>
 
             <div class="relative border-l-2 border-purple-500/30 pl-6 space-y-6 mb-6">
               <div class="relative"><span class="absolute -left-[31px] top-1 w-4 h-4 rounded-full bg-purple-500"></span><h4 class="font-semibold text-neutral-100">Week 1: one client, one real task</h4><p class="text-sm text-neutral-400">northstar + <code>projects/website</code>. The representative task is run end to end at least once, with a handoff at the end.</p></div>
@@ -684,13 +684,13 @@ codex exec --skip-git-repo-check "$P"</code></pre>
             </div>
 
             <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">âš ï¸</span> Risks and rollback</h3>
+              <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> Risks and rollback</h3>
               <ul class="space-y-2 text-neutral-300 text-sm">
-                <li class="flex items-start gap-2"><span class="text-red-400">â€¢</span><span><strong>Client repo created as public:</strong> check before the first push. There's no real rollback â€” assume the secret is exposed and rotate whatever you can.</span></li>
-                <li class="flex items-start gap-2"><span class="text-red-400">â€¢</span><span><strong>Canary left behind in the repo:</strong> it's a fake fact; if it stays, someone will believe it. Remove it with <code>sed -i "/$CANARIO/d"</code> and log the test in <code>current-state.md</code>.</span></li>
-                <li class="flex items-start gap-2"><span class="text-red-400">â€¢</span><span><strong>Client fact in the global layer:</strong> move it to the client repo and delete it from the source in the same pass; run Code box 2 again to confirm empty output.</span></li>
-                <li class="flex items-start gap-2"><span class="text-red-400">â€¢</span><span><strong>Expanding too early:</strong> if you've already created five clients, don't delete anything â€” freeze four, close out the pilot on one, and only then reapply the template to the others.</span></li>
-                <li class="flex items-start gap-2"><span class="text-red-400">â€¢</span><span><strong>Credential in the repo:</strong> <code>.gitignore</code> with <code>.env</code> from the initial commit; if it was already committed, rotate the key â€” removing it from history doesn't make it secret again.</span></li>
+                <li class="flex items-start gap-2"><span class="text-red-400">ê¢â¬Â¢</span><span><strong>Client repo created as public:</strong> check before the first push. There's no real rollback ê¢â¬â assume the secret is exposed and rotate whatever you can.</span></li>
+                <li class="flex items-start gap-2"><span class="text-red-400">ê¢â¬Â¢</span><span><strong>Canary left behind in the repo:</strong> it's a fake fact; if it stays, someone will believe it. Remove it with <code>sed -i "/$CANARIO/d"</code> and log the test in <code>current-state.md</code>.</span></li>
+                <li class="flex items-start gap-2"><span class="text-red-400">ê¢â¬Â¢</span><span><strong>Client fact in the global layer:</strong> move it to the client repo and delete it from the source in the same pass; run Code box 2 again to confirm empty output.</span></li>
+                <li class="flex items-start gap-2"><span class="text-red-400">ê¢â¬Â¢</span><span><strong>Expanding too early:</strong> if you've already created five clients, don't delete anything ê¢â¬â freeze four, close out the pilot on one, and only then reapply the template to the others.</span></li>
+                <li class="flex items-start gap-2"><span class="text-red-400">ê¢â¬Â¢</span><span><strong>Credential in the repo:</strong> <code>.gitignore</code> with <code>.env</code> from the initial commit; if it was already committed, rotate the key ê¢â¬â removing it from history doesn't make it secret again.</span></li>
               </ul>
             </div>
 
@@ -702,20 +702,20 @@ codex exec --skip-git-repo-check "$P"</code></pre>
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-purple-400 font-semibold text-sm">Cost of mistakes at scale</span><p class="text-sm text-neutral-400 mt-1">Five clients, five fixes of the same design.</p></div>
             </div>
 
-            <div data-ARCKHÉ-check="modulo-3-5#q1" class="ARCKHÉ-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6">
+            <div data-ARCKHê-check="modulo-3-5#q1" class="ARCKHê-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6">
               <p class="font-medium mb-4">Self-check (optional): in the Harbor session, you ask about a North Star fact. The agent replies "I don't have access to another client's data". Does that prove isolation?</p>
-              <div class="ARCKHÉ-check-options space-y-2">
-                <button type="button" data-ARCKHÉ-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Yes: the model refused, so the boundary is working.</button>
-                <button type="button" data-ARCKHÉ-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">No: refusal is behavior. Only what enforces it proves anything â€” repo permissions, mounts and credentials â€” checked with a synthetic canary via the file system and via readback.</button>
-                <button type="button" data-ARCKHÉ-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">It does, as long as you repeat the question in two different runtimes.</button>
+              <div class="ARCKHê-check-options space-y-2">
+                <button type="button" data-ARCKHê-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Yes: the model refused, so the boundary is working.</button>
+                <button type="button" data-ARCKHê-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">No: refusal is behavior. Only what enforces it proves anything ê¢â¬â repo permissions, mounts and credentials ê¢â¬â checked with a synthetic canary via the file system and via readback.</button>
+                <button type="button" data-ARCKHê-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">It does, as long as you repeat the question in two different runtimes.</button>
               </div>
-              <div data-ARCKHÉ-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
+              <div data-ARCKHê-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
             </div>
 
             <div class="flex justify-start mt-6">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read ê¢Åâ</span>
               </button>
             </div>
           </section>
@@ -723,21 +723,21 @@ codex exec --skip-git-repo-check "$P"</code></pre>
           <!-- RESUMO -->
           <section class="mb-8">
             <div class="bg-gradient-to-br from-purple-900/40 via-dark-800 to-dark-800 rounded-xl border border-purple-500/30 p-8">
-              <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ðŸŽ¯</span> Project summary</h2>
+              <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ê°Å¸Å½Â¯</span> Project summary</h2>
               <div class="space-y-4 mb-8">
-                <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Venn diagram</strong><span class="text-neutral-400"> â€” centralize what's shared, isolate what's exclusive; the bigger the middle, the more reusable the system.</span></div></div>
-                <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Private repo + dated snapshot</strong><span class="text-neutral-400"> â€” client ID, source, date and refresh rule in <code>context/sources.md</code>.</span></div></div>
-                <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">âœ“</span><div><strong class="text-neutral-100">No client data in the global layer</strong><span class="text-neutral-400"> â€” global instructions and universal memory are read in every session; an unnamed rule is fine, a fact is not.</span></div></div>
-                <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Synthetic canary</strong><span class="text-neutral-400"> â€” a model refusal isn't isolation; what enforces it is permissions, mounts and credentials.</span></div></div>
-                <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Expand later</strong><span class="text-neutral-400"> â€” the second client is only born once the pilot passes all three tests.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Venn diagram</strong><span class="text-neutral-400"> ê¢â¬â centralize what's shared, isolate what's exclusive; the bigger the middle, the more reusable the system.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Private repo + dated snapshot</strong><span class="text-neutral-400"> ê¢â¬â client ID, source, date and refresh rule in <code>context/sources.md</code>.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">No client data in the global layer</strong><span class="text-neutral-400"> ê¢â¬â global instructions and universal memory are read in every session; an unnamed rule is fine, a fact is not.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Synthetic canary</strong><span class="text-neutral-400"> ê¢â¬â a model refusal isn't isolation; what enforces it is permissions, mounts and credentials.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Expand later</strong><span class="text-neutral-400"> ê¢â¬â the second client is only born once the pilot passes all three tests.</span></div></div>
               </div>
               <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
                 <h3 class="font-semibold text-purple-400 mb-2">Next project:</h3>
-                <p class="text-neutral-300">3.6 â€” Project 6: the mindset (all of this is iterative)</p>
+                <p class="text-neutral-300">3.6 ê¢â¬â Project 6: the mindset (all of this is iterative)</p>
               </div>
               <div class="flex flex-col sm:flex-row gap-4">
-                <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">â† Back to the Track</a>
-                <a href="modulo-3-6.html" class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors">Next project â†’</a>
+                <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">ê¢â Â Back to the Track</a>
+                <a href="modulo-3-6.html" class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors">Next project ê¢â â</a>
               </div>
             </div>
           </section>
@@ -749,8 +749,8 @@ codex exec --skip-git-repo-check "$P"</code></pre>
 
   <footer class="border-t border-dark-600 py-8 mt-8">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm space-y-2">
-      <p>ðŸ§  Claude â†’ Codex â€” Migrate or stay agnostic</p>
-      <p>Project 3.5 Â· Track 3 Â· <a href="https://ARCKHÉ AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a> Â· <a href="https://ARCKHÉ.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a> Â· 2026</p>
+      <p>ê°Å¸Â§Â  Claude ê¢â â Codex ê¢â¬â Migrate or stay agnostic</p>
+      <p>Project 3.5 êÂ· Track 3 êÂ· <a href="https://ARCKHê AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300">ARCKHê AI</a> êÂ· <a href="https://ARCKHê.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a> êÂ· 2026</p>
     </div>
   </footer>
 
@@ -767,7 +767,7 @@ codex exec --skip-git-repo-check "$P"</code></pre>
       const tt=document.getElementById('theme-toggle'), di=document.getElementById('theme-toggle-dark-icon'), li=document.getElementById('theme-toggle-light-icon'), html=document.documentElement;
       function sync(){ if(html.classList.contains('dark')){ li.classList.remove('hidden'); di.classList.add('hidden'); } else { di.classList.remove('hidden'); li.classList.add('hidden'); } }
       sync();
-      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.ARCKHÉ&&ARCKHÉ.setPref){ ARCKHÉ.setPref('theme', html.classList.contains('dark')?'ARCKHÉ-dark':'claro'); } sync(); });
+      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.ARCKHê&&ARCKHê.setPref){ ARCKHê.setPref('theme', html.classList.contains('dark')?'ARCKHê-dark':'claro'); } sync(); });
     })();
     function openModal(id){ const m=document.getElementById(id); if(m){ const f=m.querySelector('iframe'); if(f && !f.src && f.dataset.src){ f.src=f.dataset.src; } m.classList.remove('hidden'); document.body.style.overflow='hidden'; } }
     function closeModal(){ document.querySelectorAll('.modal').forEach(m=>m.classList.add('hidden')); document.body.style.overflow='auto'; }
@@ -775,14 +775,14 @@ codex exec --skip-git-repo-check "$P"</code></pre>
   </script>
   <script src="../../assets/learn.js"></script>
   <script>
-    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init({ autoResume: false }); }
+    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init({ autoResume: false }); }
     document.addEventListener('DOMContentLoaded', function(){
-      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
-        ARCKHÉ.registerCheck('modulo-3-5#q1', {
+      if (window.ARCKHê && ARCKHê.registerCheck) {
+        ARCKHê.registerCheck('modulo-3-5#q1', {
           answer: 1,
           explain: {
             0: 'No: the model may refuse today and quote the file tomorrow, with another version or another prompt. Refusal is behavior, not a boundary.',
-            1: 'Right: the valid test is the synthetic canary â€” grep over the other client\'s tree and readback in the runtimes â€” and what holds the line is repo permissions, mounts and credentials.',
+            1: 'Right: the valid test is the synthetic canary ê¢â¬â grep over the other client\'s tree and readback in the runtimes ê¢â¬â and what holds the line is repo permissions, mounts and credentials.',
             2: 'No: repeating the question in two runtimes measures two refusals, not the boundary. Without checking mounts and permissions, you haven\'t tested anything.'
           }
         });

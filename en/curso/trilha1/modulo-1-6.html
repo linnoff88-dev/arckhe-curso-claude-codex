@@ -3,31 +3,31 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="ARCKHÉ-course" content="claude-codex-en">
-  <title>Module 1.6 Â· Audit before implement | Claude â†’ Codex</title>
+  <meta name="ARCKHê-course" content="claude-codex-en">
+  <title>Module 1.6 êÂ· Audit before implement | Claude ê¢â â Codex</title>
 
   <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind. Default dark no erro. -->
   <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('ARCKHê.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHê-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var THEMES = { 'ARCKHê-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style, scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale/100).toString());
+      s.setProperty('--ARCKHê-font-scale', (scale/100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -41,8 +41,8 @@
   })();
   </script>
 
-  <!-- MANIFESTO do curso (IDÃŠNTICO em TODA pÃ¡gina) -->
-  <script type="application/json" data-ARCKHÉ-manifest>
+  <!-- MANIFESTO do curso (IDêÅ NTICO em TODA pêÂ¡gina) -->
+  <script type="application/json" data-ARCKHê-manifest>
   {
     "course": "claude-codex-en",
     "tracks": [
@@ -56,7 +56,7 @@
       ]},
       { "n": "2", "title": "Hands-on", "modules": [
         { "id": "2-1", "title": "Environment diagnosis", "topics": 6, "href": "curso/trilha2/modulo-2-1.html" },
-        { "id": "2-2", "title": "CLAUDE.md â†’ AGENTS.md", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
+        { "id": "2-2", "title": "CLAUDE.md ê¢â â AGENTS.md", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
         { "id": "2-3", "title": "Installing the portable core", "topics": 6, "href": "curso/trilha2/modulo-2-3.html" },
         { "id": "2-4", "title": "Canonical skills with polyskill", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
         { "id": "2-5", "title": "Readback: proving it in a fresh session", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
@@ -98,7 +98,7 @@
     html:not(.dark) .text-neutral-500 { color: #9ca3af; }
     html:not(.dark) .border-dark-600 { border-color: #d1d5db; }
     html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
-    /* ===== Acentos das 3 trilhas (nav usa as 3 em toda pÃ¡gina) ===== */
+    /* ===== Acentos das 3 trilhas (nav usa as 3 em toda pêÂ¡gina) ===== */
     html:not(.dark) .text-emerald-400 { color: #059669; }
     html:not(.dark) .bg-emerald-500\/20 { background-color: rgba(5,150,105,0.12); }
     html:not(.dark) .bg-emerald-500\/10 { background-color: rgba(5,150,105,0.08); }
@@ -163,48 +163,48 @@
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex justify-between items-center h-14">
         <div class="flex items-center space-x-3">
-          <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300"><span class="text-2xl">ðŸ§ </span><span class="font-bold text-lg hidden sm:inline">Claude â†’ Codex</span></a>
+          <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300"><span class="text-2xl">ê°Å¸Â§Â </span><span class="font-bold text-lg hidden sm:inline">Claude ê¢â â Codex</span></a>
           <span class="text-neutral-600">|</span>
-          <a href="https://ARCKHÉ AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
+          <a href="https://ARCKHê AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHê AI</a>
           <span class="text-neutral-600">-</span>
-          <a href="https://ARCKHÉ.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a><span class="text-neutral-600">|</span><span class="inline-flex items-center gap-1.5" data-lang-switch><a href="../../../curso/trilha1/modulo-1-6.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="PortuguÃªs">PT</a><span class="text-neutral-600">/</span><a href="../../../en/curso/trilha1/modulo-1-6.html" class="text-yellow-400 text-xs font-semibold" title="English">EN</a><span class="text-neutral-600">/</span><a href="../../../es/curso/trilha1/modulo-1-6.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="EspaÃ±ol">ES</a></span>
+          <a href="https://ARCKHê.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a><span class="text-neutral-600">|</span><span class="inline-flex items-center gap-1.5" data-lang-switch><a href="../../../curso/trilha1/modulo-1-6.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="PortuguêÂªs">PT</a><span class="text-neutral-600">/</span><a href="../../../en/curso/trilha1/modulo-1-6.html" class="text-yellow-400 text-xs font-semibold" title="English">EN</a><span class="text-neutral-600">/</span><a href="../../../es/curso/trilha1/modulo-1-6.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="EspaêÂ±ol">ES</a></span>
         </div>
         <div class="flex items-center space-x-1 sm:space-x-2">
           <a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentals</span></a>
           <a href="../trilha2/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Hands-on</span></a>
           <a href="../trilha3/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Projects</span></a>
-          <button type="button" data-ARCKHÉ-journey-open class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="My journey"><span aria-hidden="true">â—·</span><span class="hidden md:inline">Journey</span><span class="ARCKHÉ-journey-badge hidden" data-ARCKHÉ-journey-badge data-count="0"></span></button>
+          <button type="button" data-ARCKHê-journey-open class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="My journey"><span aria-hidden="true">ê¢âÂ·</span><span class="hidden md:inline">Journey</span><span class="ARCKHê-journey-badge hidden" data-ARCKHê-journey-badge data-count="0"></span></button>
           <div class="relative">
-            <button type="button" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Appearance"><span aria-hidden="true">â—‘</span><span class="hidden md:inline">Appearance</span></button>
-            <div data-ARCKHÉ-appearance class="ARCKHÉ-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left">
-              <div><p class="text-xs text-neutral-400 mb-1.5">Theme</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHÉ-set-theme="ARCKHÉ-dark" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Dark</button>
-                <button data-ARCKHÉ-set-theme="claro" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Light</button>
-                <button data-ARCKHÉ-set-theme="sepia" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sepia</button>
-                <button data-ARCKHÉ-set-theme="foco" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Focus</button>
-                <button data-ARCKHÉ-set-theme="contraste" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">High contrast</button>
+            <button type="button" data-ARCKHê-appearance-toggle="[data-ARCKHê-appearance]" aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Appearance"><span aria-hidden="true">ê¢ââ</span><span class="hidden md:inline">Appearance</span></button>
+            <div data-ARCKHê-appearance class="ARCKHê-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left">
+              <div><p class="text-xs text-neutral-400 mb-1.5">Theme</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHê-set-theme="ARCKHê-dark" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Dark</button>
+                <button data-ARCKHê-set-theme="claro" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Light</button>
+                <button data-ARCKHê-set-theme="sepia" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sepia</button>
+                <button data-ARCKHê-set-theme="foco" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Focus</button>
+                <button data-ARCKHê-set-theme="contraste" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">High contrast</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Font</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHÉ-set-font="inter" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Inter</button>
-                <button data-ARCKHÉ-set-font="system" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">System</button>
-                <button data-ARCKHÉ-set-font="leitura" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Reading</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Font</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHê-set-font="inter" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Inter</button>
+                <button data-ARCKHê-set-font="system" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">System</button>
+                <button data-ARCKHê-set-font="leitura" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Reading</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Size</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHÉ-set-fontscale="100" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A</button>
-                <button data-ARCKHÉ-set-fontscale="112" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A+</button>
-                <button data-ARCKHÉ-set-fontscale="125" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A++</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Size</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHê-set-fontscale="100" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A</button>
+                <button data-ARCKHê-set-fontscale="112" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A+</button>
+                <button data-ARCKHê-set-fontscale="125" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A++</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Line spacing</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHÉ-set-leading="1.45" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Compact</button>
-                <button data-ARCKHÉ-set-leading="1.7" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Comfortable</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Line spacing</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHê-set-leading="1.45" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Compact</button>
+                <button data-ARCKHê-set-leading="1.7" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Comfortable</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Accent</p><div class="ARCKHÉ-accent-grid flex flex-wrap gap-2">
-                <button data-ARCKHÉ-set-accent="emerald" class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" title="Emerald"></button>
-                <button data-ARCKHÉ-set-accent="blue" class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" title="Blue"></button>
-                <button data-ARCKHÉ-set-accent="purple" class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" title="Purple"></button>
-                <button data-ARCKHÉ-set-accent="amber" class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" title="Amber"></button>
-                <button data-ARCKHÉ-set-accent="teal" class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" title="Teal"></button>
-                <button data-ARCKHÉ-set-accent="rose" class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" title="Rose"></button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Accent</p><div class="ARCKHê-accent-grid flex flex-wrap gap-2">
+                <button data-ARCKHê-set-accent="emerald" class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" title="Emerald"></button>
+                <button data-ARCKHê-set-accent="blue" class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" title="Blue"></button>
+                <button data-ARCKHê-set-accent="purple" class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" title="Purple"></button>
+                <button data-ARCKHê-set-accent="amber" class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" title="Amber"></button>
+                <button data-ARCKHê-set-accent="teal" class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" title="Teal"></button>
+                <button data-ARCKHê-set-accent="rose" class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" title="Rose"></button>
               </div></div>
             </div>
           </div>
@@ -226,8 +226,8 @@
           <span class="text-emerald-400">Module 1.6</span>
         </nav>
         <span class="inline-block px-3 py-1 bg-emerald-500/20 text-emerald-400 text-xs font-semibold rounded-full mb-4">MODULE 1.6</span>
-        <h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ” Audit before implement</h1>
-        <p class="text-lg text-neutral-400 max-w-3xl">Analyze â†’ plan â†’ simulate. Only then touch anything. The two mega-prompts that close this track, Prompt A (migrate an existing Claude setup) and Prompt B (build a portable workspace), must start in <code>MODE: audit</code>. This module opens both of them up from the inside, shows the compatibility matrix they produce and establishes the rule that underpins all of Track 2: a file existing is not proof.</p>
+        <h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸âÂ Audit before implement</h1>
+        <p class="text-lg text-neutral-400 max-w-3xl">Analyze ê¢â â plan ê¢â â simulate. Only then touch anything. The two mega-prompts that close this track, Prompt A (migrate an existing Claude setup) and Prompt B (build a portable workspace), must start in <code>MODE: audit</code>. This module opens both of them up from the inside, shows the compatibility matrix they produce and establishes the rule that underpins all of Track 2: a file existing is not proof.</p>
         <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-8 max-w-2xl">
           <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">6</div><div class="text-xs text-neutral-400">Topics</div></div>
           <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">~30</div><div class="text-xs text-neutral-400">Minutes</div></div>
@@ -242,32 +242,32 @@
 
         <!-- TOC sticky -->
         <aside class="lg:w-56 lg:flex-shrink-0 mb-8 lg:mb-0">
-          <nav data-ARCKHÉ-toc aria-label="Page index" class="lg:sticky lg:top-20">
-            <p class="text-sm text-neutral-400 mb-2">Section <span class="ARCKHÉ-toc-pos" data-ARCKHÉ-section-counter>1</span> of 6</p>
+          <nav data-ARCKHê-toc aria-label="Page index" class="lg:sticky lg:top-20">
+            <p class="text-sm text-neutral-400 mb-2">Section <span class="ARCKHê-toc-pos" data-ARCKHê-section-counter>1</span> of 6</p>
             <ol class="space-y-1 text-sm">
-              <li><a href="#topico-1" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">1. Why MODE: audit</a></li>
-              <li><a href="#topico-2" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">2. Prompt A from the inside</a></li>
-              <li><a href="#topico-3" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">3. Prompt B from the inside</a></li>
-              <li><a href="#topico-4" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">4. The compatibility matrix</a></li>
-              <li><a href="#topico-5" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">5. Passed, failed, not run</a></li>
-              <li><a href="#topico-6" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">6. A file existing is not proof</a></li>
+              <li><a href="#topico-1" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">1. Why MODE: audit</a></li>
+              <li><a href="#topico-2" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">2. Prompt A from the inside</a></li>
+              <li><a href="#topico-3" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">3. Prompt B from the inside</a></li>
+              <li><a href="#topico-4" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">4. The compatibility matrix</a></li>
+              <li><a href="#topico-5" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">5. Passed, failed, not run</a></li>
+              <li><a href="#topico-6" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">6. A file existing is not proof</a></li>
             </ol>
-            <div class="mt-4" data-ARCKHÉ-meter="modulo:1-6" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Module 1.6 progress">
-              <div class="ARCKHÉ-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="ARCKHÉ-bar__fill h-full bg-emerald-500" data-ARCKHÉ-meter-fill style="width:0%"></div></div>
-              <span class="text-xs text-neutral-500"><span data-ARCKHÉ-meter-frac>0 of 6</span> Â· <span data-ARCKHÉ-meter-pct>0%</span></span>
+            <div class="mt-4" data-ARCKHê-meter="modulo:1-6" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Module 1.6 progress">
+              <div class="ARCKHê-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="ARCKHê-bar__fill h-full bg-emerald-500" data-ARCKHê-meter-fill style="width:0%"></div></div>
+              <span class="text-xs text-neutral-500"><span data-ARCKHê-meter-frac>0 of 6</span> êÂ· <span data-ARCKHê-meter-pct>0%</span></span>
             </div>
           </nav>
         </aside>
 
-        <div class="lg:flex-1 min-w-0 ARCKHÉ-prose">
+        <div class="lg:flex-1 min-w-0 ARCKHê-prose">
 
           <!-- TOPICO 1 -->
-          <section id="topico-1" data-ARCKHÉ-topic="modulo-1-6#topico-1" class="mb-16">
+          <section id="topico-1" data-ARCKHê-topic="modulo-1-6#topico-1" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">1</span>
-              <h2 class="text-2xl font-bold">ðŸ›‘ Why the mega-prompts start in MODE: audit</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸âºâ Why the mega-prompts start in MODE: audit</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-6-t1-p1">The "Model-agnostic workspaces" prompt library ships two long prompts, and both share the same first input line: <code class="text-emerald-400">MODE: audit</code>. In audit mode the agent <strong>reads, inventories, classifies and plans</strong>, but does not change a single file or configuration. Only when you run the same prompt again with <code>MODE: implement</code> and the agreed scope does it change anything. The newsletter sums it up: the prompts "analyze â†’ plan â†’ simulate, and only then start modifying anything. Read the prompts yourself before handing them to your agents."</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-6-t1-p1">The "Model-agnostic workspaces" prompt library ships two long prompts, and both share the same first input line: <code class="text-emerald-400">MODE: audit</code>. In audit mode the agent <strong>reads, inventories, classifies and plans</strong>, but does not change a single file or configuration. Only when you run the same prompt again with <code>MODE: implement</code> and the agreed scope does it change anything. The newsletter sums it up: the prompts "analyze ê¢â â plan ê¢â â simulate, and only then start modifying anything. Read the prompts yourself before handing them to your agents."</p>
 
             <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
               <svg viewBox="0 0 1000 250" class="w-full h-auto" role="img" aria-label="Decision flow: audit produces a plan; the question 'plan approved?' leads to implement if yes, or back to audit with adjustments if no">
@@ -317,21 +317,21 @@
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
               <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-                <h4 class="font-bold text-emerald-400 mb-4">âœ“ Audit first</h4>
+                <h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ Audit first</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>You see the whole plan before any file changes.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>You find out what the agent could not read (missing access).</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Adjusting the scope is cheap: just edit the input.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>The Claude setup that works stays intact.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>You see the whole plan before any file changes.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>You find out what the agent could not read (missing access).</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Adjusting the scope is cheap: just edit the input.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>The Claude setup that works stays intact.</span></li>
                 </ul>
               </div>
               <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-                <h4 class="font-bold text-red-400 mb-4">âœ— Implement right away</h4>
+                <h4 class="font-bold text-red-400 mb-4">ê¢Åâ Implement right away</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>The agent reorganizes folders that were not part of the request.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Copies the entire <code>~/.claude</code> "just to be safe".</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Makes up an import command that does not exist.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>You only discover the damage when something breaks.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>The agent reorganizes folders that were not part of the request.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Copies the entire <code>~/.claude</code> "just to be safe".</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Makes up an import command that does not exist.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>You only discover the damage when something breaks.</span></li>
                 </ul>
               </div>
             </div>
@@ -345,23 +345,23 @@
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read ê¢Åâ</span>
               </button>
             </div>
           </section>
 
           <!-- TOPICO 2 -->
-          <section id="topico-2" data-ARCKHÉ-topic="modulo-1-6#topico-2" class="mb-16">
+          <section id="topico-2" data-ARCKHê-topic="modulo-1-6#topico-2" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">2</span>
-              <h2 class="text-2xl font-bold">ðŸ…°ï¸ Prompt A: migrating an existing Claude setup, from the inside</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸â¦Â°ê¯Â¸Â Prompt A: migrating an existing Claude setup, from the inside</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-6-t2-p1">Prompt A asks the agent to act as a "migration engineer": adapt the selected parts of your Claude setup to the target tool, <strong class="text-emerald-400">while keeping the source setup working</strong>. The key sentence is in the first paragraph: "treat portability as a series of verified mappings, not as a promise that every native feature transfers as is". It has 8 steps; the inputs come before everything else.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-6-t2-p1">Prompt A asks the agent to act as a "migration engineer": adapt the selected parts of your Claude setup to the target tool, <strong class="text-emerald-400">while keeping the source setup working</strong>. The key sentence is in the first paragraph: "treat portability as a series of verified mappings, not as a promise that every native feature transfers as is". It has 8 steps; the inputs come before everything else.</p>
 
             <div class="bg-dark-900 border border-dark-600 rounded-lg p-4 mb-6 overflow-x-auto">
-              <p class="text-xs text-neutral-500 mb-2">Prompt A input header â€” fill in the brackets and paste it into the agent (the kit keeps the full text in <code class="text-emerald-400">prompts/01-migrate-claude.md</code>)</p>
+              <p class="text-xs text-neutral-500 mb-2">Prompt A input header ê¢â¬â fill in the brackets and paste it into the agent (the kit keeps the full text in <code class="text-emerald-400">prompts/01-migrate-claude.md</code>)</p>
 <pre class="text-sm text-neutral-300"><code>MODE: audit
 WORKSPACE_ROOT: [project folder]
 SOURCE_ROOTS: [approved source folders; default: the project only]
@@ -387,21 +387,21 @@ CONSTRAINTS: [OS, runtime, client scope, dependencies]</code></pre>
               </div>
               <div class="flex items-start space-x-4">
                 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">4</span></div>
-                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Produce the concrete plan and STOP</h4><p class="text-sm text-neutral-400">Source â†’ destination table with classification, changes, dependencies, rollback and acceptance test. In audit, the agent stops here.</p></div>
+                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Produce the concrete plan and STOP</h4><p class="text-sm text-neutral-400">Source ê¢â â destination table with classification, changes, dependencies, rollback and acceptance test. In audit, the agent stops here.</p></div>
               </div>
               <div class="flex items-start space-x-4">
-                <div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">5â€“8</span></div>
+                <div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">5ê¢â¬â8</span></div>
                 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Only in implement: change, separate, verify, deliver</h4><p class="text-sm text-neutral-400">Private backup of only the affected files; portable logic in shared files, one canonical skill source; readback in a new session; report with what was and was not tested.</p></div>
               </div>
             </div>
 
             <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ðŸ“Š</span> What Prompt A explicitly forbids</h3>
+              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸âÅ </span> What Prompt A explicitly forbids</h3>
               <ul class="space-y-2 text-neutral-300 text-sm">
-                <li class="flex items-start gap-2"><span class="text-blue-400">â€¢</span><span>Bulk-copying a tool's home folder.</span></li>
-                <li class="flex items-start gap-2"><span class="text-blue-400">â€¢</span><span>Deleting the source setup, switching providers, installing global tools, publishing repositories.</span></li>
-                <li class="flex items-start gap-2"><span class="text-blue-400">â€¢</span><span>Assuming that hooks, plugin manifests or MCP configs with similar names have the same semantics.</span></li>
-                <li class="flex items-start gap-2"><span class="text-blue-400">â€¢</span><span>Declaring "migration complete" while a required workflow has not been verified.</span></li>
+                <li class="flex items-start gap-2"><span class="text-blue-400">ê¢â¬Â¢</span><span>Bulk-copying a tool's home folder.</span></li>
+                <li class="flex items-start gap-2"><span class="text-blue-400">ê¢â¬Â¢</span><span>Deleting the source setup, switching providers, installing global tools, publishing repositories.</span></li>
+                <li class="flex items-start gap-2"><span class="text-blue-400">ê¢â¬Â¢</span><span>Assuming that hooks, plugin manifests or MCP configs with similar names have the same semantics.</span></li>
+                <li class="flex items-start gap-2"><span class="text-blue-400">ê¢â¬Â¢</span><span>Declaring "migration complete" while a required workflow has not been verified.</span></li>
               </ul>
             </div>
 
@@ -414,23 +414,23 @@ CONSTRAINTS: [OS, runtime, client scope, dependencies]</code></pre>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read ê¢Åâ</span>
               </button>
             </div>
          </section>
 
           <!-- TOPICO 3 -->
-          <section id="topico-3" data-ARCKHÉ-topic="modulo-1-6#topico-3" class="mb-16">
+          <section id="topico-3" data-ARCKHê-topic="modulo-1-6#topico-3" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">3</span>
-              <h2 class="text-2xl font-bold">ðŸ…±ï¸ Prompt B: the portable workspace, from the inside</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸â¦Â±ê¯Â¸Â Prompt B: the portable workspace, from the inside</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-6-t3-p1">Prompt B changes the agent's role: "workspace architect and implementation partner". Instead of migrating a setup, it <strong class="text-emerald-400">builds or adapts a file-based system</strong> whose knowledge, instructions, skills and state remain usable across compatible tools. The inputs swap <code>SOURCE_ROOTS</code> for <code>WORKSPACE_TYPE</code> (personal, client, mixed), <code>PILOT_PROJECT</code>, <code>KNOWLEDGE_SOURCES</code> and <code>CLIENT_SCOPE</code>. And it requires a <strong>scope add-on</strong> at the end: personal, client or mixed.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-6-t3-p1">Prompt B changes the agent's role: "workspace architect and implementation partner". Instead of migrating a setup, it <strong class="text-emerald-400">builds or adapts a file-based system</strong> whose knowledge, instructions, skills and state remain usable across compatible tools. The inputs swap <code>SOURCE_ROOTS</code> for <code>WORKSPACE_TYPE</code> (personal, client, mixed), <code>PILOT_PROJECT</code>, <code>KNOWLEDGE_SOURCES</code> and <code>CLIENT_SCOPE</code>. And it requires a <strong>scope add-on</strong> at the end: personal, client or mixed.</p>
 
             <div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-emerald-400 mb-3 flex items-center"><span class="mr-2">ðŸ§­</span> The 8 steps of Prompt B, one line each</h3>
+              <h3 class="text-lg font-semibold text-emerald-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Â§Â­</span> The 8 steps of Prompt B, one line each</h3>
               <ul class="space-y-2 text-neutral-300 text-sm">
                 <li class="flex items-start gap-2"><span class="text-emerald-400 mt-1">1.</span><span><strong>Inspect before designing:</strong> inventories repos, sources, agreements and state. Never invents a fact, credential, access or successful test.</span></li>
                 <li class="flex items-start gap-2"><span class="text-emerald-400 mt-1">2.</span><span><strong>Design the smallest portable core:</strong> one pilot, one folder map; essential context inside the project, not in <code>../../knowledge</code>.</span></li>
@@ -445,19 +445,19 @@ CONSTRAINTS: [OS, runtime, client scope, dependencies]</code></pre>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
               <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-                <h4 class="font-bold text-emerald-400 mb-4">âœ“ Prompt A whenâ€¦</h4>
+                <h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ Prompt A whenê¢â¬Â¦</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>You already have a Claude setup that works.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>You want to carry selected parts over to Codex.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>You need a source â†’ target matrix with rollback.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>You already have a Claude setup that works.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>You want to carry selected parts over to Codex.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>You need a source ê¢â â target matrix with rollback.</span></li>
                 </ul>
               </div>
               <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6">
-                <h4 class="font-bold text-blue-400 mb-4">âœ“ Prompt B whenâ€¦</h4>
+                <h4 class="font-bold text-blue-400 mb-4">ê¢Åâ Prompt B whenê¢â¬Â¦</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-blue-400">âœ“</span><span>You want a project that serves Claude, Codex, OpenCode and Cowork at the same time.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-blue-400">âœ“</span><span>You have a client and need a scope boundary.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-blue-400">âœ“</span><span>You're starting from scratch or reorganizing your second brain.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-blue-400">ê¢Åâ</span><span>You want a project that serves Claude, Codex, OpenCode and Cowork at the same time.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-blue-400">ê¢Åâ</span><span>You have a client and need a scope boundary.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-blue-400">ê¢Åâ</span><span>You're starting from scratch or reorganizing your second brain.</span></li>
                 </ul>
               </div>
             </div>
@@ -475,20 +475,20 @@ CONSTRAINTS: [OS, runtime, client scope, dependencies]</code></pre>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read ê¢Åâ</span>
               </button>
             </div>
           </section>
 
           <!-- TOPICO 4 -->
-          <section id="topico-4" data-ARCKHÉ-topic="modulo-1-6#topico-4" class="mb-16">
+          <section id="topico-4" data-ARCKHê-topic="modulo-1-6#topico-4" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">4</span>
-              <h2 class="text-2xl font-bold">ðŸ—‚ï¸ The matrix: reusable / adapter / native / unresolved</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸ââê¯Â¸Â The matrix: reusable / adapter / native / unresolved</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-6-t4-p1">The central product of the audit is a classification of every asset into four boxes: <strong class="text-emerald-400">reusable as is</strong> (plain Markdown and scripts, works in both), <strong class="text-emerald-400">needs an adapter</strong> (depends on an MCP, plugin or convention the target doesn't have), <strong class="text-emerald-400">native</strong> (only exists in the source, like a SessionStart hook) or <strong class="text-emerald-400">unresolved</strong> (not enough information to decide). The kit's <code>audit.sh</code> does this classification by heuristic over the skills on this machine. The actual result from 2026-09-14:</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-6-t4-p1">The central product of the audit is a classification of every asset into four boxes: <strong class="text-emerald-400">reusable as is</strong> (plain Markdown and scripts, works in both), <strong class="text-emerald-400">needs an adapter</strong> (depends on an MCP, plugin or convention the target doesn't have), <strong class="text-emerald-400">native</strong> (only exists in the source, like a SessionStart hook) or <strong class="text-emerald-400">unresolved</strong> (not enough information to decide). The kit's <code>audit.sh</code> does this classification by heuristic over the skills on this machine. The actual result from 2026-09-14:</p>
 
             <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
               <svg viewBox="0 0 1000 260" class="w-full h-auto" role="img" aria-label="Compatibility matrix of the 90 skills that exist only in Claude on this machine: 72 reusable, 15 need an adapter, 2 are hook-native and 1 was not resolved">
@@ -521,23 +521,23 @@ CONSTRAINTS: [OS, runtime, client scope, dependencies]</code></pre>
                   <text x="305" y="215" fill="#f87171" font-size="14" font-weight="600">1 unresolved</text>
                   <text x="605" y="215" text-anchor="end" fill="#e5e7eb" font-size="11.5">no SKILL.md</text>
 
-                  <text x="810" y="60" text-anchor="middle" fill="#34d399" font-size="12.5" font-weight="600">â†’ polyskill, unchanged</text>
-                  <text x="810" y="115" text-anchor="middle" fill="#9ad6ff" font-size="12.5" font-weight="600">â†’ only after codex mcp add</text>
-                  <text x="810" y="165" text-anchor="middle" fill="#FACC15" font-size="12.5" font-weight="600">â†’ becomes text in AGENTS.md</text>
-                  <text x="810" y="215" text-anchor="middle" fill="#f87171" font-size="12.5" font-weight="600">â†’ decide before migrating</text>
+                  <text x="810" y="60" text-anchor="middle" fill="#34d399" font-size="12.5" font-weight="600">ê¢â â polyskill, unchanged</text>
+                  <text x="810" y="115" text-anchor="middle" fill="#9ad6ff" font-size="12.5" font-weight="600">ê¢â â only after codex mcp add</text>
+                  <text x="810" y="165" text-anchor="middle" fill="#FACC15" font-size="12.5" font-weight="600">ê¢â â becomes text in AGENTS.md</text>
+                  <text x="810" y="215" text-anchor="middle" fill="#f87171" font-size="12.5" font-weight="600">ê¢â â decide before migrating</text>
                 </g>
               </svg>
               <p class="text-xs text-neutral-400 mt-1 px-1">From the gray box (the total gap) four paths lead out. The <span class="text-emerald-400">glowing green</span> band is the majority: 72 skills that are only Markdown and scripts, and port without change. The <span class="text-sky-400">15 adapter</span> ones wait for an MCP to be registered in Codex; the 2 yellow ones depend on a hook and become text; the dashed red one needs a human decision. On the right, what to do with each.</p>
             </div>
             <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ðŸ“Š</span> The same matrix applied to the other assets (audit of 2026-09-14)</h3>
+              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸âÅ </span> The same matrix applied to the other assets (audit of 2026-09-14)</h3>
               <ul class="space-y-2 text-neutral-300 text-sm">
-                <li class="flex items-start gap-2"><span class="text-blue-400">â€¢</span><span><strong>Subagents (7):</strong> native. No 1:1 equivalent in Codex; they become a "role" skill or a prompt.</span></li>
-                <li class="flex items-start gap-2"><span class="text-blue-400">â€¢</span><span><strong>Hooks (2):</strong> adapter. The events differ: Codex has PostToolUse and Stop, not SessionStart.</span></li>
-                <li class="flex items-start gap-2"><span class="text-blue-400">â€¢</span><span><strong>Plugins (7):</strong> native. Superpowers, claude-mem, context-mode stay in the Claude residue.</span></li>
-                <li class="flex items-start gap-2"><span class="text-blue-400">â€¢</span><span><strong>Runbooks (4):</strong> reusable. They go to the <code>context/</code> of the project that uses them.</span></li>
-                <li class="flex items-start gap-2"><span class="text-blue-400">â€¢</span><span><strong>Global CLAUDE.md:</strong> adapter. It becomes AGENTS.md plus a residue (module 2.2).</span></li>
-                <li class="flex items-start gap-2"><span class="text-blue-400">â€¢</span><span><strong>Memory (227 projects):</strong> manual promotion, never bulk copy (module 1.5).</span></li>
+                <li class="flex items-start gap-2"><span class="text-blue-400">ê¢â¬Â¢</span><span><strong>Subagents (7):</strong> native. No 1:1 equivalent in Codex; they become a "role" skill or a prompt.</span></li>
+                <li class="flex items-start gap-2"><span class="text-blue-400">ê¢â¬Â¢</span><span><strong>Hooks (2):</strong> adapter. The events differ: Codex has PostToolUse and Stop, not SessionStart.</span></li>
+                <li class="flex items-start gap-2"><span class="text-blue-400">ê¢â¬Â¢</span><span><strong>Plugins (7):</strong> native. Superpowers, claude-mem, context-mode stay in the Claude residue.</span></li>
+                <li class="flex items-start gap-2"><span class="text-blue-400">ê¢â¬Â¢</span><span><strong>Runbooks (4):</strong> reusable. They go to the <code>context/</code> of the project that uses them.</span></li>
+                <li class="flex items-start gap-2"><span class="text-blue-400">ê¢â¬Â¢</span><span><strong>Global CLAUDE.md:</strong> adapter. It becomes AGENTS.md plus a residue (module 2.2).</span></li>
+                <li class="flex items-start gap-2"><span class="text-blue-400">ê¢â¬Â¢</span><span><strong>Memory (227 projects):</strong> manual promotion, never bulk copy (module 1.5).</span></li>
               </ul>
             </div>
 
@@ -554,53 +554,53 @@ CONSTRAINTS: [OS, runtime, client scope, dependencies]</code></pre>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read ê¢Åâ</span>
               </button>
             </div>
           </section>
 
           <!-- TOPICO 5 -->
-          <section id="topico-5" data-ARCKHÉ-topic="modulo-1-6#topico-5" class="mb-16">
+          <section id="topico-5" data-ARCKHê-topic="modulo-1-6#topico-5" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">5</span>
-              <h2 class="text-2xl font-bold">ðŸ§¾ Evidence: passed, failed, not run</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸Â§Â¾ Evidence: passed, failed, not run</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-6-t5-p1">Both prompts end with the same requirement: every check is marked as <strong class="text-emerald-400">passed</strong>, <strong class="text-red-400">failed</strong> or <strong class="text-neutral-100">not run</strong>, with the observed evidence. There is no fourth option, "should be fine". Prompt A: "mark unavailable or unexecuted checks as not run; provide the exact reproduction steps". Prompt B: "mark each result as passed, failed or not run with the observed evidence". And the library's verification page completes it: "a useful report distinguishes passed, failed and not run".</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-6-t5-p1">Both prompts end with the same requirement: every check is marked as <strong class="text-emerald-400">passed</strong>, <strong class="text-red-400">failed</strong> or <strong class="text-neutral-100">not run</strong>, with the observed evidence. There is no fourth option, "should be fine". Prompt A: "mark unavailable or unexecuted checks as not run; provide the exact reproduction steps". Prompt B: "mark each result as passed, failed or not run with the observed evidence". And the library's verification page completes it: "a useful report distinguishes passed, failed and not run".</p>
 
             <div class="space-y-4 mb-6">
               <div class="flex items-start space-x-4">
-                <div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">âœ“</span></div>
+                <div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">ê¢Åâ</span></div>
                 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Passed</h4><p class="text-sm text-neutral-400">It ran, and the observed result matches the criterion. Real example: <code>readback-test.sh</code> in Codex cited AGENTS.md, tasks/current.md and handoffs/latest.md.</p></div>
               </div>
               <div class="flex items-start space-x-4">
-                <div class="flex-shrink-0 w-10 h-10 rounded-full bg-red-500/20 flex items-center justify-center"><span class="text-red-400 font-bold">âœ—</span></div>
+                <div class="flex-shrink-0 w-10 h-10 rounded-full bg-red-500/20 flex items-center justify-center"><span class="text-red-400 font-bold">ê¢Åâ</span></div>
                 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Failed</h4><p class="text-sm text-neutral-400">It ran, and it did not match. Real example: the first readback round in Codex failed because the script forced a sandbox that the machine's AppArmor blocks. It was recorded, fixed, and run again.</p></div>
               </div>
               <div class="flex items-start space-x-4">
-                <div class="flex-shrink-0 w-10 h-10 rounded-full bg-dark-700 flex items-center justify-center"><span class="text-neutral-300 font-bold">â—‹</span></div>
+                <div class="flex-shrink-0 w-10 h-10 rounded-full bg-dark-700 flex items-center justify-center"><span class="text-neutral-300 font-bold">ê¢ââ¹</span></div>
                 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Not run</h4><p class="text-sm text-neutral-400">It was not executed, for lack of time, access or by decision. Real example: <code>sync-skills.sh</code> was never run until the kit was closed. The README says so in plain words, instead of pretending.</p></div>
               </div>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
               <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-                <h4 class="font-bold text-emerald-400 mb-4">âœ“ Honest report</h4>
+                <h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ Honest report</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>"Passed" comes with the text of the result saved in <code>relatorios/</code>.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>"Failed" comes with the cause and the smallest fix.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>"Not run" comes with the exact command to reproduce.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>No evidence = not run, by default.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>"Passed" comes with the text of the result saved in <code>relatorios/</code>.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>"Failed" comes with the cause and the smallest fix.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>"Not run" comes with the exact command to reproduce.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>No evidence = not run, by default.</span></li>
                 </ul>
               </div>
               <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-                <h4 class="font-bold text-red-400 mb-4">âœ— Optimistic report</h4>
+                <h4 class="font-bold text-red-400 mb-4">ê¢Åâ Optimistic report</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>"Migration complete" with a mandatory flow left untested.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>"Should work" instead of running it.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Hiding the failure instead of recording and fixing it.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>A successful import treated as equivalent behavior.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>"Migration complete" with a mandatory flow left untested.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>"Should work" instead of running it.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Hiding the failure instead of recording and fixing it.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>A successful import treated as equivalent behavior.</span></li>
                 </ul>
               </div>
             </div>
@@ -618,23 +618,23 @@ CONSTRAINTS: [OS, runtime, client scope, dependencies]</code></pre>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read ê¢Åâ</span>
               </button>
             </div>
           </section>
 
           <!-- TOPICO 6 -->
-          <section id="topico-6" data-ARCKHÉ-topic="modulo-1-6#topico-6" class="mb-16">
+          <section id="topico-6" data-ARCKHê-topic="modulo-1-6#topico-6" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">6</span>
-              <h2 class="text-2xl font-bold">ðŸ§ª A file existing is not proof; the agent having read and used it is</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸Â§Âª A file existing is not proof; the agent having read and used it is</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-6-t6-p1">This is the sentence that closes the track and opens the next one. You can have a beautiful tree (<code>brain/</code>, <code>knowledge/</code>, <code>memory/</code>, <code>context/</code>) and the agent simply not use any of it. Prompt A is blunt: <strong class="text-emerald-400">"a readable file, a successful import or a valid config syntax are not proof of equivalent behavior"</strong>. The text "What the prompt adds" translates it: the prompt does not accept "the file exists" as proof; it demands validating whether the agent <em>found, read, understood and used it correctly</em>.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-6-t6-p1">This is the sentence that closes the track and opens the next one. You can have a beautiful tree (<code>brain/</code>, <code>knowledge/</code>, <code>memory/</code>, <code>context/</code>) and the agent simply not use any of it. Prompt A is blunt: <strong class="text-emerald-400">"a readable file, a successful import or a valid config syntax are not proof of equivalent behavior"</strong>. The text "What the prompt adds" translates it: the prompt does not accept "the file exists" as proof; it demands validating whether the agent <em>found, read, understood and used it correctly</em>.</p>
 
             <div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-emerald-400 mb-3 flex items-center"><span class="mr-2">ðŸ”Ž</span> The continuity test (fresh-session readback)</h3>
+              <h3 class="text-lg font-semibold text-emerald-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸âÅ½</span> The continuity test (fresh-session readback)</h3>
               <p class="text-neutral-300 text-sm mb-3">Open a new session, with no history, and ask the agent to answer five things using only the project files:</p>
               <ul class="space-y-2 text-neutral-300 text-sm">
                 <li class="flex items-start gap-2"><span class="text-emerald-400 mt-1">1.</span><span>What the current goal is and the acceptance criterion.</span></li>
@@ -647,12 +647,12 @@ CONSTRAINTS: [OS, runtime, client scope, dependencies]</code></pre>
             </div>
 
             <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ðŸ”¬</span> What happened when the kit ran this test on itself</h3>
+              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸âÂ¬</span> What happened when the kit ran this test on itself</h3>
               <p class="text-neutral-300 text-sm mb-3">On 2026-09-13 the readback ran in Codex against the kit's own repo. Codex cited the right files and, on top of that, flagged three real inconsistencies: the root handoff didn't exist (only the template), the skill count in the plan added up to 94 rather than 89, and the current state said the readback had already run before it ran. All fixed in the same session. That's the point: <strong>the test doesn't confirm that the structure is pretty; it reveals where it lies.</strong></p>
             </div>
 
             <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">âš ï¸</span> The mistake to avoid</h3>
+              <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> The mistake to avoid</h3>
               <p class="text-neutral-300 text-sm">Generating the tree, looking at it, and declaring "agnostic workspace ready". The prompt library is honest about itself: "these prompts were written and checked as documents; no live migration or cross-tool test was executed". The first real evidence only showed up when someone ran the readback. Your structure is only worth what the fresh session can answer.</p>
             </div>
 
@@ -665,20 +665,20 @@ CONSTRAINTS: [OS, runtime, client scope, dependencies]</code></pre>
             </div>
 
             <!-- CHECAGEM LEVE -->
-            <div data-ARCKHÉ-check="modulo-1-6#q1" class="ARCKHÉ-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6">
+            <div data-ARCKHê-check="modulo-1-6#q1" class="ARCKHê-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6">
               <p class="font-medium mb-4">Self-check (optional): the agent created AGENTS.md, context/ and handoffs/ in your project and said "portable workspace ready". What's missing before you accept it?</p>
-              <div class="ARCKHÉ-check-options space-y-2">
-                <button type="button" data-ARCKHÉ-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Nothing; the files exist and the import ran without errors.</button>
-                <button type="button" data-ARCKHÉ-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">A readback in a fresh session, in each runtime, with the answers citing the files; and whatever didn't run marked as not run.</button>
-                <button type="button" data-ARCKHÉ-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Copy the entire ~/.claude folder into the project, to make sure nothing was lost.</button>
+              <div class="ARCKHê-check-options space-y-2">
+                <button type="button" data-ARCKHê-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Nothing; the files exist and the import ran without errors.</button>
+                <button type="button" data-ARCKHê-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">A readback in a fresh session, in each runtime, with the answers citing the files; and whatever didn't run marked as not run.</button>
+                <button type="button" data-ARCKHê-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Copy the entire ~/.claude folder into the project, to make sure nothing was lost.</button>
               </div>
-              <div data-ARCKHÉ-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
+              <div data-ARCKHê-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
             </div>
 
             <div class="flex justify-start mt-6">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read ê¢Åâ</span>
               </button>
             </div>
           </section>
@@ -686,21 +686,21 @@ CONSTRAINTS: [OS, runtime, client scope, dependencies]</code></pre>
           <!-- RESUMO -->
           <section class="mb-8">
             <div class="bg-gradient-to-br from-emerald-900/40 via-dark-800 to-dark-800 rounded-xl border border-emerald-500/30 p-8">
-              <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ðŸŽ¯</span> Module summary</h2>
+              <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ê°Å¸Å½Â¯</span> Module summary</h2>
               <div class="space-y-4 mb-8">
-                <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">âœ“</span><div><strong class="text-neutral-100">MODE: audit first</strong><span class="text-neutral-400"> â€” analyze, plan, simulate; only implement with agreed scope and reversible changes.</span></div></div>
-                <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Prompt A</strong><span class="text-neutral-400"> â€” migrates selected parts of the Claude setup as verified mappings, without breaking the source.</span></div></div>
-                <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Prompt B</strong><span class="text-neutral-400"> â€” builds the portable core with owners, small adapters and a scope add-on.</span></div></div>
-                <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">âœ“</span><div><strong class="text-neutral-100">The matrix</strong><span class="text-neutral-400"> â€” reusable / adapter / native / unresolved; on this machine, 72 / 15 / 2 / 1.</span></div></div>
-                <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Evidence and readback</strong><span class="text-neutral-400"> â€” passed, failed or not run; a file existing isn't proof, the agent having read and used it is.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">MODE: audit first</strong><span class="text-neutral-400"> ê¢â¬â analyze, plan, simulate; only implement with agreed scope and reversible changes.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Prompt A</strong><span class="text-neutral-400"> ê¢â¬â migrates selected parts of the Claude setup as verified mappings, without breaking the source.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Prompt B</strong><span class="text-neutral-400"> ê¢â¬â builds the portable core with owners, small adapters and a scope add-on.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">The matrix</strong><span class="text-neutral-400"> ê¢â¬â reusable / adapter / native / unresolved; on this machine, 72 / 15 / 2 / 1.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Evidence and readback</strong><span class="text-neutral-400"> ê¢â¬â passed, failed or not run; a file existing isn't proof, the agent having read and used it is.</span></div></div>
               </div>
               <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
                 <h3 class="font-semibold text-emerald-400 mb-2">Next module:</h3>
-                <p class="text-neutral-300">Track 2 Â· 2.1 â€” Environment diagnosis: doctor.sh and audit.sh on your machine</p>
+                <p class="text-neutral-300">Track 2 êÂ· 2.1 ê¢â¬â Environment diagnosis: doctor.sh and audit.sh on your machine</p>
               </div>
               <div class="flex flex-col sm:flex-row gap-4">
-                <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">â† Back to the Track</a>
-                <a href="../trilha2/modulo-2-1.html" class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors">Track 2: Hands-on â†’</a>
+                <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">ê¢â Â Back to the Track</a>
+                <a href="../trilha2/modulo-2-1.html" class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors">Track 2: Hands-on ê¢â â</a>
               </div>
             </div>
           </section>
@@ -712,8 +712,8 @@ CONSTRAINTS: [OS, runtime, client scope, dependencies]</code></pre>
 
   <footer class="border-t border-dark-600 py-8 mt-8">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm space-y-2">
-      <p>ðŸ§  Claude â†’ Codex â€” Migrate or go agnostic</p>
-      <p>Module 1.6 Â· Track 1 Â· <a href="https://ARCKHÉ AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a> Â· <a href="https://ARCKHÉ.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a> Â· 2026</p>
+      <p>ê°Å¸Â§Â  Claude ê¢â â Codex ê¢â¬â Migrate or go agnostic</p>
+      <p>Module 1.6 êÂ· Track 1 êÂ· <a href="https://ARCKHê AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300">ARCKHê AI</a> êÂ· <a href="https://ARCKHê.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a> êÂ· 2026</p>
     </div>
   </footer>
 
@@ -730,7 +730,7 @@ CONSTRAINTS: [OS, runtime, client scope, dependencies]</code></pre>
       const tt=document.getElementById('theme-toggle'), di=document.getElementById('theme-toggle-dark-icon'), li=document.getElementById('theme-toggle-light-icon'), html=document.documentElement;
       function sync(){ if(html.classList.contains('dark')){ li.classList.remove('hidden'); di.classList.add('hidden'); } else { di.classList.remove('hidden'); li.classList.add('hidden'); } }
       sync();
-      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.ARCKHÉ&&ARCKHÉ.setPref){ ARCKHÉ.setPref('theme', html.classList.contains('dark')?'ARCKHÉ-dark':'claro'); } sync(); });
+      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.ARCKHê&&ARCKHê.setPref){ ARCKHê.setPref('theme', html.classList.contains('dark')?'ARCKHê-dark':'claro'); } sync(); });
     })();
     function openModal(id){ const m=document.getElementById(id); if(m){ const f=m.querySelector('iframe'); if(f && !f.src && f.dataset.src){ f.src=f.dataset.src; } m.classList.remove('hidden'); document.body.style.overflow='hidden'; } }
     function closeModal(){ document.querySelectorAll('.modal').forEach(m=>m.classList.add('hidden')); document.body.style.overflow='auto'; }
@@ -738,10 +738,10 @@ CONSTRAINTS: [OS, runtime, client scope, dependencies]</code></pre>
   </script>
   <script src="../../assets/learn.js"></script>
   <script>
-    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init({ autoResume: false }); }
+    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init({ autoResume: false }); }
     document.addEventListener('DOMContentLoaded', function(){
-      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
-        ARCKHÉ.registerCheck('modulo-1-6#q1', {
+      if (window.ARCKHê && ARCKHê.registerCheck) {
+        ARCKHê.registerCheck('modulo-1-6#q1', {
           answer: 1,
           explain: {
             0: 'No. A readable file, an error-free import and a valid config are not proof of equivalent behavior.',

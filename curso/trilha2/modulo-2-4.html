@@ -3,31 +3,31 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="ARCKHÉ-course" content="claude-codex">
-  <title>MÃ³dulo 2.4 Â· Skills canÃ´nicas com polyskill | Claude â†’ Codex</title>
+  <meta name="ARCKHê-course" content="claude-codex">
+  <title>MêÂ³dulo 2.4 êÂ· Skills canêÂ´nicas com polyskill | Claude ê¢â â Codex</title>
 
   <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind. Default dark no erro. -->
   <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'blue' };
+      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'blue' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('ARCKHê.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHê-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var THEMES = { 'ARCKHê-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'blue');
       var s = html.style, scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale/100).toString());
+      s.setProperty('--ARCKHê-font-scale', (scale/100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -41,31 +41,31 @@
   })();
   </script>
 
-  <!-- MANIFESTO do curso (IDÃŠNTICO em TODA pÃ¡gina) -->
-  <script type="application/json" data-ARCKHÉ-manifest>
+  <!-- MANIFESTO do curso (IDêÅ NTICO em TODA pêÂ¡gina) -->
+  <script type="application/json" data-ARCKHê-manifest>
   {
     "course": "claude-codex",
     "tracks": [
       { "n": "1", "title": "Fundamentos", "modules": [
-        { "id": "1-1", "title": "Por que separar o cÃ©rebro do modelo", "topics": 6, "href": "curso/trilha1/modulo-1-1.html" },
-        { "id": "1-2", "title": "O vocabulÃ¡rio: runtime, harness, skill, MCP, hook, handoff", "topics": 6, "href": "curso/trilha1/modulo-1-2.html" },
-        { "id": "1-3", "title": "Os trÃªs nÃ­veis de migraÃ§Ã£o", "topics": 6, "href": "curso/trilha1/modulo-1-3.html" },
-        { "id": "1-4", "title": "Anatomia de um workspace portÃ¡til", "topics": 6, "href": "curso/trilha1/modulo-1-4.html" },
-        { "id": "1-5", "title": "Donos da informaÃ§Ã£o", "topics": 6, "href": "curso/trilha1/modulo-1-5.html" },
+        { "id": "1-1", "title": "Por que separar o cêÂ©rebro do modelo", "topics": 6, "href": "curso/trilha1/modulo-1-1.html" },
+        { "id": "1-2", "title": "O vocabulêÂ¡rio: runtime, harness, skill, MCP, hook, handoff", "topics": 6, "href": "curso/trilha1/modulo-1-2.html" },
+        { "id": "1-3", "title": "Os trêÂªs nêÂ­veis de migraêÂ§êÂ£o", "topics": 6, "href": "curso/trilha1/modulo-1-3.html" },
+        { "id": "1-4", "title": "Anatomia de um workspace portêÂ¡til", "topics": 6, "href": "curso/trilha1/modulo-1-4.html" },
+        { "id": "1-5", "title": "Donos da informaêÂ§êÂ£o", "topics": 6, "href": "curso/trilha1/modulo-1-5.html" },
         { "id": "1-6", "title": "Audit antes de implement", "topics": 6, "href": "curso/trilha1/modulo-1-6.html" }
       ]},
-      { "n": "2", "title": "MÃ£o na massa", "modules": [
-        { "id": "2-1", "title": "DiagnÃ³stico do ambiente", "topics": 6, "href": "curso/trilha2/modulo-2-1.html" },
-        { "id": "2-2", "title": "CLAUDE.md â†’ AGENTS.md", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
-        { "id": "2-3", "title": "Instalar o nÃºcleo portÃ¡til", "topics": 6, "href": "curso/trilha2/modulo-2-3.html" },
-        { "id": "2-4", "title": "Skills canÃ´nicas com polyskill", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
-        { "id": "2-5", "title": "Readback: provar em sessÃ£o nova", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
-        { "id": "2-6", "title": "Handoff e prime: o ciclo diÃ¡rio", "topics": 6, "href": "curso/trilha2/modulo-2-6.html" }
+      { "n": "2", "title": "MêÂ£o na massa", "modules": [
+        { "id": "2-1", "title": "DiagnêÂ³stico do ambiente", "topics": 6, "href": "curso/trilha2/modulo-2-1.html" },
+        { "id": "2-2", "title": "CLAUDE.md ê¢â â AGENTS.md", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
+        { "id": "2-3", "title": "Instalar o nêÂºcleo portêÂ¡til", "topics": 6, "href": "curso/trilha2/modulo-2-3.html" },
+        { "id": "2-4", "title": "Skills canêÂ´nicas com polyskill", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
+        { "id": "2-5", "title": "Readback: provar em sessêÂ£o nova", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
+        { "id": "2-6", "title": "Handoff e prime: o ciclo diêÂ¡rio", "topics": 6, "href": "curso/trilha2/modulo-2-6.html" }
       ]},
       { "n": "3", "title": "Projetos", "modules": [
         { "id": "3-1", "title": "Projeto 1: migrar seu primeiro projeto real", "topics": 6, "href": "curso/trilha3/modulo-3-1.html" },
         { "id": "3-2", "title": "Projeto 2: MCP e hooks entre Claude e Codex", "topics": 6, "href": "curso/trilha3/modulo-3-2.html" },
-        { "id": "3-3", "title": "Projeto 3: memÃ³ria curada", "topics": 6, "href": "curso/trilha3/modulo-3-3.html" },
+        { "id": "3-3", "title": "Projeto 3: memêÂ³ria curada", "topics": 6, "href": "curso/trilha3/modulo-3-3.html" },
         { "id": "3-4", "title": "Projeto 4: terceiro executor", "topics": 6, "href": "curso/trilha3/modulo-3-4.html" },
         { "id": "3-5", "title": "Projeto 5: workspace de cliente", "topics": 6, "href": "curso/trilha3/modulo-3-5.html" },
         { "id": "3-6", "title": "Projeto 6: a mentalidade", "topics": 6, "href": "curso/trilha3/modulo-3-6.html" }
@@ -98,7 +98,7 @@
     html:not(.dark) .text-neutral-500 { color: #9ca3af; }
     html:not(.dark) .border-dark-600 { border-color: #d1d5db; }
     html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
-    /* ===== Acentos das 3 trilhas (nav usa as 3 em toda pÃ¡gina) ===== */
+    /* ===== Acentos das 3 trilhas (nav usa as 3 em toda pêÂ¡gina) ===== */
     html:not(.dark) .text-emerald-400 { color: #059669; }
     html:not(.dark) .bg-emerald-500\/20 { background-color: rgba(5,150,105,0.12); }
     html:not(.dark) .bg-emerald-500\/10 { background-color: rgba(5,150,105,0.08); }
@@ -157,54 +157,54 @@
 </head>
 <body class="bg-dark-900 text-neutral-100 min-h-screen">
 
-  <a href="#conteudo" class="skip sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-4 focus:py-2 focus:bg-primary focus:text-dark-900 focus:rounded-lg">Pular para o conteÃºdo</a>
+  <a href="#conteudo" class="skip sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-4 focus:py-2 focus:bg-primary focus:text-dark-900 focus:rounded-lg">Pular para o conteêÂºdo</a>
 
   <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex justify-between items-center h-14">
         <div class="flex items-center space-x-3">
-          <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300"><span class="text-2xl">ðŸ§ </span><span class="font-bold text-lg hidden sm:inline">Claude â†’ Codex</span></a>
+          <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300"><span class="text-2xl">ê°Å¸Â§Â </span><span class="font-bold text-lg hidden sm:inline">Claude ê¢â â Codex</span></a>
           <span class="text-neutral-600">|</span>
-          <a href="https://ARCKHÉ AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
+          <a href="https://ARCKHê AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHê AI</a>
           <span class="text-neutral-600">-</span>
-          <a href="https://ARCKHÉ.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a><span class="text-neutral-600">|</span><span class="inline-flex items-center gap-1.5" data-lang-switch><a href="../../curso/trilha2/modulo-2-4.html" class="text-yellow-400 text-xs font-semibold" title="PortuguÃªs">PT</a><span class="text-neutral-600">/</span><a href="../../en/curso/trilha2/modulo-2-4.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="English">EN</a><span class="text-neutral-600">/</span><a href="../../es/curso/trilha2/modulo-2-4.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="EspaÃ±ol">ES</a></span>
+          <a href="https://ARCKHê.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a><span class="text-neutral-600">|</span><span class="inline-flex items-center gap-1.5" data-lang-switch><a href="../../curso/trilha2/modulo-2-4.html" class="text-yellow-400 text-xs font-semibold" title="PortuguêÂªs">PT</a><span class="text-neutral-600">/</span><a href="../../en/curso/trilha2/modulo-2-4.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="English">EN</a><span class="text-neutral-600">/</span><a href="../../es/curso/trilha2/modulo-2-4.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="EspaêÂ±ol">ES</a></span>
         </div>
         <div class="flex items-center space-x-1 sm:space-x-2">
           <a href="../trilha1/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a>
-          <a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-blue-400 bg-blue-500/10"><span class="sm:hidden">T2</span><span class="hidden sm:inline">MÃ£o na massa</span></a>
+          <a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-blue-400 bg-blue-500/10"><span class="sm:hidden">T2</span><span class="hidden sm:inline">MêÂ£o na massa</span></a>
           <a href="../trilha3/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Projetos</span></a>
-          <button type="button" data-ARCKHÉ-journey-open class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Minha jornada"><span aria-hidden="true">â—·</span><span class="hidden md:inline">Jornada</span><span class="ARCKHÉ-journey-badge hidden" data-ARCKHÉ-journey-badge data-count="0"></span></button>
+          <button type="button" data-ARCKHê-journey-open class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Minha jornada"><span aria-hidden="true">ê¢âÂ·</span><span class="hidden md:inline">Jornada</span><span class="ARCKHê-journey-badge hidden" data-ARCKHê-journey-badge data-count="0"></span></button>
           <div class="relative">
-            <button type="button" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="AparÃªncia"><span aria-hidden="true">â—‘</span><span class="hidden md:inline">AparÃªncia</span></button>
-            <div data-ARCKHÉ-appearance class="ARCKHÉ-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left">
-              <div><p class="text-xs text-neutral-400 mb-1.5">Tema</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHÉ-set-theme="ARCKHÉ-dark" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Escuro</button>
-                <button data-ARCKHÉ-set-theme="claro" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Claro</button>
-                <button data-ARCKHÉ-set-theme="sepia" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">SÃ©pia</button>
-                <button data-ARCKHÉ-set-theme="foco" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Foco</button>
-                <button data-ARCKHÉ-set-theme="contraste" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Alto contraste</button>
+            <button type="button" data-ARCKHê-appearance-toggle="[data-ARCKHê-appearance]" aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="AparêÂªncia"><span aria-hidden="true">ê¢ââ</span><span class="hidden md:inline">AparêÂªncia</span></button>
+            <div data-ARCKHê-appearance class="ARCKHê-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left">
+              <div><p class="text-xs text-neutral-400 mb-1.5">Tema</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHê-set-theme="ARCKHê-dark" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Escuro</button>
+                <button data-ARCKHê-set-theme="claro" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Claro</button>
+                <button data-ARCKHê-set-theme="sepia" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">SêÂ©pia</button>
+                <button data-ARCKHê-set-theme="foco" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Foco</button>
+                <button data-ARCKHê-set-theme="contraste" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Alto contraste</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Fonte</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHÉ-set-font="inter" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Inter</button>
-                <button data-ARCKHÉ-set-font="system" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sistema</button>
-                <button data-ARCKHÉ-set-font="leitura" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Leitura</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Fonte</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHê-set-font="inter" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Inter</button>
+                <button data-ARCKHê-set-font="system" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sistema</button>
+                <button data-ARCKHê-set-font="leitura" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Leitura</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Tamanho</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHÉ-set-fontscale="100" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A</button>
-                <button data-ARCKHÉ-set-fontscale="112" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A+</button>
-                <button data-ARCKHÉ-set-fontscale="125" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A++</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Tamanho</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHê-set-fontscale="100" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A</button>
+                <button data-ARCKHê-set-fontscale="112" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A+</button>
+                <button data-ARCKHê-set-fontscale="125" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A++</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Entrelinha</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHÉ-set-leading="1.45" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Compacto</button>
-                <button data-ARCKHÉ-set-leading="1.7" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">ConfortÃ¡vel</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Entrelinha</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHê-set-leading="1.45" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Compacto</button>
+                <button data-ARCKHê-set-leading="1.7" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">ConfortêÂ¡vel</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Acento</p><div class="ARCKHÉ-accent-grid flex flex-wrap gap-2">
-                <button data-ARCKHÉ-set-accent="emerald" class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" title="Emerald"></button>
-                <button data-ARCKHÉ-set-accent="blue" class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" title="Blue"></button>
-                <button data-ARCKHÉ-set-accent="purple" class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" title="Purple"></button>
-                <button data-ARCKHÉ-set-accent="amber" class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" title="Amber"></button>
-                <button data-ARCKHÉ-set-accent="teal" class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" title="Teal"></button>
-                <button data-ARCKHÉ-set-accent="rose" class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" title="Rose"></button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Acento</p><div class="ARCKHê-accent-grid flex flex-wrap gap-2">
+                <button data-ARCKHê-set-accent="emerald" class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" title="Emerald"></button>
+                <button data-ARCKHê-set-accent="blue" class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" title="Blue"></button>
+                <button data-ARCKHê-set-accent="purple" class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" title="Purple"></button>
+                <button data-ARCKHê-set-accent="amber" class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" title="Amber"></button>
+                <button data-ARCKHê-set-accent="teal" class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" title="Teal"></button>
+                <button data-ARCKHê-set-accent="rose" class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" title="Rose"></button>
               </div></div>
             </div>
           </div>
@@ -221,18 +221,18 @@
     <header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <nav class="flex items-center space-x-2 text-sm text-neutral-400 mb-6">
-          <a href="../../index.html" class="hover:text-blue-400">InÃ­cio</a><span>/</span>
+          <a href="../../index.html" class="hover:text-blue-400">InêÂ­cio</a><span>/</span>
           <a href="index.html" class="hover:text-blue-400">Trilha 2</a><span>/</span>
-          <span class="text-blue-400">MÃ³dulo 2.4</span>
+          <span class="text-blue-400">MêÂ³dulo 2.4</span>
         </nav>
-        <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MÃ“DULO 2.4</span>
-        <h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ§© Skills canÃ´nicas com polyskill</h1>
-        <p class="text-lg text-neutral-400 max-w-3xl">Uma fonte, N runtimes. Copiar uma skill Ã  mÃ£o pro segundo executor funciona no primeiro dia e apodrece no segundo mÃªs. Aqui vocÃª transforma um <code class="text-blue-400">SKILL.md</code> numa definiÃ§Ã£o portÃ¡til, gera as cÃ³pias por build, instala nos dois runtimes com backup ao lado e mede o <code class="text-blue-400">drift</code> â€” a distÃ¢ncia entre o que vocÃª escreveu e o que estÃ¡ instalado.</p>
+        <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MêâDULO 2.4</span>
+        <h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸Â§Â© Skills canêÂ´nicas com polyskill</h1>
+        <p class="text-lg text-neutral-400 max-w-3xl">Uma fonte, N runtimes. Copiar uma skill êÂ  mêÂ£o pro segundo executor funciona no primeiro dia e apodrece no segundo mêÂªs. Aqui vocêÂª transforma um <code class="text-blue-400">SKILL.md</code> numa definiêÂ§êÂ£o portêÂ¡til, gera as cêÂ³pias por build, instala nos dois runtimes com backup ao lado e mede o <code class="text-blue-400">drift</code> ê¢â¬â a distêÂ¢ncia entre o que vocêÂª escreveu e o que estêÂ¡ instalado.</p>
         <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-8 max-w-2xl">
-          <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">6</div><div class="text-xs text-neutral-400">TÃ³picos</div></div>
+          <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">6</div><div class="text-xs text-neutral-400">TêÂ³picos</div></div>
           <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">~30</div><div class="text-xs text-neutral-400">Minutos</div></div>
-          <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">Interm.</div><div class="text-xs text-neutral-400">NÃ­vel</div></div>
-          <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">PrÃ¡tica</div><div class="text-xs text-neutral-400">Tipo</div></div>
+          <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">Interm.</div><div class="text-xs text-neutral-400">NêÂ­vel</div></div>
+          <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">PrêÂ¡tica</div><div class="text-xs text-neutral-400">Tipo</div></div>
         </div>
       </div>
     </header>
@@ -241,37 +241,37 @@
       <div class="lg:flex lg:gap-10">
 
         <aside class="lg:w-56 lg:flex-shrink-0 mb-8 lg:mb-0">
-          <nav data-ARCKHÉ-toc aria-label="Ãndice da pÃ¡gina" class="lg:sticky lg:top-20">
-            <p class="text-sm text-neutral-400 mb-2">SeÃ§Ã£o <span class="ARCKHÉ-toc-pos" data-ARCKHÉ-section-counter>1</span> de 6</p>
+          <nav data-ARCKHê-toc aria-label="êÂndice da pêÂ¡gina" class="lg:sticky lg:top-20">
+            <p class="text-sm text-neutral-400 mb-2">SeêÂ§êÂ£o <span class="ARCKHê-toc-pos" data-ARCKHê-section-counter>1</span> de 6</p>
             <ol class="space-y-1 text-sm">
-              <li><a href="#topico-1" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">1. Por que cÃ³pias divergem</a></li>
-              <li><a href="#topico-2" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">2. import</a></li>
-              <li><a href="#topico-3" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">3. build</a></li>
-              <li><a href="#topico-4" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">4. install --both</a></li>
-              <li><a href="#topico-5" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">5. drift</a></li>
-              <li><a href="#topico-6" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">6. Skills de adaptador</a></li>
+              <li><a href="#topico-1" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">1. Por que cêÂ³pias divergem</a></li>
+              <li><a href="#topico-2" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">2. import</a></li>
+              <li><a href="#topico-3" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">3. build</a></li>
+              <li><a href="#topico-4" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">4. install --both</a></li>
+              <li><a href="#topico-5" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">5. drift</a></li>
+              <li><a href="#topico-6" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">6. Skills de adaptador</a></li>
             </ol>
-            <div class="mt-4" data-ARCKHÉ-meter="modulo:2-4" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do mÃ³dulo 2.4">
-              <div class="ARCKHÉ-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="ARCKHÉ-bar__fill h-full bg-blue-500" data-ARCKHÉ-meter-fill style="width:0%"></div></div>
-              <span class="text-xs text-neutral-500"><span data-ARCKHÉ-meter-frac>0 de 6</span> Â· <span data-ARCKHÉ-meter-pct>0%</span></span>
+            <div class="mt-4" data-ARCKHê-meter="modulo:2-4" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do mêÂ³dulo 2.4">
+              <div class="ARCKHê-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="ARCKHê-bar__fill h-full bg-blue-500" data-ARCKHê-meter-fill style="width:0%"></div></div>
+              <span class="text-xs text-neutral-500"><span data-ARCKHê-meter-frac>0 de 6</span> êÂ· <span data-ARCKHê-meter-pct>0%</span></span>
             </div>
           </nav>
         </aside>
 
-        <div class="lg:flex-1 min-w-0 ARCKHÉ-prose">
+        <div class="lg:flex-1 min-w-0 ARCKHê-prose">
 
-          <!-- TÃ“PICO 1 -->
-          <section id="topico-1" data-ARCKHÉ-topic="modulo-2-4#topico-1" class="mb-16">
+          <!-- TêâPICO 1 -->
+          <section id="topico-1" data-ARCKHê-topic="modulo-2-4#topico-1" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">1</span>
-              <h2 class="text-2xl font-bold">ðŸ§¬ Por que cÃ³pias manuais divergem</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸Â§Â¬ Por que cêÂ³pias manuais divergem</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-4-t1-p1">O caso Ã© real e estÃ¡ documentado nesta mÃ¡quina. Pra dar skills ao <strong class="text-blue-400">dsh-sandbox</strong> (um terceiro executor, com modelo rodando em container), trÃªs skills foram copiadas Ã  mÃ£o pra <code>~/projetos/dsh-skills</code>: <code>formato-curso-v2</code>, <code>formato-curso-v5</code> e <code>capa-ARCKHÉ</code>, que Ã© dependÃªncia das outras duas. A documentaÃ§Ã£o avisa em letras claras: <em>"SÃ£o CÃ“PIAS â€” o Claude segue usando os originais em <code>~/projetos/formato-curso-ARCKHÉ</code> via symlink em <code>~/.claude/skills/</code>"</em>. Duas pastas, duas verdades, nenhum mecanismo ligando as duas.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-4-t1-p1">O caso êÂ© real e estêÂ¡ documentado nesta mêÂ¡quina. Pra dar skills ao <strong class="text-blue-400">dsh-sandbox</strong> (um terceiro executor, com modelo rodando em container), trêÂªs skills foram copiadas êÂ  mêÂ£o pra <code>~/projetos/dsh-skills</code>: <code>formato-curso-v2</code>, <code>formato-curso-v5</code> e <code>capa-ARCKHê</code>, que êÂ© dependêÂªncia das outras duas. A documentaêÂ§êÂ£o avisa em letras claras: <em>"SêÂ£o CêâPIAS ê¢â¬â o Claude segue usando os originais em <code>~/projetos/formato-curso-ARCKHê</code> via symlink em <code>~/.claude/skills/</code>"</em>. Duas pastas, duas verdades, nenhum mecanismo ligando as duas.</p>
 
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-4-t1-p2">No dia da cÃ³pia, os dois lados sÃ£o idÃªnticos. Depois vocÃª corrige um erro de prompt no original â€” a skill do Claude melhora, a cÃ³pia do dsh nÃ£o. AÃ­ vocÃª ajusta um caminho na cÃ³pia porque dentro do container <code>~/projetos</code> resolve diferente â€” agora a cÃ³pia tem uma correÃ§Ã£o que o original nÃ£o tem. Duas semanas depois ninguÃ©m sabe qual das duas estÃ¡ certa, e "certa" virou uma pergunta sem resposta. Isso Ã© <strong class="text-blue-400">drift</strong>: divergÃªncia silenciosa entre cÃ³pias que deveriam ser a mesma coisa.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-4-t1-p2">No dia da cêÂ³pia, os dois lados sêÂ£o idêÂªnticos. Depois vocêÂª corrige um erro de prompt no original ê¢â¬â a skill do Claude melhora, a cêÂ³pia do dsh nêÂ£o. AêÂ­ vocêÂª ajusta um caminho na cêÂ³pia porque dentro do container <code>~/projetos</code> resolve diferente ê¢â¬â agora a cêÂ³pia tem uma correêÂ§êÂ£o que o original nêÂ£o tem. Duas semanas depois ninguêÂ©m sabe qual das duas estêÂ¡ certa, e "certa" virou uma pergunta sem resposta. Isso êÂ© <strong class="text-blue-400">drift</strong>: divergêÂªncia silenciosa entre cêÂ³pias que deveriam ser a mesma coisa.</p>
 
             <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
-              <svg viewBox="0 0 1000 300" class="w-full h-auto" role="img" aria-label="Duas linhas do tempo comparadas: em cima, uma cÃ³pia manual que se separa do original a cada ediÃ§Ã£o; embaixo, uma fonte canÃ´nica que Ã© regenerada por build e mantÃ©m os runtimes idÃªnticos">
+              <svg viewBox="0 0 1000 300" class="w-full h-auto" role="img" aria-label="Duas linhas do tempo comparadas: em cima, uma cêÂ³pia manual que se separa do original a cada ediêÂ§êÂ£o; embaixo, uma fonte canêÂ´nica que êÂ© regenerada por build e mantêÂ©m os runtimes idêÂªnticos">
                 <defs>
                   <linearGradient id="m24-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#60a5fa"/><stop offset="1" stop-color="#3b82f6"/></linearGradient>
                   <filter id="m24-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -281,21 +281,21 @@
                 </defs>
                 <rect x="0" y="0" width="1000" height="300" fill="url(#m24-grid)"/>
                 <g font-family="Inter,sans-serif">
-                  <text x="30" y="30" fill="#f87171" font-size="14" font-weight="700">cÃ³pia manual</text>
+                  <text x="30" y="30" fill="#f87171" font-size="14" font-weight="700">cêÂ³pia manual</text>
                   <text x="30" y="48" fill="#9ca3af" font-size="11">o tempo separa as duas pastas</text>
                   <circle cx="150" cy="95" r="10" fill="#0e1622" stroke="#60a5fa" stroke-width="2.5"/>
-                  <text x="150" y="72" text-anchor="middle" fill="#bfdbfe" font-size="11">dia 0 Â· iguais</text>
+                  <text x="150" y="72" text-anchor="middle" fill="#bfdbfe" font-size="11">dia 0 êÂ· iguais</text>
                   <path d="M160,92 C300,75 420,60 560,52" fill="none" stroke="#60a5fa" stroke-width="2.5"/>
                   <path d="M160,98 C300,118 420,140 560,150" fill="none" stroke="#f87171" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#m24-ahr)"/>
                   <circle cx="330" cy="66" r="6" fill="#60a5fa"/><text x="330" y="52" text-anchor="middle" fill="#bfdbfe" font-size="10">fix de prompt</text>
                   <circle cx="380" cy="130" r="6" fill="#f87171"/><text x="380" y="152" text-anchor="middle" fill="#fecaca" font-size="10">ajuste de caminho</text>
                   <text x="600" y="56" fill="#bfdbfe" font-size="12">original (Claude)</text>
-                  <text x="600" y="156" fill="#fecaca" font-size="12">cÃ³pia (dsh) Â· divergiu</text>
-                  <text x="600" y="176" fill="#9ca3af" font-size="10">qual estÃ¡ certa?</text>
+                  <text x="600" y="156" fill="#fecaca" font-size="12">cêÂ³pia (dsh) êÂ· divergiu</text>
+                  <text x="600" y="176" fill="#9ca3af" font-size="10">qual estêÂ¡ certa?</text>
 
                   <line x1="30" y1="196" x2="970" y2="196" stroke="#374151" stroke-width="1.5"/>
 
-                  <text x="30" y="224" fill="#60a5fa" font-size="14" font-weight="700">fonte canÃ´nica + build</text>
+                  <text x="30" y="224" fill="#60a5fa" font-size="14" font-weight="700">fonte canêÂ´nica + build</text>
                   <g filter="url(#m24-glow)"><rect x="150" y="242" width="150" height="44" rx="12" fill="#0e1622" stroke="url(#m24-grad)" stroke-width="2.5"/></g>
                   <text x="225" y="270" text-anchor="middle" fill="#60a5fa" font-size="13" font-weight="600">definition.md</text>
                   <g fill="none" stroke="#38bdf8" stroke-width="2" opacity="0.65">
@@ -305,54 +305,54 @@
                   </g>
                   <g class="wf-a"><rect x="455" y="232" width="140" height="28" rx="8" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="525" y="251" text-anchor="middle" fill="#bfe6ff" font-size="12" font-weight="600">dist/claude</text></g>
                   <g class="wf-a"><rect x="455" y="268" width="140" height="28" rx="8" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="525" y="287" text-anchor="middle" fill="#bfe6ff" font-size="12" font-weight="600">dist/codex</text></g>
-                  <text x="650" y="252" fill="#bfdbfe" font-size="12">regenerar Ã© barato</text>
-                  <text x="650" y="272" fill="#bfdbfe" font-size="12">a divergÃªncia nÃ£o tem onde nascer</text>
+                  <text x="650" y="252" fill="#bfdbfe" font-size="12">regenerar êÂ© barato</text>
+                  <text x="650" y="272" fill="#bfdbfe" font-size="12">a divergêÂªncia nêÂ£o tem onde nascer</text>
                 </g>
               </svg>
-              <p class="text-xs text-neutral-400 mt-1 px-1">Compare as duas metades. Em cima, as linhas <span class="text-blue-400">azul</span> e <span class="text-red-400">vermelha tracejada</span> partem do mesmo ponto e se afastam a cada ediÃ§Ã£o â€” ninguÃ©m programou isso, Ã© sÃ³ o tempo passando. Embaixo, tudo sai de um bloco sÃ³: a saÃ­da Ã© descartÃ¡vel e refeita a qualquer momento.</p>
+              <p class="text-xs text-neutral-400 mt-1 px-1">Compare as duas metades. Em cima, as linhas <span class="text-blue-400">azul</span> e <span class="text-red-400">vermelha tracejada</span> partem do mesmo ponto e se afastam a cada ediêÂ§êÂ£o ê¢â¬â ninguêÂ©m programou isso, êÂ© sêÂ³ o tempo passando. Embaixo, tudo sai de um bloco sêÂ³: a saêÂ­da êÂ© descartêÂ¡vel e refeita a qualquer momento.</p>
             </div>
 
             <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Novo aqui?</h3>
-              <p class="text-sm text-neutral-300"><strong class="text-primary">Skill</strong> Ã© uma pasta com um <code>SKILL.md</code> dentro: instruÃ§Ãµes que o agente carrega sob demanda pra executar um tipo de tarefa. <strong class="text-primary">Runtime</strong> Ã© o programa que executa o agente (Claude Code, Codex CLI, dsh-sandbox). <strong class="text-primary">Fonte canÃ´nica</strong> Ã© o Ãºnico lugar onde vocÃª edita â€” todo o resto Ã© gerado a partir dela. <strong class="text-primary">Drift</strong> Ã© quando uma cÃ³pia deixou de ser igual Ã  fonte. <strong class="text-primary">MCP</strong> (Model Context Protocol) Ã© o padrÃ£o pelo qual um agente ganha ferramentas externas: gerar imagem, publicar post, consultar uma API.</p>
+              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Novo aqui?</h3>
+              <p class="text-sm text-neutral-300"><strong class="text-primary">Skill</strong> êÂ© uma pasta com um <code>SKILL.md</code> dentro: instruêÂ§êÂµes que o agente carrega sob demanda pra executar um tipo de tarefa. <strong class="text-primary">Runtime</strong> êÂ© o programa que executa o agente (Claude Code, Codex CLI, dsh-sandbox). <strong class="text-primary">Fonte canêÂ´nica</strong> êÂ© o êÂºnico lugar onde vocêÂª edita ê¢â¬â todo o resto êÂ© gerado a partir dela. <strong class="text-primary">Drift</strong> êÂ© quando uma cêÂ³pia deixou de ser igual êÂ  fonte. <strong class="text-primary">MCP</strong> (Model Context Protocol) êÂ© o padrêÂ£o pelo qual um agente ganha ferramentas externas: gerar imagem, publicar post, consultar uma API.</p>
             </div>
 
             <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">Conceitos-chave</h3>
             <div class="grid sm:grid-cols-2 gap-3 mb-6">
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">CÃ³pia manual</span><p class="text-sm text-neutral-400 mt-1">Funciona hoje, diverge amanhÃ£, sem aviso.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Fonte canÃ´nica</span><p class="text-sm text-neutral-400 mt-1">O Ãºnico arquivo que vocÃª edita Ã  mÃ£o.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">SaÃ­da gerada</span><p class="text-sm text-neutral-400 mt-1"><code>dist/</code> Ã© descartÃ¡vel: apagar e refazer Ã© grÃ¡tis.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Caso real</span><p class="text-sm text-neutral-400 mt-1">TrÃªs skills copiadas Ã  mÃ£o em <code>~/projetos/dsh-skills</code>.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">CêÂ³pia manual</span><p class="text-sm text-neutral-400 mt-1">Funciona hoje, diverge amanhêÂ£, sem aviso.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Fonte canêÂ´nica</span><p class="text-sm text-neutral-400 mt-1">O êÂºnico arquivo que vocêÂª edita êÂ  mêÂ£o.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">SaêÂ­da gerada</span><p class="text-sm text-neutral-400 mt-1"><code>dist/</code> êÂ© descartêÂ¡vel: apagar e refazer êÂ© grêÂ¡tis.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Caso real</span><p class="text-sm text-neutral-400 mt-1">TrêÂªs skills copiadas êÂ  mêÂ£o em <code>~/projetos/dsh-skills</code>.</p></div>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done">Lido ê¢Åâ</span>
               </button>
             </div>
           </section>
 
-          <!-- TÃ“PICO 2 -->
-          <section id="topico-2" data-ARCKHÉ-topic="modulo-2-4#topico-2" class="mb-16">
+          <!-- TêâPICO 2 -->
+          <section id="topico-2" data-ARCKHê-topic="modulo-2-4#topico-2" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">2</span>
-              <h2 class="text-2xl font-bold">ðŸ“¥ import: SKILL.md vira definiÃ§Ã£o portÃ¡til</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸âÂ¥ import: SKILL.md vira definiêÂ§êÂ£o portêÂ¡til</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-4-t2-p1">O <code>sync-skills.sh</code> do kit Ã© uma casca fina em volta do <strong class="text-blue-400">polyskill</strong>. O comando <code>import</code> pega uma skill que jÃ¡ existe em <code>~/.claude/skills/&lt;nome&gt;</code> e a traduz pro formato portÃ¡til dentro de <code>skills/&lt;nome&gt;/</code>, no repositÃ³rio do kit. O que sai de lÃ¡ sÃ£o dois arquivos: <code>definition.md</code>, com frontmatter YAML e o corpo em Markdown, e <code>polyskill.yaml</code>, que diz quais runtimes esta skill deve atender.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-4-t2-p1">O <code>sync-skills.sh</code> do kit êÂ© uma casca fina em volta do <strong class="text-blue-400">polyskill</strong>. O comando <code>import</code> pega uma skill que jêÂ¡ existe em <code>~/.claude/skills/&lt;nome&gt;</code> e a traduz pro formato portêÂ¡til dentro de <code>skills/&lt;nome&gt;/</code>, no repositêÂ³rio do kit. O que sai de lêÂ¡ sêÂ£o dois arquivos: <code>definition.md</code>, com frontmatter YAML e o corpo em Markdown, e <code>polyskill.yaml</code>, que diz quais runtimes esta skill deve atender.</p>
 
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-4-t2-p2">Duas garantias importam aqui. A primeira: o import <strong>nunca copia <code>~/.claude</code> ou <code>~/.codex</code> em massa</strong> â€” vocÃª nomeia skill por skill, de propÃ³sito, porque migrar 117 skills de uma vez Ã© como migrar um armÃ¡rio inteiro sem abrir as gavetas. A segunda: o round-trip Ã© sem perdas para o nÃºcleo da especificaÃ§Ã£o (<code>name</code>, <code>description</code>, corpo, <code>scripts/</code>, <code>references/</code>, <code>assets/</code>) e com aviso para as extensÃµes de cada runtime. Se algo nÃ£o sobrevive Ã  traduÃ§Ã£o, o polyskill diz.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-4-t2-p2">Duas garantias importam aqui. A primeira: o import <strong>nunca copia <code>~/.claude</code> ou <code>~/.codex</code> em massa</strong> ê¢â¬â vocêÂª nomeia skill por skill, de propêÂ³sito, porque migrar 117 skills de uma vez êÂ© como migrar um armêÂ¡rio inteiro sem abrir as gavetas. A segunda: o round-trip êÂ© sem perdas para o nêÂºcleo da especificaêÂ§êÂ£o (<code>name</code>, <code>description</code>, corpo, <code>scripts/</code>, <code>references/</code>, <code>assets/</code>) e com aviso para as extensêÂµes de cada runtime. Se algo nêÂ£o sobrevive êÂ  traduêÂ§êÂ£o, o polyskill diz.</p>
 
             <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ðŸŽ¯</span> Importar a primeira skill</h3>
-              <p class="text-neutral-300 text-sm mb-3"><strong>Objetivo:</strong> transformar a skill <code>session-handoff</code> â€” a mesma do piloto registrado em <code>tasks/current.md</code> â€” numa fonte canÃ´nica dentro do kit.</p>
-              <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto"><code><span class="text-neutral-500"># prÃ©-requisito, uma vez sÃ³ nesta mÃ¡quina</span>
+              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Å½Â¯</span> Importar a primeira skill</h3>
+              <p class="text-neutral-300 text-sm mb-3"><strong>Objetivo:</strong> transformar a skill <code>session-handoff</code> ê¢â¬â a mesma do piloto registrado em <code>tasks/current.md</code> ê¢â¬â numa fonte canêÂ´nica dentro do kit.</p>
+              <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto"><code><span class="text-neutral-500"># prêÂ©-requisito, uma vez sêÂ³ nesta mêÂ¡quina</span>
 npm i -g polyskill
 polyskill --version   <span class="text-neutral-500"># 0.1.0</span>
 
 cd ~/projetos/agente-claude-codex
 
-<span class="text-neutral-500"># importa do Claude para o formato portÃ¡til</span>
+<span class="text-neutral-500"># importa do Claude para o formato portêÂ¡til</span>
 scripts/sync-skills.sh import session-handoff
 <span class="text-neutral-500"># importada: skills/session-handoff</span>
 
@@ -362,26 +362,26 @@ ls skills/session-handoff/
 
 <span class="text-neutral-500"># troque pelo nome de qualquer skill sua</span>
 scripts/sync-skills.sh import <span class="text-primary">&lt;sua-skill&gt;</span></code></pre>
-              <p class="text-neutral-400 text-xs mt-3"><strong class="text-neutral-300">Como verificar:</strong> <code>head -12 skills/session-handoff/definition.md</code> mostra o frontmatter com <code>name</code> e <code>description</code> iguais aos do <code>SKILL.md</code> original. Se o script responder <code>skip &lt;nome&gt;: nÃ£o existe em ~/.claude/skills</code>, confira a grafia â€” o nome Ã© o da pasta, nÃ£o o do slash command.</p>
+              <p class="text-neutral-400 text-xs mt-3"><strong class="text-neutral-300">Como verificar:</strong> <code>head -12 skills/session-handoff/definition.md</code> mostra o frontmatter com <code>name</code> e <code>description</code> iguais aos do <code>SKILL.md</code> original. Se o script responder <code>skip &lt;nome&gt;: nêÂ£o existe em ~/.claude/skills</code>, confira a grafia ê¢â¬â o nome êÂ© o da pasta, nêÂ£o o do slash command.</p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
               <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-                <h4 class="font-bold text-emerald-400 mb-4">âœ“ Boas candidatas a importar</h4>
+                <h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ Boas candidatas a importar</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Skills classificadas como <strong>reutilizÃ¡vel</strong> no audit do mÃ³dulo 2.1.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>As que vocÃª usa toda semana â€” o retorno aparece rÃ¡pido.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>As que jÃ¡ estÃ£o copiadas Ã  mÃ£o em algum lugar (pare o sangramento primeiro).</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Skills pequenas, pra aprender o ciclo antes de encarar as grandes.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Skills classificadas como <strong>reutilizêÂ¡vel</strong> no audit do mêÂ³dulo 2.1.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>As que vocêÂª usa toda semana ê¢â¬â o retorno aparece rêÂ¡pido.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>As que jêÂ¡ estêÂ£o copiadas êÂ  mêÂ£o em algum lugar (pare o sangramento primeiro).</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Skills pequenas, pra aprender o ciclo antes de encarar as grandes.</span></li>
                 </ul>
               </div>
               <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-                <h4 class="font-bold text-red-400 mb-4">âœ— Deixe pra depois</h4>
+                <h4 class="font-bold text-red-400 mb-4">ê¢Åâ Deixe pra depois</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Skills de <strong>adaptador</strong>: sem o MCP no destino, elas nÃ£o rodam (tÃ³pico 6).</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Skills classificadas como <strong>nativo</strong>: dependem de hook que o Codex nÃ£o tem.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Pastas sem <code>SKILL.md</code>: nÃ£o hÃ¡ o que importar; resolva Ã  mÃ£o.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Lotes de 50: importe de 5 em 5 e rode o drift entre os lotes.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Skills de <strong>adaptador</strong>: sem o MCP no destino, elas nêÂ£o rodam (têÂ³pico 6).</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Skills classificadas como <strong>nativo</strong>: dependem de hook que o Codex nêÂ£o tem.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Pastas sem <code>SKILL.md</code>: nêÂ£o hêÂ¡ o que importar; resolva êÂ  mêÂ£o.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Lotes de 50: importe de 5 em 5 e rode o drift entre os lotes.</span></li>
                 </ul>
               </div>
             </div>
@@ -390,28 +390,28 @@ scripts/sync-skills.sh import <span class="text-primary">&lt;sua-skill&gt;</span
             <div class="grid sm:grid-cols-2 gap-3 mb-6">
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">definition.md</span><p class="text-sm text-neutral-400 mt-1">Frontmatter YAML + corpo Markdown. A fonte.</p></div>
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">polyskill.yaml</span><p class="text-sm text-neutral-400 mt-1">Quais runtimes esta skill atende.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Round-trip</span><p class="text-sm text-neutral-400 mt-1">Sem perda no nÃºcleo; com aviso nas extensÃµes.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Round-trip</span><p class="text-sm text-neutral-400 mt-1">Sem perda no nêÂºcleo; com aviso nas extensêÂµes.</p></div>
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Skill por skill</span><p class="text-sm text-neutral-400 mt-1">Nunca copia as pastas de runtime em massa.</p></div>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done">Lido ê¢Åâ</span>
               </button>
             </div>
           </section>
 
-          <!-- TÃ“PICO 3 -->
-          <section id="topico-3" data-ARCKHÉ-topic="modulo-2-4#topico-3" class="mb-16">
+          <!-- TêâPICO 3 -->
+          <section id="topico-3" data-ARCKHê-topic="modulo-2-4#topico-3" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">3</span>
-              <h2 class="text-2xl font-bold">ðŸ—ï¸ build: dist/claude e dist/codex</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸Ââê¯Â¸Â build: dist/claude e dist/codex</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-4-t3-p1">O <code>build</code> percorre todas as pastas em <code>skills/</code> e, pra cada uma, pede ao polyskill que emita a versÃ£o otimizada de cada runtime configurado. O resultado vai pra <code>skills/&lt;nome&gt;/dist/claude/&lt;nome&gt;/</code> e <code>skills/&lt;nome&gt;/dist/codex/&lt;nome&gt;/</code>. Duas saÃ­das, uma fonte. A regra de ouro do mÃ³dulo inteiro cabe em uma frase: <strong class="text-blue-400">vocÃª edita <code>definition.md</code>; nunca edita nada dentro de <code>dist/</code></strong>.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-4-t3-p1">O <code>build</code> percorre todas as pastas em <code>skills/</code> e, pra cada uma, pede ao polyskill que emita a versêÂ£o otimizada de cada runtime configurado. O resultado vai pra <code>skills/&lt;nome&gt;/dist/claude/&lt;nome&gt;/</code> e <code>skills/&lt;nome&gt;/dist/codex/&lt;nome&gt;/</code>. Duas saêÂ­das, uma fonte. A regra de ouro do mêÂ³dulo inteiro cabe em uma frase: <strong class="text-blue-400">vocêÂª edita <code>definition.md</code>; nunca edita nada dentro de <code>dist/</code></strong>.</p>
 
             <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
-              <svg viewBox="0 0 1000 300" class="w-full h-auto" role="img" aria-label="Fan-out da fonte canÃ´nica: definition.md e polyskill.yaml passam por adaptadores e geram as cÃ³pias instaladas no Claude Code, no Codex CLI e no dsh-sandbox">
+              <svg viewBox="0 0 1000 300" class="w-full h-auto" role="img" aria-label="Fan-out da fonte canêÂ´nica: definition.md e polyskill.yaml passam por adaptadores e geram as cêÂ³pias instaladas no Claude Code, no Codex CLI e no dsh-sandbox">
                 <defs>
                   <linearGradient id="m24b-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#60a5fa"/><stop offset="1" stop-color="#3b82f6"/></linearGradient>
                   <filter id="m24b-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -425,7 +425,7 @@ scripts/sync-skills.sh import <span class="text-primary">&lt;sua-skill&gt;</span
                   <text x="135" y="136" text-anchor="middle" fill="#60a5fa" font-size="16" font-weight="700">skills/&lt;nome&gt;/</text>
                   <text x="135" y="158" text-anchor="middle" fill="#bfdbfe" font-size="12">definition.md</text>
                   <text x="135" y="178" text-anchor="middle" fill="#bfdbfe" font-size="12">polyskill.yaml</text>
-                  <text x="135" y="215" text-anchor="middle" fill="#9ca3af" font-size="11">fonte canÃ´nica Â· vocÃª edita aqui</text>
+                  <text x="135" y="215" text-anchor="middle" fill="#9ca3af" font-size="11">fonte canêÂ´nica êÂ· vocêÂª edita aqui</text>
 
                   <path d="M240,150 L330,150" fill="none" stroke="#60a5fa" stroke-width="2.5" marker-end="url(#m24b-ah)"/>
                   <rect x="335" y="118" width="150" height="64" rx="14" fill="#0e1622" stroke="#60a5fa" stroke-width="2.5"/>
@@ -438,17 +438,17 @@ scripts/sync-skills.sh import <span class="text-primary">&lt;sua-skill&gt;</span
                     <path d="M485,165 C570,165 580,245 660,245" marker-end="url(#m24b-ahc)"/>
                   </g>
 
-                  <g class="wf-a"><rect x="665" y="28" width="305" height="56" rx="12" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="817" y="52" text-anchor="middle" fill="#bfe6ff" font-size="14" font-weight="600">dist/claude â†’ ~/.claude/skills</text><text x="817" y="72" text-anchor="middle" fill="#7dd3fc" font-size="11">Claude Code</text></g>
-                  <g class="wf-a"><rect x="665" y="122" width="305" height="56" rx="12" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="817" y="146" text-anchor="middle" fill="#bfe6ff" font-size="14" font-weight="600">dist/codex â†’ ~/.codex/skills</text><text x="817" y="166" text-anchor="middle" fill="#7dd3fc" font-size="11">Codex CLI Â· espelho em ~/.agents/skills</text></g>
-                  <g class="wf-a"><rect x="665" y="218" width="305" height="56" rx="12" fill="#0e1b26" stroke="#38bdf8" stroke-width="2" stroke-dasharray="6 5"/><text x="817" y="242" text-anchor="middle" fill="#bfe6ff" font-size="14" font-weight="600">--dsh â†’ ~/projetos/dsh-skills</text><text x="817" y="262" text-anchor="middle" fill="#7dd3fc" font-size="11">terceiro executor Â· destino a acrescentar</text></g>
+                  <g class="wf-a"><rect x="665" y="28" width="305" height="56" rx="12" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="817" y="52" text-anchor="middle" fill="#bfe6ff" font-size="14" font-weight="600">dist/claude ê¢â â ~/.claude/skills</text><text x="817" y="72" text-anchor="middle" fill="#7dd3fc" font-size="11">Claude Code</text></g>
+                  <g class="wf-a"><rect x="665" y="122" width="305" height="56" rx="12" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="817" y="146" text-anchor="middle" fill="#bfe6ff" font-size="14" font-weight="600">dist/codex ê¢â â ~/.codex/skills</text><text x="817" y="166" text-anchor="middle" fill="#7dd3fc" font-size="11">Codex CLI êÂ· espelho em ~/.agents/skills</text></g>
+                  <g class="wf-a"><rect x="665" y="218" width="305" height="56" rx="12" fill="#0e1b26" stroke="#38bdf8" stroke-width="2" stroke-dasharray="6 5"/><text x="817" y="242" text-anchor="middle" fill="#bfe6ff" font-size="14" font-weight="600">--dsh ê¢â â ~/projetos/dsh-skills</text><text x="817" y="262" text-anchor="middle" fill="#7dd3fc" font-size="11">terceiro executor êÂ· destino a acrescentar</text></g>
                 </g>
               </svg>
-              <p class="text-xs text-neutral-400 mt-1 px-1">Repare que sÃ³ hÃ¡ <span class="text-blue-400">um bloco Ã  esquerda</span>. As trÃªs caixas da direita sÃ£o saÃ­das: apagar qualquer uma delas nÃ£o perde nada, porque o <code>build</code> refaz. A terceira aparece tracejada porque o destino <code>--dsh</code> ainda Ã© um item planejado no <code>tasks/current.md</code> do kit, nÃ£o uma opÃ§Ã£o pronta.</p>
+              <p class="text-xs text-neutral-400 mt-1 px-1">Repare que sêÂ³ hêÂ¡ <span class="text-blue-400">um bloco êÂ  esquerda</span>. As trêÂªs caixas da direita sêÂ£o saêÂ­das: apagar qualquer uma delas nêÂ£o perde nada, porque o <code>build</code> refaz. A terceira aparece tracejada porque o destino <code>--dsh</code> ainda êÂ© um item planejado no <code>tasks/current.md</code> do kit, nêÂ£o uma opêÂ§êÂ£o pronta.</p>
             </div>
 
             <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ðŸŽ¯</span> Gerar as cÃ³pias dos dois runtimes</h3>
-              <p class="text-neutral-300 text-sm mb-3"><strong>Objetivo:</strong> produzir <code>dist/claude</code> e <code>dist/codex</code> a partir da definiÃ§Ã£o importada, sem tocar em nenhuma pasta de runtime ainda.</p>
+              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Å½Â¯</span> Gerar as cêÂ³pias dos dois runtimes</h3>
+              <p class="text-neutral-300 text-sm mb-3"><strong>Objetivo:</strong> produzir <code>dist/claude</code> e <code>dist/codex</code> a partir da definiêÂ§êÂ£o importada, sem tocar em nenhuma pasta de runtime ainda.</p>
               <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto"><code>cd ~/projetos/agente-claude-codex
 
 scripts/sync-skills.sh build
@@ -459,196 +459,196 @@ find skills/<span class="text-primary">&lt;sua-skill&gt;</span>/dist -maxdepth 3
 <span class="text-neutral-500"># skills/&lt;sua-skill&gt;/dist/claude/&lt;sua-skill&gt;
 # skills/&lt;sua-skill&gt;/dist/codex/&lt;sua-skill&gt;</span>
 
-<span class="text-neutral-500"># se um arquivo de dist/ foi editado Ã  mÃ£o, o build recusa;</span>
+<span class="text-neutral-500"># se um arquivo de dist/ foi editado êÂ  mêÂ£o, o build recusa;</span>
 <span class="text-neutral-500"># FORCE=1 manda regenerar por cima (polyskill build --force)</span>
 FORCE=1 scripts/sync-skills.sh build</code></pre>
-              <p class="text-neutral-400 text-xs mt-3"><strong class="text-neutral-300">Como verificar:</strong> as duas pastas existem e cada uma contÃ©m o arquivo de skill no formato do seu runtime. Rode o <code>build</code> duas vezes seguidas sem editar nada: a segunda vez nÃ£o deve mudar arquivo nenhum â€” build Ã© determinÃ­stico, e isso Ã© o que torna o <code>drift</code> confiÃ¡vel.</p>
+              <p class="text-neutral-400 text-xs mt-3"><strong class="text-neutral-300">Como verificar:</strong> as duas pastas existem e cada uma contêÂ©m o arquivo de skill no formato do seu runtime. Rode o <code>build</code> duas vezes seguidas sem editar nada: a segunda vez nêÂ£o deve mudar arquivo nenhum ê¢â¬â build êÂ© determinêÂ­stico, e isso êÂ© o que torna o <code>drift</code> confiêÂ¡vel.</p>
             </div>
 
             <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Dica prÃ¡tica</h3>
-              <p class="text-sm text-neutral-300">Versione <code>skills/</code> no git e ignore <code>dist/</code>. A fonte merece histÃ³rico; a saÃ­da, nÃ£o. Quando alguÃ©m clonar o kit, um <code>build</code> reconstrÃ³i tudo â€” e o diff do repositÃ³rio volta a mostrar sÃ³ o que vocÃª realmente escreveu, em vez de centenas de linhas geradas.</p>
+              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Dica prêÂ¡tica</h3>
+              <p class="text-sm text-neutral-300">Versione <code>skills/</code> no git e ignore <code>dist/</code>. A fonte merece histêÂ³rico; a saêÂ­da, nêÂ£o. Quando alguêÂ©m clonar o kit, um <code>build</code> reconstrêÂ³i tudo ê¢â¬â e o diff do repositêÂ³rio volta a mostrar sêÂ³ o que vocêÂª realmente escreveu, em vez de centenas de linhas geradas.</p>
             </div>
 
             <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">Conceitos-chave</h3>
             <div class="grid sm:grid-cols-2 gap-3 mb-6">
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Adaptador de runtime</span><p class="text-sm text-neutral-400 mt-1">Quem sabe traduzir a definiÃ§Ã£o pro formato de cada executor.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">dist/</span><p class="text-sm text-neutral-400 mt-1">SaÃ­da gerada. Nunca edite; sempre regenere.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">--force</span><p class="text-sm text-neutral-400 mt-1">Sobrescreve saÃ­da que alguÃ©m editou Ã  mÃ£o.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Determinismo</span><p class="text-sm text-neutral-400 mt-1">Mesma fonte, mesma saÃ­da â€” a base do drift.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Adaptador de runtime</span><p class="text-sm text-neutral-400 mt-1">Quem sabe traduzir a definiêÂ§êÂ£o pro formato de cada executor.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">dist/</span><p class="text-sm text-neutral-400 mt-1">SaêÂ­da gerada. Nunca edite; sempre regenere.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">--force</span><p class="text-sm text-neutral-400 mt-1">Sobrescreve saêÂ­da que alguêÂ©m editou êÂ  mêÂ£o.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Determinismo</span><p class="text-sm text-neutral-400 mt-1">Mesma fonte, mesma saêÂ­da ê¢â¬â a base do drift.</p></div>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done">Lido ê¢Åâ</span>
               </button>
             </div>
           </section>
 
-          <!-- TÃ“PICO 4 -->
-          <section id="topico-4" data-ARCKHÉ-topic="modulo-2-4#topico-4" class="mb-16">
+          <!-- TêâPICO 4 -->
+          <section id="topico-4" data-ARCKHê-topic="modulo-2-4#topico-4" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">4</span>
-              <h2 class="text-2xl font-bold">ðŸ“¦ install --both, com backup ao lado</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸âÂ¦ install --both, com backup ao lado</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-4-t4-p1">O <code>install</code> Ã© o Ãºnico comando do mÃ³dulo que escreve fora do repositÃ³rio do kit. Ele copia <code>skills/&lt;nome&gt;/dist/&lt;runtime&gt;/&lt;nome&gt;/</code> pra <code>~/.claude/skills/&lt;nome&gt;</code> ou <code>~/.codex/skills/&lt;nome&gt;</code>, conforme o destino que vocÃª pedir: <code>--claude</code>, <code>--codex</code> ou <code>--both</code>. Antes de sobrescrever qualquer pasta que jÃ¡ exista, ele copia o que estava lÃ¡ pra <code>.&lt;nome&gt;.bak-&lt;timestamp&gt;</code>, na mesma pasta. VocÃª nunca perde a versÃ£o anterior sem ter como voltar.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-4-t4-p1">O <code>install</code> êÂ© o êÂºnico comando do mêÂ³dulo que escreve fora do repositêÂ³rio do kit. Ele copia <code>skills/&lt;nome&gt;/dist/&lt;runtime&gt;/&lt;nome&gt;/</code> pra <code>~/.claude/skills/&lt;nome&gt;</code> ou <code>~/.codex/skills/&lt;nome&gt;</code>, conforme o destino que vocêÂª pedir: <code>--claude</code>, <code>--codex</code> ou <code>--both</code>. Antes de sobrescrever qualquer pasta que jêÂ¡ exista, ele copia o que estava lêÂ¡ pra <code>.&lt;nome&gt;.bak-&lt;timestamp&gt;</code>, na mesma pasta. VocêÂª nunca perde a versêÂ£o anterior sem ter como voltar.</p>
 
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-4-t4-p2">Tem um detalhe especÃ­fico do Codex que o script resolve por vocÃª: alÃ©m de <code>~/.codex/skills</code>, o Codex tambÃ©m descobre skills em <code>~/.agents/skills</code>. Quando o destino inclui o Codex e essa pasta existe, o script <strong class="text-blue-400">espelha</strong> a instalaÃ§Ã£o lÃ¡ tambÃ©m. Ã‰ a razÃ£o de o doctor do mÃ³dulo 2.1 reportar duas contagens diferentes nesta mÃ¡quina â€” 27 skills em <code>~/.codex/skills</code> e 29 em <code>~/.agents/skills</code>.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-4-t4-p2">Tem um detalhe especêÂ­fico do Codex que o script resolve por vocêÂª: alêÂ©m de <code>~/.codex/skills</code>, o Codex tambêÂ©m descobre skills em <code>~/.agents/skills</code>. Quando o destino inclui o Codex e essa pasta existe, o script <strong class="text-blue-400">espelha</strong> a instalaêÂ§êÂ£o lêÂ¡ tambêÂ©m. êâ° a razêÂ£o de o doctor do mêÂ³dulo 2.1 reportar duas contagens diferentes nesta mêÂ¡quina ê¢â¬â 27 skills em <code>~/.codex/skills</code> e 29 em <code>~/.agents/skills</code>.</p>
 
             <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ðŸŽ¯</span> Instalar nos dois runtimes</h3>
+              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Å½Â¯</span> Instalar nos dois runtimes</h3>
               <p class="text-neutral-300 text-sm mb-3"><strong>Objetivo:</strong> colocar a mesma skill gerada nos dois executores e confirmar que o backup existe.</p>
               <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto"><code>cd ~/projetos/agente-claude-codex
 
-<span class="text-neutral-500"># sÃ³ no Codex, se quiser ir devagar</span>
+<span class="text-neutral-500"># sêÂ³ no Codex, se quiser ir devagar</span>
 scripts/sync-skills.sh install session-handoff --codex
 
 <span class="text-neutral-500"># nos dois de uma vez</span>
 scripts/sync-skills.sh install session-handoff --both
-<span class="text-neutral-500"># instalada: /home/&lt;usuario&gt;/.claude/skills/session-handoff (backup ao lado se jÃ¡ existia)
-# instalada: /home/&lt;usuario&gt;/.codex/skills/session-handoff (backup ao lado se jÃ¡ existia)
+<span class="text-neutral-500"># instalada: /home/&lt;usuario&gt;/.claude/skills/session-handoff (backup ao lado se jêÂ¡ existia)
+# instalada: /home/&lt;usuario&gt;/.codex/skills/session-handoff (backup ao lado se jêÂ¡ existia)
 # espelhada: ~/.agents/skills/session-handoff</span>
 
 <span class="text-neutral-500"># os backups ficam ocultos, na mesma pasta</span>
 ls -d ~/.claude/skills/.session-handoff.bak-*
 
-<span class="text-neutral-500"># voltar atrÃ¡s, se precisar</span>
+<span class="text-neutral-500"># voltar atrêÂ¡s, se precisar</span>
 rm -rf ~/.claude/skills/session-handoff
 cp -a ~/.claude/skills/.session-handoff.bak-<span class="text-primary">&lt;timestamp&gt;</span> \
       ~/.claude/skills/session-handoff</code></pre>
-              <p class="text-neutral-400 text-xs mt-3"><strong class="text-neutral-300">Como verificar:</strong> abra uma sessÃ£o nova em cada runtime e peÃ§a pra listar as skills disponÃ­veis; o nome tem que aparecer nos dois. Se o script disser <code>rode build antes: skills/&lt;nome&gt;/dist/&lt;runtime&gt;/&lt;nome&gt;</code>, Ã© porque vocÃª pulou o tÃ³pico 3.</p>
+              <p class="text-neutral-400 text-xs mt-3"><strong class="text-neutral-300">Como verificar:</strong> abra uma sessêÂ£o nova em cada runtime e peêÂ§a pra listar as skills disponêÂ­veis; o nome tem que aparecer nos dois. Se o script disser <code>rode build antes: skills/&lt;nome&gt;/dist/&lt;runtime&gt;/&lt;nome&gt;</code>, êÂ© porque vocêÂª pulou o têÂ³pico 3.</p>
             </div>
 
             <div class="space-y-4 mb-6">
               <div class="flex items-start space-x-4">
                 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">1</span></div>
-                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Confere a saÃ­da</h4><p class="text-sm text-neutral-400">Se <code>dist/&lt;runtime&gt;/&lt;nome&gt;</code> nÃ£o existe, o script para com mensagem e cÃ³digo 1. NÃ£o inventa conteÃºdo.</p></div>
+                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Confere a saêÂ­da</h4><p class="text-sm text-neutral-400">Se <code>dist/&lt;runtime&gt;/&lt;nome&gt;</code> nêÂ£o existe, o script para com mensagem e cêÂ³digo 1. NêÂ£o inventa conteêÂºdo.</p></div>
               </div>
               <div class="flex items-start space-x-4">
                 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">2</span></div>
-                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Faz o backup</h4><p class="text-sm text-neutral-400">Se o destino jÃ¡ existia, ele vira <code>.&lt;nome&gt;.bak-&lt;timestamp&gt;</code> ao lado. Um por instalaÃ§Ã£o, com hora no nome.</p></div>
+                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Faz o backup</h4><p class="text-sm text-neutral-400">Se o destino jêÂ¡ existia, ele vira <code>.&lt;nome&gt;.bak-&lt;timestamp&gt;</code> ao lado. Um por instalaêÂ§êÂ£o, com hora no nome.</p></div>
               </div>
               <div class="flex items-start space-x-4">
                 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">3</span></div>
-                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Copia</h4><p class="text-sm text-neutral-400"><code>cp -a</code> preserva permissÃµes e estrutura â€” scripts da skill continuam executÃ¡veis.</p></div>
+                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Copia</h4><p class="text-sm text-neutral-400"><code>cp -a</code> preserva permissêÂµes e estrutura ê¢â¬â scripts da skill continuam executêÂ¡veis.</p></div>
               </div>
               <div class="flex items-start space-x-4">
                 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">4</span></div>
-                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Espelha no Codex</h4><p class="text-sm text-neutral-400">Se o destino Ã© o Codex e <code>~/.agents/skills</code> existe, a mesma pasta Ã© copiada pra lÃ¡.</p></div>
+                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Espelha no Codex</h4><p class="text-sm text-neutral-400">Se o destino êÂ© o Codex e <code>~/.agents/skills</code> existe, a mesma pasta êÂ© copiada pra lêÂ¡.</p></div>
               </div>
               <div class="flex items-start space-x-4">
                 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">5</span></div>
-                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Registra</h4><p class="text-sm text-neutral-400">Imprime cada caminho instalado. Cole essa saÃ­da no <code>handoffs/latest.md</code>: Ã© a evidÃªncia de que o passo rodou.</p></div>
+                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Registra</h4><p class="text-sm text-neutral-400">Imprime cada caminho instalado. Cole essa saêÂ­da no <code>handoffs/latest.md</code>: êÂ© a evidêÂªncia de que o passo rodou.</p></div>
               </div>
             </div>
 
             <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">Conceitos-chave</h3>
             <div class="grid sm:grid-cols-2 gap-3 mb-6">
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">--both</span><p class="text-sm text-neutral-400 mt-1">Instala em Claude e Codex na mesma execuÃ§Ã£o.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">.bak-&lt;timestamp&gt;</span><p class="text-sm text-neutral-400 mt-1">Backup oculto ao lado; reversÃ£o Ã© um <code>cp -a</code>.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">--both</span><p class="text-sm text-neutral-400 mt-1">Instala em Claude e Codex na mesma execuêÂ§êÂ£o.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">.bak-&lt;timestamp&gt;</span><p class="text-sm text-neutral-400 mt-1">Backup oculto ao lado; reversêÂ£o êÂ© um <code>cp -a</code>.</p></div>
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">~/.agents/skills</span><p class="text-sm text-neutral-400 mt-1">Segunda pasta onde o Codex descobre skills.</p></div>
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Falha ruidosa</span><p class="text-sm text-neutral-400 mt-1">Sem build, o install para e diz o que falta.</p></div>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done">Lido ê¢Åâ</span>
               </button>
             </div>
           </section>
 
-          <!-- TÃ“PICO 5 -->
-          <section id="topico-5" data-ARCKHÉ-topic="modulo-2-4#topico-5" class="mb-16">
+          <!-- TêâPICO 5 -->
+          <section id="topico-5" data-ARCKHê-topic="modulo-2-4#topico-5" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">5</span>
-              <h2 class="text-2xl font-bold">ðŸ“¡ drift: [ok] ou [DRIFT] por runtime</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸âÂ¡ drift: [ok] ou [DRIFT] por runtime</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-4-t5-p1">O <code>drift</code> Ã© o comando mais curto e o mais importante. Pra cada skill em <code>skills/</code> e pra cada runtime, ele compara a saÃ­da gerada com o que estÃ¡ instalado, usando <code>diff -rq</code>. TrÃªs respostas possÃ­veis por linha: <code>[ok]</code> quando sÃ£o idÃªnticos, <code>[DRIFT]</code> quando divergiram, e <code>[nÃ£o instalada]</code> quando falta a pasta de um lado ou do outro. E ele sai com cÃ³digo 1 se qualquer linha deu DRIFT â€” ou seja, dÃ¡ pra pendurar isso num <code>check.sh</code> ou numa rotina semanal e ser avisado em vez de descobrir por acidente.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-4-t5-p1">O <code>drift</code> êÂ© o comando mais curto e o mais importante. Pra cada skill em <code>skills/</code> e pra cada runtime, ele compara a saêÂ­da gerada com o que estêÂ¡ instalado, usando <code>diff -rq</code>. TrêÂªs respostas possêÂ­veis por linha: <code>[ok]</code> quando sêÂ£o idêÂªnticos, <code>[DRIFT]</code> quando divergiram, e <code>[nêÂ£o instalada]</code> quando falta a pasta de um lado ou do outro. E ele sai com cêÂ³digo 1 se qualquer linha deu DRIFT ê¢â¬â ou seja, dêÂ¡ pra pendurar isso num <code>check.sh</code> ou numa rotina semanal e ser avisado em vez de descobrir por acidente.</p>
 
             <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ðŸŽ¯</span> Medir e resolver um drift</h3>
-              <p class="text-neutral-300 text-sm mb-3"><strong>Objetivo:</strong> provocar um DRIFT de propÃ³sito, vÃª-lo aparecer e resolvÃª-lo pela fonte â€” nÃ£o pela cÃ³pia.</p>
+              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Å½Â¯</span> Medir e resolver um drift</h3>
+              <p class="text-neutral-300 text-sm mb-3"><strong>Objetivo:</strong> provocar um DRIFT de propêÂ³sito, vêÂª-lo aparecer e resolvêÂª-lo pela fonte ê¢â¬â nêÂ£o pela cêÂ³pia.</p>
               <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto"><code>cd ~/projetos/agente-claude-codex
 
 <span class="text-neutral-500"># 1. estado limpo</span>
 scripts/sync-skills.sh drift; echo "exit=$?"
-<span class="text-neutral-500"># [ok] session-handoff â†’ claude
-# [ok] session-handoff â†’ codex
+<span class="text-neutral-500"># [ok] session-handoff ê¢â â claude
+# [ok] session-handoff ê¢â â codex
 # exit=0</span>
 
-<span class="text-neutral-500"># 2. alguÃ©m edita a cÃ³pia instalada (Ã© assim que comeÃ§a)</span>
-echo "# anotaÃ§Ã£o solta" &gt;&gt; ~/.codex/skills/session-handoff/SKILL.md
+<span class="text-neutral-500"># 2. alguêÂ©m edita a cêÂ³pia instalada (êÂ© assim que comeêÂ§a)</span>
+echo "# anotaêÂ§êÂ£o solta" &gt;&gt; ~/.codex/skills/session-handoff/SKILL.md
 
 <span class="text-neutral-500"># 3. o drift acusa</span>
 scripts/sync-skills.sh drift; echo "exit=$?"
-<span class="text-neutral-500"># [ok]    session-handoff â†’ claude
-# [DRIFT] session-handoff â†’ codex
+<span class="text-neutral-500"># [ok]    session-handoff ê¢â â claude
+# [DRIFT] session-handoff ê¢â â codex
 # exit=1</span>
 
-<span class="text-neutral-500"># 4. decida: a ediÃ§Ã£o era boa? leve pra fonte e regenere</span>
+<span class="text-neutral-500"># 4. decida: a ediêÂ§êÂ£o era boa? leve pra fonte e regenere</span>
 $EDITOR skills/session-handoff/definition.md
 scripts/sync-skills.sh build
 scripts/sync-skills.sh install session-handoff --both
 scripts/sync-skills.sh drift; echo "exit=$?"   <span class="text-neutral-500"># volta a exit=0</span></code></pre>
-              <p class="text-neutral-400 text-xs mt-3"><strong class="text-neutral-300">Como verificar:</strong> o <code>exit=1</code> do passo 3 e o <code>exit=0</code> do passo 4. Se aparecer <code>[nÃ£o instalada]</code>, a skill existe na fonte mas nunca foi instalada naquele runtime â€” rode o <code>install</code>. Troque <code>session-handoff</code> por <code>&lt;sua-skill&gt;</code> pra repetir com a sua.</p>
+              <p class="text-neutral-400 text-xs mt-3"><strong class="text-neutral-300">Como verificar:</strong> o <code>exit=1</code> do passo 3 e o <code>exit=0</code> do passo 4. Se aparecer <code>[nêÂ£o instalada]</code>, a skill existe na fonte mas nunca foi instalada naquele runtime ê¢â¬â rode o <code>install</code>. Troque <code>session-handoff</code> por <code>&lt;sua-skill&gt;</code> pra repetir com a sua.</p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
               <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-                <h4 class="font-bold text-emerald-400 mb-4">âœ“ Como resolver um DRIFT</h4>
+                <h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ Como resolver um DRIFT</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Ler o <code>diff</code> antes de decidir: a ediÃ§Ã£o da cÃ³pia pode ser boa.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Se for boa, levÃ¡-la pro <code>definition.md</code> e regenerar.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Se nÃ£o for, reinstalar por cima â€” o backup guarda a versÃ£o anterior.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Rodar o drift depois de cada lote de instalaÃ§Ã£o, nÃ£o sÃ³ no fim.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Ler o <code>diff</code> antes de decidir: a ediêÂ§êÂ£o da cêÂ³pia pode ser boa.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Se for boa, levêÂ¡-la pro <code>definition.md</code> e regenerar.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Se nêÂ£o for, reinstalar por cima ê¢â¬â o backup guarda a versêÂ£o anterior.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Rodar o drift depois de cada lote de instalaêÂ§êÂ£o, nêÂ£o sêÂ³ no fim.</span></li>
                 </ul>
               </div>
               <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-                <h4 class="font-bold text-red-400 mb-4">âœ— O que transforma drift em dÃ­vida</h4>
+                <h4 class="font-bold text-red-400 mb-4">ê¢Åâ O que transforma drift em dêÂ­vida</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Editar direto em <code>~/.codex/skills</code> "sÃ³ desta vez".</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Rodar <code>FORCE=1</code> sem ler o que vai ser sobrescrito.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Deixar <code>[DRIFT]</code> na tela por semanas: ele deixa de ser sinal e vira ruÃ­do.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Tratar <code>[nÃ£o instalada]</code> como erro: muitas vezes Ã© escolha consciente.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Editar direto em <code>~/.codex/skills</code> "sêÂ³ desta vez".</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Rodar <code>FORCE=1</code> sem ler o que vai ser sobrescrito.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Deixar <code>[DRIFT]</code> na tela por semanas: ele deixa de ser sinal e vira ruêÂ­do.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Tratar <code>[nêÂ£o instalada]</code> como erro: muitas vezes êÂ© escolha consciente.</span></li>
                 </ul>
               </div>
             </div>
 
             <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">Conceitos-chave</h3>
             <div class="grid sm:grid-cols-2 gap-3 mb-6">
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">[ok]</span><p class="text-sm text-neutral-400 mt-1">Gerado e instalado sÃ£o byte a byte iguais.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">[DRIFT]</span><p class="text-sm text-neutral-400 mt-1">Divergiram; alguÃ©m editou a cÃ³pia. CÃ³digo de saÃ­da 1.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">[nÃ£o instalada]</span><p class="text-sm text-neutral-400 mt-1">Falta a pasta num dos lados; nÃ£o Ã© falha.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">[ok]</span><p class="text-sm text-neutral-400 mt-1">Gerado e instalado sêÂ£o byte a byte iguais.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">[DRIFT]</span><p class="text-sm text-neutral-400 mt-1">Divergiram; alguêÂ©m editou a cêÂ³pia. CêÂ³digo de saêÂ­da 1.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">[nêÂ£o instalada]</span><p class="text-sm text-neutral-400 mt-1">Falta a pasta num dos lados; nêÂ£o êÂ© falha.</p></div>
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Resolver pela fonte</span><p class="text-sm text-neutral-400 mt-1">Conserta-se o <code>definition.md</code>, nunca o <code>dist/</code>.</p></div>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done">Lido ê¢Åâ</span>
               </button>
             </div>
           </section>
 
-          <!-- TÃ“PICO 6 -->
-          <section id="topico-6" data-ARCKHÉ-topic="modulo-2-4#topico-6" class="mb-16">
+          <!-- TêâPICO 6 -->
+          <section id="topico-6" data-ARCKHê-topic="modulo-2-4#topico-6" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">6</span>
-              <h2 class="text-2xl font-bold">ðŸ”Œ Skills de adaptador: sÃ³ depois do MCP</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸âÅ Skills de adaptador: sêÂ³ depois do MCP</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-4-t6-p1">O audit do mÃ³dulo 2.1 marcou 15 skills como <strong class="text-blue-400">adaptador</strong> â€” <code>heygen</code>, <code>magnific</code>, as oito variantes de <code>printing-press</code>, e outras. Elas nÃ£o dependem do Claude por capricho: dependem de <strong>ferramentas MCP</strong> que hoje sÃ³ estÃ£o registradas no Claude. O doctor Ã© explÃ­cito nesse ponto: <em>"nenhum MCP no Codex: skills marcadas 'adaptador' sÃ³ funcionam apÃ³s <code>codex mcp add</code>"</em>. Portar o Markdown delas antes de registrar o servidor gera uma skill que carrega, tenta chamar uma ferramenta inexistente e falha no meio â€” pior que nÃ£o ter portado.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-4-t6-p1">O audit do mêÂ³dulo 2.1 marcou 15 skills como <strong class="text-blue-400">adaptador</strong> ê¢â¬â <code>heygen</code>, <code>magnific</code>, as oito variantes de <code>printing-press</code>, e outras. Elas nêÂ£o dependem do Claude por capricho: dependem de <strong>ferramentas MCP</strong> que hoje sêÂ³ estêÂ£o registradas no Claude. O doctor êÂ© explêÂ­cito nesse ponto: <em>"nenhum MCP no Codex: skills marcadas 'adaptador' sêÂ³ funcionam apêÂ³s <code>codex mcp add</code>"</em>. Portar o Markdown delas antes de registrar o servidor gera uma skill que carrega, tenta chamar uma ferramenta inexistente e falha no meio ê¢â¬â pior que nêÂ£o ter portado.</p>
 
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-4-t6-p2">A ordem, entÃ£o, Ã©: primeiro <code>codex mcp add</code> no destino, depois <code>import</code>, <code>build</code>, <code>install</code>, <code>drift</code>. E o registro do MCP nunca copia o segredo: a chave continua onde sempre esteve, num <code>.env</code> referenciado por variÃ¡vel de ambiente. O relatÃ³rio do audit segue essa mesma regra â€” ele lista nomes de servidores MCP e jamais valores.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-4-t6-p2">A ordem, entêÂ£o, êÂ©: primeiro <code>codex mcp add</code> no destino, depois <code>import</code>, <code>build</code>, <code>install</code>, <code>drift</code>. E o registro do MCP nunca copia o segredo: a chave continua onde sempre esteve, num <code>.env</code> referenciado por variêÂ¡vel de ambiente. O relatêÂ³rio do audit segue essa mesma regra ê¢â¬â ele lista nomes de servidores MCP e jamais valores.</p>
 
             <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ðŸŽ¯</span> Destravar uma skill de adaptador</h3>
-              <p class="text-neutral-300 text-sm mb-3"><strong>Objetivo:</strong> registrar o MCP no Codex sem copiar chave, e sÃ³ entÃ£o portar a skill que depende dele.</p>
-              <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto"><code><span class="text-neutral-500"># 1. o que jÃ¡ existe no Codex hoje</span>
+              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Å½Â¯</span> Destravar uma skill de adaptador</h3>
+              <p class="text-neutral-300 text-sm mb-3"><strong>Objetivo:</strong> registrar o MCP no Codex sem copiar chave, e sêÂ³ entêÂ£o portar a skill que depende dele.</p>
+              <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto"><code><span class="text-neutral-500"># 1. o que jêÂ¡ existe no Codex hoje</span>
 codex mcp list
 
-<span class="text-neutral-500"># 2. registrar, referenciando a variÃ¡vel â€” nunca o valor da chave</span>
+<span class="text-neutral-500"># 2. registrar, referenciando a variêÂ¡vel ê¢â¬â nunca o valor da chave</span>
 codex mcp add <span class="text-primary">&lt;nome-do-servidor&gt;</span> \
   --env API_KEY="$<span class="text-primary">&lt;VARIAVEL_DO_SEU_ENV&gt;</span>" \
   -- <span class="text-primary">&lt;comando-do-servidor&gt;</span>
@@ -656,57 +656,57 @@ codex mcp add <span class="text-primary">&lt;nome-do-servidor&gt;</span> \
 <span class="text-neutral-500"># 3. confirmar que apareceu</span>
 codex mcp list | grep <span class="text-primary">&lt;nome-do-servidor&gt;</span>
 
-<span class="text-neutral-500"># 4. agora sim, o ciclo do mÃ³dulo</span>
+<span class="text-neutral-500"># 4. agora sim, o ciclo do mêÂ³dulo</span>
 cd ~/projetos/agente-claude-codex
 scripts/sync-skills.sh import <span class="text-primary">&lt;skill-de-adaptador&gt;</span>
 scripts/sync-skills.sh build
 scripts/sync-skills.sh install <span class="text-primary">&lt;skill-de-adaptador&gt;</span> --codex
 scripts/sync-skills.sh drift</code></pre>
-              <p class="text-neutral-400 text-xs mt-3"><strong class="text-neutral-300">Como verificar:</strong> rode <code>scripts/doctor.sh</code> de novo â€” a linha <code>[aviso] nenhum MCP no Codex</code> tem que sumir. Depois peÃ§a ao Codex, numa sessÃ£o nova, pra executar a skill numa tarefa mÃ­nima. Se a ferramenta nÃ£o aparecer, o servidor foi registrado mas nÃ£o estÃ¡ subindo; o problema Ã© o comando do passo 2, nÃ£o a skill.</p>
+              <p class="text-neutral-400 text-xs mt-3"><strong class="text-neutral-300">Como verificar:</strong> rode <code>scripts/doctor.sh</code> de novo ê¢â¬â a linha <code>[aviso] nenhum MCP no Codex</code> tem que sumir. Depois peêÂ§a ao Codex, numa sessêÂ£o nova, pra executar a skill numa tarefa mêÂ­nima. Se a ferramenta nêÂ£o aparecer, o servidor foi registrado mas nêÂ£o estêÂ¡ subindo; o problema êÂ© o comando do passo 2, nêÂ£o a skill.</p>
             </div>
 
             <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">âš ï¸</span> Honestidade sobre o estado deste passo</h3>
-              <p class="text-neutral-300 text-sm mb-3">Em <strong>2026-09-14</strong>, no README do kit, a linha do <code>sync-skills.sh</code> estava marcada como <strong>"nÃ£o rodado"</strong> â€” ao contrÃ¡rio do <code>adapt-instructions.sh</code>, que jÃ¡ tinha passado em dry-run com os 71/7 do mÃ³dulo 2.2. O comando existe, foi lido e revisado, mas ninguÃ©m tinha executado o ciclo completo <code>import â†’ build â†’ install â†’ drift</code> numa skill de verdade. Isso nÃ£o Ã© defeito do material: Ã© a diferenÃ§a entre <em>escrito</em> e <em>provado</em>, que este curso insiste em nÃ£o confundir.</p>
-              <p class="text-neutral-300 text-sm">Quando vocÃª rodar, vocÃª vira a evidÃªncia. Anote o resultado â€” passou, falhou ou parcial â€” e em qual runtime. Um parÃ¡grafo em <code>handoffs/latest.md</code> muda o status do kit de "nÃ£o rodado" pra "rodado em tal data, com tal saÃ­da".</p>
+              <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> Honestidade sobre o estado deste passo</h3>
+              <p class="text-neutral-300 text-sm mb-3">Em <strong>2026-09-14</strong>, no README do kit, a linha do <code>sync-skills.sh</code> estava marcada como <strong>"nêÂ£o rodado"</strong> ê¢â¬â ao contrêÂ¡rio do <code>adapt-instructions.sh</code>, que jêÂ¡ tinha passado em dry-run com os 71/7 do mêÂ³dulo 2.2. O comando existe, foi lido e revisado, mas ninguêÂ©m tinha executado o ciclo completo <code>import ê¢â â build ê¢â â install ê¢â â drift</code> numa skill de verdade. Isso nêÂ£o êÂ© defeito do material: êÂ© a diferenêÂ§a entre <em>escrito</em> e <em>provado</em>, que este curso insiste em nêÂ£o confundir.</p>
+              <p class="text-neutral-300 text-sm">Quando vocêÂª rodar, vocêÂª vira a evidêÂªncia. Anote o resultado ê¢â¬â passou, falhou ou parcial ê¢â¬â e em qual runtime. Um parêÂ¡grafo em <code>handoffs/latest.md</code> muda o status do kit de "nêÂ£o rodado" pra "rodado em tal data, com tal saêÂ­da".</p>
             </div>
 
-            <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto mb-6"><code><span class="text-neutral-500"># handoffs/latest.md â€” o registro que fecha o mÃ³dulo</span>
-## SessÃ£o 2026-09-14 Â· polyskill
+            <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto mb-6"><code><span class="text-neutral-500"># handoffs/latest.md ê¢â¬â o registro que fecha o mêÂ³dulo</span>
+## SessêÂ£o 2026-09-14 êÂ· polyskill
 
-- Rodado: `sync-skills.sh import session-handoff` â†’ `build` â†’ `install --both` â†’ `drift`.
-- Resultado: `[ok] session-handoff â†’ claude`, `[ok] session-handoff â†’ codex`, exit=0.
-- EvidÃªncia: saÃ­da colada abaixo; backups em `~/.claude/skills/.session-handoff.bak-*`.
-- Ainda nÃ£o rodado: skills de adaptador (dependem de `codex mcp add`, nenhum MCP no Codex).
-- PrÃ³xima aÃ§Ã£o: registrar o primeiro MCP no Codex e repetir o ciclo com uma skill de adaptador.</code></pre>
+- Rodado: `sync-skills.sh import session-handoff` ê¢â â `build` ê¢â â `install --both` ê¢â â `drift`.
+- Resultado: `[ok] session-handoff ê¢â â claude`, `[ok] session-handoff ê¢â â codex`, exit=0.
+- EvidêÂªncia: saêÂ­da colada abaixo; backups em `~/.claude/skills/.session-handoff.bak-*`.
+- Ainda nêÂ£o rodado: skills de adaptador (dependem de `codex mcp add`, nenhum MCP no Codex).
+- PrêÂ³xima aêÂ§êÂ£o: registrar o primeiro MCP no Codex e repetir o ciclo com uma skill de adaptador.</code></pre>
 
             <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Dica prÃ¡tica</h3>
-              <p class="text-sm text-neutral-300">"NÃ£o rodado" Ã© um estado legÃ­timo e merece ficar escrito. O que corrompe um projeto nÃ£o Ã© admitir que um passo ainda nÃ£o foi executado â€” Ã© o silÃªncio, que faz todo mundo assumir que foi. Se algo quebrar durante o ciclo, registre tambÃ©m em <code>FALHAS.md</code>: uma linha com data, o que quebrou, a menor correÃ§Ã£o possÃ­vel e se a causa era prompt ou infraestrutura.</p>
+              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Dica prêÂ¡tica</h3>
+              <p class="text-sm text-neutral-300">"NêÂ£o rodado" êÂ© um estado legêÂ­timo e merece ficar escrito. O que corrompe um projeto nêÂ£o êÂ© admitir que um passo ainda nêÂ£o foi executado ê¢â¬â êÂ© o silêÂªncio, que faz todo mundo assumir que foi. Se algo quebrar durante o ciclo, registre tambêÂ©m em <code>FALHAS.md</code>: uma linha com data, o que quebrou, a menor correêÂ§êÂ£o possêÂ­vel e se a causa era prompt ou infraestrutura.</p>
             </div>
 
             <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">Conceitos-chave</h3>
             <div class="grid sm:grid-cols-2 gap-3 mb-6">
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Skill de adaptador</span><p class="text-sm text-neutral-400 mt-1">Depende de ferramenta MCP no runtime de destino.</p></div>
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">codex mcp add</span><p class="text-sm text-neutral-400 mt-1">Registra o servidor antes de portar a skill.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Chave por referÃªncia</span><p class="text-sm text-neutral-400 mt-1">VariÃ¡vel de ambiente, nunca o valor no comando.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">NÃ£o rodado</span><p class="text-sm text-neutral-400 mt-1">Estado honesto; vira evidÃªncia quando vocÃª executa.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Chave por referêÂªncia</span><p class="text-sm text-neutral-400 mt-1">VariêÂ¡vel de ambiente, nunca o valor no comando.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">NêÂ£o rodado</span><p class="text-sm text-neutral-400 mt-1">Estado honesto; vira evidêÂªncia quando vocêÂª executa.</p></div>
             </div>
 
-            <div data-ARCKHÉ-check="modulo-2-4#q1" class="ARCKHÉ-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6">
-              <p class="font-medium mb-4">Auto-checagem (opcional): o <code>drift</code> respondeu <code>[DRIFT] minha-skill â†’ codex</code>. Qual Ã© a primeira aÃ§Ã£o correta?</p>
-              <div class="ARCKHÉ-check-options space-y-2">
-                <button type="button" data-ARCKHÉ-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Editar o arquivo em <code>dist/codex/</code> atÃ© ele ficar igual ao instalado.</button>
-                <button type="button" data-ARCKHÉ-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Ler o <code>diff</code>: se a ediÃ§Ã£o da cÃ³pia Ã© boa, levÃ¡-la para o <code>definition.md</code> e regenerar; se nÃ£o Ã©, reinstalar por cima (o backup guarda a versÃ£o anterior).</button>
-                <button type="button" data-ARCKHÉ-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Apagar a skill do Codex e parar de portÃ¡-la: DRIFT significa que ela Ã© incompatÃ­vel.</button>
+            <div data-ARCKHê-check="modulo-2-4#q1" class="ARCKHê-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6">
+              <p class="font-medium mb-4">Auto-checagem (opcional): o <code>drift</code> respondeu <code>[DRIFT] minha-skill ê¢â â codex</code>. Qual êÂ© a primeira aêÂ§êÂ£o correta?</p>
+              <div class="ARCKHê-check-options space-y-2">
+                <button type="button" data-ARCKHê-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Editar o arquivo em <code>dist/codex/</code> atêÂ© ele ficar igual ao instalado.</button>
+                <button type="button" data-ARCKHê-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Ler o <code>diff</code>: se a ediêÂ§êÂ£o da cêÂ³pia êÂ© boa, levêÂ¡-la para o <code>definition.md</code> e regenerar; se nêÂ£o êÂ©, reinstalar por cima (o backup guarda a versêÂ£o anterior).</button>
+                <button type="button" data-ARCKHê-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Apagar a skill do Codex e parar de portêÂ¡-la: DRIFT significa que ela êÂ© incompatêÂ­vel.</button>
               </div>
-              <div data-ARCKHÉ-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
+              <div data-ARCKHê-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
             </div>
 
             <div class="flex justify-start mt-6">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done">Lido ê¢Åâ</span>
               </button>
             </div>
           </section>
@@ -714,20 +714,20 @@ scripts/sync-skills.sh drift</code></pre>
           <!-- RESUMO -->
           <section class="mb-8">
             <div class="bg-gradient-to-br from-blue-900/40 via-dark-800 to-dark-800 rounded-xl border border-blue-500/30 p-8">
-              <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ðŸŽ¯</span> Resumo do mÃ³dulo</h2>
+              <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ê°Å¸Å½Â¯</span> Resumo do mêÂ³dulo</h2>
               <div class="space-y-4 mb-8">
-                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-neutral-100">CÃ³pia manual diverge</strong><span class="text-neutral-400"> â€” as trÃªs skills copiadas Ã  mÃ£o em <code>~/projetos/dsh-skills</code> mostram como duas pastas viram duas verdades.</span></div></div>
-                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-neutral-100">import â†’ build â†’ install</strong><span class="text-neutral-400"> â€” <code>SKILL.md</code> vira <code>definition.md</code> + <code>polyskill.yaml</code>; o build emite <code>dist/claude</code> e <code>dist/codex</code>; o install copia com backup ao lado e espelha em <code>~/.agents/skills</code>.</span></div></div>
-                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-neutral-100">drift</strong><span class="text-neutral-400"> â€” <code>[ok]</code>, <code>[DRIFT]</code> ou <code>[nÃ£o instalada]</code> por runtime, com cÃ³digo de saÃ­da 1 no DRIFT. Resolva sempre pela fonte.</span></div></div>
-                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Adaptador sÃ³ depois do MCP</strong><span class="text-neutral-400"> â€” <code>codex mcp add</code> primeiro; e em 2026-09-14 este passo ainda constava como "nÃ£o rodado" no kit. Rode e registre em <code>handoffs/latest.md</code>.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">CêÂ³pia manual diverge</strong><span class="text-neutral-400"> ê¢â¬â as trêÂªs skills copiadas êÂ  mêÂ£o em <code>~/projetos/dsh-skills</code> mostram como duas pastas viram duas verdades.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">import ê¢â â build ê¢â â install</strong><span class="text-neutral-400"> ê¢â¬â <code>SKILL.md</code> vira <code>definition.md</code> + <code>polyskill.yaml</code>; o build emite <code>dist/claude</code> e <code>dist/codex</code>; o install copia com backup ao lado e espelha em <code>~/.agents/skills</code>.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">drift</strong><span class="text-neutral-400"> ê¢â¬â <code>[ok]</code>, <code>[DRIFT]</code> ou <code>[nêÂ£o instalada]</code> por runtime, com cêÂ³digo de saêÂ­da 1 no DRIFT. Resolva sempre pela fonte.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Adaptador sêÂ³ depois do MCP</strong><span class="text-neutral-400"> ê¢â¬â <code>codex mcp add</code> primeiro; e em 2026-09-14 este passo ainda constava como "nêÂ£o rodado" no kit. Rode e registre em <code>handoffs/latest.md</code>.</span></div></div>
               </div>
               <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
-                <h3 class="font-semibold text-blue-400 mb-2">PrÃ³ximo mÃ³dulo:</h3>
-                <p class="text-neutral-300">2.5 â€” Readback: provar em sessÃ£o nova, cinco perguntas e dois runtimes</p>
+                <h3 class="font-semibold text-blue-400 mb-2">PrêÂ³ximo mêÂ³dulo:</h3>
+                <p class="text-neutral-300">2.5 ê¢â¬â Readback: provar em sessêÂ£o nova, cinco perguntas e dois runtimes</p>
               </div>
               <div class="flex flex-col sm:flex-row gap-4">
-                <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">â† Voltar para a Trilha</a>
-                <a href="modulo-2-5.html" class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors">PrÃ³ximo mÃ³dulo â†’</a>
+                <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">ê¢â Â Voltar para a Trilha</a>
+                <a href="modulo-2-5.html" class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors">PrêÂ³ximo mêÂ³dulo ê¢â â</a>
               </div>
             </div>
           </section>
@@ -739,8 +739,8 @@ scripts/sync-skills.sh drift</code></pre>
 
   <footer class="border-t border-dark-600 py-8 mt-8">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm space-y-2">
-      <p>ðŸ§  Claude â†’ Codex â€” Migre ou fique agnÃ³stico</p>
-      <p>MÃ³dulo 2.4 Â· Trilha 2 Â· <a href="https://ARCKHÉ AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a> Â· <a href="https://ARCKHÉ.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a> Â· 2026</p>
+      <p>ê°Å¸Â§Â  Claude ê¢â â Codex ê¢â¬â Migre ou fique agnêÂ³stico</p>
+      <p>MêÂ³dulo 2.4 êÂ· Trilha 2 êÂ· <a href="https://ARCKHê AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300">ARCKHê AI</a> êÂ· <a href="https://ARCKHê.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a> êÂ· 2026</p>
     </div>
   </footer>
 
@@ -757,7 +757,7 @@ scripts/sync-skills.sh drift</code></pre>
       const tt=document.getElementById('theme-toggle'), di=document.getElementById('theme-toggle-dark-icon'), li=document.getElementById('theme-toggle-light-icon'), html=document.documentElement;
       function sync(){ if(html.classList.contains('dark')){ li.classList.remove('hidden'); di.classList.add('hidden'); } else { di.classList.remove('hidden'); li.classList.add('hidden'); } }
       sync();
-      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.ARCKHÉ&&ARCKHÉ.setPref){ ARCKHÉ.setPref('theme', html.classList.contains('dark')?'ARCKHÉ-dark':'claro'); } sync(); });
+      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.ARCKHê&&ARCKHê.setPref){ ARCKHê.setPref('theme', html.classList.contains('dark')?'ARCKHê-dark':'claro'); } sync(); });
     })();
     function openModal(id){ const m=document.getElementById(id); if(m){ const f=m.querySelector('iframe'); if(f && !f.src && f.dataset.src){ f.src=f.dataset.src; } m.classList.remove('hidden'); document.body.style.overflow='hidden'; } }
     function closeModal(){ document.querySelectorAll('.modal').forEach(m=>m.classList.add('hidden')); document.body.style.overflow='auto'; }
@@ -765,15 +765,15 @@ scripts/sync-skills.sh drift</code></pre>
   </script>
   <script src="../../assets/learn.js"></script>
   <script>
-    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init({ autoResume: false }); }
+    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init({ autoResume: false }); }
     document.addEventListener('DOMContentLoaded', function(){
-      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
-        ARCKHÉ.registerCheck('modulo-2-4#q1', {
+      if (window.ARCKHê && ARCKHê.registerCheck) {
+        ARCKHê.registerCheck('modulo-2-4#q1', {
           answer: 1,
           explain: {
-            0: 'NÃ£o. Nada em dist/ deve ser editado Ã  mÃ£o: Ã© saÃ­da gerada, e o prÃ³ximo build apaga o que vocÃª escreveu lÃ¡.',
-            1: 'Isso. O diff Ã© a informaÃ§Ã£o; a correÃ§Ã£o sempre volta pro definition.md, e o backup .bak-<timestamp> cobre o caso de reinstalar por cima.',
-            2: 'NÃ£o. DRIFT sÃ³ diz que a cÃ³pia instalada difere da gerada â€” normalmente porque alguÃ©m editou a cÃ³pia. NÃ£o Ã© veredito de incompatibilidade.'
+            0: 'NêÂ£o. Nada em dist/ deve ser editado êÂ  mêÂ£o: êÂ© saêÂ­da gerada, e o prêÂ³ximo build apaga o que vocêÂª escreveu lêÂ¡.',
+            1: 'Isso. O diff êÂ© a informaêÂ§êÂ£o; a correêÂ§êÂ£o sempre volta pro definition.md, e o backup .bak-<timestamp> cobre o caso de reinstalar por cima.',
+            2: 'NêÂ£o. DRIFT sêÂ³ diz que a cêÂ³pia instalada difere da gerada ê¢â¬â normalmente porque alguêÂ©m editou a cêÂ³pia. NêÂ£o êÂ© veredito de incompatibilidade.'
           }
         });
       }

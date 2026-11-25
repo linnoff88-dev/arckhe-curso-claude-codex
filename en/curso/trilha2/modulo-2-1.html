@@ -3,31 +3,31 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="ARCKHÉ-course" content="claude-codex-en">
-  <title>Module 2.1 Â· Environment diagnosis | Claude â†’ Codex</title>
+  <meta name="ARCKHê-course" content="claude-codex-en">
+  <title>Module 2.1 êÂ· Environment diagnosis | Claude ê¢â â Codex</title>
 
   <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind. Default dark no erro. -->
   <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'blue' };
+      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'blue' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('ARCKHê.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHê-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var THEMES = { 'ARCKHê-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'blue');
       var s = html.style, scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale/100).toString());
+      s.setProperty('--ARCKHê-font-scale', (scale/100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -41,8 +41,8 @@
   })();
   </script>
 
-  <!-- MANIFESTO do curso (IDÃŠNTICO em TODA pÃ¡gina) -->
-  <script type="application/json" data-ARCKHÉ-manifest>
+  <!-- MANIFESTO do curso (IDêÅ NTICO em TODA pêÂ¡gina) -->
+  <script type="application/json" data-ARCKHê-manifest>
   {
     "course": "claude-codex-en",
     "tracks": [
@@ -56,7 +56,7 @@
       ]},
       { "n": "2", "title": "Hands-on", "modules": [
         { "id": "2-1", "title": "Environment diagnosis", "topics": 6, "href": "curso/trilha2/modulo-2-1.html" },
-        { "id": "2-2", "title": "CLAUDE.md â†’ AGENTS.md", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
+        { "id": "2-2", "title": "CLAUDE.md ê¢â â AGENTS.md", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
         { "id": "2-3", "title": "Installing the portable core", "topics": 6, "href": "curso/trilha2/modulo-2-3.html" },
         { "id": "2-4", "title": "Canonical skills with polyskill", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
         { "id": "2-5", "title": "Readback: proving it in a fresh session", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
@@ -98,7 +98,7 @@
     html:not(.dark) .text-neutral-500 { color: #9ca3af; }
     html:not(.dark) .border-dark-600 { border-color: #d1d5db; }
     html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
-    /* ===== Acentos das 3 trilhas (nav usa as 3 em toda pÃ¡gina) ===== */
+    /* ===== Acentos das 3 trilhas (nav usa as 3 em toda pêÂ¡gina) ===== */
     html:not(.dark) .text-emerald-400 { color: #059669; }
     html:not(.dark) .bg-emerald-500\/20 { background-color: rgba(5,150,105,0.12); }
     html:not(.dark) .bg-emerald-500\/10 { background-color: rgba(5,150,105,0.08); }
@@ -163,48 +163,48 @@
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex justify-between items-center h-14">
         <div class="flex items-center space-x-3">
-          <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300"><span class="text-2xl">ðŸ§ </span><span class="font-bold text-lg hidden sm:inline">Claude â†’ Codex</span></a>
+          <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300"><span class="text-2xl">ê°Å¸Â§Â </span><span class="font-bold text-lg hidden sm:inline">Claude ê¢â â Codex</span></a>
           <span class="text-neutral-600">|</span>
-          <a href="https://ARCKHÉ AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
+          <a href="https://ARCKHê AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHê AI</a>
           <span class="text-neutral-600">-</span>
-          <a href="https://ARCKHÉ.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a><span class="text-neutral-600">|</span><span class="inline-flex items-center gap-1.5" data-lang-switch><a href="../../../curso/trilha2/modulo-2-1.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="PortuguÃªs">PT</a><span class="text-neutral-600">/</span><a href="../../../en/curso/trilha2/modulo-2-1.html" class="text-yellow-400 text-xs font-semibold" title="English">EN</a><span class="text-neutral-600">/</span><a href="../../../es/curso/trilha2/modulo-2-1.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="EspaÃ±ol">ES</a></span>
+          <a href="https://ARCKHê.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a><span class="text-neutral-600">|</span><span class="inline-flex items-center gap-1.5" data-lang-switch><a href="../../../curso/trilha2/modulo-2-1.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="PortuguêÂªs">PT</a><span class="text-neutral-600">/</span><a href="../../../en/curso/trilha2/modulo-2-1.html" class="text-yellow-400 text-xs font-semibold" title="English">EN</a><span class="text-neutral-600">/</span><a href="../../../es/curso/trilha2/modulo-2-1.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="EspaêÂ±ol">ES</a></span>
         </div>
        <div class="flex items-center space-x-1 sm:space-x-2">
           <a href="../trilha1/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentals</span></a>
           <a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-blue-400 bg-blue-500/10"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Hands-on</span></a>
           <a href="../trilha3/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Projects</span></a>
-          <button type="button" data-ARCKHÉ-journey-open class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="My journey"><span aria-hidden="true">â—·</span><span class="hidden md:inline">Journey</span><span class="ARCKHÉ-journey-badge hidden" data-ARCKHÉ-journey-badge data-count="0"></span></button>
+          <button type="button" data-ARCKHê-journey-open class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="My journey"><span aria-hidden="true">ê¢âÂ·</span><span class="hidden md:inline">Journey</span><span class="ARCKHê-journey-badge hidden" data-ARCKHê-journey-badge data-count="0"></span></button>
           <div class="relative">
-            <button type="button" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Appearance"><span aria-hidden="true">â—‘</span><span class="hidden md:inline">Appearance</span></button>
-            <div data-ARCKHÉ-appearance class="ARCKHÉ-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left">
-              <div><p class="text-xs text-neutral-400 mb-1.5">Theme</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHÉ-set-theme="ARCKHÉ-dark" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Dark</button>
-                <button data-ARCKHÉ-set-theme="claro" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Light</button>
-                <button data-ARCKHÉ-set-theme="sepia" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sepia</button>
-                <button data-ARCKHÉ-set-theme="foco" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Focus</button>
-                <button data-ARCKHÉ-set-theme="contraste" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">High contrast</button>
+            <button type="button" data-ARCKHê-appearance-toggle="[data-ARCKHê-appearance]" aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Appearance"><span aria-hidden="true">ê¢ââ</span><span class="hidden md:inline">Appearance</span></button>
+            <div data-ARCKHê-appearance class="ARCKHê-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left">
+              <div><p class="text-xs text-neutral-400 mb-1.5">Theme</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHê-set-theme="ARCKHê-dark" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Dark</button>
+                <button data-ARCKHê-set-theme="claro" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Light</button>
+                <button data-ARCKHê-set-theme="sepia" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sepia</button>
+                <button data-ARCKHê-set-theme="foco" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Focus</button>
+                <button data-ARCKHê-set-theme="contraste" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">High contrast</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Font</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHÉ-set-font="inter" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Inter</button>
-                <button data-ARCKHÉ-set-font="system" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">System</button>
-                <button data-ARCKHÉ-set-font="leitura" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Reading</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Font</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHê-set-font="inter" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Inter</button>
+                <button data-ARCKHê-set-font="system" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">System</button>
+                <button data-ARCKHê-set-font="leitura" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Reading</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Size</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHÉ-set-fontscale="100" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A</button>
-                <button data-ARCKHÉ-set-fontscale="112" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A+</button>
-                <button data-ARCKHÉ-set-fontscale="125" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A++</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Size</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHê-set-fontscale="100" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A</button>
+                <button data-ARCKHê-set-fontscale="112" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A+</button>
+                <button data-ARCKHê-set-fontscale="125" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A++</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Line spacing</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHÉ-set-leading="1.45" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Compact</button>
-                <button data-ARCKHÉ-set-leading="1.7" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Comfortable</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Line spacing</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHê-set-leading="1.45" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Compact</button>
+                <button data-ARCKHê-set-leading="1.7" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Comfortable</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Accent</p><div class="ARCKHÉ-accent-grid flex flex-wrap gap-2">
-                <button data-ARCKHÉ-set-accent="emerald" class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" title="Emerald"></button>
-                <button data-ARCKHÉ-set-accent="blue" class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" title="Blue"></button>
-                <button data-ARCKHÉ-set-accent="purple" class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" title="Purple"></button>
-                <button data-ARCKHÉ-set-accent="amber" class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" title="Amber"></button>
-                <button data-ARCKHÉ-set-accent="teal" class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" title="Teal"></button>
-                <button data-ARCKHÉ-set-accent="rose" class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" title="Rose"></button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Accent</p><div class="ARCKHê-accent-grid flex flex-wrap gap-2">
+                <button data-ARCKHê-set-accent="emerald" class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" title="Emerald"></button>
+                <button data-ARCKHê-set-accent="blue" class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" title="Blue"></button>
+                <button data-ARCKHê-set-accent="purple" class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" title="Purple"></button>
+                <button data-ARCKHê-set-accent="amber" class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" title="Amber"></button>
+                <button data-ARCKHê-set-accent="teal" class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" title="Teal"></button>
+                <button data-ARCKHê-set-accent="rose" class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" title="Rose"></button>
               </div></div>
             </div>
           </div>
@@ -226,7 +226,7 @@
           <span class="text-blue-400">Module 2.1</span>
         </nav>
         <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MODULE 2.1</span>
-        <h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ©º Environment diagnosis</h1>
+        <h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸Â©Âº Environment diagnosis</h1>
         <p class="text-lg text-neutral-400 max-w-3xl">Before moving a single comma: know what exists. In this module you clone the kit, run <code class="text-blue-400">doctor.sh</code> to find out whether the machine is ready and <code class="text-blue-400">audit.sh</code> to inventory what Claude has and Codex doesn't. Everything is read-only, with the real output from this machine as the example.</p>
         <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-8 max-w-2xl">
           <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">6</div><div class="text-xs text-neutral-400">Topics</div></div>
@@ -241,35 +241,35 @@
       <div class="lg:flex lg:gap-10">
 
         <aside class="lg:w-56 lg:flex-shrink-0 mb-8 lg:mb-0">
-          <nav data-ARCKHÉ-toc aria-label="Page index" class="lg:sticky lg:top-20">
-            <p class="text-sm text-neutral-400 mb-2">Section <span class="ARCKHÉ-toc-pos" data-ARCKHÉ-section-counter>1</span> of 6</p>
+          <nav data-ARCKHê-toc aria-label="Page index" class="lg:sticky lg:top-20">
+            <p class="text-sm text-neutral-400 mb-2">Section <span class="ARCKHê-toc-pos" data-ARCKHê-section-counter>1</span> of 6</p>
             <ol class="space-y-1 text-sm">
-              <li><a href="#topico-1" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">1. Clone the kit</a></li>
-              <li><a href="#topico-2" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">2. doctor.sh</a></li>
-              <li><a href="#topico-3" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">3. audit.sh</a></li>
-              <li><a href="#topico-4" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">4. Reading the matrix</a></li>
-              <li><a href="#topico-5" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">5. Sandbox and AppArmor</a></li>
-              <li><a href="#topico-6" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">6. The report</a></li>
+              <li><a href="#topico-1" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">1. Clone the kit</a></li>
+              <li><a href="#topico-2" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">2. doctor.sh</a></li>
+              <li><a href="#topico-3" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">3. audit.sh</a></li>
+              <li><a href="#topico-4" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">4. Reading the matrix</a></li>
+              <li><a href="#topico-5" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">5. Sandbox and AppArmor</a></li>
+              <li><a href="#topico-6" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">6. The report</a></li>
             </ol>
-            <div class="mt-4" data-ARCKHÉ-meter="modulo:2-1" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Module 2.1 progress">
-              <div class="ARCKHÉ-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="ARCKHÉ-bar__fill h-full bg-blue-500" data-ARCKHÉ-meter-fill style="width:0%"></div></div>
-              <span class="text-xs text-neutral-500"><span data-ARCKHÉ-meter-frac>0 of 6</span> Â· <span data-ARCKHÉ-meter-pct>0%</span></span>
+            <div class="mt-4" data-ARCKHê-meter="modulo:2-1" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Module 2.1 progress">
+              <div class="ARCKHê-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="ARCKHê-bar__fill h-full bg-blue-500" data-ARCKHê-meter-fill style="width:0%"></div></div>
+              <span class="text-xs text-neutral-500"><span data-ARCKHê-meter-frac>0 of 6</span> êÂ· <span data-ARCKHê-meter-pct>0%</span></span>
             </div>
           </nav>
         </aside>
 
-        <div class="lg:flex-1 min-w-0 ARCKHÉ-prose">
+        <div class="lg:flex-1 min-w-0 ARCKHê-prose">
 
-          <!-- TÃ“PICO 1 -->
-          <section id="topico-1" data-ARCKHÉ-topic="modulo-2-1#topico-1" class="mb-16">
+          <!-- TêâPICO 1 -->
+          <section id="topico-1" data-ARCKHê-topic="modulo-2-1#topico-1" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">1</span>
-              <h2 class="text-2xl font-bold">ðŸ“¦ Clone the kit</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸âÂ¦ Clone the kit</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t1-p1">The <strong class="text-blue-400">agente-claude-codex</strong> kit is the "level 2, one command" the newsletter imagined: a repository with five bash scripts, the mega-prompts as copyable text and a portable core template. It installs nothing on the system, asks for no password and doesn't touch <code>~/.claude</code> or <code>~/.codex</code> unless you tell it to. The first step is just bringing the folder to your machine.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-1-t1-p1">The <strong class="text-blue-400">agente-claude-codex</strong> kit is the "level 2, one command" the newsletter imagined: a repository with five bash scripts, the mega-prompts as copyable text and a portable core template. It installs nothing on the system, asks for no password and doesn't touch <code>~/.claude</code> or <code>~/.codex</code> unless you tell it to. The first step is just bringing the folder to your machine.</p>
 
             <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ðŸŽ¯</span> Goal</h3>
+              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Å½Â¯</span> Goal</h3>
               <p class="text-neutral-300 text-sm mb-3">Have the kit in a local folder, with the scripts executable, ready to run the diagnosis.</p>
               <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto"><code>git clone https://github.com/linnoff88-dev/agente-claude-codex
 cd agente-claude-codex
@@ -297,20 +297,20 @@ ls scripts/
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read ê¢Åâ</span>
               </button>
             </div>
           </section>
 
-          <!-- TÃ“PICO 2 -->
-          <section id="topico-2" data-ARCKHÉ-topic="modulo-2-1#topico-2" class="mb-16">
+          <!-- TêâPICO 2 -->
+          <section id="topico-2" data-ARCKHê-topic="modulo-2-1#topico-2" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">2</span>
-              <h2 class="text-2xl font-bold">ðŸ©º doctor.sh: ok / warning / missing</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸Â©Âº doctor.sh: ok / warning / missing</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t2-p1">The <strong class="text-blue-400">doctor</strong> answers the question that comes before any other: <em>is my environment ready?</em> It checks git, python3, node, Claude Code (skills, CLAUDE.md, hooks), the Codex CLI (skills, config, sandbox, MCP), polyskill and the kit's own files. Each item lands in one of three categories, and the script exits with code 1 if something essential is missing, which is useful for automation.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-1-t2-p1">The <strong class="text-blue-400">doctor</strong> answers the question that comes before any other: <em>is my environment ready?</em> It checks git, python3, node, Claude Code (skills, CLAUDE.md, hooks), the Codex CLI (skills, config, sandbox, MCP), polyskill and the kit's own files. Each item lands in one of three categories, and the script exits with code 1 if something essential is missing, which is useful for automation.</p>
 
             <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
               <svg viewBox="0 0 1000 250" class="w-full h-auto" role="img" aria-label="Three doctor columns: ok in blue (move on), warning in cyan (works with limitations) and missing in red (essential, fix it first)">
@@ -333,9 +333,9 @@ ls scripts/
                   <g class="wf-a"><rect x="370" y="30" width="150" height="40" rx="10" fill="#0e1622" stroke="#60a5fa" stroke-width="2"/><text x="445" y="55" text-anchor="middle" fill="#bfdbfe" font-size="14" font-weight="600">[ok]</text></g>
                   <g class="wf-a"><rect x="370" y="105" width="150" height="40" rx="10" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="445" y="130" text-anchor="middle" fill="#bfe6ff" font-size="14" font-weight="600">[warning]</text></g>
                   <g class="wf-a"><rect x="370" y="180" width="150" height="40" rx="10" fill="#2a0f16" stroke="#f87171" stroke-width="2"/><text x="445" y="205" text-anchor="middle" fill="#fecaca" font-size="14" font-weight="600">[MISSING]</text></g>
-                  <text x="560" y="55" fill="#bfdbfe" font-size="13">move on Â· git, python3, claude, codex</text>
-                  <text x="560" y="130" fill="#bfe6ff" font-size="13">works with limitations Â· no MCP, no import</text>
-                  <text x="560" y="205" fill="#fecaca" font-size="13">essential Â· comes with the command to fix it</text>
+                  <text x="560" y="55" fill="#bfdbfe" font-size="13">move on êÂ· git, python3, claude, codex</text>
+                  <text x="560" y="130" fill="#bfe6ff" font-size="13">works with limitations êÂ· no MCP, no import</text>
+                  <text x="560" y="205" fill="#fecaca" font-size="13">essential êÂ· comes with the command to fix it</text>
                   <rect x="800" y="95" width="160" height="60" rx="12" fill="#26201a" stroke="#9ca3af" stroke-width="2"/>
                   <text x="880" y="120" text-anchor="middle" fill="#e5e7eb" font-size="13" font-weight="600">exit 0 or 1</text>
                   <text x="880" y="140" text-anchor="middle" fill="#d1d5db" font-size="11">automatable</text>
@@ -346,14 +346,14 @@ ls scripts/
             </div>
 
             <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ðŸ’»</span> Run the diagnostic</h3>
+              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸âÂ»</span> Run the diagnostic</h3>
               <p class="text-neutral-300 text-sm mb-3"><strong>Goal:</strong> know, in 2 seconds, whether something is missing before auditing.</p>
               <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto"><code>scripts/doctor.sh
 echo "exit=$?"</code></pre>
-              <p class="text-neutral-400 text-xs mt-3"><strong class="text-neutral-300">How to verify:</strong> the last line says <code>Pronto. PrÃ³ximo passo: scripts/audit.sh</code> and <code>exit=0</code>. If it says <code>Faltam itens essenciais</code>, fix what is under <code>[FALTA]</code> and run it again.</p>
+              <p class="text-neutral-400 text-xs mt-3"><strong class="text-neutral-300">How to verify:</strong> the last line says <code>Pronto. PrêÂ³ximo passo: scripts/audit.sh</code> and <code>exit=0</code>. If it says <code>Faltam itens essenciais</code>, fix what is under <code>[FALTA]</code> and run it again.</p>
             </div>
 
-            <p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m2-1-t2-p2">This is the real output on the machine where the kit was built, on 2026-09-14. Notice that the two warnings block nothing: they only say that MCP-dependent skills will not work in Codex until you register the server, and that the Codex CLI has no import command (the "one click" exists only in the desktop app).</p>
+            <p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m2-1-t2-p2">This is the real output on the machine where the kit was built, on 2026-09-14. Notice that the two warnings block nothing: they only say that MCP-dependent skills will not work in Codex until you register the server, and that the Codex CLI has no import command (the "one click" exists only in the desktop app).</p>
 
             <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto mb-6"><code>== Sistema ==
   [ok]     Linux aarch64, shell bash 5.2.21(1)-release
@@ -370,8 +370,8 @@ echo "exit=$?"</code></pre>
   [ok]     /home/&lt;usuario&gt;/.codex/skills: 27 skills
   [ok]     /home/&lt;usuario&gt;/.agents/skills: 29 skills
   [ok]     config.toml: sandbox_mode=danger-full-access
-  [aviso]  nenhum MCP no Codex: skills marcadas 'adaptador' sÃ³ funcionam apÃ³s 'codex mcp add'
-  [aviso]  Codex CLI sem comando import (o import 'um clique' Ã© sÃ³ no app desktop); use os scripts deste kit
+  [aviso]  nenhum MCP no Codex: skills marcadas 'adaptador' sêÂ³ funcionam apêÂ³s 'codex mcp add'
+  [aviso]  Codex CLI sem comando import (o import 'um clique' êÂ© sêÂ³ no app desktop); use os scripts deste kit
 == polyskill (passo 4) ==
   [ok]     polyskill 0.1.0
 == Este kit ==
@@ -382,28 +382,28 @@ echo "exit=$?"</code></pre>
   [ok]     scripts/readback-test.sh
   [ok]     template/AGENTS.md
   [ok]     prompts/01-migrate-claude.md
-  [ok]     pasta gravÃ¡vel (relatorios/ serÃ¡ criada aqui)
+  [ok]     pasta gravêÂ¡vel (relatorios/ serêÂ¡ criada aqui)
 
-Pronto. PrÃ³ximo passo: scripts/audit.sh
+Pronto. PrêÂ³ximo passo: scripts/audit.sh
 exit=0</code></pre>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
               <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-                <h4 class="font-bold text-emerald-400 mb-4">âœ“ What the doctor does</h4>
+                <h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ What the doctor does</h4>
                <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Reads versions and folders; never writes.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Tells you the command to fix each missing item.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Warns you if AppArmor is going to break the Codex sandbox.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Flags a missing runtime as a warning, not as an error.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Reads versions and folders; never writes.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Tells you the command to fix each missing item.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Warns you if AppArmor is going to break the Codex sandbox.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Flags a missing runtime as a warning, not as an error.</span></li>
                 </ul>
               </div>
               <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-                <h4 class="font-bold text-red-400 mb-4">âœ— What it does NOT do</h4>
+                <h4 class="font-bold text-red-400 mb-4">ê¢Åâ What it does NOT do</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Install Claude, Codex or polyskill for you.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Edit <code>config.toml</code> or <code>settings.json</code>.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Inventory skill by skill (that's the audit's job).</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Guarantee that a session will read your files (that's the readback's job).</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Install Claude, Codex or polyskill for you.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Edit <code>config.toml</code> or <code>settings.json</code>.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Inventory skill by skill (that's the audit's job).</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Guarantee that a session will read your files (that's the readback's job).</span></li>
                 </ul>
               </div>
             </div>
@@ -417,20 +417,20 @@ exit=0</code></pre>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read ê¢Åâ</span>
               </button>
             </div>
           </section>
 
-          <!-- TÃ“PICO 3 -->
-          <section id="topico-3" data-ARCKHÉ-topic="modulo-2-1#topico-3" class="mb-16">
+          <!-- TêâPICO 3 -->
+          <section id="topico-3" data-ARCKHê-topic="modulo-2-1#topico-3" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">3</span>
-              <h2 class="text-2xl font-bold">ðŸ” audit.sh: read-only inventory</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸âÂ audit.sh: read-only inventory</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t3-p1">If the doctor asks "is it ready?", the <strong class="text-blue-400">audit</strong> asks "what exists?". It reads both homes, <code>~/.claude</code> and <code>~/.codex</code>, counts skills, commands, subagents, hooks, plugins and MCP, and produces a Markdown report with the <strong>source â†’ destination matrix</strong>: every skill that exists only in Claude gets a classification. It is exactly step 2 of Prompt A ("Inventory the working system"), automated.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-1-t3-p1">If the doctor asks "is it ready?", the <strong class="text-blue-400">audit</strong> asks "what exists?". It reads both homes, <code>~/.claude</code> and <code>~/.codex</code>, counts skills, commands, subagents, hooks, plugins and MCP, and produces a Markdown report with the <strong>source ê¢â â destination matrix</strong>: every skill that exists only in Claude gets a classification. It is exactly step 2 of Prompt A ("Inventory the working system"), automated.</p>
 
             <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
               <svg viewBox="0 0 1000 260" class="w-full h-auto" role="img" aria-label="Audit flow: reads the Claude folder and the Codex folder, compares the two lists and generates a report with the classification matrix">
@@ -444,10 +444,10 @@ exit=0</code></pre>
                 <g font-family="Inter,sans-serif">
                   <rect x="40" y="40" width="180" height="60" rx="12" fill="#26201a" stroke="#9ca3af" stroke-width="2"/>
                   <text x="130" y="65" text-anchor="middle" fill="#e5e7eb" font-size="14" font-weight="600">~/.claude</text>
-                  <text x="130" y="85" text-anchor="middle" fill="#d1d5db" font-size="11">117 skills Â· CLAUDE.md Â· hooks</text>
+                  <text x="130" y="85" text-anchor="middle" fill="#d1d5db" font-size="11">117 skills êÂ· CLAUDE.md êÂ· hooks</text>
                   <rect x="40" y="160" width="180" height="60" rx="12" fill="#26201a" stroke="#9ca3af" stroke-width="2"/>
                   <text x="130" y="185" text-anchor="middle" fill="#e5e7eb" font-size="14" font-weight="600">~/.codex</text>
-                  <text x="130" y="205" text-anchor="middle" fill="#d1d5db" font-size="11">27 skills Â· config.toml</text>
+                  <text x="130" y="205" text-anchor="middle" fill="#d1d5db" font-size="11">27 skills êÂ· config.toml</text>
                   <g fill="none" stroke="#60a5fa" stroke-width="1.8" opacity="0.55">
                     <path d="M220,70 C300,70 320,130 390,130" marker-end="url(#m21b-ah)"/>
                     <path d="M220,190 C300,190 320,130 390,130" marker-end="url(#m21b-ah)"/>
@@ -462,10 +462,10 @@ exit=0</code></pre>
                     <path d="M570,130 C640,130 650,210 700,210" marker-end="url(#m21b-ahc)"/>
                   </g>
                   <g font-size="12" font-weight="600">
-                    <g class="wf-a"><rect x="700" y="30" width="180" height="30" rx="8" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="790" y="50" text-anchor="middle" fill="#bfe6ff">reusable Â· 72</text></g>
-                    <g class="wf-a"><rect x="700" y="85" width="180" height="30" rx="8" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="790" y="105" text-anchor="middle" fill="#bfe6ff">adapter Â· 15</text></g>
-                    <g class="wf-a"><rect x="700" y="140" width="180" height="30" rx="8" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="790" y="160" text-anchor="middle" fill="#bfe6ff">native Â· 2</text></g>
-                    <g class="wf-a"><rect x="700" y="195" width="180" height="30" rx="8" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="790" y="215" text-anchor="middle" fill="#bfe6ff">unresolved Â· 1</text></g>
+                    <g class="wf-a"><rect x="700" y="30" width="180" height="30" rx="8" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="790" y="50" text-anchor="middle" fill="#bfe6ff">reusable êÂ· 72</text></g>
+                    <g class="wf-a"><rect x="700" y="85" width="180" height="30" rx="8" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="790" y="105" text-anchor="middle" fill="#bfe6ff">adapter êÂ· 15</text></g>
+                    <g class="wf-a"><rect x="700" y="140" width="180" height="30" rx="8" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="790" y="160" text-anchor="middle" fill="#bfe6ff">native êÂ· 2</text></g>
+                    <g class="wf-a"><rect x="700" y="195" width="180" height="30" rx="8" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="790" y="215" text-anchor="middle" fill="#bfe6ff">unresolved êÂ· 1</text></g>
                   </g>
                   <text x="940" y="132" text-anchor="middle" fill="#9ca3af" font-size="11">relatorios/</text>
                   <text x="940" y="148" text-anchor="middle" fill="#9ca3af" font-size="11">auditoria-*.md</text>
@@ -475,7 +475,7 @@ exit=0</code></pre>
             </div>
 
             <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ðŸ’»</span> Run the audit</h3>
+              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸âÂ»</span> Run the audit</h3>
               <p class="text-neutral-300 text-sm mb-3"><strong>Goal:</strong> generate the report in <code>relatorios/auditoria-&lt;date&gt;.md</code> with the skills matrix.</p>
               <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto"><code>scripts/audit.sh
 <span class="text-neutral-500"># Report: relatorios/auditoria-2026-09-14.md
@@ -487,7 +487,7 @@ exit=0</code></pre>
             </div>
 
             <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Practical tip</h3>
+              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Practical tip</h3>
               <p class="text-sm text-neutral-300">Run the audit before AND after every migration round and compare the two reports with <code>diff</code>. It's the cheapest way to see what really changed, without relying on anyone's memory.</p>
             </div>
 
@@ -495,30 +495,30 @@ exit=0</code></pre>
             <div class="grid sm:grid-cols-2 gap-3 mb-6">
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Inventory</span><p class="text-sm text-neutral-400 mt-1">List of what exists, with origin and quantity.</p></div>
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Gap</span><p class="text-sm text-neutral-400 mt-1">What is in one runtime and not in the other.</p></div>
-              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Source â†’ destination matrix</span><p class="text-sm text-neutral-400 mt-1">Every asset with its classification and what to do.</p></div>
+              <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Source ê¢â â destination matrix</span><p class="text-sm text-neutral-400 mt-1">Every asset with its classification and what to do.</p></div>
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Dated report</span><p class="text-sm text-neutral-400 mt-1">Evidence you can compare against tomorrow.</p></div>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read ê¢Åâ</span>
               </button>
             </div>
          </section>
 
-          <!-- TÃ“PICO 4 -->
-          <section id="topico-4" data-ARCKHÉ-topic="modulo-2-1#topico-4" class="mb-16">
+          <!-- TêâPICO 4 -->
+          <section id="topico-4" data-ARCKHê-topic="modulo-2-1#topico-4" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">4</span>
-              <h2 class="text-2xl font-bold">ðŸ“Š Reading the skills matrix</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸âÅ  Reading the skills matrix</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t4-p1">The matrix is a grep-based heuristic, not a verdict. The audit opens the <code>SKILL.md</code> of every Claude-only skill and looks for clues: a mention of an MCP tool (<code>mcp__</code>, magnific, heygen) becomes <strong>adapter</strong>; a mention of <code>AskUserQuestion</code>, subagents or Claude plugins also becomes adapter; a mention of a hook (<code>SessionStart</code>, <code>PreToolUse</code>) becomes <strong>native</strong>; everything else is <strong class="text-blue-400">reusable</strong>, that is, plain Markdown and scripts that Codex reads just the same.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-1-t4-p1">The matrix is a grep-based heuristic, not a verdict. The audit opens the <code>SKILL.md</code> of every Claude-only skill and looks for clues: a mention of an MCP tool (<code>mcp__</code>, magnific, heygen) becomes <strong>adapter</strong>; a mention of <code>AskUserQuestion</code>, subagents or Claude plugins also becomes adapter; a mention of a hook (<code>SessionStart</code>, <code>PreToolUse</code>) becomes <strong>native</strong>; everything else is <strong class="text-blue-400">reusable</strong>, that is, plain Markdown and scripts that Codex reads just the same.</p>
 
             <div class="space-y-4 mb-6">
               <div class="flex items-start space-x-4">
                 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">72</span></div>
-                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Reusable</h4><p class="text-sm text-neutral-400">Ports via polyskill with no changes. E.g.: formato-curso-v5, roteirista-ARCKHÉ, video-explicativo, pixflow-motion, ARCKHÉref-serie.</p></div>
+                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Reusable</h4><p class="text-sm text-neutral-400">Ports via polyskill with no changes. E.g.: formato-curso-v5, roteirista-ARCKHê, video-explicativo, pixflow-motion, ARCKHêref-serie.</p></div>
               </div>
               <div class="flex items-start space-x-4">
                 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">15</span></div>
@@ -530,25 +530,25 @@ exit=0</code></pre>
               </div>
               <div class="flex items-start space-x-4">
                 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">1</span></div>
-                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Unresolved</h4><p class="text-sm text-neutral-400">ARCKHÉref-referencias: folder without a SKILL.md. Decide by hand: archive it or complete it.</p></div>
+                <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Unresolved</h4><p class="text-sm text-neutral-400">ARCKHêref-referencias: folder without a SKILL.md. Decide by hand: archive it or complete it.</p></div>
               </div>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
               <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-                <h4 class="font-bold text-emerald-400 mb-4">âœ“ How to use the matrix</h4>
+                <h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ How to use the matrix</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Start with the most-used reusable ones; quick win.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Group the adapter ones by the MCP they require.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Open 3 or 4 SKILL.md files as a sample to check the heuristic.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Start with the most-used reusable ones; quick win.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Group the adapter ones by the MCP they require.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-400">ê¢Åâ</span><span>Open 3 or 4 SKILL.md files as a sample to check the heuristic.</span></li>
                 </ul>
               </div>
               <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-                <h4 class="font-bold text-red-400 mb-4">âœ— Common mistakes</h4>
+                <h4 class="font-bold text-red-400 mb-4">ê¢Åâ Common mistakes</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Treating "reusable" as "tested": it's only about format.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Porting all 72 at once; do batches of 10.</span></li>
-                  <li class="flex items-start gap-2"><span class="text-red-400">âœ—</span><span>Forgetting that subagents and plugins don't even enter the matrix: they don't migrate.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Treating "reusable" as "tested": it's only about format.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Porting all 72 at once; do batches of 10.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢Åâ</span><span>Forgetting that subagents and plugins don't even enter the matrix: they don't migrate.</span></li>
                 </ul>
               </div>
             </div>
@@ -562,23 +562,23 @@ exit=0</code></pre>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read ê¢Åâ</span>
               </button>
             </div>
           </section>
 
-          <!-- TÃ“PICO 5 -->
-          <section id="topico-5" data-ARCKHÉ-topic="modulo-2-1#topico-5" class="mb-16">
+          <!-- TêâPICO 5 -->
+          <section id="topico-5" data-ARCKHê-topic="modulo-2-1#topico-5" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">5</span>
-              <h2 class="text-2xl font-bold">ðŸ›¡ï¸ Codex sandbox and AppArmor: the real failure</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸âºÂ¡ê¯Â¸Â Codex sandbox and AppArmor: the real failure</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t5-p1">The Codex CLI runs commands inside a <strong>sandbox</strong> built with <code>bwrap</code> (bubblewrap), which isolates the process using Linux <em>user namespaces</em>. On recent Ubuntu, AppArmor restricts those namespaces for unprivileged processes, and bwrap dies immediately with <code>loopback: Failed RTM_NEWADDR: Operation not permitted</code>. Nothing runs, not even an <code>ls</code>. It was the kit's first real failure, and the fix was a single line.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-1-t5-p1">The Codex CLI runs commands inside a <strong>sandbox</strong> built with <code>bwrap</code> (bubblewrap), which isolates the process using Linux <em>user namespaces</em>. On recent Ubuntu, AppArmor restricts those namespaces for unprivileged processes, and bwrap dies immediately with <code>loopback: Failed RTM_NEWADDR: Operation not permitted</code>. Nothing runs, not even an <code>ls</code>. It was the kit's first real failure, and the fix was a single line.</p>
 
             <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">âš ï¸</span> What happened</h3>
+              <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> What happened</h3>
               <p class="text-neutral-300 text-sm mb-3">The first readback in Codex (module 2.5) forced <code>-s read-only</code> on the call. The sandbox tried to start, AppArmor blocked it, and Codex replied "I couldn't read any file". The whole session was lost.</p>
               <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto"><code>bwrap: loopback: Failed RTM_NEWADDR: Operation not permitted</code></pre>
             </div>
@@ -599,7 +599,7 @@ exit=0</code></pre>
             </div>
 
             <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ðŸ’»</span> Check and adjust the sandbox</h3>
+              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸âÂ»</span> Check and adjust the sandbox</h3>
               <p class="text-neutral-300 text-sm mb-3"><strong>Goal:</strong> make sure Codex can run commands on this machine.</p>
               <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto"><code><span class="text-neutral-500"># 1. does AppArmor restrict user namespaces?</span>
 sysctl -n kernel.apparmor_restrict_unprivileged_userns
@@ -624,23 +624,23 @@ codex exec --skip-git-repo-check "run 'echo sandbox-ok' and reply with only the 
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read ê¢Åâ</span>
               </button>
             </div>
           </section>
 
-          <!-- TÃ“PICO 6 -->
-          <section id="topico-6" data-ARCKHÉ-topic="modulo-2-1#topico-6" class="mb-16">
+          <!-- TêâPICO 6 -->
+          <section id="topico-6" data-ARCKHê-topic="modulo-2-1#topico-6" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">6</span>
-              <h2 class="text-2xl font-bold">ðŸ“„ The report and what to do with it</h2>
+              <h2 class="text-2xl font-bold">ê°Å¸ââ The report and what to do with it</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t6-p1">The audit leaves a file at <code>relatorios/auditoria-&lt;data&gt;.md</code> with six sections: versions and roots, the skills gap with the matrix, commands and subagents and hooks and plugins, Codex hooks, MCP (names only, never key values) and a "not run" section reminding you that no behavior was tested. That file is the <strong class="text-blue-400">evidence</strong> for Prompt A: you deliver the matrix, not a promise.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-1-t6-p1">The audit leaves a file at <code>relatorios/auditoria-&lt;data&gt;.md</code> with six sections: versions and roots, the skills gap with the matrix, commands and subagents and hooks and plugins, Codex hooks, MCP (names only, never key values) and a "not run" section reminding you that no behavior was tested. That file is the <strong class="text-blue-400">evidence</strong> for Prompt A: you deliver the matrix, not a promise.</p>
 
             <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ðŸ“Š</span> The six sections of the report</h3>
+              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸âÅ </span> The six sections of the report</h3>
               <ul class="space-y-2 text-neutral-300 text-sm">
                 <li class="flex items-start gap-2"><span class="text-blue-400">1.</span><span><strong>Versions and roots:</strong> claude, codex, polyskill, counts per folder, whether a native import exists.</span></li>
                 <li class="flex items-start gap-2"><span class="text-blue-400">2.</span><span><strong>Skills:</strong> how many on both sides, how many only in Claude, and the matrix line by line.</span></li>
@@ -652,7 +652,7 @@ codex exec --skip-git-repo-check "run 'echo sandbox-ok' and reply with only the 
             </div>
 
             <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
-              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ðŸ’»</span> Extract only what you need</h3>
+              <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸âÂ»</span> Extract only what you need</h3>
               <p class="text-neutral-300 text-sm mb-3"><strong>Goal:</strong> pull the list of adapter skills out of the report to plan the MCPs.</p>
               <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto"><code>grep '| adaptador |' relatorios/auditoria-<span class="text-primary">&lt;data&gt;</span>.md | cut -d'|' -f2
 <span class="text-neutral-500"># avatar-heygen-nei, heygen-cli, heygen-mcp, espiona-ads, ...</span></code></pre>
@@ -660,7 +660,7 @@ codex exec --skip-git-repo-check "run 'echo sandbox-ok' and reply with only the 
             </div>
 
             <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Practical tip</h3>
+              <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Practical tip</h3>
               <p class="text-sm text-neutral-300">Once I had the audit summary adding up to 94 when the gap was 89. The grep was counting lines from section 3 (subagents, hooks) together with section 2. Smallest fix: restrict the grep to section 2.1. It is in <code>FALHAS.md</code> as "prompt". If your numbers do not add up, suspect the counter before you suspect the data.</p>
             </div>
 
@@ -672,20 +672,20 @@ codex exec --skip-git-repo-check "run 'echo sandbox-ok' and reply with only the 
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Diff between runs</span><p class="text-sm text-neutral-400 mt-1">Compare reports to measure real progress.</p></div>
             </div>
 
-            <div data-ARCKHÉ-check="modulo-2-1#q1" class="ARCKHÉ-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6">
+            <div data-ARCKHê-check="modulo-2-1#q1" class="ARCKHê-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6">
               <p class="font-medium mb-4">Self-check (optional): the audit classified a skill as "reusable". What does that guarantee?</p>
-              <div class="ARCKHÉ-check-options space-y-2">
-                <button type="button" data-ARCKHÉ-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">That it already works in Codex without any testing.</button>
-                <button type="button" data-ARCKHÉ-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">That the SKILL.md does not cite any Claude MCP, plugin or hook; the format ports, but the behavior still needs to be proven.</button>
-                <button type="button" data-ARCKHÉ-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">That it was automatically copied to ~/.codex/skills.</button>
+              <div class="ARCKHê-check-options space-y-2">
+                <button type="button" data-ARCKHê-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">That it already works in Codex without any testing.</button>
+                <button type="button" data-ARCKHê-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">That the SKILL.md does not cite any Claude MCP, plugin or hook; the format ports, but the behavior still needs to be proven.</button>
+                <button type="button" data-ARCKHê-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">That it was automatically copied to ~/.codex/skills.</button>
               </div>
-              <div data-ARCKHÉ-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
+              <div data-ARCKHê-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
             </div>
 
             <div class="flex justify-start mt-6">
-              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="ARCKHÉ-ico-todo" aria-hidden="true">â—‹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">â—</span>
-                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read âœ“</span>
+              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read ê¢Åâ</span>
               </button>
             </div>
           </section>
@@ -693,20 +693,20 @@ codex exec --skip-git-repo-check "run 'echo sandbox-ok' and reply with only the 
           <!-- RESUMO -->
           <section class="mb-8">
             <div class="bg-gradient-to-br from-blue-900/40 via-dark-800 to-dark-800 rounded-xl border border-blue-500/30 p-8">
-              <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ðŸŽ¯</span> Module summary</h2>
+              <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ê°Å¸Å½Â¯</span> Module summary</h2>
               <div class="space-y-4 mb-8">
-                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Clone the kit</strong><span class="text-neutral-400"> â€” six scripts, prompts and template, no global install.</span></div></div>
-                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-neutral-100">doctor.sh</strong><span class="text-neutral-400"> â€” ok, warning or missing; exit code for automation.</span></div></div>
-                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-neutral-100">audit.sh and the matrix</strong><span class="text-neutral-400"> â€” 89 only in Claude: 72 reusable, 15 adapter, 2 native, 1 unresolved.</span></div></div>
-                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Sandbox and report</strong><span class="text-neutral-400"> â€” the bwrap failure and its one-line fix; the report is evidence, not proof.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Clone the kit</strong><span class="text-neutral-400"> ê¢â¬â six scripts, prompts and template, no global install.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">doctor.sh</strong><span class="text-neutral-400"> ê¢â¬â ok, warning or missing; exit code for automation.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">audit.sh and the matrix</strong><span class="text-neutral-400"> ê¢â¬â 89 only in Claude: 72 reusable, 15 adapter, 2 native, 1 unresolved.</span></div></div>
+                <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Sandbox and report</strong><span class="text-neutral-400"> ê¢â¬â the bwrap failure and its one-line fix; the report is evidence, not proof.</span></div></div>
               </div>
               <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
                 <h3 class="font-semibold text-blue-400 mb-2">Next module:</h3>
-                <p class="text-neutral-300">2.2 â€” CLAUDE.md â†’ AGENTS.md: portable on one side, residue on the other</p>
+                <p class="text-neutral-300">2.2 ê¢â¬â CLAUDE.md ê¢â â AGENTS.md: portable on one side, residue on the other</p>
               </div>
               <div class="flex flex-col sm:flex-row gap-4">
-                <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">â† Back to the Track</a>
-                <a href="modulo-2-2.html" class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors">Next module â†’</a>
+                <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">ê¢â Â Back to the Track</a>
+                <a href="modulo-2-2.html" class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors">Next module ê¢â â</a>
               </div>
             </div>
           </section>
@@ -718,8 +718,8 @@ codex exec --skip-git-repo-check "run 'echo sandbox-ok' and reply with only the 
 
   <footer class="border-t border-dark-600 py-8 mt-8">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm space-y-2">
-      <p>ðŸ§  Claude â†’ Codex â€” Migrate or stay agnostic</p>
-      <p>Module 2.1 Â· Track 2 Â· <a href="https://ARCKHÉ AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a> Â· <a href="https://ARCKHÉ.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a> Â· 2026</p>
+      <p>ê°Å¸Â§Â  Claude ê¢â â Codex ê¢â¬â Migrate or stay agnostic</p>
+      <p>Module 2.1 êÂ· Track 2 êÂ· <a href="https://ARCKHê AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300">ARCKHê AI</a> êÂ· <a href="https://ARCKHê.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a> êÂ· 2026</p>
     </div>
   </footer>
 
@@ -736,7 +736,7 @@ codex exec --skip-git-repo-check "run 'echo sandbox-ok' and reply with only the 
       const tt=document.getElementById('theme-toggle'), di=document.getElementById('theme-toggle-dark-icon'), li=document.getElementById('theme-toggle-light-icon'), html=document.documentElement;
       function sync(){ if(html.classList.contains('dark')){ li.classList.remove('hidden'); di.classList.add('hidden'); } else { di.classList.remove('hidden'); li.classList.add('hidden'); } }
       sync();
-      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.ARCKHÉ&&ARCKHÉ.setPref){ ARCKHÉ.setPref('theme', html.classList.contains('dark')?'ARCKHÉ-dark':'claro'); } sync(); });
+      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.ARCKHê&&ARCKHê.setPref){ ARCKHê.setPref('theme', html.classList.contains('dark')?'ARCKHê-dark':'claro'); } sync(); });
     })();
     function openModal(id){ const m=document.getElementById(id); if(m){ const f=m.querySelector('iframe'); if(f && !f.src && f.dataset.src){ f.src=f.dataset.src; } m.classList.remove('hidden'); document.body.style.overflow='hidden'; } }
     function closeModal(){ document.querySelectorAll('.modal').forEach(m=>m.classList.add('hidden')); document.body.style.overflow='auto'; }
@@ -744,10 +744,10 @@ codex exec --skip-git-repo-check "run 'echo sandbox-ok' and reply with only the 
   </script>
   <script src="../../assets/learn.js"></script>
   <script>
-    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init({ autoResume: false }); }
+    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init({ autoResume: false }); }
     document.addEventListener('DOMContentLoaded', function(){
-      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
-        ARCKHÉ.registerCheck('modulo-2-1#q1', {
+      if (window.ARCKHê && ARCKHê.registerCheck) {
+        ARCKHê.registerCheck('modulo-2-1#q1', {
           answer: 1,
           explain: {
             0: 'No. Reusable is a format classification done by grep. The behavior is only proven in the readback (module 2.5).',
