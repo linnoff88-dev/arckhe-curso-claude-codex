@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR" class="dark">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="ARCKHê-course" content="claude-codex">
@@ -76,7 +77,7 @@
 
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
-    tailwind.config = { darkMode:'class', theme:{ extend:{ colors:{ primary:'#FACC15', dark:{900:'#111827',800:'#1f2937',700:'#374151',600:'#4b5563'} } } } }
+    tailwind.config = { darkMode:'class', theme:{ extend:{ colors:{ primary:'#6C67BD', dark:{900:'#111827',800:'#1f2937',700:'#374151',600:'#4b5563'} } } } }
   </script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../assets/learn.css">
@@ -134,13 +135,13 @@
     html:not(.dark) .border-red-500\/30 { border-color: rgba(185,28,28,0.25); }
     /* ===== Remove gradientes + cores especiais ===== */
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #a16207; }
+    html:not(.dark) .text-primary { color: #6C67BD; }
     html:not(.dark) .bg-primary\/10 { background-color: rgba(161,98,7,0.08); }
     html:not(.dark) .border-primary\/30 { border-color: rgba(161,98,7,0.25); }
-    html:not(.dark) .text-sky-400 { color: #0369a1; }
-    html:not(.dark) .text-yellow-400 { color: #a16207; }
-    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
-    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
+    html:not(.dark) .text-sky-400 { color: #697B93; }
+    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #6C67BD; }
     html:not(.dark) .text-red-400 { color: #b91c1c; }
     /* ===== Nav ===== */
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255,255,255,0.95); }
@@ -235,7 +236,7 @@
               <filter id="t3h-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
               <pattern id="t3h-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#a855f7" opacity="0.12"/></pattern>
               <marker id="t3h-ah" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#c084fc"/></marker>
-              <marker id="t3h-ahc" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#38bdf8"/></marker>
+              <marker id="t3h-ahc" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#697B93"/></marker>
             </defs>
             <rect x="0" y="0" width="1000" height="300" fill="url(#t3h-grid)"/>
             <g font-family="Inter,sans-serif">
@@ -251,10 +252,10 @@
               <text x="500" y="204" text-anchor="middle" fill="#d8b4fe" font-size="11">Markdown comum êÂ· nêÂ£o depende de nenhum modelo</text>
               <!-- executores (ciano) -->
               <g font-size="13" font-weight="600">
-                <g class="wf-a"><rect x="60" y="40" width="170" height="44" rx="11" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="145" y="60" text-anchor="middle" fill="#bfe6ff">Claude Code</text><text x="145" y="76" text-anchor="middle" fill="#9ad6ff" font-size="10.5" font-weight="400">lêÂª @AGENTS.md</text></g>
-                <g class="wf-a"><rect x="770" y="40" width="170" height="44" rx="11" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="855" y="60" text-anchor="middle" fill="#bfe6ff">Codex CLI</text><text x="855" y="76" text-anchor="middle" fill="#9ad6ff" font-size="10.5" font-weight="400">lêÂª AGENTS.md</text></g>
-                <g class="wf-a"><rect x="60" y="216" width="170" height="44" rx="11" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="145" y="236" text-anchor="middle" fill="#bfe6ff">dsh local</text><text x="145" y="252" text-anchor="middle" fill="#9ad6ff" font-size="10.5" font-weight="400">container êÂ· modo local</text></g>
-                <g class="wf-a"><rect x="770" y="216" width="170" height="44" rx="11" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="855" y="236" text-anchor="middle" fill="#bfe6ff">openpcbotv3</text><text x="855" y="252" text-anchor="middle" fill="#9ad6ff" font-size="10.5" font-weight="400">vault curado êÂ· tiers</text></g>
+                <g class="wf-a"><rect x="60" y="40" width="170" height="44" rx="11" fill="#0e1b26" stroke="#697B93" stroke-width="2"/><text x="145" y="60" text-anchor="middle" fill="#bfe6ff">Claude Code</text><text x="145" y="76" text-anchor="middle" fill="#9ad6ff" font-size="10.5" font-weight="400">lêÂª @AGENTS.md</text></g>
+                <g class="wf-a"><rect x="770" y="40" width="170" height="44" rx="11" fill="#0e1b26" stroke="#697B93" stroke-width="2"/><text x="855" y="60" text-anchor="middle" fill="#bfe6ff">Codex CLI</text><text x="855" y="76" text-anchor="middle" fill="#9ad6ff" font-size="10.5" font-weight="400">lêÂª AGENTS.md</text></g>
+                <g class="wf-a"><rect x="60" y="216" width="170" height="44" rx="11" fill="#0e1b26" stroke="#697B93" stroke-width="2"/><text x="145" y="236" text-anchor="middle" fill="#bfe6ff">dsh local</text><text x="145" y="252" text-anchor="middle" fill="#9ad6ff" font-size="10.5" font-weight="400">container êÂ· modo local</text></g>
+                <g class="wf-a"><rect x="770" y="216" width="170" height="44" rx="11" fill="#0e1b26" stroke="#697B93" stroke-width="2"/><text x="855" y="236" text-anchor="middle" fill="#bfe6ff">openpcbotv3</text><text x="855" y="252" text-anchor="middle" fill="#9ad6ff" font-size="10.5" font-weight="400">vault curado êÂ· tiers</text></g>
               </g>
               <!-- executores ê¢â â nêÂºcleo (purple, leem) -->
               <g fill="none" stroke="#c084fc" stroke-width="1.8" opacity="0.5">
@@ -264,7 +265,7 @@
                 <path d="M770,238 C700,238 680,190 630,190" marker-end="url(#t3h-ah)"/>
               </g>
               <!-- nêÂºcleo ê¢â â executores (ciano, devolvem handoff) -->
-              <g fill="none" stroke="#38bdf8" stroke-width="1.8" opacity="0.5" stroke-dasharray="6 5">
+              <g fill="none" stroke="#697B93" stroke-width="1.8" opacity="0.5" stroke-dasharray="6 5">
                 <path d="M370,130 C320,130 300,84 230,84"/>
                 <path d="M630,130 C680,130 700,84 770,84"/>
                 <path d="M370,170 C320,170 300,216 230,216"/>
