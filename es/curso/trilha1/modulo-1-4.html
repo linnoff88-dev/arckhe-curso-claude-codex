@@ -4,7 +4,7 @@
 <link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="ARCKHê-course" content="claude-codex-es">
+  <meta name="ARCKHÉ-course" content="claude-codex-es">
   <title>MêÂ³dulo 1.4 êÂ· AnatomêÂ­a de un workspace portêÂ¡til | Claude ê¢â â Codex</title>
 
   <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind. Default dark no erro. -->
@@ -12,23 +12,23 @@
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHê.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHê-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'ARCKHê-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
+      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style, scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHê-font-scale', (scale/100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale/100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -43,7 +43,7 @@
   </script>
 
   <!-- MANIFESTO do curso (IDêÅ NTICO em TODA pêÂ¡gina) -->
-  <script type="application/json" data-ARCKHê-manifest>
+  <script type="application/json" data-ARCKHÉ-manifest>
   {
     "course": "claude-codex-es",
     "tracks": [
@@ -166,46 +166,46 @@
         <div class="flex items-center space-x-3">
           <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300"><span class="text-2xl">ê°Å¸Â§Â </span><span class="font-bold text-lg hidden sm:inline">Claude ê¢â â Codex</span></a>
           <span class="text-neutral-600">|</span>
-          <a href="https://ARCKHê AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHê AI</a>
+          <a href="https://ARCKHÉ AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
           <span class="text-neutral-600">-</span>
-          <a href="https://ARCKHê.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a><span class="text-neutral-600">|</span><span class="inline-flex items-center gap-1.5" data-lang-switch><a href="../../../curso/trilha1/modulo-1-4.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="PortuguêÂªs">PT</a><span class="text-neutral-600">/</span><a href="../../../en/curso/trilha1/modulo-1-4.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="English">EN</a><span class="text-neutral-600">/</span><a href="../../../es/curso/trilha1/modulo-1-4.html" class="text-yellow-400 text-xs font-semibold" title="EspaêÂ±ol">ES</a></span>
+          <a href="https://ARCKHÉ.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a><span class="text-neutral-600">|</span><span class="inline-flex items-center gap-1.5" data-lang-switch><a href="../../../curso/trilha1/modulo-1-4.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="PortuguêÂªs">PT</a><span class="text-neutral-600">/</span><a href="../../../en/curso/trilha1/modulo-1-4.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="English">EN</a><span class="text-neutral-600">/</span><a href="../../../es/curso/trilha1/modulo-1-4.html" class="text-yellow-400 text-xs font-semibold" title="EspaêÂ±ol">ES</a></span>
         </div>
        <div class="flex items-center space-x-1 sm:space-x-2">
           <a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a>
           <a href="../trilha2/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Manos a la obra</span></a>
           <a href="../trilha3/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Proyectos</span></a>
-          <button type="button" data-ARCKHê-journey-open class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Mi recorrido"><span aria-hidden="true">ê¢âÂ·</span><span class="hidden md:inline">Recorrido</span><span class="ARCKHê-journey-badge hidden" data-ARCKHê-journey-badge data-count="0"></span></button>
+          <button type="button" data-ARCKHÉ-journey-open class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Mi recorrido"><span aria-hidden="true">ê¢âÂ·</span><span class="hidden md:inline">Recorrido</span><span class="ARCKHÉ-journey-badge hidden" data-ARCKHÉ-journey-badge data-count="0"></span></button>
           <div class="relative">
-            <button type="button" data-ARCKHê-appearance-toggle="[data-ARCKHê-appearance]" aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Apariencia"><span aria-hidden="true">ê¢ââ</span><span class="hidden md:inline">Apariencia</span></button>
-            <div data-ARCKHê-appearance class="ARCKHê-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left">
-              <div><p class="text-xs text-neutral-400 mb-1.5">Tema</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHê-set-theme="ARCKHê-dark" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Oscuro</button>
-                <button data-ARCKHê-set-theme="claro" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Claro</button>
-                <button data-ARCKHê-set-theme="sepia" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sepia</button>
-                <button data-ARCKHê-set-theme="foco" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Enfoque</button>
-                <button data-ARCKHê-set-theme="contraste" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Alto contraste</button>
+            <button type="button" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Apariencia"><span aria-hidden="true">ê¢ââ</span><span class="hidden md:inline">Apariencia</span></button>
+            <div data-ARCKHÉ-appearance class="ARCKHÉ-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left">
+              <div><p class="text-xs text-neutral-400 mb-1.5">Tema</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHÉ-set-theme="ARCKHÉ-dark" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Oscuro</button>
+                <button data-ARCKHÉ-set-theme="claro" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Claro</button>
+                <button data-ARCKHÉ-set-theme="sepia" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sepia</button>
+                <button data-ARCKHÉ-set-theme="foco" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Enfoque</button>
+                <button data-ARCKHÉ-set-theme="contraste" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Alto contraste</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Fuente</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHê-set-font="inter" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Inter</button>
-                <button data-ARCKHê-set-font="system" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sistema</button>
-                <button data-ARCKHê-set-font="leitura" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Lectura</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Fuente</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHÉ-set-font="inter" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Inter</button>
+                <button data-ARCKHÉ-set-font="system" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sistema</button>
+                <button data-ARCKHÉ-set-font="leitura" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Lectura</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">TamaêÂ±o</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHê-set-fontscale="100" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A</button>
-                <button data-ARCKHê-set-fontscale="112" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A+</button>
-                <button data-ARCKHê-set-fontscale="125" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A++</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">TamaêÂ±o</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHÉ-set-fontscale="100" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A</button>
+                <button data-ARCKHÉ-set-fontscale="112" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A+</button>
+                <button data-ARCKHÉ-set-fontscale="125" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A++</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Interlineado</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHê-set-leading="1.45" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Compacto</button>
-                <button data-ARCKHê-set-leading="1.7" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">CêÂ³modo</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Interlineado</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHÉ-set-leading="1.45" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Compacto</button>
+                <button data-ARCKHÉ-set-leading="1.7" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">CêÂ³modo</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Acento</p><div class="ARCKHê-accent-grid flex flex-wrap gap-2">
-                <button data-ARCKHê-set-accent="emerald" class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" title="Esmeralda"></button>
-                <button data-ARCKHê-set-accent="blue" class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" title="Azul"></button>
-                <button data-ARCKHê-set-accent="purple" class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" title="PêÂºrpura"></button>
-                <button data-ARCKHê-set-accent="amber" class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" title="êÂmbar"></button>
-                <button data-ARCKHê-set-accent="teal" class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" title="Verde azulado"></button>
-                <button data-ARCKHê-set-accent="rose" class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" title="Rosa"></button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Acento</p><div class="ARCKHÉ-accent-grid flex flex-wrap gap-2">
+                <button data-ARCKHÉ-set-accent="emerald" class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" title="Esmeralda"></button>
+                <button data-ARCKHÉ-set-accent="blue" class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" title="Azul"></button>
+                <button data-ARCKHÉ-set-accent="purple" class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" title="PêÂºrpura"></button>
+                <button data-ARCKHÉ-set-accent="amber" class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" title="êÂmbar"></button>
+                <button data-ARCKHÉ-set-accent="teal" class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" title="Verde azulado"></button>
+                <button data-ARCKHÉ-set-accent="rose" class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" title="Rosa"></button>
               </div></div>
             </div>
           </div>
@@ -242,33 +242,33 @@
       <div class="lg:flex lg:gap-10">
 
         <aside class="lg:w-56 lg:flex-shrink-0 mb-8 lg:mb-0">
-          <nav data-ARCKHê-toc aria-label="êÂndice de la pêÂ¡gina" class="lg:sticky lg:top-20">
-            <p class="text-sm text-neutral-400 mb-2">SecciêÂ³n <span class="ARCKHê-toc-pos" data-ARCKHê-section-counter>1</span> de 6</p>
+          <nav data-ARCKHÉ-toc aria-label="êÂndice de la pêÂ¡gina" class="lg:sticky lg:top-20">
+            <p class="text-sm text-neutral-400 mb-2">SecciêÂ³n <span class="ARCKHÉ-toc-pos" data-ARCKHÉ-section-counter>1</span> de 6</p>
             <ol class="space-y-1 text-sm">
-              <li><a href="#topico-1" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">1. README vs AGENTS.md</a></li>
-              <li><a href="#topico-2" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">2. overview y current-state</a></li>
-              <li><a href="#topico-3" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">3. sources y decisions</a></li>
-              <li><a href="#topico-4" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">4. tasks/current.md</a></li>
-              <li><a href="#topico-5" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">5. handoffs/latest.md</a></li>
-              <li><a href="#topico-6" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">6. skills, scripts y convenciêÂ³n</a></li>
+              <li><a href="#topico-1" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">1. README vs AGENTS.md</a></li>
+              <li><a href="#topico-2" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">2. overview y current-state</a></li>
+              <li><a href="#topico-3" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">3. sources y decisions</a></li>
+              <li><a href="#topico-4" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">4. tasks/current.md</a></li>
+              <li><a href="#topico-5" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">5. handoffs/latest.md</a></li>
+              <li><a href="#topico-6" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400">6. skills, scripts y convenciêÂ³n</a></li>
             </ol>
-            <div class="mt-4" data-ARCKHê-meter="modulo:1-4" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progreso del mêÂ³dulo 1.4">
-              <div class="ARCKHê-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="ARCKHê-bar__fill h-full bg-emerald-500" data-ARCKHê-meter-fill style="width:0%"></div></div>
-              <span class="text-xs text-neutral-500"><span data-ARCKHê-meter-frac>0 de 6</span> êÂ· <span data-ARCKHê-meter-pct>0%</span></span>
+            <div class="mt-4" data-ARCKHÉ-meter="modulo:1-4" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progreso del mêÂ³dulo 1.4">
+              <div class="ARCKHÉ-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="ARCKHÉ-bar__fill h-full bg-emerald-500" data-ARCKHÉ-meter-fill style="width:0%"></div></div>
+              <span class="text-xs text-neutral-500"><span data-ARCKHÉ-meter-frac>0 de 6</span> êÂ· <span data-ARCKHÉ-meter-pct>0%</span></span>
             </div>
           </nav>
         </aside>
 
-        <div class="lg:flex-1 min-w-0 ARCKHê-prose">
+        <div class="lg:flex-1 min-w-0 ARCKHÉ-prose">
 
           <!-- TOPICO 1 -->
-          <section id="topico-1" data-ARCKHê-topic="modulo-1-4#topico-1" class="mb-16">
+          <section id="topico-1" data-ARCKHÉ-topic="modulo-1-4#topico-1" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">1</span>
               <h2 class="text-2xl font-bold">ê°Å¸ââ README.md vs AGENTS.md: humano vs agente</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-4-t1-p1">Un workspace portêÂ¡til empieza con dos archivos en la raêÂ­z, y es fêÂ¡cil confundirlos. El <strong>README.md</strong> es para <strong class="text-emerald-400">personas</strong>: onboarding humano, cêÂ³mo ejecutar, cêÂ³mo probar, quêÂ© hay en cada carpeta. El <strong>AGENTS.md</strong> es para <strong class="text-emerald-400">agentes</strong>: instrucciones concisas, reglas estables y, en la parte superior, un <strong>orden de lectura explêÂ­cito</strong> que le dice al agente quêÂ© archivos abrir antes de actuar.</p>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-4-t1-p2">Este es el êÂ¡rbol completo que propone el kit. Vas a reconocer cada carpeta a lo largo de este mêÂ³dulo:</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t1-p1">Un workspace portêÂ¡til empieza con dos archivos en la raêÂ­z, y es fêÂ¡cil confundirlos. El <strong>README.md</strong> es para <strong class="text-emerald-400">personas</strong>: onboarding humano, cêÂ³mo ejecutar, cêÂ³mo probar, quêÂ© hay en cada carpeta. El <strong>AGENTS.md</strong> es para <strong class="text-emerald-400">agentes</strong>: instrucciones concisas, reglas estables y, en la parte superior, un <strong>orden de lectura explêÂ­cito</strong> que le dice al agente quêÂ© archivos abrir antes de actuar.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t1-p2">Este es el êÂ¡rbol completo que propone el kit. Vas a reconocer cada carpeta a lo largo de este mêÂ³dulo:</p>
 
             <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto mb-6"><code>meu-projeto/
 ê¢âÅê¢ââ¬ê¢ââ¬ README.md              # onboarding humano
@@ -353,20 +353,20 @@
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
-                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
-                <span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do ê¢Åâ</span>
+              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
+                <span class="ARCKHÉ-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do ê¢Åâ</span>
               </button>
             </div>
           </section>
 
           <!-- TOPICO 2 -->
-          <section id="topico-2" data-ARCKHê-topic="modulo-1-4#topico-2" class="mb-16">
+          <section id="topico-2" data-ARCKHÉ-topic="modulo-1-4#topico-2" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">2</span>
               <h2 class="text-2xl font-bold">ê°Å¸Â§Â­ context/overview.md y current-state.md</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-4-t2-p1">La carpeta <code>context/</code> es el conocimiento duradero del proyecto. Los dos primeros archivos responden a preguntas diferentes. El <strong>overview.md</strong> responde <strong class="text-emerald-400">"êÂ¿quêÂ© es esto?"</strong>: quêÂ© hace el proyecto, para quiêÂ©n, los hechos verificados (cada uno con fuente y fecha), las preferencias del dueêÂ±o y las hipêÂ³tesis aêÂºn no confirmadas. Cambia despacio. El <strong>current-state.md</strong> responde <strong class="text-emerald-400">"êÂ¿cêÂ³mo estêÂ¡ ahora?"</strong>: quêÂ© funciona, quêÂ© estêÂ¡ roto o pendiente, quêÂ© cambiêÂ³ desde el overview. Cambia en cada sesiêÂ³n.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t2-p1">La carpeta <code>context/</code> es el conocimiento duradero del proyecto. Los dos primeros archivos responden a preguntas diferentes. El <strong>overview.md</strong> responde <strong class="text-emerald-400">"êÂ¿quêÂ© es esto?"</strong>: quêÂ© hace el proyecto, para quiêÂ©n, los hechos verificados (cada uno con fuente y fecha), las preferencias del dueêÂ±o y las hipêÂ³tesis aêÂºn no confirmadas. Cambia despacio. El <strong>current-state.md</strong> responde <strong class="text-emerald-400">"êÂ¿cêÂ³mo estêÂ¡ ahora?"</strong>: quêÂ© funciona, quêÂ© estêÂ¡ roto o pendiente, quêÂ© cambiêÂ³ desde el overview. Cambia en cada sesiêÂ³n.</p>
 
             <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
               <p class="text-sm text-neutral-300"><strong class="text-primary">êÂ¿Nuevo aquêÂ­?</strong> "Overview" es la visiêÂ³n general estable. "Current state" (estado actual) es la fotografêÂ­a del momento. Separarlos evita el error clêÂ¡sico de un solo archivo que mezcla "el proyecto es X" con "hoy el build estêÂ¡ roto": el agente no sabe quêÂ© sigue siendo vêÂ¡lido. Un hecho verificado es el que tiene fuente y fecha al lado; sin eso, es hipêÂ³tesis.</p>
@@ -417,20 +417,20 @@
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
-                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
-                <span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do ê¢Åâ</span>
+              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
+                <span class="ARCKHÉ-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do ê¢Åâ</span>
               </button>
             </div>
           </section>
 
           <!-- TOPICO 3 -->
-          <section id="topico-3" data-ARCKHê-topic="modulo-1-4#topico-3" class="mb-16">
+          <section id="topico-3" data-ARCKHÉ-topic="modulo-1-4#topico-3" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">3</span>
               <h2 class="text-2xl font-bold">ê°Å¸ââ context/sources.md y context/decisions/</h2>
            </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-4-t3-p1">Dos archivos que casi nadie crea y que resuelven el problema mêÂ¡s comêÂºn de contexto: <em>"êÂ¿cuêÂ¡l de las varias versiones de esta informaciêÂ³n es la correcta?"</em> El <strong>sources.md</strong> es una tabla de <strong class="text-emerald-400">de dêÂ³nde vino cada cosa</strong>: ruta o URL, tipo (archivo local, export fechado o conexiêÂ³n viva), fecha, alcance y la regla de refresh. La carpeta <strong>decisions/</strong> guarda <strong class="text-emerald-400">una decisiêÂ³n aceptada por archivo</strong>, con contexto, la decisiêÂ³n en sêÂ­ y las consecuencias.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t3-p1">Dos archivos que casi nadie crea y que resuelven el problema mêÂ¡s comêÂºn de contexto: <em>"êÂ¿cuêÂ¡l de las varias versiones de esta informaciêÂ³n es la correcta?"</em> El <strong>sources.md</strong> es una tabla de <strong class="text-emerald-400">de dêÂ³nde vino cada cosa</strong>: ruta o URL, tipo (archivo local, export fechado o conexiêÂ³n viva), fecha, alcance y la regla de refresh. La carpeta <strong>decisions/</strong> guarda <strong class="text-emerald-400">una decisiêÂ³n aceptada por archivo</strong>, con contexto, la decisiêÂ³n en sêÂ­ y las consecuencias.</p>
 
             <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
               <h4 class="font-bold text-emerald-400 mb-3">sources.md del kit, tal como estêÂ¡ hoy</h4>
@@ -482,21 +482,21 @@
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
-                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
-                <span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do ê¢Åâ</span>
+              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
+                <span class="ARCKHÉ-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do ê¢Åâ</span>
               </button>
             </div>
           </section>
 
           <!-- TOPICO 4 -->
-          <section id="topico-4" data-ARCKHê-topic="modulo-1-4#topico-4" class="mb-16">
+          <section id="topico-4" data-ARCKHÉ-topic="modulo-1-4#topico-4" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">4</span>
               <h2 class="text-2xl font-bold">ê°Å¸Å½Â¯ tasks/current.md: dueêÂ±o y criterio de terminado</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-4-t4-p1">El texto original observa que mucha gente habla de memoria y de handoff, pero se olvida del <strong>trabajo actual</strong>. El <code>tasks/current.md</code> es eso: <strong class="text-emerald-400">quêÂ© estamos haciendo ahora, quiêÂ©n es responsable y cuêÂ¡l es el criterio de terminado</strong>. Hace que el agente entienda no solo el historial, sino lo que tiene que pasar en esta sesiêÂ³n. Y es el archivo que la pregunta 1 del readback ("êÂ¿cuêÂ¡l es el objetivo y el criterio de aceptaciêÂ³n?") va a buscar.</p>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-4-t4-p2">Este es el <code>tasks/current.md</code> real del kit, el dêÂ­a en que se escribiêÂ³ este curso. FêÂ­jate en que cada lêÂ­nea responde a una pregunta que un agente nuevo harêÂ­a:</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t4-p1">El texto original observa que mucha gente habla de memoria y de handoff, pero se olvida del <strong>trabajo actual</strong>. El <code>tasks/current.md</code> es eso: <strong class="text-emerald-400">quêÂ© estamos haciendo ahora, quiêÂ©n es responsable y cuêÂ¡l es el criterio de terminado</strong>. Hace que el agente entienda no solo el historial, sino lo que tiene que pasar en esta sesiêÂ³n. Y es el archivo que la pregunta 1 del readback ("êÂ¿cuêÂ¡l es el objetivo y el criterio de aceptaciêÂ³n?") va a buscar.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t4-p2">Este es el <code>tasks/current.md</code> real del kit, el dêÂ­a en que se escribiêÂ³ este curso. FêÂ­jate en que cada lêÂ­nea responde a una pregunta que un agente nuevo harêÂ­a:</p>
 
             <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto mb-6"><code># Tarea actual
 - Objetivo: validar el piloto ê¢â¬â skill `session-handoff` portada a Codex
@@ -539,20 +539,20 @@
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
-                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
-                <span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do ê¢Åâ</span>
+              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
+                <span class="ARCKHÉ-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do ê¢Åâ</span>
               </button>
             </div>
          </section>
 
           <!-- TOPICO 5 -->
-          <section id="topico-5" data-ARCKHê-topic="modulo-1-4#topico-5" class="mb-16">
+          <section id="topico-5" data-ARCKHÉ-topic="modulo-1-4#topico-5" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">5</span>
               <h2 class="text-2xl font-bold">ê°Å¸âÂ handoffs/latest.md: la continuaciêÂ³n</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-4-t5-p1">El handoff es el archivo que cierra una sesiêÂ³n y abre la siguiente. El texto original describe el flujo: <strong>sesiêÂ³n ê¢â â <code>/handoff</code> ê¢â â Markdown ê¢â â <code>/prime</code> ê¢â â nueva sesiêÂ³n</strong>. El comando de handoff analiza la sesiêÂ³n buscando decisiones tomadas, tareas inconclusas, prêÂ³ximos pasos y rutas de archivo, y guarda todo en Markdown. Un archivo llamado <code>latest.md</code> apunta siempre al mêÂ¡s reciente. El <code>/prime</code> lee ese contexto de vuelta. AsêÂ­ no tienes que buscar informaciêÂ³n en archivos JSONL, y el resumen viaja a cualquier proveedor.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t5-p1">El handoff es el archivo que cierra una sesiêÂ³n y abre la siguiente. El texto original describe el flujo: <strong>sesiêÂ³n ê¢â â <code>/handoff</code> ê¢â â Markdown ê¢â â <code>/prime</code> ê¢â â nueva sesiêÂ³n</strong>. El comando de handoff analiza la sesiêÂ³n buscando decisiones tomadas, tareas inconclusas, prêÂ³ximos pasos y rutas de archivo, y guarda todo en Markdown. Un archivo llamado <code>latest.md</code> apunta siempre al mêÂ¡s reciente. El <code>/prime</code> lee ese contexto de vuelta. AsêÂ­ no tienes que buscar informaciêÂ³n en archivos JSONL, y el resumen viaja a cualquier proveedor.</p>
 
             <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
               <svg viewBox="0 0 1000 200" class="w-full h-auto" role="img" aria-label="Orden de lectura de una sesiêÂ³n nueva: AGENTS.md, luego context/overview.md, current-state.md, tasks/current.md y por êÂºltimo handoffs/latest.md, desde donde la sesiêÂ³n continêÂºa">
@@ -618,20 +618,20 @@
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
-                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
-                <span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do ê¢Åâ</span>
+              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
+                <span class="ARCKHÉ-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do ê¢Åâ</span>
               </button>
             </div>
           </section>
 
           <!-- TOPICO 6 -->
-          <section id="topico-6" data-ARCKHê-topic="modulo-1-4#topico-6" class="mb-16">
+          <section id="topico-6" data-ARCKHÉ-topic="modulo-1-4#topico-6" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">6</span>
               <h2 class="text-2xl font-bold">ê°Å¸Â§Â© .agents/skills/, scripts/ y la regla de la convenciêÂ³n</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-4-t6-p1">Las dos êÂºltimas carpetas guardan capacidad, no conocimiento. <code>.agents/skills/</code> es donde viven las <strong>skills canêÂ³nicas</strong> del proyecto (Codex ya busca ahêÂ­; Claude recibe una copia generada). <code>scripts/</code> guarda comandos reproducibles, como el <code>check.sh</code> que verifica si los archivos obligatorios existen y no estêÂ¡n vacêÂ­os. Y aquêÂ­ viene el aviso mêÂ¡s importante del mêÂ³dulo, directo del Prompt B: <strong class="text-emerald-400">esos nombres son convenciones; dile explêÂ­citamente a cada agente quêÂ© leer. No des por hecho que los cargan solos.</strong></p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t6-p1">Las dos êÂºltimas carpetas guardan capacidad, no conocimiento. <code>.agents/skills/</code> es donde viven las <strong>skills canêÂ³nicas</strong> del proyecto (Codex ya busca ahêÂ­; Claude recibe una copia generada). <code>scripts/</code> guarda comandos reproducibles, como el <code>check.sh</code> que verifica si los archivos obligatorios existen y no estêÂ¡n vacêÂ­os. Y aquêÂ­ viene el aviso mêÂ¡s importante del mêÂ³dulo, directo del Prompt B: <strong class="text-emerald-400">esos nombres son convenciones; dile explêÂ­citamente a cada agente quêÂ© leer. No des por hecho que los cargan solos.</strong></p>
 
             <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
               <p class="text-sm text-neutral-300"><strong class="text-primary">êÂ¿Nuevo aquêÂ­?</strong> "Auto-load" (carga automêÂ¡tica) es cuando el runtime lee un archivo sin que nadie lo pida. Claude Code lo hace con <code>CLAUDE.md</code>; Codex, con <code>AGENTS.md</code>. Nada mêÂ¡s. Una carpeta llamada <code>context/</code> es bonita, pero ningêÂºn agente la abre por su cuenta. "ConvenciêÂ³n" es un nombre acordado entre humanos; se convierte en comportamiento solo cuando el AGENTS.md manda leerla.</p>
@@ -678,20 +678,20 @@
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">Auto-load</span><p class="text-sm text-neutral-400 mt-1">Solo CLAUDE.md y AGENTS.md. El resto, el AGENTS.md manda leerlo.</p></div>
             </div>
 
-            <div data-ARCKHê-check="modulo-1-4#q1" class="ARCKHê-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6">
+            <div data-ARCKHÉ-check="modulo-1-4#q1" class="ARCKHÉ-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6">
               <p class="font-medium mb-4">AutoevaluaciêÂ³n (opcional): creaste <code>context/overview.md</code> y <code>tasks/current.md</code> en un proyecto. êÂ¿Codex los va a leer al iniciar?</p>
-              <div class="ARCKHê-check-options space-y-2">
-                <button type="button" data-ARCKHê-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">SêÂ­, esos nombres son estêÂ¡ndar y todo runtime los carga.</button>
-                <button type="button" data-ARCKHê-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Solo si el AGENTS.md manda leerlos, en el orden correcto; y la prueba es el readback, no la existencia del archivo.</button>
-                <button type="button" data-ARCKHê-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">No, Codex solo lee README.md.</button>
+              <div class="ARCKHÉ-check-options space-y-2">
+                <button type="button" data-ARCKHÉ-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">SêÂ­, esos nombres son estêÂ¡ndar y todo runtime los carga.</button>
+                <button type="button" data-ARCKHÉ-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Solo si el AGENTS.md manda leerlos, en el orden correcto; y la prueba es el readback, no la existencia del archivo.</button>
+                <button type="button" data-ARCKHÉ-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">No, Codex solo lee README.md.</button>
               </div>
-              <div data-ARCKHê-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
+              <div data-ARCKHÉ-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
             </div>
 
             <div class="flex justify-start mt-6">
-              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
-                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
-                <span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do ê¢Åâ</span>
+              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors">
+                <span class="ARCKHÉ-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do ê¢Åâ</span>
               </button>
             </div>
           </section>
@@ -726,7 +726,7 @@
   <footer class="border-t border-dark-600 py-8 mt-8">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm space-y-2">
       <p>ê°Å¸Â§Â  Claude ê¢â â Codex ê¢â¬â Migra o quêÂ©date agnêÂ³stico</p>
-      <p>MêÂ³dulo 1.4 êÂ· Ruta 1 êÂ· <a href="https://ARCKHê AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300">ARCKHê AI</a> êÂ· <a href="https://ARCKHê.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a> êÂ· 2026</p>
+      <p>MêÂ³dulo 1.4 êÂ· Ruta 1 êÂ· <a href="https://ARCKHÉ AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a> êÂ· <a href="https://ARCKHÉ.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a> êÂ· 2026</p>
     </div>
   </footer>
 
@@ -743,7 +743,7 @@
       const tt=document.getElementById('theme-toggle'), di=document.getElementById('theme-toggle-dark-icon'), li=document.getElementById('theme-toggle-light-icon'), html=document.documentElement;
       function sync(){ if(html.classList.contains('dark')){ li.classList.remove('hidden'); di.classList.add('hidden'); } else { di.classList.remove('hidden'); li.classList.add('hidden'); } }
       sync();
-      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.ARCKHê&&ARCKHê.setPref){ ARCKHê.setPref('theme', html.classList.contains('dark')?'ARCKHê-dark':'claro'); } sync(); });
+      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.ARCKHÉ&&ARCKHÉ.setPref){ ARCKHÉ.setPref('theme', html.classList.contains('dark')?'ARCKHÉ-dark':'claro'); } sync(); });
     })();
     function openModal(id){ const m=document.getElementById(id); if(m){ const f=m.querySelector('iframe'); if(f && !f.src && f.dataset.src){ f.src=f.dataset.src; } m.classList.remove('hidden'); document.body.style.overflow='hidden'; } }
     function closeModal(){ document.querySelectorAll('.modal').forEach(m=>m.classList.add('hidden')); document.body.style.overflow='auto'; }
@@ -751,10 +751,10 @@
   </script>
   <script src="../../assets/learn.js"></script>
   <script>
-    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init({ autoResume: false }); }
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init({ autoResume: false }); }
     document.addEventListener('DOMContentLoaded', function(){
-      if (window.ARCKHê && ARCKHê.registerCheck) {
-        ARCKHê.registerCheck('modulo-1-4#q1', {
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+        ARCKHÉ.registerCheck('modulo-1-4#q1', {
           answer: 1,
           explain: {
             0: 'No. Solo CLAUDE.md y AGENTS.md se cargan solos. context/ y tasks/ son convenciêÂ³n de este repo.',

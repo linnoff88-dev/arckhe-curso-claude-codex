@@ -4,7 +4,7 @@
 <link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="ARCKHê-course" content="claude-codex-en">
+  <meta name="ARCKHÉ-course" content="claude-codex-en">
   <title>Module 2.3 êÂ· Install the portable core | Claude ê¢â â Codex</title>
 
   <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind. Default dark no erro. -->
@@ -12,23 +12,23 @@
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'blue' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'blue' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHê.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHê-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'ARCKHê-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
+      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'blue');
       var s = html.style, scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHê-font-scale', (scale/100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale/100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -43,7 +43,7 @@
   </script>
 
   <!-- MANIFESTO do curso (IDêÅ NTICO em TODA pêÂ¡gina) -->
-  <script type="application/json" data-ARCKHê-manifest>
+  <script type="application/json" data-ARCKHÉ-manifest>
   {
     "course": "claude-codex-en",
     "tracks": [
@@ -166,46 +166,46 @@
         <div class="flex items-center space-x-3">
           <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300"><span class="text-2xl">ê°Å¸Â§Â </span><span class="font-bold text-lg hidden sm:inline">Claude ê¢â â Codex</span></a>
           <span class="text-neutral-600">|</span>
-          <a href="https://ARCKHê AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHê AI</a>
+          <a href="https://ARCKHÉ AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
           <span class="text-neutral-600">-</span>
-          <a href="https://ARCKHê.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a><span class="text-neutral-600">|</span><span class="inline-flex items-center gap-1.5" data-lang-switch><a href="../../../curso/trilha2/modulo-2-3.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="PortuguêÂªs">PT</a><span class="text-neutral-600">/</span><a href="../../../en/curso/trilha2/modulo-2-3.html" class="text-yellow-400 text-xs font-semibold" title="English">EN</a><span class="text-neutral-600">/</span><a href="../../../es/curso/trilha2/modulo-2-3.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="EspaêÂ±ol">ES</a></span>
+          <a href="https://ARCKHÉ.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a><span class="text-neutral-600">|</span><span class="inline-flex items-center gap-1.5" data-lang-switch><a href="../../../curso/trilha2/modulo-2-3.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="PortuguêÂªs">PT</a><span class="text-neutral-600">/</span><a href="../../../en/curso/trilha2/modulo-2-3.html" class="text-yellow-400 text-xs font-semibold" title="English">EN</a><span class="text-neutral-600">/</span><a href="../../../es/curso/trilha2/modulo-2-3.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="EspaêÂ±ol">ES</a></span>
         </div>
        <div class="flex items-center space-x-1 sm:space-x-2">
           <a href="../trilha1/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentals</span></a>
           <a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-blue-400 bg-blue-500/10"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Hands-on</span></a>
           <a href="../trilha3/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Projects</span></a>
-          <button type="button" data-ARCKHê-journey-open class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="My journey"><span aria-hidden="true">ê¢âÂ·</span><span class="hidden md:inline">Journey</span><span class="ARCKHê-journey-badge hidden" data-ARCKHê-journey-badge data-count="0"></span></button>
+          <button type="button" data-ARCKHÉ-journey-open class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="My journey"><span aria-hidden="true">ê¢âÂ·</span><span class="hidden md:inline">Journey</span><span class="ARCKHÉ-journey-badge hidden" data-ARCKHÉ-journey-badge data-count="0"></span></button>
           <div class="relative">
-            <button type="button" data-ARCKHê-appearance-toggle="[data-ARCKHê-appearance]" aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Appearance"><span aria-hidden="true">ê¢ââ</span><span class="hidden md:inline">Appearance</span></button>
-            <div data-ARCKHê-appearance class="ARCKHê-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left">
-              <div><p class="text-xs text-neutral-400 mb-1.5">Theme</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHê-set-theme="ARCKHê-dark" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Dark</button>
-                <button data-ARCKHê-set-theme="claro" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Light</button>
-                <button data-ARCKHê-set-theme="sepia" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sepia</button>
-                <button data-ARCKHê-set-theme="foco" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Focus</button>
-                <button data-ARCKHê-set-theme="contraste" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">High contrast</button>
+            <button type="button" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Appearance"><span aria-hidden="true">ê¢ââ</span><span class="hidden md:inline">Appearance</span></button>
+            <div data-ARCKHÉ-appearance class="ARCKHÉ-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left">
+              <div><p class="text-xs text-neutral-400 mb-1.5">Theme</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHÉ-set-theme="ARCKHÉ-dark" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Dark</button>
+                <button data-ARCKHÉ-set-theme="claro" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Light</button>
+                <button data-ARCKHÉ-set-theme="sepia" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sepia</button>
+                <button data-ARCKHÉ-set-theme="foco" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Focus</button>
+                <button data-ARCKHÉ-set-theme="contraste" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">High contrast</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Font</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHê-set-font="inter" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Inter</button>
-                <button data-ARCKHê-set-font="system" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">System</button>
-                <button data-ARCKHê-set-font="leitura" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Reading</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Font</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHÉ-set-font="inter" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Inter</button>
+                <button data-ARCKHÉ-set-font="system" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">System</button>
+                <button data-ARCKHÉ-set-font="leitura" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Reading</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Size</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHê-set-fontscale="100" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A</button>
-                <button data-ARCKHê-set-fontscale="112" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A+</button>
-                <button data-ARCKHê-set-fontscale="125" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A++</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Size</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHÉ-set-fontscale="100" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A</button>
+                <button data-ARCKHÉ-set-fontscale="112" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A+</button>
+                <button data-ARCKHÉ-set-fontscale="125" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A++</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Line spacing</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHê-set-leading="1.45" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Compact</button>
-                <button data-ARCKHê-set-leading="1.7" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Comfortable</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Line spacing</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHÉ-set-leading="1.45" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Compact</button>
+                <button data-ARCKHÉ-set-leading="1.7" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Comfortable</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Accent</p><div class="ARCKHê-accent-grid flex flex-wrap gap-2">
-                <button data-ARCKHê-set-accent="emerald" class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" title="Emerald"></button>
-                <button data-ARCKHê-set-accent="blue" class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" title="Blue"></button>
-                <button data-ARCKHê-set-accent="purple" class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" title="Purple"></button>
-                <button data-ARCKHê-set-accent="amber" class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" title="Amber"></button>
-                <button data-ARCKHê-set-accent="teal" class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" title="Teal"></button>
-                <button data-ARCKHê-set-accent="rose" class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" title="Rose"></button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Accent</p><div class="ARCKHÉ-accent-grid flex flex-wrap gap-2">
+                <button data-ARCKHÉ-set-accent="emerald" class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" title="Emerald"></button>
+                <button data-ARCKHÉ-set-accent="blue" class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" title="Blue"></button>
+                <button data-ARCKHÉ-set-accent="purple" class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" title="Purple"></button>
+                <button data-ARCKHÉ-set-accent="amber" class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" title="Amber"></button>
+                <button data-ARCKHÉ-set-accent="teal" class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" title="Teal"></button>
+                <button data-ARCKHÉ-set-accent="rose" class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" title="Rose"></button>
               </div></div>
             </div>
           </div>
@@ -242,32 +242,32 @@
       <div class="lg:flex lg:gap-10">
 
         <aside class="lg:w-56 lg:flex-shrink-0 mb-8 lg:mb-0">
-          <nav data-ARCKHê-toc aria-label="Page index" class="lg:sticky lg:top-20">
-            <p class="text-sm text-neutral-400 mb-2">Section <span class="ARCKHê-toc-pos" data-ARCKHê-section-counter>1</span> of 6</p>
+          <nav data-ARCKHÉ-toc aria-label="Page index" class="lg:sticky lg:top-20">
+            <p class="text-sm text-neutral-400 mb-2">Section <span class="ARCKHÉ-toc-pos" data-ARCKHÉ-section-counter>1</span> of 6</p>
             <ol class="space-y-1 text-sm">
-              <li><a href="#topico-1" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">1. init-core.sh</a></li>
-              <li><a href="#topico-2" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">2. overview.md</a></li>
-              <li><a href="#topico-3" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">3. tasks/current.md</a></li>
-              <li><a href="#topico-4" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">4. First decision</a></li>
-              <li><a href="#topico-5" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">5. check.sh</a></li>
-              <li><a href="#topico-6" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">6. Isolated clone</a></li>
+              <li><a href="#topico-1" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">1. init-core.sh</a></li>
+              <li><a href="#topico-2" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">2. overview.md</a></li>
+              <li><a href="#topico-3" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">3. tasks/current.md</a></li>
+              <li><a href="#topico-4" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">4. First decision</a></li>
+              <li><a href="#topico-5" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">5. check.sh</a></li>
+              <li><a href="#topico-6" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400">6. Isolated clone</a></li>
             </ol>
-            <div class="mt-4" data-ARCKHê-meter="modulo:2-3" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Module 2.3 progress">
-              <div class="ARCKHê-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="ARCKHê-bar__fill h-full bg-blue-500" data-ARCKHê-meter-fill style="width:0%"></div></div>
-              <span class="text-xs text-neutral-500"><span data-ARCKHê-meter-frac>0 of 6</span> êÂ· <span data-ARCKHê-meter-pct>0%</span></span>
+            <div class="mt-4" data-ARCKHÉ-meter="modulo:2-3" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Module 2.3 progress">
+              <div class="ARCKHÉ-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="ARCKHÉ-bar__fill h-full bg-blue-500" data-ARCKHÉ-meter-fill style="width:0%"></div></div>
+              <span class="text-xs text-neutral-500"><span data-ARCKHÉ-meter-frac>0 of 6</span> êÂ· <span data-ARCKHÉ-meter-pct>0%</span></span>
             </div>
           </nav>
         </aside>
 
-        <div class="lg:flex-1 min-w-0 ARCKHê-prose">
+        <div class="lg:flex-1 min-w-0 ARCKHÉ-prose">
 
           <!-- TêâPICO 1 -->
-          <section id="topico-1" data-ARCKHê-topic="modulo-2-3#topico-1" class="mb-16">
+          <section id="topico-1" data-ARCKHÉ-topic="modulo-2-3#topico-1" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">1</span>
               <h2 class="text-2xl font-bold">ê°Å¸Â§Â± init-core.sh: created vs kept</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-3-t1-p1">The <strong class="text-blue-400">portable core</strong> is the skeleton folder the kit calls <code>template/</code>: AGENTS.md, CLAUDE.md, README.md, <code>context/</code>, <code>tasks/</code>, <code>handoffs/</code>, <code>.agents/skills/</code> and <code>scripts/check.sh</code>. The <code>init-core.sh</code> script copies that skeleton into your project with a single rule: <strong>it never overwrites what already exists</strong>. Every file comes out marked as <code>[criado]</code> (created) or <code>[mantido]</code> (kept).</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-3-t1-p1">The <strong class="text-blue-400">portable core</strong> is the skeleton folder the kit calls <code>template/</code>: AGENTS.md, CLAUDE.md, README.md, <code>context/</code>, <code>tasks/</code>, <code>handoffs/</code>, <code>.agents/skills/</code> and <code>scripts/check.sh</code>. The <code>init-core.sh</code> script copies that skeleton into your project with a single rule: <strong>it never overwrites what already exists</strong>. Every file comes out marked as <code>[criado]</code> (created) or <code>[mantido]</code> (kept).</p>
 
             <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
               <svg viewBox="0 0 1000 300" class="w-full h-auto" role="img" aria-label="Portable core tree: a project box contains AGENTS.md, CLAUDE.md, README.md and the folders context, tasks, handoffs, .agents/skills and scripts; inside context there are overview, current-state, sources and decisions">
@@ -342,20 +342,20 @@ Now fill in: ~/projetos/&lt;your-project&gt;/AGENTS.md, context/overview.md, tas
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
-                <span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read ê¢Åâ</span>
+              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHÉ-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read ê¢Åâ</span>
               </button>
             </div>
           </section>
 
           <!-- TêâPICO 2 -->
-          <section id="topico-2" data-ARCKHê-topic="modulo-2-3#topico-2" class="mb-16">
+          <section id="topico-2" data-ARCKHÉ-topic="modulo-2-3#topico-2" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">2</span>
               <h2 class="text-2xl font-bold">ê°Å¸ââ¦ Fill in overview.md with dated facts</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-3-t2-p1">The skeleton is there, but empty. The first file to fill in is <code>context/overview.md</code>: what the project is, who it is for, and the <strong class="text-blue-400">verified facts</strong>. Every fact carries a source and a date, because an agent that reads "the server runs on port 8000" needs to know whether that was true yesterday or a year ago. The template already ships the header with ID, scope, source, observation date, status and "review on".</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-3-t2-p1">The skeleton is there, but empty. The first file to fill in is <code>context/overview.md</code>: what the project is, who it is for, and the <strong class="text-blue-400">verified facts</strong>. Every fact carries a source and a date, because an agent that reads "the server runs on port 8000" needs to know whether that was true yesterday or a year ago. The template already ships the header with ID, scope, source, observation date, status and "review on".</p>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
               <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
@@ -407,20 +407,20 @@ Migration/agnosticism kit: audit and adaptation scripts + portable core template
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
-                <span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read ê¢Åâ</span>
+              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHÉ-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read ê¢Åâ</span>
               </button>
             </div>
           </section>
 
           <!-- TêâPICO 3 -->
-          <section id="topico-3" data-ARCKHê-topic="modulo-2-3#topico-3" class="mb-16">
+          <section id="topico-3" data-ARCKHÉ-topic="modulo-2-3#topico-3" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">3</span>
               <h2 class="text-2xl font-bold">ê°Å¸Å½Â¯ tasks/current.md: goal, owner, criterion, next action</h2>
            </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-3-t3-p1">The overview says what the project is. The <code>tasks/current.md</code> says <strong class="text-blue-400">what is being done right now</strong>. It is the file a new session reads to know where to pick up, and it is also what the readback test (module 2.5) will demand: "what is the goal and what is the next concrete action?". Five fields, always the same: goal, owner, verifiable done criterion, next action, blockers.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-3-t3-p1">The overview says what the project is. The <code>tasks/current.md</code> says <strong class="text-blue-400">what is being done right now</strong>. It is the file a new session reads to know where to pick up, and it is also what the readback test (module 2.5) will demand: "what is the goal and what is the next concrete action?". Five fields, always the same: goal, owner, verifiable done criterion, next action, blockers.</p>
 
             <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
               <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸ââ</span> Filled-in example: the kit's own tasks/current.md</h3>
@@ -468,20 +468,20 @@ Migration/agnosticism kit: audit and adaptation scripts + portable core template
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
-                <span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read ê¢Åâ</span>
+              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHÉ-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read ê¢Åâ</span>
               </button>
             </div>
           </section>
 
           <!-- TêâPICO 4 -->
-          <section id="topico-4" data-ARCKHê-topic="modulo-2-3#topico-4" class="mb-16">
+          <section id="topico-4" data-ARCKHÉ-topic="modulo-2-3#topico-4" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">4</span>
               <h2 class="text-2xl font-bold">ê°Å¸âÅ First decision in context/decisions/</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-3-t4-p1">A decision is different from a fact. A fact is verified; a decision is <strong class="text-blue-400">accepted</strong>. That is why each decision becomes its own file in <code>context/decisions/</code>, with the date in the name, a status (proposed, accepted, revoked), context, the decision itself and the consequences. When two files disagree, the accepted decision beats the more recent one. This solves the classic problem: "which of the versions is the right one?".</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-3-t4-p1">A decision is different from a fact. A fact is verified; a decision is <strong class="text-blue-400">accepted</strong>. That is why each decision becomes its own file in <code>context/decisions/</code>, with the date in the name, a status (proposed, accepted, revoked), context, the decision itself and the consequences. When two files disagree, the accepted decision beats the more recent one. This solves the classic problem: "which of the versions is the right one?".</p>
 
             <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
               <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸ââ</span> The kit's first real decision</h3>
@@ -530,20 +530,20 @@ our own rewrites.</code></pre>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
-                <span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read ê¢Åâ</span>
+              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHÉ-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read ê¢Åâ</span>
               </button>
             </div>
          </section>
 
           <!-- TêâPICO 5 -->
-          <section id="topico-5" data-ARCKHê-topic="modulo-2-3#topico-5" class="mb-16">
+          <section id="topico-5" data-ARCKHÉ-topic="modulo-2-3#topico-5" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">5</span>
               <h2 class="text-2xl font-bold">ê¢Åâ¦ scripts/check.sh: the minimum verification</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-3-t5-p1">The template ships with an eight-line script that answers a single question: <strong class="text-blue-400">do the required files exist and are they non-empty?</strong> It seems like little, but it is the difference between "I think I filled it in" and "it is filled in". It checks AGENTS.md, README.md, the four in <code>context/</code>, <code>tasks/current.md</code> and <code>handoffs/latest.md</code>, and exits with code 1 if any of them is missing.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-3-t5-p1">The template ships with an eight-line script that answers a single question: <strong class="text-blue-400">do the required files exist and are they non-empty?</strong> It seems like little, but it is the difference between "I think I filled it in" and "it is filled in". It checks AGENTS.md, README.md, the four in <code>context/</code>, <code>tasks/current.md</code> and <code>handoffs/latest.md</code>, and exits with code 1 if any of them is missing.</p>
 
             <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
               <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸âÂ»</span> Copy-run example: run the check</h3>
@@ -585,20 +585,20 @@ done; exit ${rc:-0}</code></pre>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
-                <span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read ê¢Åâ</span>
+              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHÉ-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read ê¢Åâ</span>
               </button>
             </div>
           </section>
 
           <!-- TêâPICO 6 -->
-          <section id="topico-6" data-ARCKHê-topic="modulo-2-3#topico-6" class="mb-16">
+          <section id="topico-6" data-ARCKHÉ-topic="modulo-2-3#topico-6" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">6</span>
               <h2 class="text-2xl font-bold">ê°Å¸âÂ¦ Isolated clone: does the project work on its own?</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-3-t6-p1">Here is the most common trap of a "portable" workspace: it works on your machine because it depends on a neighboring folder, on a <code>../../knowledge</code>, on a symlink to <code>~/.claude</code>. Prompt B explicitly requires: <strong class="text-blue-400">copy or clone the project by itself into a clean place and verify the files and commands</strong>. If the check passes in the clone, the essential context is inside the project. If it does not pass, you have found a hidden dependency.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-3-t6-p1">Here is the most common trap of a "portable" workspace: it works on your machine because it depends on a neighboring folder, on a <code>../../knowledge</code>, on a symlink to <code>~/.claude</code>. Prompt B explicitly requires: <strong class="text-blue-400">copy or clone the project by itself into a clean place and verify the files and commands</strong>. If the check passes in the clone, the essential context is inside the project. If it does not pass, you have found a hidden dependency.</p>
 
             <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
               <svg viewBox="0 0 1000 230" class="w-full h-auto" role="img" aria-label="Two columns: on the left the project on the original machine leaning on neighboring folders and symlinks; on the right the isolated clone with only what is inside the repo, and check.sh saying whether it passed">
@@ -676,20 +676,20 @@ bash /tmp/clone/scripts/check.sh; echo "exit=$?"</code></pre>
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Explicit provisioning</span><p class="text-sm text-neutral-400 mt-1">If something comes from outside, AGENTS.md says how to get it.</p></div>
             </div>
 
-            <div data-ARCKHê-check="modulo-2-3#q1" class="ARCKHê-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6">
+            <div data-ARCKHÉ-check="modulo-2-3#q1" class="ARCKHÉ-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6">
               <p class="font-medium mb-4">Self-check (optional): check.sh passed in your folder but failed in the isolated clone. What does that show?</p>
-              <div class="ARCKHê-check-options space-y-2">
-                <button type="button" data-ARCKHê-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">git clone is broken; just copy the folder with cp.</button>
-                <button type="button" data-ARCKHê-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Some core file is not committed or points outside the repo; the context is not portable yet.</button>
-                <button type="button" data-ARCKHê-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Nothing; check.sh only works in the original folder.</button>
+              <div class="ARCKHÉ-check-options space-y-2">
+                <button type="button" data-ARCKHÉ-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">git clone is broken; just copy the folder with cp.</button>
+                <button type="button" data-ARCKHÉ-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Some core file is not committed or points outside the repo; the context is not portable yet.</button>
+                <button type="button" data-ARCKHÉ-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Nothing; check.sh only works in the original folder.</button>
               </div>
-              <div data-ARCKHê-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
+              <div data-ARCKHÉ-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
             </div>
 
             <div class="flex justify-start mt-6">
-              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
-                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
-                <span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read ê¢Åâ</span>
+              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors">
+                <span class="ARCKHÉ-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read ê¢Åâ</span>
               </button>
             </div>
           </section>
@@ -723,7 +723,7 @@ bash /tmp/clone/scripts/check.sh; echo "exit=$?"</code></pre>
   <footer class="border-t border-dark-600 py-8 mt-8">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm space-y-2">
       <p>ê°Å¸Â§Â  Claude ê¢â â Codex ê¢â¬â Migrate or go agnostic</p>
-      <p>Module 2.3 êÂ· Track 2 êÂ· <a href="https://ARCKHê AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300">ARCKHê AI</a> êÂ· <a href="https://ARCKHê.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a> êÂ· 2026</p>
+      <p>Module 2.3 êÂ· Track 2 êÂ· <a href="https://ARCKHÉ AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a> êÂ· <a href="https://ARCKHÉ.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a> êÂ· 2026</p>
     </div>
   </footer>
 
@@ -740,7 +740,7 @@ bash /tmp/clone/scripts/check.sh; echo "exit=$?"</code></pre>
       const tt=document.getElementById('theme-toggle'), di=document.getElementById('theme-toggle-dark-icon'), li=document.getElementById('theme-toggle-light-icon'), html=document.documentElement;
       function sync(){ if(html.classList.contains('dark')){ li.classList.remove('hidden'); di.classList.add('hidden'); } else { di.classList.remove('hidden'); li.classList.add('hidden'); } }
       sync();
-      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.ARCKHê&&ARCKHê.setPref){ ARCKHê.setPref('theme', html.classList.contains('dark')?'ARCKHê-dark':'claro'); } sync(); });
+      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.ARCKHÉ&&ARCKHÉ.setPref){ ARCKHÉ.setPref('theme', html.classList.contains('dark')?'ARCKHÉ-dark':'claro'); } sync(); });
     })();
     function openModal(id){ const m=document.getElementById(id); if(m){ const f=m.querySelector('iframe'); if(f && !f.src && f.dataset.src){ f.src=f.dataset.src; } m.classList.remove('hidden'); document.body.style.overflow='hidden'; } }
     function closeModal(){ document.querySelectorAll('.modal').forEach(m=>m.classList.add('hidden')); document.body.style.overflow='auto'; }
@@ -748,10 +748,10 @@ bash /tmp/clone/scripts/check.sh; echo "exit=$?"</code></pre>
   </script>
   <script src="../../assets/learn.js"></script>
   <script>
-    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init({ autoResume: false }); }
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init({ autoResume: false }); }
     document.addEventListener('DOMContentLoaded', function(){
-      if (window.ARCKHê && ARCKHê.registerCheck) {
-        ARCKHê.registerCheck('modulo-2-3#q1', {
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+        ARCKHÉ.registerCheck('modulo-2-3#q1', {
           answer: 1,
           explain: {
             0: 'No. The clone is the test, not the problem. Copying with cp would carry the symlinks along and hide the dependency.',

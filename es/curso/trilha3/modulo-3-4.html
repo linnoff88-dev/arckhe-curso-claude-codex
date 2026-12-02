@@ -4,7 +4,7 @@
 <link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="ARCKHê-course" content="claude-codex-es">
+  <meta name="ARCKHÉ-course" content="claude-codex-es">
   <title>Proyecto 3.4 êÂ· Tercer ejecutor: dsh-sandbox y modelo local | Claude ê¢â â Codex</title>
 
   <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind. Default dark no erro. -->
@@ -12,23 +12,23 @@
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'purple' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'purple' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHê.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHê-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'ARCKHê-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
+      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'purple');
       var s = html.style, scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHê-font-scale', (scale/100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale/100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -43,7 +43,7 @@
   </script>
 
   <!-- MANIFESTO do curso (IDêÅ NTICO em TODA pêÂ¡gina) -->
-  <script type="application/json" data-ARCKHê-manifest>
+  <script type="application/json" data-ARCKHÉ-manifest>
   {
     "course": "claude-codex-es",
     "tracks": [
@@ -166,46 +166,46 @@
         <div class="flex items-center space-x-3">
           <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300"><span class="text-2xl">ê°Å¸Â§Â </span><span class="font-bold text-lg hidden sm:inline">Claude ê¢â â Codex</span></a>
           <span class="text-neutral-600">|</span>
-          <a href="https://ARCKHê AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHê AI</a>
+          <a href="https://ARCKHÉ AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
           <span class="text-neutral-600">-</span>
-          <a href="https://ARCKHê.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a><span class="text-neutral-600">|</span><span class="inline-flex items-center gap-1.5" data-lang-switch><a href="../../../curso/trilha3/modulo-3-4.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="PortuguêÂªs">PT</a><span class="text-neutral-600">/</span><a href="../../../en/curso/trilha3/modulo-3-4.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="English">EN</a><span class="text-neutral-600">/</span><a href="../../../es/curso/trilha3/modulo-3-4.html" class="text-yellow-400 text-xs font-semibold" title="EspaêÂ±ol">ES</a></span>
+          <a href="https://ARCKHÉ.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a><span class="text-neutral-600">|</span><span class="inline-flex items-center gap-1.5" data-lang-switch><a href="../../../curso/trilha3/modulo-3-4.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="PortuguêÂªs">PT</a><span class="text-neutral-600">/</span><a href="../../../en/curso/trilha3/modulo-3-4.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="English">EN</a><span class="text-neutral-600">/</span><a href="../../../es/curso/trilha3/modulo-3-4.html" class="text-yellow-400 text-xs font-semibold" title="EspaêÂ±ol">ES</a></span>
         </div>
        <div class="flex items-center space-x-1 sm:space-x-2">
           <a href="../trilha1/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a>
           <a href="../trilha2/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Manos a la obra</span></a>
           <a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-purple-400 bg-purple-500/10"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Proyectos</span></a>
-          <button type="button" data-ARCKHê-journey-open class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Mi recorrido"><span aria-hidden="true">ê¢âÂ·</span><span class="hidden md:inline">Recorrido</span><span class="ARCKHê-journey-badge hidden" data-ARCKHê-journey-badge data-count="0"></span></button>
+          <button type="button" data-ARCKHÉ-journey-open class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Mi recorrido"><span aria-hidden="true">ê¢âÂ·</span><span class="hidden md:inline">Recorrido</span><span class="ARCKHÉ-journey-badge hidden" data-ARCKHÉ-journey-badge data-count="0"></span></button>
           <div class="relative">
-            <button type="button" data-ARCKHê-appearance-toggle="[data-ARCKHê-appearance]" aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Apariencia"><span aria-hidden="true">ê¢ââ</span><span class="hidden md:inline">Apariencia</span></button>
-            <div data-ARCKHê-appearance class="ARCKHê-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left">
-              <div><p class="text-xs text-neutral-400 mb-1.5">Tema</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHê-set-theme="ARCKHê-dark" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Oscuro</button>
-                <button data-ARCKHê-set-theme="claro" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Claro</button>
-                <button data-ARCKHê-set-theme="sepia" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sepia</button>
-                <button data-ARCKHê-set-theme="foco" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Enfoque</button>
-                <button data-ARCKHê-set-theme="contraste" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Alto contraste</button>
+            <button type="button" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Apariencia"><span aria-hidden="true">ê¢ââ</span><span class="hidden md:inline">Apariencia</span></button>
+            <div data-ARCKHÉ-appearance class="ARCKHÉ-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left">
+              <div><p class="text-xs text-neutral-400 mb-1.5">Tema</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHÉ-set-theme="ARCKHÉ-dark" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Oscuro</button>
+                <button data-ARCKHÉ-set-theme="claro" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Claro</button>
+                <button data-ARCKHÉ-set-theme="sepia" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sepia</button>
+                <button data-ARCKHÉ-set-theme="foco" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Enfoque</button>
+                <button data-ARCKHÉ-set-theme="contraste" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Alto contraste</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Fuente</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHê-set-font="inter" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Inter</button>
-                <button data-ARCKHê-set-font="system" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sistema</button>
-                <button data-ARCKHê-set-font="leitura" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Lectura</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Fuente</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHÉ-set-font="inter" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Inter</button>
+                <button data-ARCKHÉ-set-font="system" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sistema</button>
+                <button data-ARCKHÉ-set-font="leitura" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Lectura</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">TamaêÂ±o</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHê-set-fontscale="100" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A</button>
-                <button data-ARCKHê-set-fontscale="112" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A+</button>
-                <button data-ARCKHê-set-fontscale="125" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A++</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">TamaêÂ±o</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHÉ-set-fontscale="100" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A</button>
+                <button data-ARCKHÉ-set-fontscale="112" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A+</button>
+                <button data-ARCKHÉ-set-fontscale="125" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A++</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Interlineado</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHê-set-leading="1.45" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Compacto</button>
-                <button data-ARCKHê-set-leading="1.7" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">CêÂ³modo</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Interlineado</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHÉ-set-leading="1.45" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Compacto</button>
+                <button data-ARCKHÉ-set-leading="1.7" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">CêÂ³modo</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Acento</p><div class="ARCKHê-accent-grid flex flex-wrap gap-2">
-                <button data-ARCKHê-set-accent="emerald" class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" title="Esmeralda"></button>
-                <button data-ARCKHê-set-accent="blue" class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" title="Azul"></button>
-                <button data-ARCKHê-set-accent="purple" class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" title="PêÂºrpura"></button>
-                <button data-ARCKHê-set-accent="amber" class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" title="êÂmbar"></button>
-                <button data-ARCKHê-set-accent="teal" class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" title="Verde azulado"></button>
-                <button data-ARCKHê-set-accent="rose" class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" title="Rosa"></button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Acento</p><div class="ARCKHÉ-accent-grid flex flex-wrap gap-2">
+                <button data-ARCKHÉ-set-accent="emerald" class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" title="Esmeralda"></button>
+                <button data-ARCKHÉ-set-accent="blue" class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" title="Azul"></button>
+                <button data-ARCKHÉ-set-accent="purple" class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" title="PêÂºrpura"></button>
+                <button data-ARCKHÉ-set-accent="amber" class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" title="êÂmbar"></button>
+                <button data-ARCKHÉ-set-accent="teal" class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" title="Verde azulado"></button>
+                <button data-ARCKHÉ-set-accent="rose" class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" title="Rosa"></button>
               </div></div>
             </div>
           </div>
@@ -243,24 +243,24 @@
       <div class="lg:flex lg:gap-10">
 
         <aside class="lg:w-56 lg:flex-shrink-0 mb-8 lg:mb-0">
-          <nav data-ARCKHê-toc aria-label="êÂndice de la pêÂ¡gina" class="lg:sticky lg:top-20">
-            <p class="text-sm text-neutral-400 mb-2">SecciêÂ³n <span class="ARCKHê-toc-pos" data-ARCKHê-section-counter>1</span> de 6</p>
+          <nav data-ARCKHÉ-toc aria-label="êÂndice de la pêÂ¡gina" class="lg:sticky lg:top-20">
+            <p class="text-sm text-neutral-400 mb-2">SecciêÂ³n <span class="ARCKHÉ-toc-pos" data-ARCKHÉ-section-counter>1</span> de 6</p>
             <ol class="space-y-1 text-sm">
-              <li><a href="#topico-1" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">1. QuêÂ© es el dsh-sandbox</a></li>
-              <li><a href="#topico-2" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">2. Copia a mano = drift</a></li>
-              <li><a href="#topico-3" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">3. Destino --dsh en el sync</a></li>
-              <li><a href="#topico-4" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">4. Skill de prime</a></li>
-              <li><a href="#topico-5" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">5. Seguridad: 269 secretos</a></li>
-              <li><a href="#topico-6" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">6. Expectativa honesta</a></li>
+              <li><a href="#topico-1" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">1. QuêÂ© es el dsh-sandbox</a></li>
+              <li><a href="#topico-2" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">2. Copia a mano = drift</a></li>
+              <li><a href="#topico-3" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">3. Destino --dsh en el sync</a></li>
+              <li><a href="#topico-4" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">4. Skill de prime</a></li>
+              <li><a href="#topico-5" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">5. Seguridad: 269 secretos</a></li>
+              <li><a href="#topico-6" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">6. Expectativa honesta</a></li>
             </ol>
-            <div class="mt-4" data-ARCKHê-meter="modulo:3-4" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progreso del mêÂ³dulo 3.4">
-              <div class="ARCKHê-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="ARCKHê-bar__fill h-full bg-purple-500" data-ARCKHê-meter-fill style="width:0%"></div></div>
-              <span class="text-xs text-neutral-500"><span data-ARCKHê-meter-frac>0 de 6</span> êÂ· <span data-ARCKHê-meter-pct>0%</span></span>
+            <div class="mt-4" data-ARCKHÉ-meter="modulo:3-4" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progreso del mêÂ³dulo 3.4">
+              <div class="ARCKHÉ-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="ARCKHÉ-bar__fill h-full bg-purple-500" data-ARCKHÉ-meter-fill style="width:0%"></div></div>
+              <span class="text-xs text-neutral-500"><span data-ARCKHÉ-meter-frac>0 de 6</span> êÂ· <span data-ARCKHÉ-meter-pct>0%</span></span>
             </div>
           </nav>
         </aside>
 
-        <div class="lg:flex-1 min-w-0 ARCKHê-prose">
+        <div class="lg:flex-1 min-w-0 ARCKHÉ-prose">
 
           <!-- BOX DO PROJETO -->
           <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-12">
@@ -273,14 +273,14 @@
           </div>
 
           <!-- TOPICO 1 -->
-          <section id="topico-1" data-ARCKHê-topic="modulo-3-4#topico-1" class="mb-16">
+          <section id="topico-1" data-ARCKHÉ-topic="modulo-3-4#topico-1" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">1</span>
               <h2 class="text-2xl font-bold">ê°Å¸ÂÂ³ QuêÂ© es el dsh-sandbox</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-4-t1-p1">El <code>dsh-sandbox</code> es <code>@deepseek-ai/dsh</code> en la versiêÂ³n <strong class="text-purple-400">0.1.1-rc.1</strong> corriendo en Docker, con panel en <code>127.0.0.1:9080</code> y contenedor <code>dsh-orchestrator-runtime-1</code>. La versiêÂ³n estêÂ¡ congelada dentro de <code>work/node_modules</code> a propêÂ³sito: un arranque no vuelve al registry, y actualizar es un acto explêÂ­cito. Todo el control pasa por un êÂºnico script en la raêÂ­z del proyecto ê¢â¬â <code>./dsh</code> ê¢â¬â con cinco verbos.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t1-p1">El <code>dsh-sandbox</code> es <code>@deepseek-ai/dsh</code> en la versiêÂ³n <strong class="text-purple-400">0.1.1-rc.1</strong> corriendo en Docker, con panel en <code>127.0.0.1:9080</code> y contenedor <code>dsh-orchestrator-runtime-1</code>. La versiêÂ³n estêÂ¡ congelada dentro de <code>work/node_modules</code> a propêÂ³sito: un arranque no vuelve al registry, y actualizar es un acto explêÂ­cito. Todo el control pasa por un êÂºnico script en la raêÂ­z del proyecto ê¢â¬â <code>./dsh</code> ê¢â¬â con cinco verbos.</p>
 
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-4-t1-p2">Lo que importa para este curso es el diseêÂ±o de los <strong>modos</strong>. No existe "encender todo": el montaje de disco y el proveedor de modelo estêÂ¡n <strong class="text-purple-400">atados</strong>. En el modo <code>local</code>, <code>~/projetos</code> se monta dentro del contenedor y el êÂºnico proveedor es Ollama en la propia mêÂ¡quina ê¢â¬â tus archivos estêÂ¡n ahêÂ­, pero no sale ni un byte. En el modo <code>remoto</code>, el proveedor es OpenRouter y <code>~/projetos</code> <em>no</em> se monta ê¢â¬â el modelo es mejor, pero no ve nada tuyo. La combinaciêÂ³n de ambos existe (<code>remoto-projetos</code>) y pide escribir la palabra <code>CONFIRMO</code>, porque es exactamente la combinaciêÂ³n peligrosa.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t1-p2">Lo que importa para este curso es el diseêÂ±o de los <strong>modos</strong>. No existe "encender todo": el montaje de disco y el proveedor de modelo estêÂ¡n <strong class="text-purple-400">atados</strong>. En el modo <code>local</code>, <code>~/projetos</code> se monta dentro del contenedor y el êÂºnico proveedor es Ollama en la propia mêÂ¡quina ê¢â¬â tus archivos estêÂ¡n ahêÂ­, pero no sale ni un byte. En el modo <code>remoto</code>, el proveedor es OpenRouter y <code>~/projetos</code> <em>no</em> se monta ê¢â¬â el modelo es mejor, pero no ve nada tuyo. La combinaciêÂ³n de ambos existe (<code>remoto-projetos</code>) y pide escribir la palabra <code>CONFIRMO</code>, porque es exactamente la combinaciêÂ³n peligrosa.</p>
            <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
               <svg viewBox="0 0 1000 300" class="w-full h-auto" role="img" aria-label="El contenedor dsh con panel en 127.0.0.1 puerto 9080 y sus dos modos: en el modo local la carpeta projetos se monta y el proveedor es Ollama en la propia mêÂ¡quina; en el modo remoto la carpeta no se monta y el proveedor es OpenRouter por internet. La combinaciêÂ³n de ambos exige una confirmaciêÂ³n escrita.">
                 <defs>
@@ -364,22 +364,22 @@ docker ps --filter name=dsh-orchestrator-runtime-1
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
-                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
-                <span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do ê¢Åâ</span>
+              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
+                <span class="ARCKHÉ-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do ê¢Åâ</span>
               </button>
             </div>
           </section>
 
           <!-- TOPICO 2 -->
-          <section id="topico-2" data-ARCKHê-topic="modulo-3-4#topico-2" class="mb-16">
+          <section id="topico-2" data-ARCKHÉ-topic="modulo-3-4#topico-2" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">2</span>
               <h2 class="text-2xl font-bold">ê°Å¸Â§Â¬ Copiar a mano es drift garantizado</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-4-t2-p1">Hoy dsh tiene tres skills, y las tres llegaron ahêÂ­ con <code>cp</code>: <code>formato-curso-v2</code>, <code>formato-curso-v5</code> y <code>capa-ARCKHê</code> (dependencia de las dos primeras). Viven en <code>~/projetos/dsh-skills</code>, montado en el contenedor como <code>/work/.dsh/skills</code>. El formato es compatible (es el mismo <code>SKILL.md</code> de Claude) y por eso la copia <em>funciona</em>. El problema no es que no funcione hoy; es que no siga igual maêÂ±ana.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t2-p1">Hoy dsh tiene tres skills, y las tres llegaron ahêÂ­ con <code>cp</code>: <code>formato-curso-v2</code>, <code>formato-curso-v5</code> y <code>capa-ARCKHÉ</code> (dependencia de las dos primeras). Viven en <code>~/projetos/dsh-skills</code>, montado en el contenedor como <code>/work/.dsh/skills</code>. El formato es compatible (es el mismo <code>SKILL.md</code> de Claude) y por eso la copia <em>funciona</em>. El problema no es que no funcione hoy; es que no siga igual maêÂ±ana.</p>
 
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-4-t2-p2">LlêÂ¡malo <strong class="text-purple-400">drift</strong>: corriges un bug en la skill de Claude, pruebas, publicas, y la copia de dsh se queda en la versiêÂ³n anterior. Nada se rompe de forma ruidosa. dsh simplemente genera un curso con el patrêÂ³n de hace dos meses y lo descubres en el output. El diagnêÂ³stico es claro sobre la escala del problema: ya son <strong>cuatro consumidores de skills</strong>, no dos: Claude (117), Codex (27), dsh (3 copias manuales) y openpcbotv3 (16 propias). Sin una fuente canêÂ³nica, cada uno diverge por su cuenta, y la divergencia crece con el tiempo.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t2-p2">LlêÂ¡malo <strong class="text-purple-400">drift</strong>: corriges un bug en la skill de Claude, pruebas, publicas, y la copia de dsh se queda en la versiêÂ³n anterior. Nada se rompe de forma ruidosa. dsh simplemente genera un curso con el patrêÂ³n de hace dos meses y lo descubres en el output. El diagnêÂ³stico es claro sobre la escala del problema: ya son <strong>cuatro consumidores de skills</strong>, no dos: Claude (117), Codex (27), dsh (3 copias manuales) y openpcbotv3 (16 propias). Sin una fuente canêÂ³nica, cada uno diverge por su cuenta, y la divergencia crece con el tiempo.</p>
 
             <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
               <svg viewBox="0 0 1000 300" class="w-full h-auto" role="img" aria-label="Una fuente canêÂ³nica de skills alimenta cuatro destinos mediante un build automatizado: Claude, Codex, dsh y openpcbotv3. El destino dsh es lo que este proyecto agrega; openpcbotv3 queda para despuêÂ©s. Un verificador de drift compara cada destino con la fuente.">
@@ -465,22 +465,22 @@ docker ps --filter name=dsh-orchestrator-runtime-1
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
-                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
-                <span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do ê¢Åâ</span>
+              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
+                <span class="ARCKHÉ-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do ê¢Åâ</span>
               </button>
             </div>
           </section>
 
           <!-- TOPICO 3 -->
-          <section id="topico-3" data-ARCKHê-topic="modulo-3-4#topico-3" class="mb-16">
+          <section id="topico-3" data-ARCKHÉ-topic="modulo-3-4#topico-3" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">3</span>
               <h2 class="text-2xl font-bold">ê°Å¸âÂ§ Agregar el destino <code>--dsh</code> a sync-skills.sh</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-4-t3-p1">El <code>scripts/sync-skills.sh</code> que ya usaste en la Trilha 2 tiene cuatro verbos: <code>import</code>, <code>build</code>, <code>drift</code> e <code>install</code>. Asume dos runtimes todo el tiempo, con el bucle <code>for rt in claude codex</code> y la ruta <code>$HOME/.$rt/skills/$s</code> ê¢â¬â un truco elegante que funciona porque las dos carpetas tienen el mismo formato de nombre. El dsh rompe ese patrêÂ³n: su destino es <code>~/projetos/dsh-skills/&lt;nome&gt;</code>, que no encaja en la fêÂ³rmula.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t3-p1">El <code>scripts/sync-skills.sh</code> que ya usaste en la Trilha 2 tiene cuatro verbos: <code>import</code>, <code>build</code>, <code>drift</code> e <code>install</code>. Asume dos runtimes todo el tiempo, con el bucle <code>for rt in claude codex</code> y la ruta <code>$HOME/.$rt/skills/$s</code> ê¢â¬â un truco elegante que funciona porque las dos carpetas tienen el mismo formato de nombre. El dsh rompe ese patrêÂ³n: su destino es <code>~/projetos/dsh-skills/&lt;nome&gt;</code>, que no encaja en la fêÂ³rmula.</p>
 
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-4-t3-p2">La buena noticia es que el dsh acepta el <strong>mismo <code>SKILL.md</code> de Claude</strong>. AsêÂ­ que no hace falta un nuevo objetivo de <code>polyskill build</code>: lo que se copia al dsh es el <code>dist/claude/&lt;nome&gt;</code> que el build ya produce. El cambio es pequeêÂ±o y quirêÂºrgico ê¢â¬â una funciêÂ³n que resuelve la ruta de destino por runtime, el caso <code>--dsh</code> en el <code>install</code>, y la inclusiêÂ³n del dsh en el bucle del <code>drift</code>, que es la parte que realmente vale la pena.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t3-p2">La buena noticia es que el dsh acepta el <strong>mismo <code>SKILL.md</code> de Claude</strong>. AsêÂ­ que no hace falta un nuevo objetivo de <code>polyskill build</code>: lo que se copia al dsh es el <code>dist/claude/&lt;nome&gt;</code> que el build ya produce. El cambio es pequeêÂ±o y quirêÂºrgico ê¢â¬â una funciêÂ³n que resuelve la ruta de destino por runtime, el caso <code>--dsh</code> en el <code>install</code>, y la inclusiêÂ³n del dsh en el bucle del <code>drift</code>, que es la parte que realmente vale la pena.</p>
 
             <div class="mb-6">
               <p class="text-sm text-neutral-400 mb-2"><strong class="text-neutral-100">Objetivo:</strong> aplicar el patch que agrega el tercer destino, manteniendo el <code>drift</code> como verificaciêÂ³n de los tres.</p>
@@ -527,11 +527,11 @@ src_for() {
 cp -a ~/projetos/dsh-skills ~/projetos/dsh-skills.bak-$(date +%Y%m%d)
 
 <span class="text-neutral-500"># 2. importar a la fuente canêÂ³nica (a partir del original de Claude)</span>
-scripts/sync-skills.sh import formato-curso-v2 formato-curso-v5 capa-ARCKHê
+scripts/sync-skills.sh import formato-curso-v2 formato-curso-v5 capa-ARCKHÉ
 scripts/sync-skills.sh build
 
 <span class="text-neutral-500"># 3. instalar ahora tambiêÂ©n en el dsh</span>
-for s in formato-curso-v2 formato-curso-v5 capa-ARCKHê; do
+for s in formato-curso-v2 formato-curso-v5 capa-ARCKHÉ; do
   scripts/sync-skills.sh install "$s" --dsh
 done
 
@@ -554,22 +554,22 @@ scripts/sync-skills.sh drift; echo "rc=$?"
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
-                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
-                <span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do ê¢Åâ</span>
+              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
+                <span class="ARCKHÉ-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do ê¢Åâ</span>
               </button>
             </div>
           </section>
 
           <!-- TOPICO 4 -->
-          <section id="topico-4" data-ARCKHê-topic="modulo-3-4#topico-4" class="mb-16">
+          <section id="topico-4" data-ARCKHÉ-topic="modulo-3-4#topico-4" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">4</span>
               <h2 class="text-2xl font-bold">ê°Å¸Â§Â­ Darle contexto al dsh: la skill de prime</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-4-t4-p1">Con las skills resueltas, falta el contexto. El dsh escanea <code>$DSH_HOME/skills</code> y nada mêÂ¡s: <strong class="text-purple-400">no tiene auto-load de AGENTS.md ni de CLAUDE.md</strong>. Si abres el panel dentro de un proyecto migrado, ve los archivos (en modo <code>local</code>) pero no sabe que deberêÂ­a abrirlos. Como no hay hook, no hay evento de apertura ni instrucciêÂ³n global, la êÂºnica palanca disponible es la que ya usa: una skill.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t4-p1">Con las skills resueltas, falta el contexto. El dsh escanea <code>$DSH_HOME/skills</code> y nada mêÂ¡s: <strong class="text-purple-400">no tiene auto-load de AGENTS.md ni de CLAUDE.md</strong>. Si abres el panel dentro de un proyecto migrado, ve los archivos (en modo <code>local</code>) pero no sabe que deberêÂ­a abrirlos. Como no hay hook, no hay evento de apertura ni instrucciêÂ³n global, la êÂºnica palanca disponible es la que ya usa: una skill.</p>
 
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-4-t4-p2">De ahêÂ­ la skill de <strong>prime</strong>. No hace nada mêÂ¡s que pedir la lectura, en el orden correcto: <code>AGENTS.md</code>, luego <code>context/</code>, luego <code>tasks/current.md</code>, luego <code>handoffs/latest.md</code>, el mismo orden que Claude y Codex siguen por instrucciêÂ³n. Es la misma idea del tema 5 del Proyecto 2: cuando el evento no existe, el comportamiento se convierte en lectura pedida explêÂ­citamente. Y como el dsh acepta el formato de Claude, esta skill sale de la misma fuente canêÂ³nica y va a los tres destinos.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t4-p2">De ahêÂ­ la skill de <strong>prime</strong>. No hace nada mêÂ¡s que pedir la lectura, en el orden correcto: <code>AGENTS.md</code>, luego <code>context/</code>, luego <code>tasks/current.md</code>, luego <code>handoffs/latest.md</code>, el mismo orden que Claude y Codex siguen por instrucciêÂ³n. Es la misma idea del tema 5 del Proyecto 2: cuando el evento no existe, el comportamiento se convierte en lectura pedida explêÂ­citamente. Y como el dsh acepta el formato de Claude, esta skill sale de la misma fuente canêÂ³nica y va a los tres destinos.</p>
 
             <div class="space-y-4 mb-6">
               <div class="flex items-start space-x-4">
@@ -642,22 +642,22 @@ ls ~/projetos/dsh-skills/prime/SKILL.md</code></pre>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
-                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
-                <span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do ê¢Åâ</span>
+              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
+                <span class="ARCKHÉ-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do ê¢Åâ</span>
               </button>
             </div>
           </section>
 
           <!-- TOPICO 5 -->
-          <section id="topico-5" data-ARCKHê-topic="modulo-3-4#topico-5" class="mb-16">
+          <section id="topico-5" data-ARCKHÉ-topic="modulo-3-4#topico-5" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">5</span>
               <h2 class="text-2xl font-bold">ê°Å¸ââ Seguridad: 269 secretos y la regla que no se negocia</h2>
            </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-4-t5-p1">La auditorêÂ­a contêÂ³ <strong class="text-purple-400">269 archivos de secretos dentro de <code>~/projetos</code></strong>, entre ellos los dos <code>.env</code> que todo el curso trata como fuente êÂºnica de API keys: <code>wifi/.env</code> y <code>openpcbotv2/.env</code>. Montar ese êÂ¡rbol en un contenedor cuyo proveedor de modelo es remoto significa darle a un servicio de terceros la posibilidad de leer cualquiera de ellos, porque el agente decide por su cuenta quêÂ© archivos abrir. No existe el "no va a mirar": la êÂºnica garantêÂ­a es la que estêÂ¡ en el diseêÂ±o.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t5-p1">La auditorêÂ­a contêÂ³ <strong class="text-purple-400">269 archivos de secretos dentro de <code>~/projetos</code></strong>, entre ellos los dos <code>.env</code> que todo el curso trata como fuente êÂºnica de API keys: <code>wifi/.env</code> y <code>openpcbotv2/.env</code>. Montar ese êÂ¡rbol en un contenedor cuyo proveedor de modelo es remoto significa darle a un servicio de terceros la posibilidad de leer cualquiera de ellos, porque el agente decide por su cuenta quêÂ© archivos abrir. No existe el "no va a mirar": la êÂºnica garantêÂ­a es la que estêÂ¡ en el diseêÂ±o.</p>
 
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-4-t5-p2">Por eso <strong>montaje y proveedor van atados</strong>. La decisiêÂ³n se tomêÂ³ una sola vez, en el script, y no en cada sesiêÂ³n: <code>local</code> da acceso a los archivos y mantiene el modelo dentro de la mêÂ¡quina; <code>remoto</code> libera el modelo y saca los archivos de escena. La tercera opciêÂ³n existe y pide escribir <code>CONFIRMO</code>, y la regla de este proyecto es corta: <strong class="text-purple-400">nunca uses <code>remoto-projetos</code> para readback</strong>. El readback es justamente el ejercicio de pedirle a un agente que lea archivos de tu disco; es el peor momento posible para tener un proveedor externo en la lêÂ­nea.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t5-p2">Por eso <strong>montaje y proveedor van atados</strong>. La decisiêÂ³n se tomêÂ³ una sola vez, en el script, y no en cada sesiêÂ³n: <code>local</code> da acceso a los archivos y mantiene el modelo dentro de la mêÂ¡quina; <code>remoto</code> libera el modelo y saca los archivos de escena. La tercera opciêÂ³n existe y pide escribir <code>CONFIRMO</code>, y la regla de este proyecto es corta: <strong class="text-purple-400">nunca uses <code>remoto-projetos</code> para readback</strong>. El readback es justamente el ejercicio de pedirle a un agente que lea archivos de tu disco; es el peor momento posible para tener un proveedor externo en la lêÂ­nea.</p>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
               <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
@@ -714,22 +714,22 @@ ss -ltnp 2&gt;/dev/null | grep 9080
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
-                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
-                <span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do ê¢Åâ</span>
+              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
+                <span class="ARCKHÉ-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do ê¢Åâ</span>
               </button>
             </div>
           </section>
 
           <!-- TOPICO 6 -->
-          <section id="topico-6" data-ARCKHê-topic="modulo-3-4#topico-6" class="mb-16">
+          <section id="topico-6" data-ARCKHÉ-topic="modulo-3-4#topico-6" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">6</span>
               <h2 class="text-2xl font-bold">ê°Å¸ââ° Expectativa honesta: lo que entrega el modelo local</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-4-t6-p1">El modelo local de esta mêÂ¡quina es <code>qwen3.8:27b</code>, unos <strong class="text-purple-400">18 GB cargados en el host, sin lêÂ­mite</strong>. Compite por RAM con ARCKHêvox, y el historial de caêÂ­das por OOM estêÂ¡ registrado en el monitoreo; no es una hipêÂ³tesis. Si vas a ejecutar readback en dsh, haz el preflight: revisa la memoria libre antes y no dejes una sêÂ­ntesis de voz pesada en curso.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t6-p1">El modelo local de esta mêÂ¡quina es <code>qwen3.8:27b</code>, unos <strong class="text-purple-400">18 GB cargados en el host, sin lêÂ­mite</strong>. Compite por RAM con ARCKHÉvox, y el historial de caêÂ­das por OOM estêÂ¡ registrado en el monitoreo; no es una hipêÂ³tesis. Si vas a ejecutar readback en dsh, haz el preflight: revisa la memoria libre antes y no dejes una sêÂ­ntesis de voz pesada en curso.</p>
 
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-4-t6-p2">Sobre la calidad, el mensaje del diagnêÂ³stico es directo: las skills se escribieron para el comportamiento de Claude, y con un modelo local el resultado <strong>se queda corto</strong>. Pero "se queda corto" hay que medirlo en el eje correcto. Lo que este proyecto prueba es la <em>portabilidad de contexto</em>, y el criterio es <strong class="text-purple-400">citar los archivos correctos</strong>. Una prosa mêÂ¡s pobre, una estructura mêÂ¡s floja y menos matices son lêÂ­mites del modelo. Confundir ambas cosas lleva a la conclusiêÂ³n equivocada: "la portabilidad fallêÂ³", cuando lo que fallêÂ³ fue la expectativa sobre la calidad de la redacciêÂ³n.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t6-p2">Sobre la calidad, el mensaje del diagnêÂ³stico es directo: las skills se escribieron para el comportamiento de Claude, y con un modelo local el resultado <strong>se queda corto</strong>. Pero "se queda corto" hay que medirlo en el eje correcto. Lo que este proyecto prueba es la <em>portabilidad de contexto</em>, y el criterio es <strong class="text-purple-400">citar los archivos correctos</strong>. Una prosa mêÂ¡s pobre, una estructura mêÂ¡s floja y menos matices son lêÂ­mites del modelo. Confundir ambas cosas lleva a la conclusiêÂ³n equivocada: "la portabilidad fallêÂ³", cuando lo que fallêÂ³ fue la expectativa sobre la calidad de la redacciêÂ³n.</p>
 
             <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
               <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Â§Âª</span> La prueba que separa el modelo de la portabilidad</h3>
@@ -751,7 +751,7 @@ ss -ltnp 2&gt;/dev/null | grep 9080
               <p class="text-sm text-neutral-400 mb-2"><strong class="text-neutral-100">Objetivo:</strong> hacer el preflight de memoria y registrar el resultado del readback en los dos modos, sin sacar conclusiones apresuradas.</p>
               <pre class="bg-dark-900 border border-dark-600 rounded-lg p-4 text-sm overflow-x-auto"><code><span class="text-neutral-500"># preflight: êÂ¿cabe ahora el modelo de ~18 GB?</span>
 free -g | awk '/Mem:/ {print "livre:", $7, "GB"}'
-<span class="text-neutral-500"># regla prêÂ¡ctica: con menos de 24 GB libres, no levantes el 27b junto con ARCKHêvox</span>
+<span class="text-neutral-500"># regla prêÂ¡ctica: con menos de 24 GB libres, no levantes el 27b junto con ARCKHÉvox</span>
 
 <span class="text-neutral-500"># quiêÂ©n ya estêÂ¡ ocupando memoria</span>
 ps -eo rss,comm --sort=-rss | head -5 | awk '{printf "%6.1f GB  %s\n", $1/1048576, $2}'
@@ -775,7 +775,7 @@ $EDITOR relatorios/readback-dsh-remoto.md   <span class="text-neutral-500"># mis
                 <li class="flex items-start gap-2"><span class="text-purple-400 mt-0.5">ê¢ËÂ</span><span>La skill <code>prime</code> existe en los tres destinos. <em>Evidencia:</em> <code>ls</code> en las tres rutas.</span></li>
                 <li class="flex items-start gap-2"><span class="text-purple-400 mt-0.5">ê¢ËÂ</span><span>El readback en dsh cita los cuatro archivos por su nombre. <em>Evidencia:</em> <code>relatorios/readback-dsh-local.md</code>.</span></li>
                 <li class="flex items-start gap-2"><span class="text-purple-400 mt-0.5">ê¢ËÂ</span><span>NingêÂºn paso usêÂ³ <code>remoto-projetos</code>. <em>Evidencia:</em> <code>./dsh status</code> registrado antes de cada ronda.</span></li>
-                <li class="flex items-start gap-2"><span class="text-purple-400 mt-0.5">ê¢ËÂ</span><span>NingêÂºn OOM durante el ejercicio. <em>Evidencia:</em> el preflight anotado y el ARCKHêvox detenido o intacto.</span></li>
+                <li class="flex items-start gap-2"><span class="text-purple-400 mt-0.5">ê¢ËÂ</span><span>NingêÂºn OOM durante el ejercicio. <em>Evidencia:</em> el preflight anotado y el ARCKHÉvox detenido o intacto.</span></li>
               </ul>
             </div>
 
@@ -783,7 +783,7 @@ $EDITOR relatorios/readback-dsh-remoto.md   <span class="text-neutral-500"># mis
               <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
                 <h4 class="font-bold text-red-400 mb-4">ê¢Å¡Â ê¯Â¸Â Riesgos de este proyecto</h4>
                 <ul class="space-y-3 text-neutral-300 text-sm">
-                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢â¬Â¢</span><span>OOM: el modelo de ~18 GB arranca sin tope y compite con el ARCKHêvox por la misma RAM.</span></li>
+                  <li class="flex items-start gap-2"><span class="text-red-400">ê¢â¬Â¢</span><span>OOM: el modelo de ~18 GB arranca sin tope y compite con el ARCKHÉvox por la misma RAM.</span></li>
                   <li class="flex items-start gap-2"><span class="text-red-400">ê¢â¬Â¢</span><span>Usar <code>remoto-projetos</code> por comodidad y exponer los 269 secretos.</span></li>
                   <li class="flex items-start gap-2"><span class="text-red-400">ê¢â¬Â¢</span><span>Copiar a <code>~/projetos/skills</code> en lugar de <code>dsh-skills</code> y contaminar un repo publicado.</span></li>
                   <li class="flex items-start gap-2"><span class="text-red-400">ê¢â¬Â¢</span><span>Que el <code>install --dsh</code> sobrescriba una copia con una ediciêÂ³n local que nunca volviêÂ³ a la fuente.</span></li>
@@ -810,20 +810,20 @@ $EDITOR relatorios/readback-dsh-remoto.md   <span class="text-neutral-500"># mis
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-purple-400 font-semibold text-sm">Ejecutor de segunda lêÂ­nea</span><p class="text-sm text-neutral-400 mt-1">El dsh no reemplaza a Claude ni a Codex; demuestra que el contexto viaja.</p></div>
             </div>
 
-            <div data-ARCKHê-check="modulo-3-4#q1" class="ARCKHê-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6">
+            <div data-ARCKHÉ-check="modulo-3-4#q1" class="ARCKHÉ-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6">
               <p class="font-medium mb-4">AutoevaluaciêÂ³n (opcional): en el readback del dsh en modo <code>local</code>, el modelo citêÂ³ <code>AGENTS.md</code>, <code>tasks/current.md</code> y <code>handoffs/latest.md</code>, pero el texto quedêÂ³ repetitivo y mal organizado. êÂ¿QuêÂ© concluyes?</p>
-              <div class="ARCKHê-check-options space-y-2">
-                <button type="button" data-ARCKHê-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">La portabilidad fallêÂ³; vuelvo a mantener las skills del dsh copiadas a mano.</button>
-                <button type="button" data-ARCKHê-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Levanto el modo <code>remoto-projetos</code> para que el modelo bueno lea los archivos y compare como corresponde.</button>
-                <button type="button" data-ARCKHê-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Marco la portabilidad como aprobada (citêÂ³ los archivos) y comparo la prosa en modo <code>remoto</code>, con el contexto pegado a mano.</button>
+              <div class="ARCKHÉ-check-options space-y-2">
+                <button type="button" data-ARCKHÉ-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">La portabilidad fallêÂ³; vuelvo a mantener las skills del dsh copiadas a mano.</button>
+                <button type="button" data-ARCKHÉ-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Levanto el modo <code>remoto-projetos</code> para que el modelo bueno lea los archivos y compare como corresponde.</button>
+                <button type="button" data-ARCKHÉ-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Marco la portabilidad como aprobada (citêÂ³ los archivos) y comparo la prosa en modo <code>remoto</code>, con el contexto pegado a mano.</button>
               </div>
-              <div data-ARCKHê-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
+              <div data-ARCKHÉ-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
             </div>
 
             <div class="flex justify-start mt-6">
-              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
-                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
-                <span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do ê¢Åâ</span>
+              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
+                <span class="ARCKHÉ-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do ê¢Åâ</span>
               </button>
             </div>
           </section>
@@ -857,7 +857,7 @@ $EDITOR relatorios/readback-dsh-remoto.md   <span class="text-neutral-500"># mis
   <footer class="border-t border-dark-600 py-8 mt-8">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm space-y-2">
       <p>ê°Å¸Â§Â  Claude ê¢â â Codex ê¢â¬â Migra o mantente agnêÂ³stico</p>
-      <p>Proyecto 3.4 êÂ· Ruta 3 êÂ· <a href="https://ARCKHê AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300">ARCKHê AI</a> êÂ· <a href="https://ARCKHê.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a> êÂ· 2026</p>
+      <p>Proyecto 3.4 êÂ· Ruta 3 êÂ· <a href="https://ARCKHÉ AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a> êÂ· <a href="https://ARCKHÉ.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a> êÂ· 2026</p>
     </div>
   </footer>
 
@@ -874,7 +874,7 @@ $EDITOR relatorios/readback-dsh-remoto.md   <span class="text-neutral-500"># mis
       const tt=document.getElementById('theme-toggle'), di=document.getElementById('theme-toggle-dark-icon'), li=document.getElementById('theme-toggle-light-icon'), html=document.documentElement;
       function sync(){ if(html.classList.contains('dark')){ li.classList.remove('hidden'); di.classList.add('hidden'); } else { di.classList.remove('hidden'); li.classList.add('hidden'); } }
       sync();
-      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.ARCKHê&&ARCKHê.setPref){ ARCKHê.setPref('theme', html.classList.contains('dark')?'ARCKHê-dark':'claro'); } sync(); });
+      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.ARCKHÉ&&ARCKHÉ.setPref){ ARCKHÉ.setPref('theme', html.classList.contains('dark')?'ARCKHÉ-dark':'claro'); } sync(); });
     })();
     function openModal(id){ const m=document.getElementById(id); if(m){ const f=m.querySelector('iframe'); if(f && !f.src && f.dataset.src){ f.src=f.dataset.src; } m.classList.remove('hidden'); document.body.style.overflow='hidden'; } }
     function closeModal(){ document.querySelectorAll('.modal').forEach(m=>m.classList.add('hidden')); document.body.style.overflow='auto'; }
@@ -882,10 +882,10 @@ $EDITOR relatorios/readback-dsh-remoto.md   <span class="text-neutral-500"># mis
   </script>
   <script src="../../assets/learn.js"></script>
   <script>
-    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init({ autoResume: false }); }
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init({ autoResume: false }); }
     document.addEventListener('DOMContentLoaded', function(){
-      if (window.ARCKHê && ARCKHê.registerCheck) {
-        ARCKHê.registerCheck('modulo-3-4#q1', {
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+        ARCKHÉ.registerCheck('modulo-3-4#q1', {
           answer: 2,
           explain: {
             0: 'No: citêÂ³ los archivos, que es exactamente el criterio de portabilidad. Lo que se quedêÂ³ corto fue la prosa ê¢â¬â lêÂ­mite del modelo local, no de la capa de contexto.',

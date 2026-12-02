@@ -4,7 +4,7 @@
 <link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="ARCKHê-course" content="claude-codex-es">
+  <meta name="ARCKHÉ-course" content="claude-codex-es">
   <title>Proyecto 3.2 êÂ· MCP y hooks entre Claude y Codex | Claude ê¢â â Codex</title>
 
   <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind. Default dark no erro. -->
@@ -12,23 +12,23 @@
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'purple' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'purple' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHê.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHê-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'ARCKHê-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
+      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'purple');
       var s = html.style, scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHê-font-scale', (scale/100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale/100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -43,7 +43,7 @@
   </script>
 
   <!-- MANIFESTO do curso (IDêÅ NTICO em TODA pêÂ¡gina) -->
-  <script type="application/json" data-ARCKHê-manifest>
+  <script type="application/json" data-ARCKHÉ-manifest>
   {
     "course": "claude-codex-es",
     "tracks": [
@@ -166,46 +166,46 @@
         <div class="flex items-center space-x-3">
           <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300"><span class="text-2xl">ê°Å¸Â§Â </span><span class="font-bold text-lg hidden sm:inline">Claude ê¢â â Codex</span></a>
           <span class="text-neutral-600">|</span>
-          <a href="https://ARCKHê AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHê AI</a>
+          <a href="https://ARCKHÉ AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
           <span class="text-neutral-600">-</span>
-          <a href="https://ARCKHê.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a><span class="text-neutral-600">|</span><span class="inline-flex items-center gap-1.5" data-lang-switch><a href="../../../curso/trilha3/modulo-3-2.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="PortuguêÂªs">PT</a><span class="text-neutral-600">/</span><a href="../../../en/curso/trilha3/modulo-3-2.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="English">EN</a><span class="text-neutral-600">/</span><a href="../../../es/curso/trilha3/modulo-3-2.html" class="text-yellow-400 text-xs font-semibold" title="EspaêÂ±ol">ES</a></span>
+          <a href="https://ARCKHÉ.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a><span class="text-neutral-600">|</span><span class="inline-flex items-center gap-1.5" data-lang-switch><a href="../../../curso/trilha3/modulo-3-2.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="PortuguêÂªs">PT</a><span class="text-neutral-600">/</span><a href="../../../en/curso/trilha3/modulo-3-2.html" class="text-neutral-400 hover:text-neutral-100 text-xs font-semibold" title="English">EN</a><span class="text-neutral-600">/</span><a href="../../../es/curso/trilha3/modulo-3-2.html" class="text-yellow-400 text-xs font-semibold" title="EspaêÂ±ol">ES</a></span>
         </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
           <a href="../trilha1/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a>
           <a href="../trilha2/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Manos a la obra</span></a>
           <a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-purple-400 bg-purple-500/10"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Proyectos</span></a>
-          <button type="button" data-ARCKHê-journey-open class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Mi recorrido"><span aria-hidden="true">ê¢âÂ·</span><span class="hidden md:inline">Recorrido</span><span class="ARCKHê-journey-badge hidden" data-ARCKHê-journey-badge data-count="0"></span></button>
+          <button type="button" data-ARCKHÉ-journey-open class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Mi recorrido"><span aria-hidden="true">ê¢âÂ·</span><span class="hidden md:inline">Recorrido</span><span class="ARCKHÉ-journey-badge hidden" data-ARCKHÉ-journey-badge data-count="0"></span></button>
           <div class="relative">
-            <button type="button" data-ARCKHê-appearance-toggle="[data-ARCKHê-appearance]" aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Apariencia"><span aria-hidden="true">ê¢ââ</span><span class="hidden md:inline">Apariencia</span></button>
-            <div data-ARCKHê-appearance class="ARCKHê-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left">
-              <div><p class="text-xs text-neutral-400 mb-1.5">Tema</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHê-set-theme="ARCKHê-dark" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Oscuro</button>
-                <button data-ARCKHê-set-theme="claro" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Claro</button>
-                <button data-ARCKHê-set-theme="sepia" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sepia</button>
-                <button data-ARCKHê-set-theme="foco" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Enfoque</button>
-                <button data-ARCKHê-set-theme="contraste" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Alto contraste</button>
+            <button type="button" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" title="Apariencia"><span aria-hidden="true">ê¢ââ</span><span class="hidden md:inline">Apariencia</span></button>
+            <div data-ARCKHÉ-appearance class="ARCKHÉ-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left">
+              <div><p class="text-xs text-neutral-400 mb-1.5">Tema</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHÉ-set-theme="ARCKHÉ-dark" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Oscuro</button>
+                <button data-ARCKHÉ-set-theme="claro" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Claro</button>
+                <button data-ARCKHÉ-set-theme="sepia" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sepia</button>
+                <button data-ARCKHÉ-set-theme="foco" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Enfoque</button>
+                <button data-ARCKHÉ-set-theme="contraste" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Alto contraste</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Fuente</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHê-set-font="inter" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Inter</button>
-                <button data-ARCKHê-set-font="system" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sistema</button>
-                <button data-ARCKHê-set-font="leitura" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Lectura</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Fuente</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHÉ-set-font="inter" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Inter</button>
+                <button data-ARCKHÉ-set-font="system" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Sistema</button>
+                <button data-ARCKHÉ-set-font="leitura" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Lectura</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">TamaêÂ±o</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHê-set-fontscale="100" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A</button>
-                <button data-ARCKHê-set-fontscale="112" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A+</button>
-                <button data-ARCKHê-set-fontscale="125" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A++</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">TamaêÂ±o</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHÉ-set-fontscale="100" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A</button>
+                <button data-ARCKHÉ-set-fontscale="112" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A+</button>
+                <button data-ARCKHÉ-set-fontscale="125" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">A++</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Interlineado</p><div class="ARCKHê-segment flex flex-wrap gap-1.5">
-                <button data-ARCKHê-set-leading="1.45" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Compacto</button>
-                <button data-ARCKHê-set-leading="1.7" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">CêÂ³modo</button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Interlineado</p><div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+                <button data-ARCKHÉ-set-leading="1.45" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">Compacto</button>
+                <button data-ARCKHÉ-set-leading="1.7" class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs">CêÂ³modo</button>
               </div></div>
-              <div><p class="text-xs text-neutral-400 mb-1.5">Acento</p><div class="ARCKHê-accent-grid flex flex-wrap gap-2">
-                <button data-ARCKHê-set-accent="emerald" class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" title="Esmeralda"></button>
-                <button data-ARCKHê-set-accent="blue" class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" title="Azul"></button>
-                <button data-ARCKHê-set-accent="purple" class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" title="PêÂºrpura"></button>
-                <button data-ARCKHê-set-accent="amber" class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" title="êÂmbar"></button>
-                <button data-ARCKHê-set-accent="teal" class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" title="Verde azulado"></button>
-                <button data-ARCKHê-set-accent="rose" class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" title="Rosa"></button>
+              <div><p class="text-xs text-neutral-400 mb-1.5">Acento</p><div class="ARCKHÉ-accent-grid flex flex-wrap gap-2">
+                <button data-ARCKHÉ-set-accent="emerald" class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" title="Esmeralda"></button>
+                <button data-ARCKHÉ-set-accent="blue" class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" title="Azul"></button>
+                <button data-ARCKHÉ-set-accent="purple" class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" title="PêÂºrpura"></button>
+                <button data-ARCKHÉ-set-accent="amber" class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" title="êÂmbar"></button>
+                <button data-ARCKHÉ-set-accent="teal" class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" title="Verde azulado"></button>
+                <button data-ARCKHÉ-set-accent="rose" class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" title="Rosa"></button>
               </div></div>
             </div>
           </div>
@@ -243,24 +243,24 @@
       <div class="lg:flex lg:gap-10">
 
         <aside class="lg:w-56 lg:flex-shrink-0 mb-8 lg:mb-0">
-          <nav data-ARCKHê-toc aria-label="êÂndice de la pêÂ¡gina" class="lg:sticky lg:top-20">
-            <p class="text-sm text-neutral-400 mb-2">SecciêÂ³n <span class="ARCKHê-toc-pos" data-ARCKHê-section-counter>1</span> de 6</p>
+          <nav data-ARCKHÉ-toc aria-label="êÂndice de la pêÂ¡gina" class="lg:sticky lg:top-20">
+            <p class="text-sm text-neutral-400 mb-2">SecciêÂ³n <span class="ARCKHÉ-toc-pos" data-ARCKHÉ-section-counter>1</span> de 6</p>
             <ol class="space-y-1 text-sm">
-              <li><a href="#topico-1" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">1. Inventario de MCP</a></li>
-              <li><a href="#topico-2" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">2. codex mcp add sin secretos</a></li>
-              <li><a href="#topico-3" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">3. Las 15 de adaptador</a></li>
-              <li><a href="#topico-4" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">4. Hooks: lo que existe</a></li>
-              <li><a href="#topico-5" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">5. fable-mindset se vuelve texto</a></li>
-              <li><a href="#topico-6" class="ARCKHê-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">6. Los subagentes se vuelven roles</a></li>
+              <li><a href="#topico-1" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">1. Inventario de MCP</a></li>
+              <li><a href="#topico-2" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">2. codex mcp add sin secretos</a></li>
+              <li><a href="#topico-3" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">3. Las 15 de adaptador</a></li>
+              <li><a href="#topico-4" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">4. Hooks: lo que existe</a></li>
+              <li><a href="#topico-5" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">5. fable-mindset se vuelve texto</a></li>
+              <li><a href="#topico-6" class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400">6. Los subagentes se vuelven roles</a></li>
             </ol>
-            <div class="mt-4" data-ARCKHê-meter="modulo:3-2" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progreso del mêÂ³dulo 3.2">
-              <div class="ARCKHê-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="ARCKHê-bar__fill h-full bg-purple-500" data-ARCKHê-meter-fill style="width:0%"></div></div>
-              <span class="text-xs text-neutral-500"><span data-ARCKHê-meter-frac>0 de 6</span> êÂ· <span data-ARCKHê-meter-pct>0%</span></span>
+            <div class="mt-4" data-ARCKHÉ-meter="modulo:3-2" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progreso del mêÂ³dulo 3.2">
+              <div class="ARCKHÉ-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="ARCKHÉ-bar__fill h-full bg-purple-500" data-ARCKHÉ-meter-fill style="width:0%"></div></div>
+              <span class="text-xs text-neutral-500"><span data-ARCKHÉ-meter-frac>0 de 6</span> êÂ· <span data-ARCKHÉ-meter-pct>0%</span></span>
             </div>
           </nav>
         </aside>
 
-        <div class="lg:flex-1 min-w-0 ARCKHê-prose">
+        <div class="lg:flex-1 min-w-0 ARCKHÉ-prose">
 
           <!-- BOX DO PROJETO -->
           <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-12">
@@ -273,14 +273,14 @@
           </div>
 
           <!-- TOPICO 1 -->
-          <section id="topico-1" data-ARCKHê-topic="modulo-3-2#topico-1" class="mb-16">
+          <section id="topico-1" data-ARCKHÉ-topic="modulo-3-2#topico-1" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">1</span>
               <h2 class="text-2xl font-bold">ê°Å¸Â§Â¾ Inventario: quiêÂ©n tiene quêÂ© herramienta</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-2-t1-p1">Antes de tocar cualquier cosa, el inventario. El diagnêÂ³stico del 2026-09-14 midiêÂ³ ambos runtimes lado a lado y el resultado para MCP es corto y brutal: <strong class="text-purple-400">Claude tiene <code>magnific</code> y <code>metricool</code> globales</strong>, mêÂ¡s dos MCP registrados por proyecto ê¢â¬â <code>wifi ê¢â â klingai</code> y <code>2cerebrox ê¢â â cerebro-vip</code>. <strong class="text-purple-400">Codex no tiene ninguno</strong>. No es "tiene menos": es cero. Toda skill tuya que llame a una de esas herramientas simplemente no existe del lado de Codex, por muy bien escrita que estêÂ©.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t1-p1">Antes de tocar cualquier cosa, el inventario. El diagnêÂ³stico del 2026-09-14 midiêÂ³ ambos runtimes lado a lado y el resultado para MCP es corto y brutal: <strong class="text-purple-400">Claude tiene <code>magnific</code> y <code>metricool</code> globales</strong>, mêÂ¡s dos MCP registrados por proyecto ê¢â¬â <code>wifi ê¢â â klingai</code> y <code>2cerebrox ê¢â â cerebro-vip</code>. <strong class="text-purple-400">Codex no tiene ninguno</strong>. No es "tiene menos": es cero. Toda skill tuya que llame a una de esas herramientas simplemente no existe del lado de Codex, por muy bien escrita que estêÂ©.</p>
 
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-2-t1-p2">Conviene separar dos ejes que la gente suele confundir. <strong>MCP es herramienta</strong>: un proceso externo que el agente llama para hacer algo en el mundo (generar una imagen, programar una publicaciêÂ³n, consultar una mêÂ©trica). <strong>Hook es evento</strong>: un gancho del harness que se dispara solo en un momento del ciclo de vida de la sesiêÂ³n. El primero es un contrato de protocolo y por eso viaja entre runtimes. El segundo es un detalle de implementaciêÂ³n del harness y por eso <em>no</em> viaja ê¢â¬â y cuando no viaja, la êÂºnica salida es transformar el efecto del hook en algo que el agente lee.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t1-p2">Conviene separar dos ejes que la gente suele confundir. <strong>MCP es herramienta</strong>: un proceso externo que el agente llama para hacer algo en el mundo (generar una imagen, programar una publicaciêÂ³n, consultar una mêÂ©trica). <strong>Hook es evento</strong>: un gancho del harness que se dispara solo en un momento del ciclo de vida de la sesiêÂ³n. El primero es un contrato de protocolo y por eso viaja entre runtimes. El segundo es un detalle de implementaciêÂ³n del harness y por eso <em>no</em> viaja ê¢â¬â y cuando no viaja, la êÂºnica salida es transformar el efecto del hook en algo que el agente lee.</p>
             <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
               <svg viewBox="0 0 1000 300" class="w-full h-auto" role="img" aria-label="Dos paneles. A la izquierda, MCP viaja: un mismo servidor de herramientas es alcanzado por Claude y por Codex a travêÂ©s del protocolo. A la derecha, los hooks no viajan: los ganchos de eventos quedan atrapados dentro de cada harness y no hay puente entre ellos.">
                 <defs>
@@ -386,22 +386,22 @@ grep -o '"SessionStart"\|"PostToolUse"\|"Stop"' ~/.codex/hooks.json | sort | uni
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
-                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
-                <span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do ê¢Åâ</span>
+              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
+                <span class="ARCKHÉ-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do ê¢Åâ</span>
               </button>
             </div>
          </section>
 
           <!-- TOPICO 2 -->
-          <section id="topico-2" data-ARCKHê-topic="modulo-3-2#topico-2" class="mb-16">
+          <section id="topico-2" data-ARCKHÉ-topic="modulo-3-2#topico-2" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">2</span>
               <h2 class="text-2xl font-bold">ê°Å¸ââ <code>codex mcp add</code> sin copiar un solo secreto</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-2-t2-p1">El comando es simple: <code>codex mcp add &lt;nome&gt; -- &lt;comando&gt;</code>. Lo que exige cuidado es lo que va con êÂ©l. La regla global de esta mêÂ¡quina es explêÂ­cita: las API keys <strong class="text-purple-400">siempre viven en <code>~/projetos/openpcbotv2/.env</code> o <code>~/projetos/wifi/.env</code></strong>, se cargan en runtime y nunca se duplican en otro lugar. Registrar un MCP pegando la key en el argumento del comando viola esto dos veces: crea una segunda copia del secreto y la guarda en un archivo de configuraciêÂ³n que terminarêÂ¡s sincronizando, versionando o pegando en un chat.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t2-p1">El comando es simple: <code>codex mcp add &lt;nome&gt; -- &lt;comando&gt;</code>. Lo que exige cuidado es lo que va con êÂ©l. La regla global de esta mêÂ¡quina es explêÂ­cita: las API keys <strong class="text-purple-400">siempre viven en <code>~/projetos/openpcbotv2/.env</code> o <code>~/projetos/wifi/.env</code></strong>, se cargan en runtime y nunca se duplican en otro lugar. Registrar un MCP pegando la key en el argumento del comando viola esto dos veces: crea una segunda copia del secreto y la guarda en un archivo de configuraciêÂ³n que terminarêÂ¡s sincronizando, versionando o pegando en un chat.</p>
 
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-2-t2-p2">La salida es indirecta: el comando registrado no es el servidor, es un <strong>wrapper</strong> de tres lêÂ­neas que carga el <code>.env</code> y solo entonces ejecuta el servidor con exec. El patrêÂ³n de carga es <code>set -a; source .env; set +a</code>: el <code>set -a</code> hace que toda variable asignada se convierta en variable de entorno exportada, el <code>source</code> lee el archivo y el <code>set +a</code> lo desactiva. El secreto pasa por la memoria del proceso y nunca toca la configuraciêÂ³n de Codex.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t2-p2">La salida es indirecta: el comando registrado no es el servidor, es un <strong>wrapper</strong> de tres lêÂ­neas que carga el <code>.env</code> y solo entonces ejecuta el servidor con exec. El patrêÂ³n de carga es <code>set -a; source .env; set +a</code>: el <code>set -a</code> hace que toda variable asignada se convierta en variable de entorno exportada, el <code>source</code> lee el archivo y el <code>set +a</code> lo desactiva. El secreto pasa por la memoria del proceso y nunca toca la configuraciêÂ³n de Codex.</p>
 
             <div class="space-y-4 mb-6">
               <div class="flex items-start space-x-4">
@@ -492,22 +492,22 @@ grep -c '=' ~/projetos/openpcbotv2/.env   <span class="text-neutral-500"># solo 
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
-                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
-                <span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do ê¢Åâ</span>
+              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
+                <span class="ARCKHÉ-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do ê¢Åâ</span>
               </button>
             </div>
           </section>
 
           <!-- TOPICO 3 -->
-          <section id="topico-3" data-ARCKHê-topic="modulo-3-2#topico-3" class="mb-16">
+          <section id="topico-3" data-ARCKHÉ-topic="modulo-3-2#topico-3" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">3</span>
               <h2 class="text-2xl font-bold">ê°Å¸ââ Las 15 skills de adaptador se desbloquean despuêÂ©s</h2>
 </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-2-t3-p1">La auditorêÂ­a de skills clasificêÂ³ en cuatro clases 89 skills que solo existen en Claude. <strong>72 son reutilizables</strong>: Markdown y scripts comunes, que se portan sin cambios. <strong>15 son de adaptador</strong>: dependen de un MCP o de un plugin de Claude y por eso solo tienen sentido en Codex <em>despuêÂ©s</em> de registrar la herramienta correspondiente. Dos son nativas (dependen del hook SessionStart) y a una le falta el <code>SKILL.md</code>.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t3-p1">La auditorêÂ­a de skills clasificêÂ³ en cuatro clases 89 skills que solo existen en Claude. <strong>72 son reutilizables</strong>: Markdown y scripts comunes, que se portan sin cambios. <strong>15 son de adaptador</strong>: dependen de un MCP o de un plugin de Claude y por eso solo tienen sentido en Codex <em>despuêÂ©s</em> de registrar la herramienta correspondiente. Dos son nativas (dependen del hook SessionStart) y a una le falta el <code>SKILL.md</code>.</p>
 
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-2-t3-p2">Por eso este proyecto va antes de la migraciêÂ³n de skills en lote. Portar una skill de adaptador sin su MCP da el peor resultado posible: se descubre, se elige y falla a mitad de la ejecuciêÂ³n, cuando el agente ya le prometiêÂ³ al usuario que iba a generar el video. <strong class="text-purple-400">Primero la herramienta, despuêÂ©s la skill.</strong> El orden no es cuestiêÂ³n de gusto: es lo que separa "no instalado" de "instalado y roto".</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t3-p2">Por eso este proyecto va antes de la migraciêÂ³n de skills en lote. Portar una skill de adaptador sin su MCP da el peor resultado posible: se descubre, se elige y falla a mitad de la ejecuciêÂ³n, cuando el agente ya le prometiêÂ³ al usuario que iba a generar el video. <strong class="text-purple-400">Primero la herramienta, despuêÂ©s la skill.</strong> El orden no es cuestiêÂ³n de gusto: es lo que separa "no instalado" de "instalado y roto".</p>
 
             <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
               <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Â§Â©</span> Las 15 de adaptador, por dependencia</h3>
@@ -578,20 +578,20 @@ done</code></pre>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
-                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
-                <span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do ê¢Åâ</span>
+              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
+                <span class="ARCKHÉ-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do ê¢Åâ</span>
               </button>
             </div>
           </section>
 
           <!-- TOPICO 4 -->
-          <section id="topico-4" data-ARCKHê-topic="modulo-3-2#topico-4" class="mb-16">
+          <section id="topico-4" data-ARCKHÉ-topic="modulo-3-2#topico-4" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">4</span>
               <h2 class="text-2xl font-bold">ê°Å¸ÂªÂ Hooks: la correspondencia real entre los dos</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-2-t4-p1">AquêÂ­ la noticia es mixta. Claude tiene <strong class="text-purple-400">dos hooks de SessionStart</strong> (<code>context-mode</code> y <code>fable-mindset</code>), y de ellos viene buena parte del comportamiento que consideras "la forma de trabajar de Claude". Codex tambiêÂ©n tiene hooks, pero en otros momentos: el <code>~/.codex/hooks.json</code> de esta mêÂ¡quina registra un <strong class="text-purple-400">PostToolUse</strong> (matcher <code>Edit|Write|apply_patch</code>, timeout 5s) y un <strong class="text-purple-400">Stop</strong> (timeout 30s), y los dos llaman al mismo <code>hook.mjs</code> de <code>impeccable</code>. Lo que no existe es el gancho de apertura: <strong>SessionStart no tiene equivalente en Codex</strong>.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t4-p1">AquêÂ­ la noticia es mixta. Claude tiene <strong class="text-purple-400">dos hooks de SessionStart</strong> (<code>context-mode</code> y <code>fable-mindset</code>), y de ellos viene buena parte del comportamiento que consideras "la forma de trabajar de Claude". Codex tambiêÂ©n tiene hooks, pero en otros momentos: el <code>~/.codex/hooks.json</code> de esta mêÂ¡quina registra un <strong class="text-purple-400">PostToolUse</strong> (matcher <code>Edit|Write|apply_patch</code>, timeout 5s) y un <strong class="text-purple-400">Stop</strong> (timeout 30s), y los dos llaman al mismo <code>hook.mjs</code> de <code>impeccable</code>. Lo que no existe es el gancho de apertura: <strong>SessionStart no tiene equivalente en Codex</strong>.</p>
 
             <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
               <svg viewBox="0 0 1000 300" class="w-full h-auto" role="img" aria-label="Correspondencia de hooks entre Claude y Codex a lo largo del ciclo de vida de una sesiêÂ³n: SessionStart existe solo en Claude y no tiene equivalente, PostToolUse existe en los dos y Stop existe en los dos. SessionStart se reemplaza con la lectura de texto en AGENTS.md.">
@@ -689,22 +689,22 @@ grep -rl '"SessionStart"' ~/.claude/settings.json ~/.claude/plugins/cache 2&gt;/
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
-                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
-                <span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do ê¢Åâ</span>
+              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
+                <span class="ARCKHÉ-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do ê¢Åâ</span>
               </button>
             </div>
           </section>
 
           <!-- TOPICO 5 -->
-          <section id="topico-5" data-ARCKHê-topic="modulo-3-2#topico-5" class="mb-16">
+          <section id="topico-5" data-ARCKHÉ-topic="modulo-3-2#topico-5" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">5</span>
               <h2 class="text-2xl font-bold">ê°Å¸âÂ fable-mindset se convierte en una secciêÂ³n de texto en el AGENTS.md</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-2-t5-p1">El <code>fable-mindset</code> es una de las dos skills clasificadas como <strong>nativas</strong>: existe como hook de SessionStart, que inyecta un playbook de comportamiento al inicio de cada sesiêÂ³n de Claude. Como Codex no tiene SessionStart, no hay adêÂ³nde portar el mecanismo. Pero el <em>contenido</em> del playbook es solo texto, y el texto es lo mêÂ¡s portêÂ¡til que existe. La conversiêÂ³n es directa: <strong class="text-purple-400">lo que se inyectaba por evento pasa a ser una secciêÂ³n del <code>~/.codex/AGENTS.md</code></strong>, que se lee porque el archivo se lee.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t5-p1">El <code>fable-mindset</code> es una de las dos skills clasificadas como <strong>nativas</strong>: existe como hook de SessionStart, que inyecta un playbook de comportamiento al inicio de cada sesiêÂ³n de Claude. Como Codex no tiene SessionStart, no hay adêÂ³nde portar el mecanismo. Pero el <em>contenido</em> del playbook es solo texto, y el texto es lo mêÂ¡s portêÂ¡til que existe. La conversiêÂ³n es directa: <strong class="text-purple-400">lo que se inyectaba por evento pasa a ser una secciêÂ³n del <code>~/.codex/AGENTS.md</code></strong>, que se lee porque el archivo se lee.</p>
 
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-2-t5-p2">El playbook destilado de este anêÂ¡lisis cabe en pocas lêÂ­neas, y su nêÂºcleo es lo que podemos llamar <strong>regla de ritmo</strong>: <em>piensa antes de actuar, cierra el ciclo verificando</em>. Dos mitades que se sostienen mutuamente. La primera evita la sesiêÂ³n que empieza a editar archivos antes de entender el problema; la segunda evita la sesiêÂ³n que declara "listo" sin ejecutar nada. Escrito asêÂ­, sin jerga de harness, funciona en cualquier runtime, incluso en el dsh del prêÂ³ximo proyecto, que no tiene ningêÂºn hook.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t5-p2">El playbook destilado de este anêÂ¡lisis cabe en pocas lêÂ­neas, y su nêÂºcleo es lo que podemos llamar <strong>regla de ritmo</strong>: <em>piensa antes de actuar, cierra el ciclo verificando</em>. Dos mitades que se sostienen mutuamente. La primera evita la sesiêÂ³n que empieza a editar archivos antes de entender el problema; la segunda evita la sesiêÂ³n que declara "listo" sin ejecutar nada. Escrito asêÂ­, sin jerga de harness, funciona en cualquier runtime, incluso en el dsh del prêÂ³ximo proyecto, que no tiene ningêÂºn hook.</p>
 
             <div class="mb-6">
               <p class="text-sm text-neutral-400 mb-2"><strong class="text-neutral-100">Objetivo:</strong> agregar la regla de ritmo al <code>~/.codex/AGENTS.md</code>, reemplazando el hook por lectura.</p>
@@ -765,22 +765,22 @@ wc -l ~/.codex/AGENTS.md</code></pre>
             </div>
 
             <div class="flex justify-start">
-              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
-                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
-                <span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do ê¢Åâ</span>
+              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
+                <span class="ARCKHÉ-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do ê¢Åâ</span>
               </button>
             </div>
           </section>
 
           <!-- TOPICO 6 -->
-          <section id="topico-6" data-ARCKHê-topic="modulo-3-2#topico-6" class="mb-16">
+          <section id="topico-6" data-ARCKHÉ-topic="modulo-3-2#topico-6" class="mb-16">
             <div class="flex items-center space-x-4 mb-6">
               <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">6</span>
               <h2 class="text-2xl font-bold">ê°Å¸Å½Â­ Los 7 subagentes se convierten en skills de rol</h2>
             </div>
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-2-t6-p1">Claude tiene <strong class="text-purple-400">7 subagentes</strong> en <code>~/.claude/agents</code>: <code>advogado-do-diabo</code>, <code>analista-neutro</code>, <code>estrategista-otimista</code>, <code>mestre-do-conselho</code>, <code>diretor-ecossistema</code>, <code>web-research-assistant</code> y <code>triple-x-responder</code>. Codex no tiene equivalente: el diagnêÂ³stico es categêÂ³rico, los subagentes quedan como residuo de Claude. Pero cada uno de esos archivos es, en el fondo, <strong>un rol descrito en prosa</strong>: lo que el agente asume, lo que busca, el formato de la salida. Eso se convierte en skill.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t6-p1">Claude tiene <strong class="text-purple-400">7 subagentes</strong> en <code>~/.claude/agents</code>: <code>advogado-do-diabo</code>, <code>analista-neutro</code>, <code>estrategista-otimista</code>, <code>mestre-do-conselho</code>, <code>diretor-ecossistema</code>, <code>web-research-assistant</code> y <code>triple-x-responder</code>. Codex no tiene equivalente: el diagnêÂ³stico es categêÂ³rico, los subagentes quedan como residuo de Claude. Pero cada uno de esos archivos es, en el fondo, <strong>un rol descrito en prosa</strong>: lo que el agente asume, lo que busca, el formato de la salida. Eso se convierte en skill.</p>
 
-            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-2-t6-p2">El destino es <code>.agents/skills/</code>: la misma carpeta que Codex ya recorre y que <code>sync-skills.sh</code> replica en la instalaciêÂ³n. Lo que se pierde es el <em>paralelismo</em>: en Claude, tres miembros del consejo corren al mismo tiempo en contextos separados. Con una skill de rol, el mismo agente asume los roles en secuencia, en el mismo contexto: mêÂ¡s barato, mêÂ¡s lento y con contaminaciêÂ³n entre las voces. Es una pêÂ©rdida real, y conviene decirlo en la descripciêÂ³n de la skill en lugar de fingir equivalencia.</p>
+            <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t6-p2">El destino es <code>.agents/skills/</code>: la misma carpeta que Codex ya recorre y que <code>sync-skills.sh</code> replica en la instalaciêÂ³n. Lo que se pierde es el <em>paralelismo</em>: en Claude, tres miembros del consejo corren al mismo tiempo en contextos separados. Con una skill de rol, el mismo agente asume los roles en secuencia, en el mismo contexto: mêÂ¡s barato, mêÂ¡s lento y con contaminaciêÂ³n entre las voces. Es una pêÂ©rdida real, y conviene decirlo en la descripciêÂ³n de la skill en lugar de fingir equivalencia.</p>
 
             <div class="mb-6">
               <p class="text-sm text-neutral-400 mb-2"><strong class="text-neutral-100">Objetivo:</strong> convertir los 7 subagentes en skills de rol, preservando el cuerpo del prompt y cambiando solo el encabezado.</p>
@@ -851,20 +851,20 @@ done</code></pre>
               <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-purple-400 font-semibold text-sm">Equivalencia honesta</span><p class="text-sm text-neutral-400 mt-1">Documentar lo que se pierde vale mêÂ¡s que fingir paridad.</p></div>
             </div>
 
-            <div data-ARCKHê-check="modulo-3-2#q1" class="ARCKHê-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6">
+            <div data-ARCKHÉ-check="modulo-3-2#q1" class="ARCKHÉ-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6">
               <p class="font-medium mb-4">AutoevaluaciêÂ³n (opcional): quieres que Codex registre el MCP <code>magnific</code>, que necesita una API key guardada en <code>~/projetos/openpcbotv2/.env</code>. êÂ¿CuêÂ¡l es el camino correcto?</p>
-              <div class="ARCKHê-check-options space-y-2">
-                <button type="button" data-ARCKHê-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Abro el <code>.env</code>, copio el valor de la key y lo paso en <code>codex mcp add magnific --env MAGNIFIC_KEY=&lt;valor&gt;</code>.</button>
-                <button type="button" data-ARCKHê-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Creo un wrapper que hace <code>set -a; . ~/projetos/openpcbotv2/.env; set +a</code> y <code>exec</code> en el servidor, y registro la ruta del wrapper.</button>
-                <button type="button" data-ARCKHê-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Copio el <code>.env</code> completo a <code>~/.codex/.env</code>, asêÂ­ Codex lo encuentra solo.</button>
+              <div class="ARCKHÉ-check-options space-y-2">
+                <button type="button" data-ARCKHÉ-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Abro el <code>.env</code>, copio el valor de la key y lo paso en <code>codex mcp add magnific --env MAGNIFIC_KEY=&lt;valor&gt;</code>.</button>
+                <button type="button" data-ARCKHÉ-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Creo un wrapper que hace <code>set -a; . ~/projetos/openpcbotv2/.env; set +a</code> y <code>exec</code> en el servidor, y registro la ruta del wrapper.</button>
+                <button type="button" data-ARCKHÉ-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Copio el <code>.env</code> completo a <code>~/.codex/.env</code>, asêÂ­ Codex lo encuentra solo.</button>
               </div>
-              <div data-ARCKHê-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
+              <div data-ARCKHÉ-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
             </div>
 
             <div class="flex justify-start mt-6">
-              <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
-                <span class="ARCKHê-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-ico-done" aria-hidden="true">ê¢âÂ</span>
-                <span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do ê¢Åâ</span>
+              <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
+                <span class="ARCKHÉ-ico-todo" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-ico-done" aria-hidden="true">ê¢âÂ</span>
+                <span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do ê¢Åâ</span>
               </button>
             </div>
          </section>
@@ -898,7 +898,7 @@ done</code></pre>
   <footer class="border-t border-dark-600 py-8 mt-8">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm space-y-2">
       <p>ê°Å¸Â§Â  Claude ê¢â â Codex ê¢â¬â Migra o mantente agnêÂ³stico</p>
-      <p>Proyecto 3.2 êÂ· Ruta 3 êÂ· <a href="https://ARCKHê AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300">ARCKHê AI</a> êÂ· <a href="https://ARCKHê.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a> êÂ· 2026</p>
+      <p>Proyecto 3.2 êÂ· Ruta 3 êÂ· <a href="https://ARCKHÉ AI" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a> êÂ· <a href="https://ARCKHÉ.pro" target="_blank" rel="noopener" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a> êÂ· 2026</p>
     </div>
   </footer>
 
@@ -915,7 +915,7 @@ done</code></pre>
       const tt=document.getElementById('theme-toggle'), di=document.getElementById('theme-toggle-dark-icon'), li=document.getElementById('theme-toggle-light-icon'), html=document.documentElement;
       function sync(){ if(html.classList.contains('dark')){ li.classList.remove('hidden'); di.classList.add('hidden'); } else { di.classList.remove('hidden'); li.classList.add('hidden'); } }
       sync();
-      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.ARCKHê&&ARCKHê.setPref){ ARCKHê.setPref('theme', html.classList.contains('dark')?'ARCKHê-dark':'claro'); } sync(); });
+      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.ARCKHÉ&&ARCKHÉ.setPref){ ARCKHÉ.setPref('theme', html.classList.contains('dark')?'ARCKHÉ-dark':'claro'); } sync(); });
     })();
     function openModal(id){ const m=document.getElementById(id); if(m){ const f=m.querySelector('iframe'); if(f && !f.src && f.dataset.src){ f.src=f.dataset.src; } m.classList.remove('hidden'); document.body.style.overflow='hidden'; } }
     function closeModal(){ document.querySelectorAll('.modal').forEach(m=>m.classList.add('hidden')); document.body.style.overflow='auto'; }
@@ -923,10 +923,10 @@ done</code></pre>
   </script>
   <script src="../../assets/learn.js"></script>
   <script>
-    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init({ autoResume: false }); }
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init({ autoResume: false }); }
     document.addEventListener('DOMContentLoaded', function(){
-      if (window.ARCKHê && ARCKHê.registerCheck) {
-        ARCKHê.registerCheck('modulo-3-2#q1', {
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+        ARCKHÉ.registerCheck('modulo-3-2#q1', {
           answer: 1,
           explain: {
             0: 'No: la key se convierte en texto en disco dentro de la configuraciêÂ³n de Codex, creando una segunda copia del secreto. La regla es referenciar, nunca copiar.',
