@@ -45,7 +45,7 @@ Abra `index.html` no navegador. Tudo é self-contained (HTML + Tailwind CDN + `a
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-claude-codex/cursos/273-claude-codex-migre-ou-fique-agnostico/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-claude-codex/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-claude-codex/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-claude-codex/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-claude-codex/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-claude-codex/)
 <!-- /arckhe-backlink:v1 -->
