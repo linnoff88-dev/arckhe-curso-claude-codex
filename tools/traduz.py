@@ -40,7 +40,7 @@ RULES (strict):
 - Translate ONLY human-visible text: text between tags, and the values of alt, title, aria-label, placeholder and <meta name="description"> content.
 - Keep EVERY tag, attribute, id, class, data-* value, href, src, JSON key, JavaScript and CSS exactly as is. Do not add, remove or reorder tags. Do not add comments.
 - Inside <pre>/<code>: keep commands, paths, flags and file names unchanged; translate only comments after '#' or '//' and prose that is clearly a description.
-- Keep product names (Claude Code, Codex, AGENTS.md, CLAUDE.md, polyskill, ARCKHê AI, PRO, handoff, prime, readback, drift) untranslated; translate everything else naturally, not word-by-word.
+- Keep product names (Claude Code, Codex, AGENTS.md, CLAUDE.md, polyskill, ARCKHÉ AI, PRO, handoff, prime, readback, drift) untranslated; translate everything else naturally, not word-by-word.
 - Inside <script>, never put an unescaped apostrophe inside a single-quoted string: write it as \\' (e.g. 'That\\'s it').
 - Keep emoji, numbers, dates and HTML entities. Keep line breaks: output must have the same number of lines as the input.
 - Output the translated fragment ONLY, no explanations, no code fences.
@@ -107,7 +107,7 @@ def add_switcher(html, lang, page):
     if 'data-lang-switch' in html:  # bloco termina em </a></span> (o último item é <a>); nunca avançar além disso
         return re.sub(r'<span class="text-neutral-600">\|</span><span class="inline-flex items-center gap-1.5" data-lang-switch>.*?</a></span>', block, html, count=1, flags=re.S)
     # insere depois do link PRO no nav
-    return re.sub(r'(<a href="https://ARCKHê.pro"[^>]*>PRO</a>)', r'\1' + block, html, count=1)
+    return re.sub(r'(<a href="https://ARCKHÉ.pro"[^>]*>PRO</a>)', r'\1' + block, html, count=1)
 
 def fix_js_quotes(html):
     # apóstrofos que a tradução coloca dentro de strings JS com aspas simples (ex.: explain: { 1: 'That's it' })
@@ -125,7 +125,7 @@ def post(html, lang, page):
     L = LANGS[lang]
     html = fix_js_quotes(html)
     html = html.replace('<html lang="pt-BR"', f'<html lang="{L["lang"]}"', 1)
-    html = html.replace('<meta name="ARCKHê-course" content="claude-codex">', f'<meta name="ARCKHê-course" content="{L["course"]}">', 1)
+    html = html.replace('<meta name="ARCKHÉ-course" content="claude-codex">', f'<meta name="ARCKHÉ-course" content="{L["course"]}">', 1)
     html = html.replace('"course": "claude-codex"', f'"course": "{L["course"]}"', 1)
     return add_switcher(html, lang, page)
 

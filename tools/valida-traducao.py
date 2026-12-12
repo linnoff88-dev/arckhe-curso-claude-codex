@@ -14,13 +14,13 @@ for lang in ('en', 'es'):
         if not os.path.exists(f): bad.append(f'{f}: FALTA'); continue
         a = open(page, encoding='utf-8').read(); b = open(f, encoding='utf-8').read()
         if sk(a) != sk(b): bad.append(f'{f}: esqueleto de tags difere do PT')
-        for x in ('id="theme-toggle"', 'id="conteudo"', 'ARCKHê.pro', 'learn.js', 'data-lang-switch'):
+        for x in ('id="theme-toggle"', 'id="conteudo"', 'ARCKHÉ.pro', 'learn.js', 'data-lang-switch'):
             if x not in b: bad.append(f'{f}: falta {x}')
-        if 'modulo-' in f and b.count('data-ARCKHê-topic=') != 6: bad.append(f'{f}: {b.count("data-ARCKHê-topic=")} tópicos')
+        if 'modulo-' in f and b.count('data-ARCKHÉ-topic=') != 6: bad.append(f'{f}: {b.count("data-ARCKHÉ-topic=")} tópicos')
         if f'content="claude-codex-{lang}"' not in b or f'"course": "claude-codex-{lang}"' not in b: bad.append(f'{f}: courseId errado')
         if f'<html lang="{lang}"' not in b: bad.append(f'{f}: lang errado')
         if '{{' in b: bad.append(f'{f}: placeholder')
-        m = re.search(r'data-ARCKHê-manifest>(.*?)</script>', b, re.S); man.setdefault(lang, set()).add(hashlib.md5(m.group(1).encode()).hexdigest() if m else 'none')
+        m = re.search(r'data-ARCKHÉ-manifest>(.*?)</script>', b, re.S); man.setdefault(lang, set()).add(hashlib.md5(m.group(1).encode()).hexdigest() if m else 'none')
         # links relativos resolvem
         d = os.path.dirname(f)
         for h in re.findall(r'(?:href|src|data-src)="([^"#]+\.(?:html|css|js|jpg|png))"', b):

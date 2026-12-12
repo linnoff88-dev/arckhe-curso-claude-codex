@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""normaliza-manifesto.py — em cada idioma (en/, es/), copia o bloco <script data-ARCKHê-manifest> da landing
+"""normaliza-manifesto.py — em cada idioma (en/, es/), copia o bloco <script data-ARCKHÉ-manifest> da landing
 (<lang>/index.html) para todas as outras páginas do idioma, para que o manifesto seja idêntico (erro #28 do v2).
 Uso: tools/normaliza-manifesto.py"""
 import glob, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(ROOT)
-RE = re.compile(r'(<script type="application/json" data-ARCKHê-manifest>)(.*?)(</script>)', re.S)
+RE = re.compile(r'(<script type="application/json" data-ARCKHÉ-manifest>)(.*?)(</script>)', re.S)
 for lang in ('en', 'es'):
     src = f'{lang}/index.html'
     if not os.path.exists(src): print(f'{lang}: sem landing, pulando'); continue
